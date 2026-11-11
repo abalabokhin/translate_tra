@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc1f-32e5-7aa2-93a4-9bbceb28317d"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Аргх...? АААРГХААР!!!\",\"female\":\"Аргх...? АААРГХААР!!!\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16044,"cached_input_tokens":14336,"cache_write_input_tokens":0,"output_tokens":46,"reasoning_output_tokens":0}}

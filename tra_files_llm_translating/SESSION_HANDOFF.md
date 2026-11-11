@@ -1,5 +1,26 @@
 # Session handoff — start here
 
+## InkGallery translation draft completed — 2026-11-11
+
+Environment restored in project venv; 266 offline tests pass after a percentage
+token-validator fix and clearer quotation preservation instructions. InkGallery
+glossary currently has 18 translated/contextual entries, actors.csv has 42 speakers,
+and english_csv has 227 CSVs covering 595 distinct TRA entries (three installer-only
+entries deliberately excluded). Older preparation notes below are historical.
+
+User authorized translating until completion or Codex quota/time exhaustion, then
+asked to diagnose formatting failures rather than merely correct output. See
+[run and diagnosis](reviews/InkGallery/20261111_TRANSLATION_RUN.md). First pass
+saved 204 CSVs. Eight recovered offline; 12 more reused on resume. Three new
+requests with clarified quote instructions all passed. All 227 CSVs / 595 distinct
+entries are translated, and 26 draft Russian TRA files are exported under
+`work/InkGallery/russian_tra`. All 598 original IDs and sound metadata survive;
+three deliberately excluded installer entries remain English. Coverage and usage:
+`work/InkGallery/russian_csv/_completion_audit.json`. No translation job remains
+active. 165 model requests completed with no reported quota/time limit. Original
+mod/installer unchanged. Editorial review, Russian language registration and
+in-game checks remain. Do not claim structural checks establish language quality.
+
 ## InkGallery dictionary collection run and verified — 2026-11-07
 
 User requested running the collector for the whole mod and verifying the result.

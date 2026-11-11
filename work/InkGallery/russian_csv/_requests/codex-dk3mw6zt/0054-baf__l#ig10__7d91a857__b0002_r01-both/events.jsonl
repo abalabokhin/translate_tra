@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0f-567b-79b2-a012-0b7080a7e89c"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Пронзая сердца кобольдов деревянными кольями, ты открываешь путь из этого мира.)\",\"female\":\"(Пронзая сердца кобольдов деревянными кольями, ты открываешь путь из этого мира.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16230,"cached_input_tokens":14336,"cache_write_input_tokens":0,"output_tokens":70,"reasoning_output_tokens":0}}

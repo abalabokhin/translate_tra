@@ -1,0 +1,441 @@
+{
+  "csv_files": 227,
+  "csv_rows": 689,
+  "translated_distinct_entries": 595,
+  "unique_source_words": 10558,
+  "output_tra_files": 26,
+  "inventory": 598,
+  "paired_output_entries": 105,
+  "unchanged_source_entries": [
+    [
+      "setup.tra",
+      0,
+      [
+        "Requires an Enhanced Edition version of the game."
+      ]
+    ],
+    [
+      "setup.tra",
+      1,
+      [
+        "Athkatlan Grounds: The Ink Gallery"
+      ]
+    ],
+    [
+      "setup.tra",
+      110,
+      [
+        "No free creature animation slot found."
+      ]
+    ]
+  ],
+  "english_equal_rows": [
+    [
+      "L#IGB10A_dialogue_7.csv",
+      "TRA:l#igb10e.tra:@5",
+      "..."
+    ],
+    [
+      "L#IGB10_dialogue_5.csv",
+      "TRA:l#igb10.tra:@8",
+      "<PLAYER1>."
+    ],
+    [
+      "L#IGB10_dialogue_5.csv",
+      "TRA:l#igb10.tra:@9",
+      "<PLAYER2>."
+    ],
+    [
+      "L#IGB10_dialogue_5.csv",
+      "TRA:l#igb10.tra:@10",
+      "<PLAYER3>."
+    ],
+    [
+      "L#IGB10_dialogue_5.csv",
+      "TRA:l#igb10.tra:@11",
+      "<PLAYER4>."
+    ],
+    [
+      "L#IGB10_dialogue_5.csv",
+      "TRA:l#igb10.tra:@12",
+      "<PLAYER5>."
+    ],
+    [
+      "L#IGB10_dialogue_5.csv",
+      "TRA:l#igb10.tra:@13",
+      "<PLAYER6>."
+    ],
+    [
+      "L#IGB12_dialogue_12.csv",
+      "TRA:l#igb12.tra:@8",
+      "<PLAYER1>."
+    ],
+    [
+      "L#IGB12_dialogue_12.csv",
+      "TRA:l#igb12.tra:@9",
+      "<PLAYER2>."
+    ],
+    [
+      "L#IGB12_dialogue_12.csv",
+      "TRA:l#igb12.tra:@10",
+      "<PLAYER3>."
+    ],
+    [
+      "L#IGB12_dialogue_12.csv",
+      "TRA:l#igb12.tra:@11",
+      "<PLAYER4>."
+    ],
+    [
+      "L#IGB12_dialogue_12.csv",
+      "TRA:l#igb12.tra:@12",
+      "<PLAYER5>."
+    ],
+    [
+      "L#IGB12_dialogue_12.csv",
+      "TRA:l#igb12.tra:@13",
+      "<PLAYER6>."
+    ],
+    [
+      "L#IGB1_dialogue_2.csv",
+      "TRA:l#igb1.tra:@9",
+      "<PLAYER1>."
+    ],
+    [
+      "L#IGB1_dialogue_2.csv",
+      "TRA:l#igb1.tra:@10",
+      "<PLAYER2>."
+    ],
+    [
+      "L#IGB1_dialogue_2.csv",
+      "TRA:l#igb1.tra:@11",
+      "<PLAYER3>."
+    ],
+    [
+      "L#IGB1_dialogue_2.csv",
+      "TRA:l#igb1.tra:@12",
+      "<PLAYER4>."
+    ],
+    [
+      "L#IGB1_dialogue_2.csv",
+      "TRA:l#igb1.tra:@13",
+      "<PLAYER5>."
+    ],
+    [
+      "L#IGB1_dialogue_2.csv",
+      "TRA:l#igb1.tra:@14",
+      "<PLAYER6>."
+    ],
+    [
+      "L#IGB2_dialogue_16.csv",
+      "TRA:l#igb2.tra:@13",
+      "<PLAYER1>."
+    ],
+    [
+      "L#IGB2_dialogue_16.csv",
+      "TRA:l#igb2.tra:@14",
+      "<PLAYER2>."
+    ],
+    [
+      "L#IGB2_dialogue_16.csv",
+      "TRA:l#igb2.tra:@15",
+      "<PLAYER3>."
+    ],
+    [
+      "L#IGB2_dialogue_16.csv",
+      "TRA:l#igb2.tra:@16",
+      "<PLAYER4>."
+    ],
+    [
+      "L#IGB2_dialogue_16.csv",
+      "TRA:l#igb2.tra:@17",
+      "<PLAYER5>."
+    ],
+    [
+      "L#IGB2_dialogue_16.csv",
+      "TRA:l#igb2.tra:@18",
+      "<PLAYER6>."
+    ],
+    [
+      "L#IGB2_dialogue_16.csv",
+      "TRA:l#igb2.tra:@13",
+      "<PLAYER1>."
+    ],
+    [
+      "L#IGB2_dialogue_16.csv",
+      "TRA:l#igb2.tra:@14",
+      "<PLAYER2>."
+    ],
+    [
+      "L#IGB2_dialogue_16.csv",
+      "TRA:l#igb2.tra:@15",
+      "<PLAYER3>."
+    ],
+    [
+      "L#IGB2_dialogue_16.csv",
+      "TRA:l#igb2.tra:@16",
+      "<PLAYER4>."
+    ],
+    [
+      "L#IGB2_dialogue_16.csv",
+      "TRA:l#igb2.tra:@17",
+      "<PLAYER5>."
+    ],
+    [
+      "L#IGB2_dialogue_16.csv",
+      "TRA:l#igb2.tra:@18",
+      "<PLAYER6>."
+    ],
+    [
+      "L#IGB3_dialogue_21.csv",
+      "TRA:l#igb3.tra:@8",
+      "<PLAYER1>."
+    ],
+    [
+      "L#IGB3_dialogue_21.csv",
+      "TRA:l#igb3.tra:@9",
+      "<PLAYER2>."
+    ],
+    [
+      "L#IGB3_dialogue_21.csv",
+      "TRA:l#igb3.tra:@10",
+      "<PLAYER3>."
+    ],
+    [
+      "L#IGB3_dialogue_21.csv",
+      "TRA:l#igb3.tra:@11",
+      "<PLAYER4>."
+    ],
+    [
+      "L#IGB3_dialogue_21.csv",
+      "TRA:l#igb3.tra:@12",
+      "<PLAYER5>."
+    ],
+    [
+      "L#IGB3_dialogue_21.csv",
+      "TRA:l#igb3.tra:@13",
+      "<PLAYER6>."
+    ],
+    [
+      "L#IGB4_dialogue_24.csv",
+      "TRA:l#igb4.tra:@8",
+      "<PLAYER1>."
+    ],
+    [
+      "L#IGB4_dialogue_24.csv",
+      "TRA:l#igb4.tra:@9",
+      "<PLAYER2>."
+    ],
+    [
+      "L#IGB4_dialogue_24.csv",
+      "TRA:l#igb4.tra:@10",
+      "<PLAYER3>."
+    ],
+    [
+      "L#IGB4_dialogue_24.csv",
+      "TRA:l#igb4.tra:@11",
+      "<PLAYER4>."
+    ],
+    [
+      "L#IGB4_dialogue_24.csv",
+      "TRA:l#igb4.tra:@12",
+      "<PLAYER5>."
+    ],
+    [
+      "L#IGB4_dialogue_24.csv",
+      "TRA:l#igb4.tra:@13",
+      "<PLAYER6>."
+    ],
+    [
+      "L#IGB5_dialogue_27.csv",
+      "TRA:l#igb5.tra:@12",
+      "<PLAYER1>."
+    ],
+    [
+      "L#IGB5_dialogue_27.csv",
+      "TRA:l#igb5.tra:@13",
+      "<PLAYER2>."
+    ],
+    [
+      "L#IGB5_dialogue_27.csv",
+      "TRA:l#igb5.tra:@14",
+      "<PLAYER3>."
+    ],
+    [
+      "L#IGB5_dialogue_27.csv",
+      "TRA:l#igb5.tra:@15",
+      "<PLAYER4>."
+    ],
+    [
+      "L#IGB5_dialogue_27.csv",
+      "TRA:l#igb5.tra:@16",
+      "<PLAYER5>."
+    ],
+    [
+      "L#IGB5_dialogue_27.csv",
+      "TRA:l#igb5.tra:@17",
+      "<PLAYER6>."
+    ],
+    [
+      "L#IGB5_dialogue_27.csv",
+      "TRA:l#igb5.tra:@12",
+      "<PLAYER1>."
+    ],
+    [
+      "L#IGB5_dialogue_27.csv",
+      "TRA:l#igb5.tra:@13",
+      "<PLAYER2>."
+    ],
+    [
+      "L#IGB5_dialogue_27.csv",
+      "TRA:l#igb5.tra:@14",
+      "<PLAYER3>."
+    ],
+    [
+      "L#IGB5_dialogue_27.csv",
+      "TRA:l#igb5.tra:@15",
+      "<PLAYER4>."
+    ],
+    [
+      "L#IGB5_dialogue_27.csv",
+      "TRA:l#igb5.tra:@16",
+      "<PLAYER5>."
+    ],
+    [
+      "L#IGB5_dialogue_27.csv",
+      "TRA:l#igb5.tra:@17",
+      "<PLAYER6>."
+    ],
+    [
+      "L#IGB6_dialogue_31.csv",
+      "TRA:l#igb6.tra:@8",
+      "<PLAYER1>."
+    ],
+    [
+      "L#IGB6_dialogue_31.csv",
+      "TRA:l#igb6.tra:@9",
+      "<PLAYER2>."
+    ],
+    [
+      "L#IGB6_dialogue_31.csv",
+      "TRA:l#igb6.tra:@10",
+      "<PLAYER3>."
+    ],
+    [
+      "L#IGB6_dialogue_31.csv",
+      "TRA:l#igb6.tra:@11",
+      "<PLAYER4>."
+    ],
+    [
+      "L#IGB6_dialogue_31.csv",
+      "TRA:l#igb6.tra:@12",
+      "<PLAYER5>."
+    ],
+    [
+      "L#IGB6_dialogue_31.csv",
+      "TRA:l#igb6.tra:@13",
+      "<PLAYER6>."
+    ],
+    [
+      "L#IGB7_dialogue_35.csv",
+      "TRA:l#igb7.tra:@8",
+      "<PLAYER1>."
+    ],
+    [
+      "L#IGB7_dialogue_35.csv",
+      "TRA:l#igb7.tra:@9",
+      "<PLAYER2>."
+    ],
+    [
+      "L#IGB7_dialogue_35.csv",
+      "TRA:l#igb7.tra:@10",
+      "<PLAYER3>."
+    ],
+    [
+      "L#IGB7_dialogue_35.csv",
+      "TRA:l#igb7.tra:@11",
+      "<PLAYER4>."
+    ],
+    [
+      "L#IGB7_dialogue_35.csv",
+      "TRA:l#igb7.tra:@12",
+      "<PLAYER5>."
+    ],
+    [
+      "L#IGB7_dialogue_35.csv",
+      "TRA:l#igb7.tra:@13",
+      "<PLAYER6>."
+    ],
+    [
+      "L#IGB8_dialogue_38.csv",
+      "TRA:l#igb8.tra:@9",
+      "<PLAYER1>."
+    ],
+    [
+      "L#IGB8_dialogue_38.csv",
+      "TRA:l#igb8.tra:@10",
+      "<PLAYER2>."
+    ],
+    [
+      "L#IGB8_dialogue_38.csv",
+      "TRA:l#igb8.tra:@11",
+      "<PLAYER3>."
+    ],
+    [
+      "L#IGB8_dialogue_38.csv",
+      "TRA:l#igb8.tra:@12",
+      "<PLAYER4>."
+    ],
+    [
+      "L#IGB8_dialogue_38.csv",
+      "TRA:l#igb8.tra:@13",
+      "<PLAYER5>."
+    ],
+    [
+      "L#IGB8_dialogue_38.csv",
+      "TRA:l#igb8.tra:@14",
+      "<PLAYER6>."
+    ]
+  ],
+  "rejected_files_remaining": [],
+  "runs": [
+    {
+      "run": "codex-dk3mw6zt",
+      "calls": 162,
+      "statuses": {
+        "completed": 162
+      },
+      "request_seconds": 1698.0,
+      "usage": {
+        "input_tokens": 2679622,
+        "cached_input_tokens": 883200,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 49988,
+        "reasoning_output_tokens": 4489
+      }
+    },
+    {
+      "run": "codex-k7zfs39r",
+      "calls": 36,
+      "statuses": {
+        "failed": 36
+      },
+      "request_seconds": 5.59,
+      "usage": {}
+    },
+    {
+      "run": "codex-vn1brhrp",
+      "calls": 3,
+      "statuses": {
+        "completed": 3
+      },
+      "request_seconds": 397.45,
+      "usage": {
+        "input_tokens": 53049,
+        "cached_input_tokens": 19840,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2730,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ]
+}

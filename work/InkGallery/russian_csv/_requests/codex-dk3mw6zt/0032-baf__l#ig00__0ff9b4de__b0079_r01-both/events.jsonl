@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0d-53fa-7d82-b67f-d302bd23f926"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Получено +5% сопротивления холоду. В магазин Чернильной галереи добавлен новый сувенир.)\",\"female\":\"(Получено +5% сопротивления холоду. В магазин Чернильной галереи добавлен новый сувенир.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16592,"cached_input_tokens":14336,"cache_write_input_tokens":0,"output_tokens":76,"reasoning_output_tokens":0}}

@@ -1,0 +1,38 @@
+{
+  "status": "completed",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "low",
+  "started_utc": "2026-11-11T19:36:39.249654+00:00",
+  "wall_seconds": 5.105,
+  "usage": {
+    "input_tokens": 16005,
+    "cached_input_tokens": 14336,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 49,
+    "reasoning_output_tokens": 0
+  },
+  "error": null,
+  "command": [
+    "codex",
+    "exec",
+    "-c",
+    "model_reasoning_effort=\"low\"",
+    "--ignore-user-config",
+    "--ephemeral",
+    "--skip-git-repo-check",
+    "--sandbox",
+    "read-only",
+    "--model",
+    "gpt-6.1-sol",
+    "--color",
+    "never",
+    "--json",
+    "--output-schema",
+    "/tmp/tra-codex-u6_3h6t9/schema.json",
+    "--output-last-message",
+    "/tmp/tra-codex-u6_3h6t9/response.txt",
+    "-"
+  ],
+  "returncode": 0,
+  "finished_utc": "2026-11-11T19:36:44.354474+00:00"
+}

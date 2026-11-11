@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc14-ea13-7b10-98c2-f5d1d75cab56"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Укус\",\"female\":\"Укус\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":15531,"cached_input_tokens":12288,"cache_write_input_tokens":0,"output_tokens":26,"reasoning_output_tokens":0}}

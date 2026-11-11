@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0f-0002-7320-b4af-9164217628a7"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Болота начинают смещаться. Пожалуй, чем скорее ты уйдёшь, тем лучше.)\",\"female\":\"(Болота начинают смещаться. Пожалуй, чем скорее ты уйдёшь, тем лучше.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16159,"cached_input_tokens":12288,"cache_write_input_tokens":0,"output_tokens":70,"reasoning_output_tokens":0}}

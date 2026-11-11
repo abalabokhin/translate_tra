@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0e-7acb-7af3-a1d8-68db0df1a4ae"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Главная противница и её приспешники мертвы. Теперь можно уйти.)\",\"female\":\"(Главная противница и её приспешники мертвы. Теперь можно уйти.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16159,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":103,"reasoning_output_tokens":39}}

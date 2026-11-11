@@ -13,8 +13,10 @@ DIALOGUE_COLUMNS = ['Actor', 'Line_ID', 'Predecessors', 'Dialogue_Text',
                     'TRA_Reference', 'Additional_Info']
 TRANSLATION_COLUMNS = ['Russian_Male', 'Russian_Female']
 # Engine substitutions, printf substitutions, literal escapes and colour controls.
+# A percent sign directly after a number is prose ("5% Electric Resistance"),
+# not the start of a printf conversion such as "% E".
 TOKEN_PATTERN = re.compile(
-    r'<[^<>\r\n]+>|%[A-Za-z_][\w]*%|%(?:\d+\$)?[-+0 #]*\d*(?:\.\d+)?[sdifouxXeEgGc]|'
+    r'<[^<>\r\n]+>|%[A-Za-z_][\w]*%|(?<!\d)%(?:\d+\$)?[-+0 #]*\d*(?:\.\d+)?[sdifouxXeEgGc]|'
     r'\\[nrt]|\^[A-Za-z0-9]|[\x00-\x08\x0b\x0c\x0e-\x1f]'
 )
 

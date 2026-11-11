@@ -22,7 +22,11 @@ This supports the next complete-mod translation cycle with editorial review.
 It does not establish unattended translation quality, full parser coverage or
 five-hour subscription capacity. Historical resolved effort was not recorded;
 the CLI version also changed, so the comparison does not isolate effort effects.
-InkGallery's full translation cycle has not started. CHAIN-final EXTERN
+InkGallery's translation draft completed on 2026-11-11: 227 CSVs covering 595
+eligible entries, exported to 26 draft TRA files, with no reported quota/time
+exhaustion. Editorial review, Russian language registration and in-game checks
+remain. See the [run and formatting diagnosis](reviews/InkGallery/20261111_TRANSLATION_RUN.md)
+and the short [TODO](TODO.md). CHAIN-final EXTERN
 continuations are linked by the current parser; broader graph boundaries are
 listed below.
 

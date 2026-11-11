@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0c-b7f6-7472-a20c-07cbea2ae910"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Получено +5% сопротивления рубящему урону. В магазин Чернильной галереи добавлен новый сувенир.)\",\"female\":\"(Получено +5% сопротивления рубящему урону. В магазин Чернильной галереи добавлен новый сувенир.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16048,"cached_input_tokens":12288,"cache_write_input_tokens":0,"output_tokens":84,"reasoning_output_tokens":0}}

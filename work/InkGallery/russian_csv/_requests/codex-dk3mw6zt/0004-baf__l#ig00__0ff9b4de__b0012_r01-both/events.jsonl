@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0a-d8a9-71b0-9c1d-c9f4dc4f9a9c"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ты одержал победу в бою с нашим беднягой-мечником. Молодец!\",\"female\":\"Ты одержала победу в бою с нашим беднягой-мечником. Молодец!\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16098,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":136,"reasoning_output_tokens":70}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0f-c711-74c3-ab78-27934b783bb8"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Эта огромная книга выглядит весьма зловеще.)\",\"female\":\"(Эта огромная книга выглядит весьма зловеще.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16124,"cached_input_tokens":12288,"cache_write_input_tokens":0,"output_tokens":48,"reasoning_output_tokens":0}}

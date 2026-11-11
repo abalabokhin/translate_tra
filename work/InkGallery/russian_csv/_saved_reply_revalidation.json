@@ -1,0 +1,132 @@
+[
+  {
+    "file": "L#IGB10_dialogue_5.csv",
+    "reply_sha256": "c291c3ae1300fb432d5f21a81f3d58cf52b902110f6d23243fd6bf1cabc3884f",
+    "status": "still_rejected",
+    "error": "line 1: changed number of quotation marks"
+  },
+  {
+    "file": "L#IGB2E1_dialogue_18.csv",
+    "reply_sha256": "53aeccf05449d399ffa7e303a19853a103d81d19a38a890cecb9c04e1c09e16d",
+    "status": "still_rejected",
+    "error": "line 4: changed number of quotation marks"
+  },
+  {
+    "file": "baf__l#ig00__0ff9b4de__b0013_r01.csv",
+    "reply_sha256": "caf791da5f95e5c7820a57efb95407bd284279881c853607af4555b216e961de",
+    "status": "still_rejected",
+    "error": "line 1: changed number of quotation marks"
+  },
+  {
+    "file": "baf__l#ig00__0ff9b4de__b0019_r01.csv",
+    "reply_sha256": "1e620bfc89adc8190aac2e98cbcb3d2b0790e70bc09fbd16c45a42a072ddc07a",
+    "status": "recovered_without_inference"
+  },
+  {
+    "file": "baf__l#ig00__0ff9b4de__b0020_r01.csv",
+    "reply_sha256": "f79d986d028b4715f00852575628c465dc01cbab013086c822a5dbaae56fcddc",
+    "status": "still_rejected",
+    "error": "line 1: changed number of quotation marks"
+  },
+  {
+    "file": "baf__l#ig00__0ff9b4de__b0021_r01.csv",
+    "reply_sha256": "f79d986d028b4715f00852575628c465dc01cbab013086c822a5dbaae56fcddc",
+    "status": "still_rejected",
+    "error": "line 1: changed number of quotation marks"
+  },
+  {
+    "file": "baf__l#ig00__0ff9b4de__b0022_r01.csv",
+    "reply_sha256": "1e620bfc89adc8190aac2e98cbcb3d2b0790e70bc09fbd16c45a42a072ddc07a",
+    "status": "recovered_without_inference"
+  },
+  {
+    "file": "baf__l#ig00__0ff9b4de__b0023_r01.csv",
+    "reply_sha256": "1e620bfc89adc8190aac2e98cbcb3d2b0790e70bc09fbd16c45a42a072ddc07a",
+    "status": "recovered_without_inference"
+  },
+  {
+    "file": "baf__l#ig00__0ff9b4de__b0024_r01.csv",
+    "reply_sha256": "1e620bfc89adc8190aac2e98cbcb3d2b0790e70bc09fbd16c45a42a072ddc07a",
+    "status": "recovered_without_inference"
+  },
+  {
+    "file": "baf__l#ig00__0ff9b4de__b0046_r01.csv",
+    "reply_sha256": "54437b5ea632fe0991a53dacd2f08ef7ebe42d3cc551e1166a699e21841a3624",
+    "status": "still_rejected",
+    "error": "line 1: changed number of quotation marks"
+  },
+  {
+    "file": "baf__l#ig00__0ff9b4de__b0047_r01.csv",
+    "reply_sha256": "eabbb57fda3e7dd64f7b7e69cb952b383b99ba1e55c2146b9584d1e8005c8ef2",
+    "status": "still_rejected",
+    "error": "line 1: changed number of quotation marks"
+  },
+  {
+    "file": "baf__l#ig00__0ff9b4de__b0052_r01.csv",
+    "reply_sha256": "7edd418995c0fed0363930f401ebc103a9076b6b41d586527e8c0875f1da853d",
+    "status": "still_rejected",
+    "error": "line 1: changed number of quotation marks"
+  },
+  {
+    "file": "baf__l#ig00__0ff9b4de__b0061_r01.csv",
+    "reply_sha256": "d8c8b2c3ca96f03cb73441c06a2c837f5d71a0caa7c3ed3424ebf229d8a9a968",
+    "status": "still_rejected",
+    "error": "line 1: changed number of quotation marks"
+  },
+  {
+    "file": "baf__l#ig00__0ff9b4de__b0070_r01.csv",
+    "reply_sha256": "c546ce93a32c94df4dff13c6c616e5ae631c8947024cbb6a2e97d039cb39d463",
+    "status": "still_rejected",
+    "error": "line 1: changed number of quotation marks"
+  },
+  {
+    "file": "baf__l#ig00__0ff9b4de__b0071_r01.csv",
+    "reply_sha256": "9a8706a0001a5e5f3fdad4e6d2d5152ebb1ac5a8ab2d84bd9f350f21e7a676df",
+    "status": "still_rejected",
+    "error": "line 1: changed number of quotation marks"
+  },
+  {
+    "file": "baf__l#ig00__0ff9b4de__b0072_r01.csv",
+    "reply_sha256": "9a8706a0001a5e5f3fdad4e6d2d5152ebb1ac5a8ab2d84bd9f350f21e7a676df",
+    "status": "still_rejected",
+    "error": "line 1: changed number of quotation marks"
+  },
+  {
+    "file": "baf__l#ig00__0ff9b4de__b0093_r01.csv",
+    "reply_sha256": "687d157703582e1628c74532fc7067618714627774ea2afffc83358d06ed004e",
+    "status": "still_rejected",
+    "error": "line 1: changed number of quotation marks"
+  },
+  {
+    "file": "baf__l#ig00__0ff9b4de__b0094_r01.csv",
+    "reply_sha256": "687d157703582e1628c74532fc7067618714627774ea2afffc83358d06ed004e",
+    "status": "still_rejected",
+    "error": "line 1: changed number of quotation marks"
+  },
+  {
+    "file": "item__l#igdar.csv",
+    "reply_sha256": "e9739865ae44043be54213cebf8588b9261d683334f7988541c291c839ed764a",
+    "status": "recovered_without_inference"
+  },
+  {
+    "file": "item__l#igsta.csv",
+    "reply_sha256": "a79b0fa1929be9136b4813db55fb052e77e077b487655cc2cddb37a559af20b0",
+    "status": "recovered_without_inference"
+  },
+  {
+    "file": "item__l#igtru.csv",
+    "reply_sha256": "6c945c8e36f7d9c9dc7b45c63b577f4e02695cf88c6e8ef11f2f6429ca159aff",
+    "status": "recovered_without_inference"
+  },
+  {
+    "file": "journal__setup__001.csv",
+    "reply_sha256": "7099acfbfaefecb6d93ae115b0f27f782f68fdd3492a58e094ea49c0db54667a",
+    "status": "still_rejected",
+    "error": "line 2: changed number of quotation marks"
+  },
+  {
+    "file": "spell__l#igb2r.csv",
+    "reply_sha256": "246c7db87ac48fa90fcfc7124049f2001c4a94f2bc2c5e631d600bb68146aa6b",
+    "status": "recovered_without_inference"
+  }
+]

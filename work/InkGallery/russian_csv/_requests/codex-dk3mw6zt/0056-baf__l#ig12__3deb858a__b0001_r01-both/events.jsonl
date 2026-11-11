@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0f-84e5-7fc0-9b17-1a32c0eafcb0"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Реморхаза и элементалей больше нет.)\",\"female\":\"(Реморхаза и элементалей больше нет.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16180,"cached_input_tokens":14336,"cache_write_input_tokens":0,"output_tokens":46,"reasoning_output_tokens":0}}

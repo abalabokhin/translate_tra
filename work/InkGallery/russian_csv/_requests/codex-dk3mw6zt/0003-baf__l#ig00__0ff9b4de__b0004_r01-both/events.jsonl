@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0a-b858-7411-bcab-359b28cea37d"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Получен бонус +1 к спасброскам против смерти/яда. В магазин Чернильной галереи добавлен новый сувенир.)\",\"female\":\"(Получен бонус +1 к спасброскам против смерти/яда. В магазин Чернильной галереи добавлен новый сувенир.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16598,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":86,"reasoning_output_tokens":0}}

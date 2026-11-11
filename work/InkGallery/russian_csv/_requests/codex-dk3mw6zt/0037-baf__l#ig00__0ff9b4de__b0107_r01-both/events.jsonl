@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0d-c3dc-7150-a8fa-28ac58fec995"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"А! Вижу, ты победил этих безумных кобольдов! Хорошо!\",\"female\":\"А! Вижу, ты победила этих безумных кобольдов! Хорошо!\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16116,"cached_input_tokens":14336,"cache_write_input_tokens":0,"output_tokens":106,"reasoning_output_tokens":40}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0b-cd7c-7412-b0d7-688c3d45eccf"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Получено +3% сопротивления магии. В магазине Чернильной галереи появился новый сувенир.)\",\"female\":\"(Получено +3% сопротивления магии. В магазине Чернильной галереи появился новый сувенир.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16044,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":74,"reasoning_output_tokens":0}}

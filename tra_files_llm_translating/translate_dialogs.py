@@ -69,6 +69,10 @@ prefer wording that does not mark the addressee's gender.
 Preserve every engine token, formatting code and literal escape exactly, including case and
 occurrence count: <PLAYER1>, <CHARNAME>, <PRO_MANWOMAN>, %variables%, etc. Keep line breaks,
 quotation marks, asterisks and brackets; translate the words inside stage directions.
+Outside item STATISTICS sections, keep exactly the same number of quotation-mark characters
+as in the corresponding source text. Do not add quotation marks around book titles, proper names or interjections
+that are unquoted in English. Preserve existing quoted passages, including narration's
+outer quotes. JSON string delimiters and escaping are transport syntax, not text quotation marks.
 For item descriptions containing a STATISTICS heading, apply the supplied item statistics
 instructions and paired example ONLY to that section. Statistics may adopt the reference's
 spacing, section order and quotation style; narrative formatting follows the ordinary rules.

@@ -1,0 +1,58 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Russian_Male,Russian_Female
+NARRATOR,1,,Small Shield,@79,TRA:setup.tra:@79,,,item_name,unknown,,InkGallery/items/l#igshi.itm,NAME1,InkGallery.tp2:737 SAY NAME1,,Малый щит,Малый щит
+NARRATOR,2,,Three Moon Phases +3,@80,TRA:setup.tra:@80,,,item_name,unknown,,InkGallery/items/l#igshi.itm,NAME2,InkGallery.tp2:738 SAY NAME2,,Три фазы луны +3,Три фазы луны +3
+NARRATOR,3,,"This small shield was created by winged celestial beings, the Moon Sisters. If legends are true, each of them was responsible for one part of this shield, and then they were put together, creating an unusual piece of gear that's even more impressive during the nighttime.
+
+The shield, while it does not protect from missiles in the usual way, can weaken projectiles by burning them with moonlight.
+
+STATISTICS:
+
+Equipped abilities:
+– Armor Class: +4
+– Does not provide an Armor Class bonus against missile attacks
+– Missile Damage Resistance: 50%
+– Magic Resistance: +3%
+
+Special abilities:
+– During nighttime, each round, the wielder of the shield gains one of three additional bonuses at random: +1 Luck, Regeneration (3 Hit Points over 1 round), or Protection from Petrification.
+
+Requires:
+ 4 Strength
+
+Weight: 2",@81,TRA:setup.tra:@81,,,item_description,unknown,,InkGallery/items/l#igshi.itm,DESC,InkGallery.tp2:739 SAY DESC,,"Этот малый щит создали крылатые небесные существа — Лунные Сёстры. Если верить легендам, каждая из них отвечала за одну из частей щита, а затем эти части соединили, создав необычный предмет снаряжения, который становится ещё более впечатляющим в ночное время.
+
+Хотя этот щит не защищает от метательных снарядов обычным способом, он может ослаблять их, обжигая лунным светом.
+
+ПАРАМЕТРЫ:
+
+Возможности при ношении:
+- Класс защиты: +4;
+- не даёт бонуса к классу защиты против атак метательными снарядами;
+- Сопротивление урону от метательных снарядов: 50%;
+- Сопротивление магии: +3%.
+
+Особые возможности:
+- в ночное время каждый раунд владелец щита случайным образом получает один из трёх дополнительных бонусов: +1 к удаче, регенерацию (3 очка здоровья за 1 раунд) или защиту от окаменения.
+
+Требования:
+ Сила 4
+
+Вес: 2","Этот малый щит создали крылатые небесные существа — Лунные Сёстры. Если верить легендам, каждая из них отвечала за одну из частей щита, а затем эти части соединили, создав необычный предмет снаряжения, который становится ещё более впечатляющим в ночное время.
+
+Хотя этот щит не защищает от метательных снарядов обычным способом, он может ослаблять их, обжигая лунным светом.
+
+ПАРАМЕТРЫ:
+
+Возможности при ношении:
+- Класс защиты: +4;
+- не даёт бонуса к классу защиты против атак метательными снарядами;
+- Сопротивление урону от метательных снарядов: 50%;
+- Сопротивление магии: +3%.
+
+Особые возможности:
+- в ночное время каждый раунд владелец щита случайным образом получает один из трёх дополнительных бонусов: +1 к удаче, регенерацию (3 очка здоровья за 1 раунд) или защиту от окаменения.
+
+Требования:
+ Сила 4
+
+Вес: 2"

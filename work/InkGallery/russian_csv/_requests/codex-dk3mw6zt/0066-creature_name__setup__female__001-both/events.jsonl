@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc10-698a-76f3-99c6-04d4330da0d7"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Виконтесса Вельсеаль\",\"female\":\"Виконтесса Вельсеаль\"},\"2\":{\"male\":\"Вснаа, Повитуха пауков\",\"female\":\"Вснаа, Повитуха пауков\"},\"3\":{\"male\":\"Чинь И\",\"female\":\"Чинь И\"},\"4\":{\"male\":\"Брахина с луком\",\"female\":\"Брахина с луком\"},\"5\":{\"male\":\"Савия Лунный Разлом\",\"female\":\"Савия Лунный Разлом\"},\"6\":{\"male\":\"Сафима Лунный Разлом\",\"female\":\"Сафима Лунный Разлом\"},\"7\":{\"male\":\"Саба Лунный Разлом\",\"female\":\"Саба Лунный Разлом\"},\"8\":{\"male\":\"Имоен\",\"female\":\"Имоен\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":17421,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":193,"reasoning_output_tokens":0}}

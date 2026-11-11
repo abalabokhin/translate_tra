@@ -1,0 +1,40 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Russian_Male,Russian_Female
+NARRATOR,1,,Ring,@76,TRA:setup.tra:@76,,,item_name,unknown,,InkGallery/items/l#igrin.itm,NAME1,InkGallery.tp2:732 SAY NAME1,,Кольцо,Кольцо
+NARRATOR,2,,Fire Rowan Ring,@77,TRA:setup.tra:@77,,,item_name,unknown,,InkGallery/items/l#igrin.itm,NAME2,InkGallery.tp2:733 SAY NAME2,,Кольцо огненной рябины,Кольцо огненной рябины
+NARRATOR,3,,"This ring was made using dried fire rowan, and enchanted with powerful magic. Tales say it was created by a powerful yet quite mad druid, a fire giant that tried to claim part of the bog for himself.
+
+STATISTICS:
+
+Equipped abilities:
+– Armor Class: +2
+– Saving Throws: +2
+
+Charge abilities:
+– Fire Seed once per day
+  Effect: Creates 4 fire seeds that will appear in the caster's inventory. The seeds will remain in existence for 3 turns after the spell is cast. If they are thrown at an enemy, a fireball will ensue, causing 2d8 points of damage to all within a 7-ft. radius unless they make a Saving Throw vs. Spell for half damage.
+
+Weight: 1",@78,TRA:setup.tra:@78,,,item_description,unknown,,InkGallery/items/l#igrin.itm,DESC,InkGallery.tp2:734 SAY DESC,,"Это кольцо изготовлено из высушенной огненной рябины и зачаровано могущественной магией. Предания гласят, что его создал могущественный, но совершенно безумный друид — огненный великан, пытавшийся присвоить себе часть болота.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- класс защиты: +2;
+- спасброски: +2.
+
+Свойства зарядов:
+- ""Огненные семена"" раз в день
+  Эффект: создаёт 4 огненных семени, которые появляются в инвентаре заклинателя. Семена существуют в течение 3 ходов после сотворения заклинания. Если бросить их во врага, возникнет огненный шар, наносящий 2d8 единиц урона всем в радиусе 7 футов. Успешный спасбросок против заклинаний уменьшает урон вдвое.
+
+Вес: 1","Это кольцо изготовлено из высушенной огненной рябины и зачаровано могущественной магией. Предания гласят, что его создал могущественный, но совершенно безумный друид — огненный великан, пытавшийся присвоить себе часть болота.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- класс защиты: +2;
+- спасброски: +2.
+
+Свойства зарядов:
+- ""Огненные семена"" раз в день
+  Эффект: создаёт 4 огненных семени, которые появляются в инвентаре заклинателя. Семена существуют в течение 3 ходов после сотворения заклинания. Если бросить их во врага, возникнет огненный шар, наносящий 2d8 единиц урона всем в радиусе 7 футов. Успешный спасбросок против заклинаний уменьшает урон вдвое.
+
+Вес: 1"

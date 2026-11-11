@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0d-3b23-75c3-85fe-ef8ac8a19979"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Это странно... Я почувствовала, что книга как-то странно отреагировала на тебя. Прости за это. Должно быть, это была какая-то аномалия. Я разберусь с этим, обещаю.\",\"female\":\"Это странно... Я почувствовала, что книга как-то странно отреагировала на тебя. Прости за это. Должно быть, это была какая-то аномалия. Я разберусь с этим, обещаю.\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16146,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":125,"reasoning_output_tokens":0}}

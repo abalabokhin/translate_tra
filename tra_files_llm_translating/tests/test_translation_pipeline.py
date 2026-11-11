@@ -311,6 +311,30 @@ class PipelineTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate_text('a\nb', 'a b')
 
+    def test_percentages_before_words_are_not_printf_placeholders(self):
+        for text, translated in (
+                ('Gained +5% Electric Resistance', 'Получено +5% сопротивления электричеству'),
+                ('Gained +5% Fire Resistance', 'Получено +5% сопротивления огню'),
+                ('Gained +5% Crushing Damage Resistance', 'Получено +5% сопротивления дробящему урону'),
+                ('Deals 2.5% damage', 'Наносит 2.5% урона')):
+            with self.subTest(text=text):
+                validate_text(text, translated)
+        for token in ('%s', '%d', '%03d', '%1$s', '% E', '%VARIABLE%'):
+            with self.subTest(token=token):
+                validate_text('Value: ' + token, 'Значение: ' + token)
+                with self.assertRaises(ValueError):
+                    validate_text('Value: ' + token, 'Значение')
+
+    def test_added_title_and_interjection_quotes_are_rejected(self):
+        for source, translated, extra_quotes in (
+                ('The Ink Gallery', 'Чернильная галерея', '«Чернильная галерея»'),
+                ('"The loudest of huzzahs!"', '"Громче всего звучали крики ура!"',
+                 '"Громче всего звучали крики «ура»!"')):
+            with self.subTest(source=source):
+                validate_text(source, translated)
+                with self.assertRaisesRegex(ValueError, 'quotation marks'):
+                    validate_text(source, extra_quotes)
+
     def test_invalid_female_response_does_not_export_or_retry(self):
         self.dialogue()
         translator = self.translator()

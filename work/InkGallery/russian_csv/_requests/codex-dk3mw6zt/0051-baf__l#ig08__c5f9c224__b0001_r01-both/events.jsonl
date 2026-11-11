@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0f-13fc-7d93-b066-4b783d1b4ab7"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Лунные Сёстры пали. Ты можешь покинуть это необычное место.)\",\"female\":\"(Лунные Сёстры пали. Ты можешь покинуть это необычное место.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16161,"cached_input_tokens":14336,"cache_write_input_tokens":0,"output_tokens":68,"reasoning_output_tokens":0}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0c-e233-7271-a50f-0e51c7a8aff8"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Получено +2 очка здоровья. В магазине «Чернильная галерея» появился новый сувенир.)\",\"female\":\"(Получено +2 очка здоровья. В магазине «Чернильная галерея» появился новый сувенир.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16590,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":74,"reasoning_output_tokens":0}}

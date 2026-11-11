@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0c-8d33-7bb1-bd9f-c2f5fb9a9be8"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ах, должно быть, это был тот ещё бал. Жаль, что я не смогла увидеть твоё выступление. В любом случае, я рада видеть тебя живым.\",\"female\":\"Ах, должно быть, это был тот ещё бал. Жаль, что я не смогла увидеть твоё выступление. В любом случае, я рада видеть тебя живой.\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16128,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":93,"reasoning_output_tokens":0}}

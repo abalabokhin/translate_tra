@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0a-fa2f-7783-9143-252ab29ca9c3"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Получена особая способность: Ярость. В ассортимент магазина «Чернильная галерея» добавлен новый сувенир.)\",\"female\":\"(Получена особая способность: Ярость. В ассортимент магазина «Чернильная галерея» добавлен новый сувенир.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16579,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":82,"reasoning_output_tokens":0}}

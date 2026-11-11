@@ -1,0 +1,9 @@
+{
+  "started_utc": "2026-11-11T19:16:03.456743+00:00",
+  "backend": "codex",
+  "model": "gpt-6.1-sol",
+  "method": "both",
+  "reasoning_effort": "low",
+  "source_folder": "/home/paladin/source/translations/translate_tra/work/InkGallery/english_csv",
+  "target_folder": "/home/paladin/source/translations/translate_tra/work/InkGallery/russian_csv"
+}

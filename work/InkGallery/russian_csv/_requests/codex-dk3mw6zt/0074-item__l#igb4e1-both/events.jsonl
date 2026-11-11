@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc11-8f46-79a3-9be5-e00082c11458"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Лавовый плевок\",\"female\":\"Лавовый плевок\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":15538,"cached_input_tokens":12288,"cache_write_input_tokens":0,"output_tokens":34,"reasoning_output_tokens":0}}

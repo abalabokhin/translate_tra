@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc24-bab5-7781-9009-1b13d22735c2"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Получено +3% сопротивления магии\",\"female\":\"Получено +3% сопротивления магии\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16088,"cached_input_tokens":14336,"cache_write_input_tokens":0,"output_tokens":40,"reasoning_output_tokens":0}}

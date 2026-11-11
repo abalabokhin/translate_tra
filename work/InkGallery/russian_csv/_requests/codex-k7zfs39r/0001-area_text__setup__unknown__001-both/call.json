@@ -1,0 +1,33 @@
+{
+  "status": "failed",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "low",
+  "started_utc": "2026-11-11T19:16:03.457266+00:00",
+  "wall_seconds": 0.177,
+  "usage": null,
+  "error": "CLI did not complete successfully (exit 1); see stderr.txt",
+  "command": [
+    "codex",
+    "exec",
+    "-c",
+    "model_reasoning_effort=\"low\"",
+    "--ignore-user-config",
+    "--ephemeral",
+    "--skip-git-repo-check",
+    "--sandbox",
+    "read-only",
+    "--model",
+    "gpt-6.1-sol",
+    "--color",
+    "never",
+    "--json",
+    "--output-schema",
+    "/tmp/tra-codex-_ftu6d83/schema.json",
+    "--output-last-message",
+    "/tmp/tra-codex-_ftu6d83/response.txt",
+    "-"
+  ],
+  "returncode": 1,
+  "failure_kind": null,
+  "finished_utc": "2026-11-11T19:16:03.634074+00:00"
+}

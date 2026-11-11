@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc17-3ece-7972-ba52-5dea0654d0f6"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"\\\"Даже черви не смогли оборвать жизнь жертвы предательства из числа искателей приключений.\\\"\",\"female\":\"\\\"Даже черви не смогли оборвать жизнь жертвы предательства из числа искателей приключений.\\\"\"},\"2\":{\"male\":\"Дар достанется за сражение с этими чудовищами — именно за участие в этой битве.\",\"female\":\"Дар достанется за сражение с этими чудовищами — именно за участие в этой битве.\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":15592,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":530,"reasoning_output_tokens":404}}

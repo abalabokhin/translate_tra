@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc23-4181-7750-b714-33167cdbe3da"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ты только посмотри на эту книгу...\",\"female\":\"Ты только посмотри на эту книгу...\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":15995,"cached_input_tokens":14336,"cache_write_input_tokens":0,"output_tokens":40,"reasoning_output_tokens":0}}

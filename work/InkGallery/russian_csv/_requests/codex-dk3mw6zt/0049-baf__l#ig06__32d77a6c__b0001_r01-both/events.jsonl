@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0e-eb68-7272-80ee-6f32507e2bb3"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Бал окончен. Ты можешь покинуть это место.)\",\"female\":\"(Бал окончен. Ты можешь покинуть это место.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16134,"cached_input_tokens":14336,"cache_write_input_tokens":0,"output_tokens":50,"reasoning_output_tokens":0}}

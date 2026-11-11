@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0e-0927-7bd0-93e5-0cb8c34cc087"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Должно быть, это было настоящее истребление. Мгм. Хорошо, что ты пережил эти нападения.\",\"female\":\"Должно быть, это было настоящее истребление. Мгм. Хорошо, что ты пережила эти нападения.\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16115,"cached_input_tokens":14336,"cache_write_input_tokens":0,"output_tokens":77,"reasoning_output_tokens":0}}

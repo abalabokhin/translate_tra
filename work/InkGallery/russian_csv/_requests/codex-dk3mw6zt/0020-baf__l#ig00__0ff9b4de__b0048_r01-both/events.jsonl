@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1cc0c-490d-7d80-9342-a2b52629ad38"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Получено +5 к знаниям. В магазин Чернильной галереи добавлен новый сувенир.)\",\"female\":\"(Получено +5 к знаниям. В магазин Чернильной галереи добавлен новый сувенир.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":16586,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":100,"reasoning_output_tokens":26}}

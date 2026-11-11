@@ -1,0 +1,39 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Russian_Male,Russian_Female
+NARRATOR,1,,Titanic Lava Ankheg Plate,@68,TRA:setup.tra:@68,,,item_name,unknown,,InkGallery/items/l#igaar.itm,NAME1; NAME2,InkGallery.tp2:717 SAY NAME1; InkGallery.tp2:718 SAY NAME2,,Латы титанического лавового анкега,Латы титанического лавового анкега
+NARRATOR,2,,"This plate armor was created from a titanic lava ankheg shell. While lava ankhegs are quite rare, the titanic version of the creature must have been somewhat unique. It was huge and powerful, and it could spit some corrosive substance. But even that could not save it from death.
+
+STATISTICS:
+
+Equipped abilities:
+– Fire Resistance: +30%
+– Physical Damage Resistance: +5%
+
+Armor Class: 0 (-3 vs. slashing, -1 vs. piercing and missile)
+Requires:
+ 8 Strength
+
+Weight: 25",@69,TRA:setup.tra:@69,,,item_description,unknown,,InkGallery/items/l#igaar.itm,DESC,InkGallery.tp2:719 SAY DESC,,"Эти латы были созданы из панциря титанического лавового анкега. Хотя лавовые анкеги встречаются довольно редко, титаническая разновидность этого существа, должно быть, была в некотором роде уникальной. Это существо было огромным и могучим и могло плеваться неким едким веществом. Но даже это не смогло спасти его от смерти.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- сопротивление огню: +30%.
+- сопротивление физическому урону: +5%.
+
+Класс защиты: 0 (-3 против рубящего оружия, -1 против колющего и метательного оружия)
+Требования:
+ Сила 8
+
+Вес: 25","Эти латы были созданы из панциря титанического лавового анкега. Хотя лавовые анкеги встречаются довольно редко, титаническая разновидность этого существа, должно быть, была в некотором роде уникальной. Это существо было огромным и могучим и могло плеваться неким едким веществом. Но даже это не смогло спасти его от смерти.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- сопротивление огню: +30%.
+- сопротивление физическому урону: +5%.
+
+Класс защиты: 0 (-3 против рубящего оружия, -1 против колющего и метательного оружия)
+Требования:
+ Сила 8
+
+Вес: 25"
