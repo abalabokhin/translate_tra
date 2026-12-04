@@ -43,6 +43,7 @@ class DialogueLine:
     targets: List[str] # Lines this line can lead to
     original_ref: Optional[str] = None  # Original @NUMBER reference if any
     source_info: str = ""  # Source file and location info for translation
+    condition: str = ""  # A local CHAIN element or REPLY condition
 
 
 @dataclass 
@@ -378,6 +379,10 @@ class ImprovedDialogueListener(ParseTreeListener):
         last_state_id = None
         if ctx.body:
             last_state_id = self.process_chain_dlg_rule(ctx.body, chain_label)
+            root = self.chain_roots.get((self.current_speaker, chain_label))
+            if root:
+                self.all_states_by_id[root].condition = ' '.join(
+                    self.resolve_text(trigger) for trigger in (ctx.trigger, ctx.body.trigger) if trigger)
 
         # Process epilog (transitions after CHAIN...END)
         if ctx.epilog and last_state_id:
@@ -431,7 +436,7 @@ class ImprovedDialogueListener(ParseTreeListener):
         if speaker not in self.all_speakers:
             self.all_speakers[speaker] = {}
     
-    def process_chain_element(self, element_ctx, state_id):
+    def process_chain_element(self, element_ctx, state_id, conditions=()):
         """Process chainElementRule context."""
         if not element_ctx or not hasattr(element_ctx, 'line'):
             return
@@ -446,6 +451,7 @@ class ImprovedDialogueListener(ParseTreeListener):
         
         tra_ref = self.get_tra_ref(element_ctx.line)
         source_info = self.create_source_info(element_ctx.line, tra_ref)
+        local = self.resolve_text(element_ctx.trigger) if element_ctx.trigger else ''
         
         line = DialogueLine(
             speaker=self.current_speaker,
@@ -456,7 +462,8 @@ class ImprovedDialogueListener(ParseTreeListener):
             predecessors=[],
             targets=[],
             original_ref=tra_ref,
-            source_info=source_info
+            source_info=source_info,
+            condition=' '.join(filter(None, (*conditions, local)))
         )
         
         self.all_lines.append(line)
@@ -476,7 +483,7 @@ class ImprovedDialogueListener(ParseTreeListener):
         
         self.all_states_by_id[state_id].lines.append(line)
     
-    def process_chain_block(self, block_ctx, state_id):
+    def process_chain_block(self, block_ctx, state_id, conditions=()):
         """Process chainBlockRule context."""
         entry_state = None
         exit_state = None
@@ -502,7 +509,7 @@ class ImprovedDialogueListener(ParseTreeListener):
                 original_speaker = self.current_speaker
                 self.current_speaker = block_speaker
                 self.ensure_speaker_initialized(self.current_speaker)
-                self.process_chain_element(element, element_state_id)
+                self.process_chain_element(element, element_state_id, conditions)
                 self.current_speaker = original_speaker
                 
                 last_sub_state = element_state_id
@@ -512,7 +519,9 @@ class ImprovedDialogueListener(ParseTreeListener):
         elif hasattr(block_ctx, 'blocks') and block_ctx.blocks:
             # Handle branch chain block
             for i, sub_block in enumerate(block_ctx.blocks):
-                 sub_entry, sub_exit = self.process_chain_block(sub_block, f"{state_id}_BRANCH_{i}")
+                 branch_conditions = (*conditions, self.resolve_text(block_ctx.trigger))
+                 sub_entry, sub_exit = self.process_chain_block(
+                     sub_block, f"{state_id}_BRANCH_{i}", branch_conditions)
                  if not entry_state:
                      entry_state = sub_entry
                  
@@ -659,6 +668,8 @@ class ImprovedDialogueListener(ParseTreeListener):
     def extract_replies_from_transition(self, trans_ctx, parent_state_id):
         """Extract REPLY lines from transition context."""
         replies = []
+        trigger = getattr(trans_ctx, 'trigger', None)
+        condition = self.resolve_text(trigger) if trigger else ''
         
         if hasattr(trans_ctx, 'reply') and trans_ctx.reply:
             # This is a replyTransition (++ format)
@@ -682,7 +693,8 @@ class ImprovedDialogueListener(ParseTreeListener):
                 predecessors=[],  # Will be filled in flow building
                 targets=targets,
                 original_ref=tra_ref,
-                source_info=source_info
+                source_info=source_info,
+                condition=condition
             )
             
             replies.append(reply_line)
@@ -712,7 +724,8 @@ class ImprovedDialogueListener(ParseTreeListener):
                         predecessors=[],  # Will be filled in flow building
                         targets=targets,
                         original_ref=tra_ref,
-                        source_info=source_info
+                        source_info=source_info,
+                        condition=condition
                     )
                     
                     replies.append(reply_line)
@@ -788,6 +801,7 @@ class ImprovedGrammarDialogueParser:
         self.usage = None
         self.excluded_tra_entries = set()
         self.listeners = {}
+        self.dialogue_states = []
         self.graph_report = None
 
     def parse_d_file(self, d_filepath, defer_graph=False):
@@ -933,7 +947,7 @@ class ImprovedGrammarDialogueParser:
                 raise ValueError(f"Cannot safely extract {d_filepath}: {e}") from e
 
         from dialogue_graph import ModDialogueGraph
-        _, _, all_dialogue_groups, self.graph_report = ModDialogueGraph(
+        self.dialogue_states, _, all_dialogue_groups, self.graph_report = ModDialogueGraph(
             self.listeners.values(), self.d_folder,
             self.usage.compilation_units if self.usage else None).build()
         print(f"Linked {self.graph_report['cross_file_line_edges']} cross-file dialogue edges")

@@ -20,6 +20,34 @@ TOKEN_PATTERN = re.compile(
     r'\\[nrt]|\^[A-Za-z0-9]|[\x00-\x08\x0b\x0c\x0e-\x1f]'
 )
 
+# BG2EE Player1 token values from the English string table, ordered male/female.
+# The corresponding bare tags resolve against an actor at runtime.
+PLAYER1_TOKENS = {
+    '<PRO_SIRMAAM>': ('sir', "ma'am"),
+    '<PRO_GIRLBOY>': ('boy', 'girl'),
+    '<PRO_BROTHERSISTER>': ('brother', 'sister'),
+    '<PRO_LADYLORD>': ('Lord', 'Lady'),
+    '<PRO_MALEFEMALE>': ('male', 'female'),
+    '<PRO_HESHE>': ('he', 'she'),
+    '<PRO_HISHER>': ('his', 'her'),
+    '<PRO_HIMHER>': ('him', 'her'),
+    '<PRO_MANWOMAN>': ('man', 'woman'),
+    '<PRO_SONDAUGHTER>': ('son', 'daughter'),
+}
+PLAYER1_TOKEN_PATTERN = re.compile('|'.join(map(re.escape, PLAYER1_TOKENS)), re.IGNORECASE | re.ASCII)
+
+
+def expand_player1_tokens(text, *, female=False):
+    """Expand only known Player1 tags in an English source variant."""
+    return PLAYER1_TOKEN_PATTERN.sub(lambda match: PLAYER1_TOKENS[match[0].upper()][female], text)
+
+
+def validate_translation(source, translated, label='translation', *, female=False, allow_legacy=False):
+    """Validate new text against its expanded source, or old exports against the original."""
+    if not (allow_legacy and isinstance(translated, str) and PLAYER1_TOKEN_PATTERN.search(translated)):
+        source = expand_player1_tokens(source, female=female)
+    validate_text(source, translated, label)
+
 
 def validate_text(source, translated, label='translation'):
     if not isinstance(translated, str):

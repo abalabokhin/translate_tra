@@ -21,8 +21,9 @@ from codex_backend import CodexAllowanceExhausted, failure_kind, run_cli, save, 
 from find_closest_item import (DEFAULT_ENGLISH, DEFAULT_RUSSIAN, ITEM_INSTRUCTION,
                                ItemTemplateIndex, statistics_section)
 
-from translation_common import (DIALOGUE_COLUMNS, TRANSLATION_COLUMNS, female_source,
-                                merge_dialogue_rows, parse_reference, read_csv, strict_json, validate_text, write_csv)
+from translation_common import (DIALOGUE_COLUMNS, TRANSLATION_COLUMNS, expand_player1_tokens,
+                                female_source, merge_dialogue_rows, parse_reference, read_csv,
+                                strict_json, validate_translation, write_csv)
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 TRANSLATION_RULES = """Translate English Infinity Engine text into faithful, natural Russian.
@@ -49,6 +50,11 @@ If the source clearly establishes gender, follow that evidence consistently acro
 lines and both Player1 versions; do not change it just because Player1's gender changes.
 Preserve plural self-reference such as we with plural agreement; plural does not establish sex.
 Text_Type and Source_Context distinguish speech, notifications, journals, names and descriptions.
+Script and dialogue conditions in Source_Context help identify the scene, participants and
+referents. Use them to interpret the English. Translate only the English line, without adding
+facts or quantities from the context. A D entry condition describes how the state opens a
+dialogue, and a possible scripted entry describes one route. Other uses of a shared string
+can have different conditions or participants.
 Use Resource and Field to keep an item's/spell's names and description consistent. Character
 soundsets are actor speech. Usage_Context lists all uses of one physical TRA string: its one
 translation must fit every listed use, including different speakers and genders.
@@ -67,8 +73,16 @@ Preserve the source viewpoint; do not introduce "I" into a journal entry that ha
 Infer who each line addresses from the speakers and predecessor links; if it is genuinely unclear,
 prefer wording that does not mark the addressee's gender.
 Preserve every engine token, formatting code and literal escape exactly, including case and
-occurrence count: <PLAYER1>, <CHARNAME>, <PRO_MANWOMAN>, %variables%, etc. Keep line breaks,
+occurrence count: <PLAYER1>, <CHARNAME>, <MALEFEMALE>, %variables%, etc. Keep line breaks,
 quotation marks, asterisks and brackets; translate the words inside stage directions.
+The English input already expands known Player1 gender tokens for each variant. Translate
+their meaning as part of the sentence, using the Russian case and agreement that fit.
+When man/woman or he/she only marks gender, express it through existing Russian agreement
+or rephrase naturally, e.g. "The woman who defeated him" after "You're the heroine" can
+become "Это ты его победила". Keep explicit distinctions when they convey meaning or voice,
+e.g. the contempt in "Worthless male/female!" or the kinship in "son/daughter".
+Any engine token still present in the English, including bare gender tags such as <MALEFEMALE>
+and <HESHE>, stays verbatim. Those tags can refer to an actor other than Player1.
 Outside item STATISTICS sections, keep exactly the same number of quotation-mark characters
 as in the corresponding source text. Do not add quotation marks around book titles, proper names or interjections
 that are unquoted in English. Preserve existing quoted passages, including narration's
@@ -397,6 +411,7 @@ class DialogTranslator:
         """Keep the full dialogue in each request; female pass edits the male result."""
         rows = list(csv.reader(io.StringIO(csv_content), strict=True))
         header = rows[0]
+        female = player1_gender == 'female'
         original_ids = {row[1]: str(i) for i, row in enumerate(rows[1:], 1)}
         previous = strict_json(previous_translation)['translations'] if previous_translation is not None else None
         # An explicitly empty female string needs no edit; offered its male translation,
@@ -419,7 +434,8 @@ class DialogTranslator:
                     'speaker_gender': genders[0] if len(genders) == 1 else genders,
                     'predecessors': [original_ids.get(p, p) for p in row[2].split(';')
                                      if p and original_ids.get(p, p) not in skipped],
-                    'english': female_source(source, row[3]) if player1_gender == 'female' else row[3]}
+                    'english': expand_player1_tokens(
+                        female_source(source, row[3]) if female else row[3], female=female)}
             for column in ('Text_Type', 'Display_Target', 'Resource', 'Field', 'Source_Context', 'Usage_Context'):
                 if source.get(column):
                     line[column.lower()] = source[column]
@@ -443,7 +459,8 @@ class DialogTranslator:
                            'Return every complete line, including EVERY sentence. Do not return only an edited fragment. '
                            'Copy all unaffected Russian words and punctuation EXACTLY. NPC genders remain fixed. '
                            'Use the English source to resolve who speaks, is addressed, or is being described. '
-                           'If an original female English variant differs in meaning, preserve that meaning too.')
+                           'If the female English differs in meaning, preserve that meaning too. '
+                           'Rephrase the affected clause as needed for natural Russian.')
         graph_notes = 'Predecessors are alternative immediately preceding lines, not consecutive speech.'
         if shared:
             graph_notes += (' A line with several speakers is one game string spoken by each of them; '
@@ -536,7 +553,7 @@ class DialogTranslator:
         for i, row in enumerate(rows[1:], 1):
             source = dict(zip(rows[0], row))
             text = female_source(source, row[3]) if female else row[3]
-            validate_text(text, values[str(i)], f'line {i}')
+            validate_translation(text, values[str(i)], f'line {i}', female=female)
         return values
 
     def _both_request(self, csv_content, rows, actor_info, dict_context, standalone=False):
@@ -545,21 +562,23 @@ class DialogTranslator:
             csv_content, 'male', actor_info, dict_context, standalone=standalone))
         data['instruction'] = (
             'Translate every line for BOTH male and female Player1 in this one response. '
-            'Return complete male and female Russian strings. All words about Player1 '
+            'Return complete male and female Russian strings. All gendered words about Player1 '
             '(including nouns, adjectives, participles, verbs and pronouns) must agree '
             'with that version. Known NPC genders remain fixed in BOTH; unspecified genders, '
             'including Player2 through Player6, remain unspecified and require gender-neutral wording '
             'unless the source clearly establishes gender. '
             'Impersonal narration and reward/status notifications remain gender-neutral in BOTH versions. '
             'Journal first-person narration follows Player1 gender just like a dialogue REPLY. '
-            'Use english_female for the female version, including differences in meaning. '
+            'Use english for the male version and english_female for the female version, '
+            'including any differences in meaning. '
             'When english_female is empty, return an empty female string. '
             'Copy unaffected wording and punctuation exactly between versions; do not '
             'paraphrase one version independently. Do not use gender markup or fragments.'
         )
         properties = {}
         for line, row in zip(data['dialogue'], rows[1:]):
-            line['english_female'] = female_source(dict(zip(rows[0], row)), row[3])
+            line['english_female'] = expand_player1_tokens(
+                female_source(dict(zip(rows[0], row)), row[3]), female=True)
             if line['english_female'] != line['english']:
                 template = self._item_template(line['english_female'])
                 if template is not None:
@@ -705,8 +724,9 @@ class DialogTranslator:
                 pair = row[3], female_source(current, row[3])
                 if pair != original:
                     raise ValueError(f'{csv_file}: source text differs from existing translation in {origin}')
-                validate_text(pair[0], old_male, f'{origin} reused male {row[5]}')
-                validate_text(pair[1], old_female, f'{origin} reused female {row[5]}')
+                validate_translation(pair[0], old_male, f'{origin} reused male {row[5]}', allow_legacy=True)
+                validate_translation(pair[1], old_female, f'{origin} reused female {row[5]}',
+                                     female=True, allow_legacy=True)
                 male[str(i)], female[str(i)] = old_male, old_female
             self._save_translation_result(male, self.target_folder / csv_file.name, rows, female)
             self._write_shared_strings_review(csv_file, rows, male, female)
@@ -743,8 +763,10 @@ class DialogTranslator:
                 current_sources = (row[3], female_source(dict(zip(rows[0], row)), row[3]))
                 if old_sources != current_sources:
                     raise ValueError(f"{csv_file}: source text differs from existing translation in {source} for {row[5]}")
-                validate_text(current_sources[0], old_male, f'{source} reused male {row[5]}')
-                validate_text(current_sources[1], old_female, f'{source} reused female {row[5]}')
+                validate_translation(current_sources[0], old_male, f'{source} reused male {row[5]}',
+                                     allow_legacy=True)
+                validate_translation(current_sources[1], old_female, f'{source} reused female {row[5]}',
+                                     female=True, allow_legacy=True)
                 male[str(i)], female[str(i)] = old_male, old_female
                 sources.add(source)
         if sources:

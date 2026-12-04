@@ -12,7 +12,7 @@ from typing import Dict, Optional
 from collections import defaultdict
 from tra_format import TraEntry, parse_tra, read_text, replace_entry
 from translation_common import (DIALOGUE_COLUMNS, TRANSLATION_COLUMNS, atomic_write,
-                                female_source, parse_reference, read_csv, validate_text)
+                                female_source, parse_reference, read_csv, validate_translation)
 
 
 
@@ -105,8 +105,9 @@ class TraUpdater:
             male = row['Russian_Male'] if combined else row['Dialogue_Text']
             female = row['Russian_Female'] if combined else male
             if combined:
-                validate_text(row['Dialogue_Text'], male, f'{csv_file}:{line_id}/male')
-                validate_text(female_source(row, row['Dialogue_Text']), female, f'{csv_file}:{line_id}/female')
+                validate_translation(row['Dialogue_Text'], male, f'{csv_file}:{line_id}/male', allow_legacy=True)
+                validate_translation(female_source(row, row['Dialogue_Text']), female,
+                                     f'{csv_file}:{line_id}/female', female=True, allow_legacy=True)
             lines[line_id] = {'text': male, 'female_text': female, 'tra_ref': tra_ref,
                              'tra_file': tra_file, 'tra_number': tra_number,
                              'reference': row['Additional_Info'],
@@ -127,8 +128,10 @@ class TraUpdater:
                 if row['English_Text'].strip() and not male.strip():
                     print(f"Warning: retaining untranslated {row['Reference']}", file=sys.stderr)
                     continue
-            validate_text(row['English_Text'], male, f"{unused_file}:{row['Reference']}/male")
-            validate_text(female_source(row, row['English_Text']), female, f"{unused_file}:{row['Reference']}/female")
+            validate_translation(row['English_Text'], male, f"{unused_file}:{row['Reference']}/male",
+                                 allow_legacy=True)
+            validate_translation(female_source(row, row['English_Text']), female,
+                                 f"{unused_file}:{row['Reference']}/female", female=True, allow_legacy=True)
             self._register(row['Reference'], male, female, unused_file)
 
     def parse_tra_file(self, tra_file: Path) -> Dict[int, TraEntry]:
@@ -150,8 +153,10 @@ class TraUpdater:
         for number in sorted(tra_translations, key=lambda n: original_entries[n].variants[0].start, reverse=True):
             data = tra_translations[number]
             entry = original_entries[number]
-            validate_text(entry.variants[0].text, data['male'], f'{tra_file}:@{number}/male')
-            validate_text(entry.variants[-1].text, data['female'], f'{tra_file}:@{number}/female')
+            validate_translation(entry.variants[0].text, data['male'], f'{tra_file}:@{number}/male',
+                                 allow_legacy=True)
+            validate_translation(entry.variants[-1].text, data['female'], f'{tra_file}:@{number}/female',
+                                 female=True, allow_legacy=True)
             updated_content = replace_entry(updated_content, entry, data['male'], data['female'])
         if parse_tra(updated_content, allow_references=True, duplicate_policy='last').keys() != original_entries.keys():
             raise ValueError(f"{tra_file}: generated TRA entries differ from original")

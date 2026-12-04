@@ -58,14 +58,89 @@ class PipelineTests(unittest.TestCase):
         _, result = read_csv(self.target / 'dialogue.csv', TRANSLATION_COLUMNS)
         self.assertEqual(len(result), 1)
 
+    def test_player1_token_expansion_round_trip_with_actor_tokens_and_female_source(self):
+        header = DIALOGUE_COLUMNS + ['Source_Female_Text', 'Source_Has_Female']
+        male_source = 'Tell this <PRO_MALEFEMALE> about <PRO_HISHER> swords<pro_manwoman>, <MALEFEMALE>.'
+        female_source = 'Tell your <PRO_SONDAUGHTER> about <PRO_HISHER> sword, <MALEFEMALE>.'
+        tagged_male = 'Tell this male about his swordsman, <MALEFEMALE>.'
+        tagged_female = 'Tell your daughter about her sword, <MALEFEMALE>.'
+        male = 'Расскажи этому самцу о его мечнике, <MALEFEMALE>.'
+        female = 'Расскажи дочери о её мече, <MALEFEMALE>.'
+        english = [
+            ['NPC', '1', '', male_source, '@1', 'TRA:test.tra:@1', female_source, '1'],
+            ['NPC', '2', '', 'Yes, <PRO_SIRMAAM>. <PRO_CUSTOM>', '@2', 'TRA:test.tra:@2', '', '1'],
+        ]
+        write_csv(self.source / 'dialogue.csv', header, [dict(zip(header, row)) for row in english])
+        (self.tra / 'test.tra').write_text(
+            f'@1 = ~{male_source}~ [M] ~{female_source}~ [F]\n'
+            '@2 = ~Yes, <PRO_SIRMAAM>. <PRO_CUSTOM>~ ~~\n', encoding='utf-8')
+        for method in ('both', 'two-pass'):
+            translator = self.translator(method=method)
+
+            def reply(prompt, schema):
+                dialogue = json.loads(prompt)['dialogue']
+                if method == 'both':
+                    self.assertEqual(dialogue[0]['english'], tagged_male)
+                    self.assertEqual(dialogue[0]['english_female'], tagged_female)
+                    self.assertEqual(dialogue[1]['english'], 'Yes, sir. <PRO_CUSTOM>')
+                    self.assertEqual(dialogue[1]['english_female'], '')
+                    return json.dumps({'translations': {
+                        '1': {'male': male, 'female': female},
+                        '2': {'male': 'Да, господин. <PRO_CUSTOM>', 'female': ''}}})
+                if 'male_translation' in dialogue[0]:
+                    self.assertEqual([line['english'] for line in dialogue], [tagged_female])
+                    return self.response(prompt, {'1': female})
+                self.assertEqual([line['english'] for line in dialogue],
+                                 [tagged_male, 'Yes, sir. <PRO_CUSTOM>'])
+                return self.response(prompt, {'1': male, '2': 'Да, господин. <PRO_CUSTOM>'})
+
+            with self.subTest(method=method), patch.object(translator, '_call_ollama', side_effect=reply):
+                self.assertTrue(translator.translate_all_dialogs())
+                _, translated = read_csv(self.target / 'dialogue.csv', header + TRANSLATION_COLUMNS)
+                self.assertEqual(translated[0]['Dialogue_Text'], male_source)
+                self.assertEqual(translated[0]['Source_Female_Text'], female_source)
+                updater = TraUpdater(self.tra, self.target, self.output)
+                updater.load_translations_from_csvs()
+                updater.update_all_tra_files()
+                self.assertEqual((self.output / 'test.tra').read_text(encoding='utf-8'),
+                                 f'@1 = ~{male}~ [M] ~{female}~ [F]\n'
+                                 '@2 = ~Да, господин. <PRO_CUSTOM>~ ~~\n')
+                rows = translator._read_csv_content(self.source / 'dialogue.csv')
+                for invalid in (male.replace('<MALEFEMALE>', 'мужчина'), male + ' <PRO_MALEFEMALE>'):
+                    with self.assertRaisesRegex(ValueError, 'tokens'):
+                        translator._parse_translation(json.dumps({'translations': {
+                            '1': invalid, '2': 'Да, господин. <PRO_CUSTOM>'}}), rows)
+
+    def test_legacy_retained_player1_tokens_still_export(self):
+        self.dialogue([['NPC', '1', '', 'Hello, <PRO_SIRMAAM>.', '@1', 'TRA:test.tra:@1']])
+        original = (self.source / 'dialogue.csv').read_text(encoding='utf-8')
+        (self.target / 'dialogue.csv').write_text(original.replace(
+            'Hello, <PRO_SIRMAAM>.', 'Привет, <PRO_SIRMAAM>.'), encoding='utf-8')
+        (self.tra / 'test.tra').write_text('@1 = ~Hello, <PRO_SIRMAAM>.~\n', encoding='utf-8')
+        updater = TraUpdater(self.tra, self.target, self.output)
+        updater.load_translations_from_csvs()
+        updater.update_all_tra_files()
+        self.assertEqual((self.output / 'test.tra').read_text(encoding='utf-8'),
+                         '@1 = ~Привет, <PRO_SIRMAAM>.~\n')
+
 
     def test_unused_lines_multiline_and_gendered_export(self):
+        source = 'Hello | "friend"\n<PLAYER1> <PRO_MALEFEMALE> <MALEFEMALE>'
         write_csv(self.source / '_unused_tra_lines.csv', ['Reference', 'Text'],
-                  [{'Reference': 'test.tra:@1', 'Text': 'Hello | "friend"\n<PLAYER1>'}])
+                  [{'Reference': 'test.tra:@1', 'Text': source}])
         translator = self.translator(test_mode=True)
         self.assertTrue(translator.translate_all_dialogs())
         _, rows = read_csv(self.target / '_unused_tra_lines.csv', TRANSLATION_COLUMNS)
-        self.assertEqual(rows[0]['Russian_Male'], 'Hello | "friend"\n<PLAYER1>')
+        (self.tra / 'test.tra').write_text(f'@1 = ~{source}~\n', encoding='utf-8')
+        updater = TraUpdater(self.tra, self.target, self.output)
+        updater.load_translations_from_csvs()
+        updater.update_all_tra_files()
+        variants = parse_tra((self.output / 'test.tra').read_text(encoding='utf-8'))[1].variants
+        self.assertEqual(rows[0]['English_Text'], source)
+        for gender, variant in zip(('male', 'female'), variants, strict=True):
+            expected = source.replace('<PRO_MALEFEMALE>', gender)
+            self.assertEqual(rows[0][f'Russian_{gender.title()}'], expected)
+            self.assertEqual(variant.text, expected)
 
 
     def test_empty_source_female_variant_survives(self):

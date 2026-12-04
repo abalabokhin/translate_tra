@@ -221,6 +221,10 @@ existing meanings/translations. Use the blacklist for recurring false positives.
 The dialogue translator ignores dictionary rows whose Russian column is empty,
 so leaving them unresolved does not supply terminology to the model.
 
+Use the source text to check for required names and setting terms that the
+collector missed. Add those terms with their Russian translations during
+glossary review, before the full mod translation starts.
+
 #### Required context review of new candidates
 
 This review is always required after automatic collection, whether performed by
@@ -482,6 +486,15 @@ V1.0 area/region scripts identify BAF owners; unsupported/ambiguous owners remai
 unknown. `ActionOverride` and `CutSceneId` are tracked, including nested overrides.
 A D DO action's `Myself` stays unknown when its executing actor is not proven.
 
+The extraction adds scene evidence to `Source_Context`. BAF conditions retain
+their original logic and can include resolved creature names and genders. D
+entries and replies retain their own conditions. Supported dialogue-start
+actions are matched to a known dialogue and, where possible, an entry state
+through a matching literal global test. A unique observed assignment can
+provide the conditions from an earlier BAF block. These are static paths in
+the supplied sources. Dynamic targets, ambiguous assignments, and negated
+or alternative global tests can leave a link unresolved.
+
 CRE sound text assigned by TP2/include `SAY` statements is associated with the
 copied CRE resource, including assignments inside supported patch helpers.
 Named slots such as `BATTLE_CRY1`, `DAMAGE`, `DYING` and `SELECT_COMMON1`, and
@@ -547,6 +560,9 @@ and the number of cross-file line edges. Hardcoded nodes can connect TRA-backed
 lines and supply read-only context, but do not become editable CSV rows.
 
 ### 5. Translate CSVs with Codex as the chosen workflow default
+
+Run this step after collecting and reviewing the mod's terminology and filling
+the required Russian entries in `dict.csv` in steps 1 and 2.
 
 ```bash
 python3 tra_files_llm_translating/translate_dialogs.py "$work_dir/english_csv" \
@@ -841,6 +857,13 @@ Extra columns preserve the original female source where present:
 `Source_Female_Text` and `Source_Has_Female`. The latter distinguishes a genuinely
 empty female string from a missing female variant. Existing extra columns are
 preserved in the final CSV.
+
+The translator expands known Player1 tags such as `<PRO_SONDAUGHTER>` into
+English separately for each protagonist variant when building the request. The
+model translates the full sentence and handles Russian case and agreement. Bare
+tags such as `<MALEFEMALE>`, unknown tags and dynamic names remain engine
+substitutions. CSVs retain the original English, and the exporter also accepts
+older translations that preserved the original tags.
 
 `PLAYER` and `Player1` both mean the protagonist. The male/female setting is always
 explicit, including when NPC information exists and when Player1 has no reply.

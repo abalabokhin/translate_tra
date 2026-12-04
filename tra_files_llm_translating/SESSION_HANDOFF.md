@@ -1,5 +1,54 @@
 # Session handoff — start here
 
+## Next session — discuss the benchmark
+
+The user wants to restart the session and begin by discussing benchmark design.
+Agree on the test mods, scoring, repeats, and cost budget before implementing or
+running the benchmark.
+
+The proposed first comparison uses Sol low as the current baseline, Sol high
+for one-pass translation, and Sol low followed by a high-effort automatic audit.
+Give each pipeline the same English sources, reviewed `dict.csv`, and extracted
+scene context. Use held-out mods to measure how well the engine generalizes.
+Prepare reference checks once during engine development, including correct lines
+that an audit should preserve. Score the final exported TRA for factual and
+grammatical errors, regressions, terminology consistency, Russian prose, and cost.
+Include repeats to measure variation between fresh model calls.
+
+The related engine proposals are reliable glossary and structural checks and
+content-keyed reuse of validated translations. Use the benchmark to decide how
+much translation and review effort belongs in the default pipeline.
+
+## Long-term goal — unattended mod translation
+
+Build a reusable engine that takes a previously unseen Infinity Engine mod from
+English source files and a prepared glossary to a complete, high-quality Russian
+TRA export. After glossary preparation, the run should handle both protagonist
+variants without the user editing dialogue, writing scene notes, or approving
+individual model fixes.
+InkGallery is a test fixture. Its drafts and editorial corrections belong in
+evaluation, where they can reveal improvements and regressions in the engine.
+
+Use deterministic code for source extraction, script evidence, structural
+validation, and export. Evaluate model translation
+and automatic review by how well the final output preserves meaning, roles,
+terminology, and natural Russian. Record inputs and settings and reuse accepted
+outputs so identical inputs can reproduce the same export. Fresh model calls
+may vary.
+
+The source-evidence stage already works. The extractor exports dialogue flow,
+speaker and creature gender, D entry and reply conditions, and BAF conditions.
+It traces supported dialogue-start actions and literal global flags to their
+source blocks. InkGallery's third draft exercised this path. The translator also
+uses the existing glossary and paired base-game item-statistics templates.
+
+Glossary preparation is part of the existing [mod workflow](README.md#complete-mod-routine-and-readiness-audit--2026-11-07).
+Before translating a mod, run `collect_english_names.py`, then review, complete,
+and manually translate the required names and unusual terms in `dict.csv`.
+Add required names missed by the collector during that review. A required term
+missing at translation time is a glossary-preparation miss. A wrong rendering
+of a term supplied in the prompt is a translation defect.
+
 ## InkGallery translation draft completed — 2026-11-11
 
 Environment restored in project venv; 266 offline tests pass after a percentage

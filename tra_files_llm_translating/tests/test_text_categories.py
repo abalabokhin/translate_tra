@@ -43,12 +43,13 @@ class CategoryTests(unittest.TestCase):
         (self.tra / 'setup.tra').write_text(tra)
         self.tp2.write_text('LANGUAGE ~English~ ~english~ ~mod/english/setup.tra~\n' + body)
 
-    def cre(self, name, actor, gender, script):
+    def cre(self, name, actor, gender, script, dialogue=''):
         data = bytearray(0x2d4)
         data[:8] = b'CRE V1.0'
         data[0x275] = gender
         data[0x280:0x280 + len(actor)] = actor.encode()
         data[0x248:0x248 + len(script)] = script.encode()
+        data[0x2cc:0x2cc + len(dialogue)] = dialogue.encode()
         (self.mod / (name + '.cre')).write_bytes(data)
 
     def build(self, **kwargs):
@@ -96,6 +97,63 @@ ActionOverride("SPEAKER",ActionOverride(Myself,DisplayStringHead(Myself,@2))) EN
         rows = [r for r in self.rows if r['Text_Type'] == 'baf_dialogue']
         self.assertEqual([r['Actor'] for r in rows], ['SPEAKER', 'SPEAKER'])
         self.assertEqual([r['Speaker_Gender'] for r in rows], ['FEMALE', 'FEMALE'])
+
+    def test_script_context_links_creatures_and_the_matching_dialogue_entry(self):
+        self.cre('archer', 'ARCHERS', 2, '')
+        self.cre('boss', 'SPEAKER', 1, 'aichat', 'TALK')
+        (self.mod / 'area.baf').write_text('''IF NumDead("ARCHERS",3) THEN
+RESPONSE #100
+  SetGlobal("TalkReady","GLOBAL",1)
+  DisplayStringHead(Player1,@3)
+END''')
+        (self.mod / 'aichat.baf').write_text('''IF Global("TalkReady","GLOBAL",1) THEN
+RESPONSE #100 StartDialogueNoSet(Player1) END
+IF Global("TalkReady","GLOBAL",2) THEN
+RESPONSE #100 ActionOverride("SPEAKER",StartDialogueNoSet(Player1)) END''')
+        (self.d / 'talk.d').write_text('''BEGIN TALK
+IF ~Global("TalkReady","GLOBAL",2)~ THEN BEGIN OTHER SAY @2 IF ~~ THEN EXIT END
+CHAIN IF ~Global("TalkReady","GLOBAL",1)~ THEN TALK FIRST
+@1
+END
+IF ~PartyGoldGT(99)~ THEN REPLY @4 EXIT
+''')
+        self.script('''COPY ~mod/archer.cre~ ~override~
+SAY NAME1 @5
+COMPILE ~mod/area.baf~ ~mod/aichat.baf~ ~mod/dialogue/talk.d~''',
+                    '@1=~First~ @2=~Other~ @3=~(The bow-wielders fell.)~ @4=~Yes~ @5=~Bow-Wielding Brachina~')
+        self.build()
+        rows = {row['TRA_Reference']: row for row in self.rows}
+        first = rows['@1']['Source_Context']
+        self.assertIn('D entry conditions: Global ( "TalkReady" , "GLOBAL" , 1 )', first)
+        self.assertIn('Possible scripted entry: aichat.baf:2', first)
+        self.assertIn('dialogue target: Player1', first)
+        self.assertIn('NumDead ( "ARCHERS" , 3 )', first)
+        self.assertIn('Bow-Wielding Brachina [gender=FEMALE]', first)
+        self.assertIn('Bow-Wielding Brachina [gender=FEMALE]', rows['@3']['Source_Context'])
+        self.assertIn('D line conditions: PartyGoldGT ( 99 )', rows['@4']['Source_Context'])
+        self.assertIn('Possible scripted entry: aichat.baf:4', rows['@2']['Source_Context'])
+        self.assertNotIn('ARCHERS', rows['@2']['Source_Context'])
+        self.assertNotIn('aichat.baf:4', first)
+
+    def test_context_keeps_alternatives_and_negation_without_inferring_a_writer(self):
+        (self.mod / 'area.baf').write_text('''IF Dead("A") THEN
+RESPONSE #100 SetGlobal("Ready","GLOBAL",1) END
+IF !Dead("A") THEN
+RESPONSE #100 SetGlobal("Ready","GLOBAL",1) END
+''')
+        (self.d / 'talk.d').write_text('''BEGIN TALK
+IF ~Global("Ready","GLOBAL",1)~ THEN BEGIN AMBIGUOUS SAY @1 IF ~~ THEN EXIT END
+IF ~OR(2) Global("Ready","GLOBAL",1) !Global("Ready","GLOBAL",2)~ THEN BEGIN ORIGIN
+SAY @2 IF ~~ THEN EXIT END
+''')
+        self.script('COMPILE ~mod/area.baf~ ~mod/dialogue/talk.d~')
+        self.build()
+        rows = {row['TRA_Reference']: row['Source_Context'] for row in self.rows}
+        self.assertNotIn('Observed assignment', rows['@1'])
+        self.assertNotIn('Dead', rows['@1'])
+        self.assertIn('OR ( 2 )', rows['@2'])
+        self.assertIn('! Global ( "Ready" , "GLOBAL" , 2 )', rows['@2'])
+        self.assertNotIn('Observed assignment', rows['@2'])
 
     def test_region_owner_and_unknown_script_are_not_given_cre_gender(self):
         data = bytearray(0x11c + 0xc4)
