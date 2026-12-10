@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2017c-a33c-7732-915a-5759a0e786c7"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Рои уничтожены, и тебе удалось пережить нападение. Теперь можешь уйти.)\",\"female\":\"(Рои уничтожены, и тебе удалось пережить нападение. Теперь можешь уйти.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":18862,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":62,"reasoning_output_tokens":0}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2017c-7dcf-76f2-89b8-f7cce8e5031e"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Бой окончен. Мечник мёртв, а архонт исчез.)\",\"female\":\"(Бой окончен. Мечник мёртв, а архонт исчез.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":18884,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":58,"reasoning_output_tokens":0}}

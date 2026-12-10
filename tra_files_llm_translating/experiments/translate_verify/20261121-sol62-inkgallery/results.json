@@ -1,0 +1,256 @@
+{
+  "glabrezu": {
+    "sol_low_translate": {
+      "status": "completed",
+      "call": "requests/glabrezu/sol_low_translate",
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "invalid": [],
+      "changed_pairs": 1
+    },
+    "astra_high_translate": {
+      "status": "completed",
+      "call": "requests/glabrezu/astra_high_translate",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 1
+    },
+    "sol_high_translate": {
+      "status": "completed",
+      "call": "requests/glabrezu/sol_high_translate",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 1
+    },
+    "sol_high_review": {
+      "status": "completed",
+      "call": "requests/glabrezu/sol_high_review",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 1
+    }
+  },
+  "blood": {
+    "sol_low_translate": {
+      "status": "completed",
+      "call": "requests/blood/sol_low_translate",
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "invalid": [],
+      "changed_pairs": 10
+    },
+    "sol_high_translate": {
+      "status": "completed",
+      "call": "requests/blood/sol_high_translate",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 11
+    },
+    "sol_high_review": {
+      "status": "completed",
+      "call": "requests/blood/sol_high_review",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 4
+    },
+    "astra_high_translate": {
+      "status": "completed",
+      "call": "requests/blood/astra_high_translate",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 12
+    }
+  },
+  "sisters_end": {
+    "sol_low_translate": {
+      "status": "completed",
+      "call": "requests/sisters_end/sol_low_translate",
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "invalid": [],
+      "changed_pairs": 2
+    },
+    "sol_high_translate": {
+      "status": "completed",
+      "call": "requests/sisters_end/sol_high_translate",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 2
+    },
+    "sol_high_review": {
+      "status": "completed",
+      "call": "requests/sisters_end/sol_high_review",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 2
+    },
+    "astra_high_translate": {
+      "status": "completed",
+      "call": "requests/sisters_end/astra_high_translate",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 3
+    }
+  },
+  "women_archers": {
+    "sol_low_translate": {
+      "status": "completed",
+      "call": "requests/women_archers/sol_low_translate",
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "invalid": [],
+      "changed_pairs": 1
+    },
+    "sol_high_translate": {
+      "status": "completed",
+      "call": "requests/women_archers/sol_high_translate",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 0
+    },
+    "sol_high_review": {
+      "status": "completed",
+      "call": "requests/women_archers/sol_high_review",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 0
+    },
+    "sol_low_with_context": {
+      "status": "completed",
+      "call": "requests/women_archers/sol_low_with_context",
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "invalid": [],
+      "changed_pairs": 1
+    },
+    "astra_high_translate": {
+      "status": "completed",
+      "call": "requests/women_archers/astra_high_translate",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 1
+    }
+  },
+  "gallery": {
+    "sol_low_translate": {
+      "status": "completed",
+      "call": "requests/gallery/sol_low_translate",
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "invalid": [],
+      "changed_pairs": 18
+    },
+    "sol_high_review": {
+      "status": "completed",
+      "call": "requests/gallery/sol_high_review",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 9
+    },
+    "sol_high_translate": {
+      "status": "completed",
+      "call": "requests/gallery/sol_high_translate",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 17
+    },
+    "astra_high_translate": {
+      "status": "completed",
+      "call": "requests/gallery/astra_high_translate",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 19
+    }
+  },
+  "chin_yi": {
+    "sol_low_translate": {
+      "status": "completed",
+      "call": "requests/chin_yi/sol_low_translate",
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "invalid": [],
+      "changed_pairs": 2
+    },
+    "sol_high_review": {
+      "status": "completed",
+      "call": "requests/chin_yi/sol_high_review",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 0
+    },
+    "sol_low_with_context": {
+      "status": "completed",
+      "call": "requests/chin_yi/sol_low_with_context",
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "invalid": [],
+      "changed_pairs": 2
+    },
+    "sol_high_translate": {
+      "status": "completed",
+      "call": "requests/chin_yi/sol_high_translate",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 2
+    },
+    "astra_high_translate": {
+      "status": "completed",
+      "call": "requests/chin_yi/astra_high_translate",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 2
+    }
+  },
+  "fire_ring": {
+    "sol_low_translate": {
+      "status": "completed",
+      "call": "requests/fire_ring/sol_low_translate",
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "invalid": [],
+      "changed_pairs": 1
+    },
+    "sol_high_review": {
+      "status": "completed",
+      "call": "requests/fire_ring/sol_high_review",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 0
+    },
+    "sol_high_translate": {
+      "status": "completed",
+      "call": "requests/fire_ring/sol_high_translate",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 1
+    },
+    "astra_high_translate": {
+      "status": "completed",
+      "call": "requests/fire_ring/astra_high_translate",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "invalid": [],
+      "changed_pairs": 1
+    }
+  }
+}

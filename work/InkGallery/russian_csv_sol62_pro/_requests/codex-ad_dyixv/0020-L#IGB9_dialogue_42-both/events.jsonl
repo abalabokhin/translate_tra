@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffb1-0f35-7d93-a055-77577bf686d7"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ты уже сражался в битве, о которой рассказывает эта книга.\",\"female\":\"Ты уже сражалась в битве, о которой рассказывает эта книга.\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":18623,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":53,"reasoning_output_tokens":0}}

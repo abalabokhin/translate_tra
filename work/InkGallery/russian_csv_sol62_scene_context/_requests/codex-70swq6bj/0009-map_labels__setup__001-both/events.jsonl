@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a203a8-0173-7d60-bf02-ac9f06b5b99f"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Чернильная галерея\",\"female\":\"Чернильная галерея\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":18769,"cached_input_tokens":13952,"cache_write_input_tokens":0,"output_tokens":36,"reasoning_output_tokens":0}}

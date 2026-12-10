@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffb0-67e3-78e0-832b-1f204bc9f373"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"translations\": {\n    \"1\": {\n      \"male\": \"Ты! Ты... пришёл с-сюда, чтобы оссстановить меня! Нет! Я — воскрешшшу своих друзей! И они съедят твои м-мозги...! Нас н-никогда не унизят! Не унизят!\",\n      \"female\": \"Ты! Ты... пришла с-сюда, чтобы оссстановить меня! Нет! Я — воскрешшшу своих друзей! И они съедят твои м-мозги...! Нас н-никогда не унизят! Не унизят!\"\n    }\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":18697,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":152,"reasoning_output_tokens":0}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffae-37ac-7d30-bf47-09401c310805"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"translations\": {\n    \"1\": {\n      \"male\": \"(Получен бонус +1 к спасброску против заклинаний. В магазине Чернильной галереи появился новый сувенир.)\",\n      \"female\": \"(Получен бонус +1 к спасброску против заклинаний. В магазине Чернильной галереи появился новый сувенир.)\"\n    }\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":19333,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":98,"reasoning_output_tokens":0}}

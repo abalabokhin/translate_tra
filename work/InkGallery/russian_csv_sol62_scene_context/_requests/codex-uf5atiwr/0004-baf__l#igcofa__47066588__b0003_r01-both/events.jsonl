@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2017c-3364-7673-a4ea-f8948bd83efa"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Ты пронзаешь сердце кобольда деревянным колом, и маленький вампир погибает раз и навсегда.)\",\"female\":\"(Ты пронзаешь сердце кобольда деревянным колом, и маленький вампир погибает раз и навсегда.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":19312,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":82,"reasoning_output_tokens":0}}

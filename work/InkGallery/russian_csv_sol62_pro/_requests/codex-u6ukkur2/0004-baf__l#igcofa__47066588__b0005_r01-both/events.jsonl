@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffae-62b3-7940-a416-465b1a55b7b7"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Малыш мёртв.)\",\"female\":\"(Малыш мёртв.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":18983,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":38,"reasoning_output_tokens":0}}

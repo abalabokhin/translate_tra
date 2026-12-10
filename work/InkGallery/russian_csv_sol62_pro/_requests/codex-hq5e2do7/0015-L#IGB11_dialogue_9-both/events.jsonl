@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffaf-d4f2-74c1-af9a-5e5de74d3bdf"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"translations\": {\n    \"1\": {\n      \"male\": \"\\\"Даже червям не удалось оборвать жизнь искателя приключений, которого предали.\\\"\",\n      \"female\": \"\\\"Даже червям не удалось оборвать жизнь искателя приключений, которого предали.\\\"\"\n    },\n    \"2\": {\n      \"male\": \"Кому довелось сразиться с этими чудовищами, тому и достанется дар.\",\n      \"female\": \"Кому довелось сразиться с этими чудовищами, тому и достанется дар.\"\n    }\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":18768,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":358,"reasoning_output_tokens":217}}

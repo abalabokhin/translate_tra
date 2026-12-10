@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffae-1def-77f1-9501-884626a99aeb"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Получено +5% сопротивления электричеству. В магазине Чернильной галереи появился новый сувенир.)\",\"female\":\"(Получено +5% сопротивления электричеству. В магазине Чернильной галереи появился новый сувенир.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":19215,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":78,"reasoning_output_tokens":0}}

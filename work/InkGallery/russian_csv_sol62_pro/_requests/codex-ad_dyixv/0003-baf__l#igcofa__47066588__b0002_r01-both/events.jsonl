@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffae-5192-7bb0-a225-c1c3a9c1b697"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"translations\": {\n    \"1\": {\n      \"male\": \"(В этом гробу кобольд-вампир восстанавливает силы. Если у тебя есть деревянный кол, теперь ты можешь его убить.)\",\n      \"female\": \"(В этом гробу кобольд-вампир восстанавливает силы. Если у тебя есть деревянный кол, теперь ты можешь его убить.)\"\n    }\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":19118,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":104,"reasoning_output_tokens":0}}

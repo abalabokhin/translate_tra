@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2017c-549b-7313-98c1-e4d015d4181d"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"translations\": {\n    \"1\": {\n      \"male\": \"Похоже, ты не боишься даже самых сильных врагов, таких как дьяволы!\",\n      \"female\": \"Похоже, ты не боишься даже самых сильных врагов, таких как дьяволы!\"\n    }\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":18802,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":82,"reasoning_output_tokens":0}}

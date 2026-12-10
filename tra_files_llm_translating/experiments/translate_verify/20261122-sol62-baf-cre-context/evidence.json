@@ -1,0 +1,44 @@
+{
+  "target": {
+    "Actor": "NARRATOR",
+    "Line_ID": "l1",
+    "Predecessors": "",
+    "Dialogue_Text": "(The glabrezu and the bow-wielders were defeated. You may leave this place.)",
+    "TRA_Reference": "@160",
+    "Additional_Info": "TRA:setup.tra:@160",
+    "Source_Female_Text": "",
+    "Source_Has_Female": "",
+    "Text_Type": "notification",
+    "Speaker_Gender": "unknown",
+    "Display_Target": "Player1",
+    "Resource": "",
+    "Field": "",
+    "Source_Context": "scripts/L#IG05.baf:10; block 1, RESPONSE #100; conditions: Dead ( \"L#IGB5E\" ) NumDead ( \"L#IGB5M\" , 3 ) CombatCounter ( 0 ) Global ( \"L#IGActivateExit\" , \"L#IG05\" , 0 ); action: DisplayStringHead; actions: TriggerActivation, AmbientActivate, DisplayStringHead, SetGlobal",
+    "Usage_Context": ""
+  },
+  "facts": [
+    {
+      "condition": "Dead(\"L#IGB5E\")",
+      "display_source": "scripts/L#IG05.baf:10",
+      "death_variable": "L#IGB5E",
+      "creature_file": "creatures/l#igb5e.cre",
+      "english_creature_name": "Uumo'elë, the Angered Glabrezu",
+      "name_source": "TRA:setup.tra:@24",
+      "linked_dialogue": [
+        {
+          "source": "TRA:l#igb5e.tra:@0",
+          "english": "** Ah! There you are! I knew my rival would sent someone to slay me! Hahaha! Pathetic thing, what were you promissed? Well—it doesn't matter. I know already what I am going to do with you. Come. Let me and my faithful huntresses tear you apart. **"
+        }
+      ]
+    },
+    {
+      "condition": "NumDead(\"L#IGB5M\", 3)",
+      "display_source": "scripts/L#IG05.baf:10",
+      "death_variable": "L#IGB5M",
+      "creature_file": "creatures/l#igb5m.cre",
+      "english_creature_name": "Bow-Wielding Brachina",
+      "name_source": "TRA:setup.tra:@25",
+      "cre_gender": "FEMALE"
+    }
+  ]
+}

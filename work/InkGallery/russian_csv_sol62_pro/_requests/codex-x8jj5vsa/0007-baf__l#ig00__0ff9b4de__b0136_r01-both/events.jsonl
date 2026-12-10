@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffae-98e0-74f3-b254-321ae30957db"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"translations\": {\n    \"1\": {\n      \"male\": \"Так ты победил реморхаза, хм? Должно быть, пришлось нелегко!\",\n      \"female\": \"Так ты победила реморхаза, хм? Должно быть, пришлось нелегко!\"\n    }\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":18741,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":78,"reasoning_output_tokens":0}}

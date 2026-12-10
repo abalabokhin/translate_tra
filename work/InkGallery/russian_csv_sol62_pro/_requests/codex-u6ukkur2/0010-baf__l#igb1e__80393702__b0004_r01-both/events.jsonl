@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffae-db16-7cb2-bf37-a4b6d129653f"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Лолт! Позволь мне призвать твоих детей и прочих ползучих тварей и одолеть твоих врагов! Вопреки всему!\",\"female\":\"Лолт! Позволь мне призвать твоих детей и прочих ползучих тварей и одолеть твоих врагов! Вопреки всему!\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":18778,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":96,"reasoning_output_tokens":0}}

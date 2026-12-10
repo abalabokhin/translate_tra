@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a20153-4460-7f92-9b9e-6cd9842f80ab"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Глабрезу и лучницы повержены. Теперь можно покинуть это место.)\",\"female\":\"(Глабрезу и лучницы повержены. Теперь можно покинуть это место.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":19078,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":64,"reasoning_output_tokens":0}}

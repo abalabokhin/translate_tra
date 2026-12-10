@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2017c-d831-78d3-94e3-00b406ea987d"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"translations\": {\n    \"1\": {\n      \"male\": \"Плевок лавы\",\n      \"female\": \"Плевок лавы\"\n    }\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":18780,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":48,"reasoning_output_tokens":0}}

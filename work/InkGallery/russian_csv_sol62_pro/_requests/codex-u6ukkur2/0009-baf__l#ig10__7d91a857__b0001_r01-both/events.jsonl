@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffae-c5b0-7eb3-bd36-91ca00ff12f3"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Прежде чем покинуть эту область, нужно убедиться, что кобольды-вампиры больше не восстанут.)\",\"female\":\"(Прежде чем покинуть эту область, нужно убедиться, что кобольды-вампиры больше не восстанут.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":17884,"cached_input_tokens":13952,"cache_write_input_tokens":0,"output_tokens":78,"reasoning_output_tokens":0}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2017c-1a82-73c1-a195-ef3b602977f8"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"translations\": {\n    \"1\": {\n      \"male\": \"(Получена особая способность «Ярость». В ассортимент магазина Чернильной галереи добавлен новый сувенир.)\",\n      \"female\": \"(Получена особая способность «Ярость». В ассортимент магазина Чернильной галереи добавлен новый сувенир.)\"\n    }\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":19279,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":92,"reasoning_output_tokens":0}}

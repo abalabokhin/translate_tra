@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffb0-8957-7031-ac4f-1f236628f1ca"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"translations\": {\n    \"1\": {\n      \"male\": \"Ты уже участвовал в битве, описанной в этой книге.\",\n      \"female\": \"Ты уже участвовала в битве, описанной в этой книге.\"\n    }\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":18617,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":64,"reasoning_output_tokens":0}}

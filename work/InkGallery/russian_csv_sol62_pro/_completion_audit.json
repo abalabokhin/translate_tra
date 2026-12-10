@@ -1,0 +1,126 @@
+{
+  "baseline_commit": "1828537",
+  "counts": {
+    "csv_files": 227,
+    "csv_rows": 689,
+    "translated_entries": 595,
+    "tra_files": 26,
+    "tra_entries": 598,
+    "old_physical_pairs": 105,
+    "new_physical_pairs": 106,
+    "changed_entries": 397,
+    "changed_male": 397,
+    "changed_female": 397,
+    "new_identical_variants": 489,
+    "raw_changed_entries": 397,
+    "book_price_entries": 12,
+    "old_book_prices_with_comma": 12,
+    "new_book_prices_with_comma": 0
+  },
+  "installer_only_english": [
+    "setup.tra:@0",
+    "setup.tra:@1",
+    "setup.tra:@110"
+  ],
+  "player1_token_entries": [
+    {
+      "file": "l#igcs6.tra",
+      "id": 14,
+      "tags": [
+        "<PRO_SONDAUGHTER>"
+      ],
+      "english": [
+        "I don't need to learn anything, or at least not from you. I have no interest in being my father's perfect <PRO_SONDAUGHTER>.",
+        "I don't need to learn anything, or at least not from you. I have no interest in being my father's perfect <PRO_SONDAUGHTER>."
+      ],
+      "old": [
+        "Мне незачем чему-либо учиться, во всяком случае у тебя. Меня не привлекает роль идеального <PRO_SONDAUGHTER> моего отца.",
+        "Мне незачем чему-либо учиться, во всяком случае у тебя. Меня не привлекает роль идеальной <PRO_SONDAUGHTER> моего отца."
+      ],
+      "new": [
+        "Мне ничего не нужно узнавать, во всяком случае от тебя. Мне вовсе не хочется быть идеальным сыном для своего отца.",
+        "Мне ничего не нужно узнавать, во всяком случае от тебя. Мне вовсе не хочется быть идеальной дочерью для своего отца."
+      ]
+    },
+    {
+      "file": "l#igsta.tra",
+      "id": 38,
+      "tags": [
+        "<PRO_MANWOMAN>"
+      ],
+      "english": [
+        "You'll prove you are a powerful <PRO_MANWOMAN>! Well, no one ever went through all these books before. Perhaps we should wonder about that once that happens.",
+        "You'll prove you are a powerful <PRO_MANWOMAN>! Well, no one ever went through all these books before. Perhaps we should wonder about that once that happens."
+      ],
+      "old": [
+        "Ты докажешь, что ты могущественный <PRO_MANWOMAN>! Что ж, ещё никому не удавалось пройти все эти книги. Пожалуй, стоит подумать об этом, когда это случится.",
+        "Ты докажешь, что ты могущественная <PRO_MANWOMAN>! Что ж, ещё никому не удавалось пройти все эти книги. Пожалуй, стоит подумать об этом, когда это случится."
+      ],
+      "new": [
+        "Ты докажешь, что ты силён! Ну, до сих пор никто не прошёл испытания во всех этих книгах. Пожалуй, стоит подумать об этом, когда такое случится.",
+        "Ты докажешь, что ты сильна! Ну, до сих пор никто не прошёл испытания во всех этих книгах. Пожалуй, стоит подумать об этом, когда такое случится."
+      ]
+    },
+    {
+      "file": "l#igsta.tra",
+      "id": 42,
+      "tags": [
+        "<PRO_MANWOMAN>"
+      ],
+      "english": [
+        "You are the Hero of Baldur's Gate, aren't you? The <PRO_MANWOMAN> who defeated Sarevok Anchev. And from what I have heard, you are also a Bhaalspawn.",
+        "You are the Hero of Baldur's Gate, aren't you? The <PRO_MANWOMAN> who defeated Sarevok Anchev. And from what I have heard, you are also a Bhaalspawn."
+      ],
+      "old": [
+        "Ты ведь герой Врат Балдура? Тот самый <PRO_MANWOMAN>, что победил Саревока Анчева. И, насколько я слышала, ты ещё и потомок Баала.",
+        "Ты ведь героиня Врат Балдура? Та самая <PRO_MANWOMAN>, что победила Саревока Анчева. И, насколько я слышала, ты ещё и потомок Баала."
+      ],
+      "new": [
+        "Ты ведь герой Врат Балдура, верно? Это ты победил Саревока Анчева. И, как я слышала, ты ещё и порождение Баала.",
+        "Ты ведь героиня Врат Балдура, верно? Это ты победила Саревока Анчева. И, как я слышала, ты ещё и порождение Баала."
+      ]
+    }
+  ],
+  "digits_requiring_review": [],
+  "model_calls": {
+    "completed": 147
+  },
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "editorial_entries": [
+    "l#igb1.tra:@7",
+    "l#igb10.tra:@6",
+    "l#igb10e.tra:@6",
+    "l#igb2.tra:@0",
+    "l#igb2.tra:@1",
+    "l#igb2.tra:@3",
+    "l#igb2.tra:@4",
+    "l#igb2.tra:@8",
+    "l#igb2e1.tra:@3",
+    "l#igb6.tra:@1",
+    "l#igb9.tra:@12",
+    "l#igcs6.tra:@43",
+    "l#igsta.tra:@20",
+    "l#igsta.tra:@27",
+    "l#igsta.tra:@105",
+    "setup.tra:@3",
+    "setup.tra:@20",
+    "setup.tra:@56",
+    "setup.tra:@64",
+    "setup.tra:@90",
+    "setup.tra:@112",
+    "setup.tra:@113",
+    "setup.tra:@117",
+    "setup.tra:@140"
+  ],
+  "editorial_log": "_editorial_changes.json",
+  "run_started_utc": "2026-11-21T19:56:02.878449+00:00",
+  "run_finished_utc": "2026-11-21T20:00:44.386427+00:00",
+  "usage": {
+    "input_tokens": 2840985,
+    "cached_input_tokens": 937472,
+    "output_tokens": 49070,
+    "reasoning_output_tokens": 474
+  },
+  "failed_responses": []
+}

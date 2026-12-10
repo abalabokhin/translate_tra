@@ -1,0 +1,101 @@
+[
+  {
+    "arm": "baseline",
+    "repeat": 1,
+    "status": "completed",
+    "wall_seconds": 5.75,
+    "error": null,
+    "male": "(Глабрезу и лучники повержены. Теперь можно покинуть это место.)",
+    "female": "(Глабрезу и лучники повержены. Теперь можно покинуть это место.)",
+    "feminine_archers": false,
+    "added_count": false
+  },
+  {
+    "arm": "cre_metadata",
+    "repeat": 1,
+    "status": "completed",
+    "wall_seconds": 7.893,
+    "error": null,
+    "male": "(Глабрезу и лучницы повержены. Теперь можно покинуть это место.)",
+    "female": "(Глабрезу и лучницы повержены. Теперь можно покинуть это место.)",
+    "feminine_archers": true,
+    "added_count": false
+  },
+  {
+    "arm": "cre_and_dialogue",
+    "repeat": 1,
+    "status": "completed",
+    "wall_seconds": 5.511,
+    "error": null,
+    "male": "(Глабрезу и лучницы были повержены. Теперь можно покинуть это место.)",
+    "female": "(Глабрезу и лучницы были повержены. Теперь можно покинуть это место.)",
+    "feminine_archers": true,
+    "added_count": false
+  },
+  {
+    "arm": "baseline",
+    "repeat": 2,
+    "status": "completed",
+    "wall_seconds": 9.251,
+    "error": null,
+    "male": "(Глабрезу и лучники повержены. Теперь можно покинуть это место.)",
+    "female": "(Глабрезу и лучники повержены. Теперь можно покинуть это место.)",
+    "feminine_archers": false,
+    "added_count": false
+  },
+  {
+    "arm": "cre_metadata",
+    "repeat": 2,
+    "status": "completed",
+    "wall_seconds": 4.624,
+    "error": null,
+    "male": "(Глабрезу и лучницы повержены. Теперь можно покинуть это место.)",
+    "female": "(Глабрезу и лучницы повержены. Теперь можно покинуть это место.)",
+    "feminine_archers": true,
+    "added_count": false
+  },
+  {
+    "arm": "cre_and_dialogue",
+    "repeat": 2,
+    "status": "completed",
+    "wall_seconds": 5.317,
+    "error": null,
+    "male": "(Глабрезу и лучницы повержены. Теперь можно покинуть это место.)",
+    "female": "(Глабрезу и лучницы повержены. Теперь можно покинуть это место.)",
+    "feminine_archers": true,
+    "added_count": false
+  },
+  {
+    "arm": "baseline",
+    "repeat": 3,
+    "status": "completed",
+    "wall_seconds": 4.949,
+    "error": null,
+    "male": "(Глабрезу и лучники повержены. Теперь можно покинуть это место.)",
+    "female": "(Глабрезу и лучники повержены. Теперь можно покинуть это место.)",
+    "feminine_archers": false,
+    "added_count": false
+  },
+  {
+    "arm": "cre_metadata",
+    "repeat": 3,
+    "status": "completed",
+    "wall_seconds": 5.568,
+    "error": null,
+    "male": "(Глабрезу и лучницы повержены. Теперь можно покинуть это место.)",
+    "female": "(Глабрезу и лучницы повержены. Теперь можно покинуть это место.)",
+    "feminine_archers": true,
+    "added_count": false
+  },
+  {
+    "arm": "cre_and_dialogue",
+    "repeat": 3,
+    "status": "completed",
+    "wall_seconds": 4.918,
+    "error": null,
+    "male": "(Глабрезу и лучницы повержены. Теперь можно покинуть это место.)",
+    "female": "(Глабрезу и лучницы повержены. Теперь можно покинуть это место.)",
+    "feminine_archers": true,
+    "added_count": false
+  }
+]

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffb2-1af8-7db0-833e-b0904c6b81e8"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"translations\": {\n    \"1\": {\n      \"male\": \"Сувенирная лавка Чернильной галереи\",\n      \"female\": \"Сувенирная лавка Чернильной галереи\"\n    }\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":18692,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":66,"reasoning_output_tokens":0}}

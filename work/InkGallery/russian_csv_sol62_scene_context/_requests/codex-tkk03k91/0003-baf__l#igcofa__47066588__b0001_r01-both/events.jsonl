@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2017c-2336-7c02-b51e-d5051575144f"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"translations\": {\n    \"1\": {\n      \"male\": \"(Этот грубо сколоченный гроб пуст.)\",\n      \"female\": \"(Этот грубо сколоченный гроб пуст.)\"\n    }\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":19133,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":60,"reasoning_output_tokens":0}}

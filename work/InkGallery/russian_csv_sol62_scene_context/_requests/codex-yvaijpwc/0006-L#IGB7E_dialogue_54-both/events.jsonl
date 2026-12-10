@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a203a7-31d4-7501-a424-4fec2176dcf8"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Как вы смеете меня тревожить? Жалкие глупцы! Я накормлю землю вашей плотью!\",\"female\":\"Как вы смеете меня тревожить? Жалкие глупцы! Я накормлю землю вашей плотью!\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":18808,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":70,"reasoning_output_tokens":0}}

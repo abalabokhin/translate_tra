@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffae-ae1e-7710-bd2f-400a4b66fbfb"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Существо мертво. Теперь можно уходить.)\",\"female\":\"(Существо мертво. Теперь можно уходить.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":18767,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":48,"reasoning_output_tokens":0}}

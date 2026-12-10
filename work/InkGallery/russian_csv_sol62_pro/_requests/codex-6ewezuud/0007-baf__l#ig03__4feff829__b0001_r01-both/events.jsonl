@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffae-ac70-7b21-b7c2-9c866ef80d02"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Некроманта и его приспешников остановили. Теперь можно уходить.)\",\"female\":\"(Некроманта и его приспешников остановили. Теперь можно уходить.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":18779,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":58,"reasoning_output_tokens":0}}

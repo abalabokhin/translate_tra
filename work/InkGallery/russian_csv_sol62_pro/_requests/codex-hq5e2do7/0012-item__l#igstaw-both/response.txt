@@ -1,0 +1,1 @@
+{"translations":{"1":{"male":"Укус","female":"Укус"}}}

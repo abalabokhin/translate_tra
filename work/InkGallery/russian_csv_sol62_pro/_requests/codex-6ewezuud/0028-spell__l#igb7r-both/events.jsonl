@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffb2-15da-7623-bf3c-426e5e2765cd"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Получено +2 очка здоровья\",\"female\":\"Получено +2 очка здоровья\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":18704,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":36,"reasoning_output_tokens":0}}

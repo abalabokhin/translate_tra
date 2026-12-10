@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffae-69ef-7372-9866-ce31f66402d2"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"translations\": {\n    \"1\": {\n      \"male\": \"А, так ты цел и невредим. Я рада, что ты выжил в бою с Повитухой. Молодец!\",\n      \"female\": \"А, так ты цела и невредима. Я рада, что ты выжила в бою с Повитухой. Молодец!\"\n    }\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":18738,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":96,"reasoning_output_tokens":0}}

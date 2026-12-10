@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2017c-aa36-7401-8319-af68cd444f24"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Когда ты приближаешься, выступы на спине этого реморхаза вспыхивают, словно от искры, высеченной кремнём из стали.\",\"female\":\"Когда ты приближаешься, выступы на спине этого реморхаза вспыхивают, словно от искры, высеченной кремнём из стали.\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":18885,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":91,"reasoning_output_tokens":0}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffae-8006-7833-a5ff-b2179c838f09"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ах, должно быть, знатный вышел бал. Вот бы мне посмотреть на твоё выступление. В любом случае я рада видеть тебя живым.\",\"female\":\"Ах, должно быть, знатный вышел бал. Вот бы мне посмотреть на твоё выступление. В любом случае я рада видеть тебя живой.\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":18744,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":85,"reasoning_output_tokens":0}}

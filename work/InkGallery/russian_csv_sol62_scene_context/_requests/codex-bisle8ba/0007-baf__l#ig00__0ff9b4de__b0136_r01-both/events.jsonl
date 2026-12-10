@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2017c-73ef-70b3-9922-ab25ef174f56"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Значит, ты одолел реморхаза, хм? Наверняка пришлось нелегко!\",\"female\":\"Значит, ты одолела реморхаза, хм? Наверняка пришлось нелегко!\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":17883,"cached_input_tokens":13952,"cache_write_input_tokens":0,"output_tokens":68,"reasoning_output_tokens":0}}

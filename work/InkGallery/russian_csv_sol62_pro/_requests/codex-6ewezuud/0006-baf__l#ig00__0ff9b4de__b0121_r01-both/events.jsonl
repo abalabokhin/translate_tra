@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffae-96c0-79a1-8fa2-08c9ea27b932"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"translations\": {\n    \"1\": {\n      \"male\": \"Должно быть, это была та ещё бойня. Угу. Хорошо, что ты пережил эти нападения.\",\n      \"female\": \"Должно быть, это была та ещё бойня. Угу. Хорошо, что ты пережила эти нападения.\"\n    }\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":18733,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":88,"reasoning_output_tokens":0}}

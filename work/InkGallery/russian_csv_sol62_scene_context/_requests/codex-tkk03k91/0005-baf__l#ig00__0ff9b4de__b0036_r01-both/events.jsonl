@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2017c-4d04-7183-9a99-ebf25cf4f2ed"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ты прикончил эту исполинскую тварь, да? Согласись, зверюга была громадная.\",\"female\":\"Ты прикончила эту исполинскую тварь, да? Согласись, зверюга была громадная.\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":18806,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":73,"reasoning_output_tokens":0}}

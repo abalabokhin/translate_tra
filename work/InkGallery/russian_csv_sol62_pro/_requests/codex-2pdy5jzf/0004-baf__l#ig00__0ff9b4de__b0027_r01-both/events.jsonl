@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffae-6f7b-7ab3-8f6f-80fafc09f0e5"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"translations\": {\n    \"1\": {\n      \"male\": \"Я всегда ненавидела зомби, но... что ж, ты явно знаешь, как с такими управляться!\",\n      \"female\": \"Я всегда ненавидела зомби, но... что ж, ты явно знаешь, как с такими управляться!\"\n    }\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":18728,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":88,"reasoning_output_tokens":0}}

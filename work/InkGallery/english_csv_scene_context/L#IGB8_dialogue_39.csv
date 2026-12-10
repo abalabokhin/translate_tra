@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+L#IGB8,L#IGB8_6ecb9937::L#IGB8:300_INITIAL_0_SAY_16,,You've already faced the battle this book describes.,@16,TRA:l#igb8.tra:@16,,,"D entry conditions: Global ( ""L#IGBook8"" , ""GLOBAL"" , 4 ); Observed assignment of GLOBAL l#igbook8=4 at scripts/L#IG00.baf:763 (block 78, response 1); conditions: AreaCheckObject ( ""L#IG00"" , Player1 ) Global ( ""L#IGBook8"" , ""GLOBAL"" , 3 )",dialogue,MALE,

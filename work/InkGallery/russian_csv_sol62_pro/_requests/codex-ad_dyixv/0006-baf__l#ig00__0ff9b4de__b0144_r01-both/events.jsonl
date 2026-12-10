@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffae-9a70-7273-865c-3e2540d38f60"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Открывается тайный проход в подвал... В лавке Чернильной галереи появился новый сувенир.)\",\"female\":\"(Открывается тайный проход в подвал... В лавке Чернильной галереи появился новый сувенир.)\"}}}"}}
+{"type":"turn.completed","usage":{"input_tokens":18754,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":76,"reasoning_output_tokens":0}}

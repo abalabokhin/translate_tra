@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a1ffae-f2ac-7362-a286-a7b1da40d789"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"translations\": {\n    \"1\": {\n      \"male\": \"Разъярённый реморхаз - укус\",\n      \"female\": \"Разъярённый реморхаз - укус\"\n    }\n  }\n}"}}
+{"type":"turn.completed","usage":{"input_tokens":18719,"cached_input_tokens":16256,"cache_write_input_tokens":0,"output_tokens":60,"reasoning_output_tokens":0}}

@@ -1,0 +1,47 @@
+{
+  "sol_low_translate": {
+    "completed_requests": 7,
+    "structural_errors": 0,
+    "changed_pairs": 35,
+    "total_request_seconds": 124.547,
+    "median_request_seconds": 10.407,
+    "output_tokens": 4869,
+    "reasoning_output_tokens": 0
+  },
+  "sol_high_translate": {
+    "completed_requests": 7,
+    "structural_errors": 0,
+    "changed_pairs": 34,
+    "total_request_seconds": 237.506,
+    "median_request_seconds": 19.555,
+    "output_tokens": 10503,
+    "reasoning_output_tokens": 5640
+  },
+  "astra_high_translate": {
+    "completed_requests": 7,
+    "structural_errors": 0,
+    "changed_pairs": 39,
+    "total_request_seconds": 160.713,
+    "median_request_seconds": 14.7,
+    "output_tokens": 6384,
+    "reasoning_output_tokens": 1331
+  },
+  "sol_high_review": {
+    "completed_requests": 7,
+    "structural_errors": 0,
+    "changed_pairs": 16,
+    "total_request_seconds": 212.837,
+    "median_request_seconds": 28.49,
+    "output_tokens": 9404,
+    "reasoning_output_tokens": 6498
+  },
+  "sol_low_with_context": {
+    "completed_requests": 2,
+    "structural_errors": 0,
+    "changed_pairs": 3,
+    "total_request_seconds": 12.83,
+    "median_request_seconds": 6.415,
+    "output_tokens": 299,
+    "reasoning_output_tokens": 0
+  }
+}
