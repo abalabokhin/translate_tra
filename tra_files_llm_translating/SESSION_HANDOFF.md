@@ -1,5 +1,40 @@
 # Session handoff — start here
 
+## Stopped at mechanics glossary review
+
+The [mechanics glossary collector](collect_mechanics_glossary.py) scanned 981
+paired item statistics blocks and 503 paired spell descriptions from BG1EE
+and the local `sod_rus` checkout. The [review CSV](reference/mechanics_glossary_review.csv)
+contains 268 candidates, including 37 found only in SoD. It keeps longer
+expressions separate from their component terms and gives source references,
+observed Russian forms, and examples. Eighteen Russian suggestions are blank
+because the evidence was tied or missing. The collector reproduced the same
+CSV on rerun, and all 283 offline tests passed.
+
+The active [mechanics dictionary](mechanics_dict.csv) contains the two
+approved entries, `Lore` and `Missile Damage Resistance`. The
+[Sol 6.2 high rerun](experiments/translate_verify/20261210-inkgallery-sol62-high-mechanics/REPORT.md)
+used the intended BG1EE terms for both entries. The other 11 spell messages
+matched the earlier high-effort run verbatim.
+
+1. Review the candidate CSV and add the approved entries to `mechanics_dict.csv`.
+2. After glossary review, translate all of InkGallery v1.5 with one-pass
+   `gpt-6.2-sol` at `high` effort, using both protagonist variants and the
+   existing scene-context CSVs. Use a fresh target folder for the high-effort
+   draft. Export and audit all 26 TRA files for coverage of the 595 eligible
+   entries. The three installer-only entries stay English.
+
+Run the full translation from the repository root after step 1 completes.
+
+```bash
+venv/bin/python -B -u tra_files_llm_translating/translate_dialogs.py \
+  work/InkGallery/english_csv_scene_context \
+  --target work/InkGallery/russian_csv_sol62_high \
+  --backend codex --model gpt-6.2-sol --effort high --method both \
+  --actors work/InkGallery/actors.csv --dictionary tra_files_llm_translating/dict.csv \
+  --mechanics-dictionary tra_files_llm_translating/mechanics_dict.csv --resume
+```
+
 ## Current workflow — one-pass Sol high
 
 Use `--backend codex --model gpt-6.2-sol --effort high --method both` for the

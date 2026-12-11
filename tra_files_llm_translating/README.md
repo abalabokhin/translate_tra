@@ -609,6 +609,24 @@ messages identified as spell text. In that scope, the mechanics glossary takes
 precedence over the general glossary and the example. Pass
 `--mechanics-dictionary PATH` to use a different file.
 
+To collect candidates for review from the bundled BG1EE TRA pair and a local
+`sod_rus` checkout, run from the repository root:
+
+```bash
+python3 tra_files_llm_translating/collect_mechanics_glossary.py --sod-dir ../sod_rus
+```
+
+The collector reads item statistics, spell headers, and spell effects. It
+uses the SoD installer's `sod-russian.tra` with `sod-english.tra`, aligned by
+TRA number. Use `--bg1-only` to scan just the bundled references. The
+[review CSV](reference/mechanics_glossary_review.csv) lists the longest
+expressions first and retains shorter terms as separate rows. It records
+observed Russian forms, source counts, TRA references, and example snippets.
+The suggested Russian column favors evidence from paired fields and normalizes
+attested damage phrases to dictionary forms. Ties and terms with no plausible
+paired Russian wording have a blank suggestion. Review the candidates before
+adding approved rows to `mechanics_dict.csv`.
+
 CSVs are processed sequentially. `--resume` skips a source CSV if a same-name
 file already exists in the target folder, including the legacy unused-lines CSV.
 This is deliberately a filename check: it does not inspect the output, compare
