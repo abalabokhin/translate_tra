@@ -2,14 +2,43 @@
 
 ## Spell names checkpoint
 
+On 2026-12-11 the user confirmed sending all spell-name corrections. The
+[correspondence draft](reference/spell_name_fixes_by_game.md) contains the
+user-edited IWDEE list and the BG2EE request for Abi-Dalzim's Horrid Wilting.
+Preserve that draft and write the next comparison to a fresh report path.
+The next checkpoint is to verify the accepted wording once updated
+localizations arrive.
+
+- BG1EE commit `ff63655` has «Глухота» for Deafness and «Пронзающая магия»
+  for Pierce Magic. Both BG1EE Deafness descriptions now say «Глухой заклинатель».
+- IWD2 commit `96d0f9e` has «Глухота», «Статический заряд», «Дьявольское слово»,
+  «Волшебный огонь», and «Ягоды». Use `iwd2tra/Russian/tra/rec_utf8.tra`.
+  The spell title for Static Charge is verified. Its description still says
+  that a «статический разряд» builds up again after the hit.
+- The latest local comparison had three IWD2 naming differences left.
+  Cure Moderate Wounds has «Исцеление умеренных ран», Undead Ward has
+  «Ограждение от нежити», and Alicorn Lance has «Копьё аликорна». The outgoing
+  draft explains the user's lowercase `аликорн` and preference for «Ограждение от нежити».
+- Reconcile the mechanics dictionary with the verified titles as part of the
+  follow-up. Its spell-name rows for Deafness and Pierce Magic still contain
+  «Оглушение» and «Пронзание магии».
+
+The local audit scripts are in `/tmp/translate_tra_spell_audit.py`,
+`/tmp/translate_tra_spell_uses.py`, `/tmp/translate_tra_expand_spell_fixes.py`,
+and `/tmp/translate_tra_compact_spell_fixes.py`. The latest refreshed CSV
+snapshot is `/tmp/translate_tra_spell_review_current.csv`. Set a fresh output
+path in the compact script before running it. Read the five sibling exports
+listed in the [README](README.md#localized-spell-names), since the repository
+review CSV predates the latest local fixes.
+
+### Glossary policy and source references
+
 The [mechanics dictionary](mechanics_dict.csv) includes 551 English spell names.
 Each spell has one Russian title across games. Priority is BG1EE and BG2EE,
 then SoD, IWDEE, and IWD2, with BG1EE breaking ties. Preserve lower-priority
 forms in the review CSV when adding titles from the remaining sources.
-The dictionary matches English
-spell names case-sensitively. The prompt and TRA exporter support Russian
-«guillemets» around the matched names. `Deafness` is «Оглушение» as a spell
-name and глухота as a condition.
+The dictionary matches English spell names case-sensitively. The prompt and
+TRA exporter support Russian «guillemets» around the matched names.
 
 The audit used the local English and Russian TRA exports for all five games.
 The BG2EE English export confirms `Remove Magic` at @12145 and
@@ -31,8 +60,7 @@ CSV on rerun, and all 283 offline tests passed.
 The [row-by-row review](reference/mechanics_glossary_decisions.csv) kept 129
 terms in the active [mechanics dictionary](mechanics_dict.csv). It dropped
 context-dependent words and one-off effects or shortened them to terms such as
-`Anti-magic`. It checked doubtful SoD wording against BG1EE and distinguishes
-the `Deafness` condition (глухота) from the named spell (Оглушение). The
+`Anti-magic`. It checked doubtful SoD wording against BG1EE. The
 [Sol 6.2 high rerun](experiments/translate_verify/20261210-inkgallery-sol62-high-mechanics/REPORT.md)
 verified the initial two entries, `Lore` and `Missile Damage Resistance`.
 The other 11 spell messages matched the earlier high-effort run verbatim.

@@ -1,0 +1,139 @@
+Привет, я тут пытаюсь в очередной раз привести названия заклинаний во всех источниках к одному виду, так что вот большой список несоответсвия IWDEE всем остальным источникам и в конце пара предложений по правкам, где уже не так очевидно, кто прав, но было бы здорово, если бы ты поправил. Ну или скажи, что нет, я поправлю у себя.
+
+- "Breach" — "Брешь" в IWDEE → "Пролом" в BG1EE, BG2EE, IWDEE, IWD2.
+- "Ruby Ray Of Reversal" — "Рубиновый луч устранения" в IWDEE → "Рубиновый луч отмены" в BG1EE, BG2EE, IWDEE, IWD2.
+- "True Sight" — "Истинное видение" в IWDEE → "Истинное зрение" в BG1EE, BG2EE, IWDEE, IWD2.
+- "Absolute Immunity" — "Полная неуязвимость" в IWDEE → "Абсолютная неуязвимость" в BG1EE, BG2EE, IWD2.
+- "Aerial Servant" — "Воздушный слуга" в IWDEE → "Бесплотный слуга" в BG1EE, BG2EE, IWD2.
+- "Animal Summoning I" — "Призывание животных I" в IWDEE → "Вызов животных I" в BG1EE, BG2EE.
+- "Animal Summoning II" — "Призывание животных II" в IWDEE → "Вызов животных II" в BG1EE, BG2EE.
+- "Animal Summoning III" — "Призывание животных III" в IWDEE → "Вызов животных III" в BG1EE, BG2EE.
+- "Animate Dead" — "Создать нежить" в IWDEE → "Создание нежити" в BG1EE, BG2EE, IWD2.
+- "Armor" — "Доспех" в BG1EE, IWDEE, IWD2 → "Доспехи" в BG1EE, BG2EE, IWD2.
+- "Armor of Faith" — "Доспех веры" в IWDEE → "Доспехи веры" в BG1EE, BG2EE, IWD2.
+- "Aura of Flaming Death" — "Аура пламенеющей смерти" в IWDEE → "Аура пламенной смерти" в BG2EE.
+- "Black Blade of Disaster" — "Чёрный меч беды" в IWDEE → "Чёрный клинок несчастья" в BG1EE, BG2EE, IWD2.
+- "Blindness" — "Слепота" в IWDEE → "Ослепление" в BG1EE, BG2EE, IWD2.
+- "Call Lightning" — "Вызвать молнию" в IWDEE → "Вызов молнии" в BG1EE, BG2EE, IWD2.
+- "Call Woodland Beings" — "Призвать тварей леса" в IWDEE → "Вызов лесного создания" в BG1EE, BG2EE, IWD2.
+- "Cause Critical Wounds" — "Нанести критические раны" в IWDEE → "Нанесение критических ран" в BG1EE, BG2EE, IWDEE, IWD2.
+- "Cause Serious Wounds" — "Нанести серьёзные раны" в IWDEE → "Нанесение серьёзных ран" в BG1EE, BG2EE, IWDEE, IWD2.
+- "Champion's Strength" — "Сила героя" в IWDEE → "Сила победителя" в BG1EE, BG2EE, IWD2.
+- "Chaotic Commands" — "Хаотичные команды" в IWDEE → "Хаотичные приказы" в BG1EE, BG2EE, IWD2.
+- "Charm Person" — "Очаровать персону" в IWDEE → "Очаровать персонажа" в BG1EE, BG2EE, IWD2.
+- "Charm Person or Mammal" — "Очаровать персону или зверя" в IWDEE → "Очаровать теплокровного" в BG1EE, BG2EE, IWD2.
+- "Chromatic Orb" — "Цветной шар" в IWDEE → "Цветная сфера" в BG1EE, BG2EE, IWD2.
+- "Cloudkill" — "Облако смерти" в IWDEE → "Облако-убийца" в BG1EE, BG2EE, IWD2.
+- "Command" — "Приказ" в IWDEE → "Повеление" в BG1EE, BG2EE, IWD2.
+- "Conjure Air Elemental" — "Призвать элементаля воздуха" в IWDEE → "Вызов элементаля воздуха" в BG1EE, BG2EE.
+- "Conjure Animals" — "Вызов животных" в IWDEE → "Призыв животных" в BG1EE, BG2EE, IWD2.
+- "Conjure Earth Elemental" — "Призвать элементаля земли" в IWDEE → "Вызов элементаля земли" в BG1EE, BG2EE.
+- "Conjure Fire Elemental" — "Призвать элементаля огня" в IWDEE → "Вызов элементаля огня" в BG1EE, BG2EE.
+- "Conjure Lesser Air Elemental" — "Призвать малого элементаля воздуха" в IWDEE → "Вызов малого элементаля воздуха" в BG1EE, BG2EE.
+- "Conjure Lesser Earth Elemental" — "Призвать малого элементаля земли" в IWDEE → "Вызов малого элементаля земли" в BG1EE, BG2EE.
+- "Conjure Lesser Fire Elemental" — "Призвать малого элементаля огня" в IWDEE → "Вызов малого элементаля огня" в BG1EE, BG2EE.
+- "Control Undead" — "Власть над нежитью" в IWDEE → "Управление нежитью" в BG1EE, BG2EE, IWD2.
+- "Creeping Doom" — "Ползучий рок" в IWDEE → "Ползучая смерть" в BG1EE, BG2EE, IWD2.
+- "Cure Critical Wounds" — "Лечение критических ран" в IWDEE → "Исцеление критических ран" в BG1EE, BG2EE, IWD2.
+- "Cure Disease" — "Излечить болезнь" в IWDEE, IWD2 → "Излечение от болезни" в BG1EE, BG2EE.
+- "Cure Light Wounds" — "Лечение лёгких ран" в IWDEE → "Исцеление лёгких ран" в BG1EE, BG2EE, IWD2.
+- "Cure Medium Wounds" — "Лечение средних ран" в IWDEE, IWD2 → "Исцеление средних ран" в BG1EE, BG2EE, IWD2.
+- "Cure Serious Wounds" — "Лечение серьёзных ран" в IWDEE → "Исцеление серьёзных ран" в BG1EE, BG2EE, IWD2.
+- "Cure Moderate Wounds" — Тоже по идее должно быть "Исцелением...
+- "Death Fog" — "Смертельный туман" в IWDEE → "Туман смерти" в BG1EE, BG2EE.
+- "Death Ward" — "Защита от смерти" в IWDEE → "Ограждение от смерти" в BG1EE, BG2EE, IWD2.
+- "Delayed Blast Fireball" — "Огненный шар замедленного действия" в IWDEE → "Задержанный взрыв огненного шара" в BG1EE, BG2EE, IWD2.
+- "Detect Evil" — "Обнаружить зло" в IWDEE → "Обнаружение зла" в BG1EE, BG2EE, IWD2.
+- "Detect Illusion" — "Обнаружение иллюзии" в IWDEE → "Обнаружение иллюзий" в BG1EE, BG2EE, IWDEE, IWD2.
+- "Dire Charm" — "Жуткое очарование" в IWDEE → "Дикое очарование" в BG1EE, BG2EE, IWD2.
+- "Divine Favor" — "Божественная милость" в IWDEE → "Божественное покровительство" в BG1EE, BG2EE, SoD.
+- "Dolorous Decay" — "Болезненное разложение" в IWDEE → "Мучительное гниение" в BG1EE, BG2EE, IWD2.
+- "Draw Upon Holy Might" — "Призыв святой силы" в IWDEE → "Призыв священной мощи" в BG1EE, BG2EE, IWD2.
+- "Elemental Summoning" — "Призвать элементаля" в IWDEE → "Призывание элементаля" в BG2EE.
+- "Emotion, Hopelessness" — "Эмоция, Безнадёжность" в IWDEE → "Эмоция: Безнадёжность" в BG1EE, BG2EE.
+- "Energy Drain" — "Высасывание сил" в IWDEE → "Отток энергии" в BG1EE, BG2EE, IWD2.
+- "Entangle" — "Опутать" в IWDEE → "Запутывание" в BG1EE, BG2EE, IWD2.
+- "Exaltation" — "Экзальтация" в IWDEE → "Возвышение" в BG1EE, BG2EE, SoD, IWD2.
+- "Farsight" — "Провидение" в IWDEE → "Предвидение" в BG1EE, BG2EE.
+- "Find Familiar" — "Найти спутника" в IWDEE → "Завести приживалу" в BG1EE, BG2EE, IWD2.
+- "Flame Strike" — "Огненный удар" в IWDEE → "Удар пламени" в BG1EE, BG2EE, IWD2.
+- "Friends" — "Друзья" в IWDEE → "Дружба" в BG1EE, BG2EE, IWD2.
+- "Ghost Armor" — "Призрачный доспех" в IWDEE → "Призрачные доспехи" в BG1EE, BG2EE, IWD2.
+- "Glyph of Warding" — "Символ защиты" в IWDEE → "Охранный символ" в BG1EE, BG2EE, IWD2.
+- "Goodberry" — "Ягода жизни" в IWDEE → "Ягоды" в BG1EE, BG2EE, IWD2.
+- "Greater Command" — "Великий приказ" в IWDEE → "Великое повеление" в BG1EE, BG2EE, IWD2.
+- "Greater Elemental Summoning" — "Призвать великого элементаля" в IWDEE → "Великое призывание элементаля" в BG2EE.
+- "Greater Malison" — "Великая порча" в IWDEE → "Великое проклятие" в BG1EE, BG2EE, IWD2.
+- "Haste" — "Ускорение" в IWDEE → "Спешка" в BG1EE, BG2EE, IWD2.
+- "Hold Animal" — "Удержать животное" в IWDEE → "Удержание животного" в BG1EE, BG2EE, IWD2.
+- "Hold Monster" — "Удержать монстра" в IWDEE → "Удержание монстра" в BG1EE, BG2EE, IWD2.
+- "Hold Person" — "Удержать персону" в IWDEE → "Удержание персонажа" в BG1EE, BG2EE, IWD2.
+- "Hold Undead" — "Удержать нежить" в IWDEE → "Удержание нежити" в BG1EE, BG2EE.
+- "Holy Smite" — "Святая кара" в IWDEE → "Святой удар" в BG1EE, BG2EE, IWD2.
+- "Holy Sword" — "Святой меч" в IWDEE, IWD2 → "Священный меч" в BG2EE.
+- "Imprisonment" — "Заключение" в IWDEE → "Заточение" в BG1EE, BG2EE, IWDEE, IWD2.
+- "Improved Haste" — "Улучшенное ускорение" в IWDEE → "Улучшенная спешка" в BG1EE, BG2EE, IWD2.
+- "Improved Mantle" — "Улучшенный кокон" в IWDEE → "Улучшенная мантия" в BG1EE, BG2EE, IWD2.
+- "Incendiary Cloud" — "Воспламеняющееся облако" в IWDEE → "Жгучее облако" в BG1EE, BG2EE, IWD2.
+- "Insect Plague" — "Нашествие насекомых" в IWDEE → "Рой насекомых" в BG1EE, BG2EE, IWD2.
+- "Invisibility, 10' Radius" — "Невидимость, Радиус 10 футов" в IWDEE → "Невидимость в радиусе 10 футов" в BG1EE, BG2EE.
+- "Iron Skins" — "Железные кожи" в IWDEE → "Железная кожа" в BG1EE, BG2EE, IWD2.
+- "Khelben's Warding Whip" — "Охранный хлыст Хелбена" в IWDEE → "Защитный хлыст Хелбена" в BG1EE, BG2EE, IWD2.
+- "Lightning Bolt" — "Молния" в IWDEE → "Разряд молнии" в BG1EE, BG2EE, IWD2.
+- "Mantle" — "Кокон" в IWDEE → "Мантия" в BG1EE, BG2EE, IWD2.
+- "Mental Domination" — "Ментальное подчинение" в IWDEE → "Подчинение разума" в BG1EE, BG2EE, IWD2.
+- "Minor Spell Turning" — "Малое отражение заклинаний" в IWDEE → "Малое обращение заклинаний" в BG1EE, BG2EE, IWD2.
+- "Miscast Magic" — "Провал магии" в IWDEE → "Неправильная магия" в BG1EE, BG2EE, IWD2.
+- "Mislead" — "Путаница" в IWDEE → "Заблуждение" в BG1EE, BG2EE, IWD2.
+- "Monster Summoning I" — "Призывание монстров I" в IWDEE → "Вызов монстров I" в BG1EE, BG2EE, IWD2.
+- "Monster Summoning II" — "Призывание монстров II" в IWDEE → "Вызов монстров II" в BG1EE, BG2EE, IWD2.
+- "Monster Summoning III" — "Призывание монстров III" в IWDEE → "Вызов монстров III" в BG1EE, BG2EE, IWD2.
+- "Monster Summoning IV" — "Призывание монстров IV" в IWDEE → "Вызов монстров IV" в BG2EE, IWD2.
+- "Monster Summoning V" — "Призывание монстров V" в IWDEE → "Вызов монстров V" в BG2EE, IWD2.
+- "Monster Summoning VI" — "Призывание монстров VI" в IWDEE → "Вызов монстров VI" в BG2EE, IWD2.
+- "Monster Summoning VII" — "Призывание монстров VII" в IWDEE → "Вызов монстров VII" в BG2EE, IWD2.
+- "Neutralize Poison" — "Нейтрализовать яд" в IWDEE → "Нейтрализация яда" в BG1EE, BG2EE, IWD2.
+- "Non-Detection" — "Незаметность" в IWDEE → "Необнаружение" в BG1EE, BG2EE, IWD2.
+- "Pierce Magic" — "Пробой магии" в IWDEE → "Пронзающая магия" в BG1EE, BG2EE, IWD2.
+- "Pierce Shield" — "Пробой щита" в IWDEE → "Пронзить щит" в BG1EE, BG2EE, IWD2.
+- "Polymorph Other" — "Превратить другого" в IWDEE → "Превращение другого" в BG1EE, BG2EE, IWD2.
+- "Prismatic Spray" — "Призматические брызги" в IWDEE → "Радужные брызги" в BG1EE, BG2EE, IWD2.
+- "Project Image" — "Проекция" в IWDEE → "Проекция образа" в BG1EE, BG2EE, IWD2.
+- "Raise Dead" — "Оживление" в IWDEE → "Оживление мёртвого" в BG1EE, BG2EE, IWD2.
+- "Ray of Enfeeblement" — "Луч ослабления" в IWDEE → "Луч слабости" в BG1EE, BG2EE, IWD2.
+- "Reflected Image" — "Отражение" в IWDEE → "Отражённый образ" в BG1EE, BG2EE, IWD2.
+- "Reveal Magic" — "Показать магию" в IWDEE → "Распознание магии" в BG2EE, IWD2.
+- "Rigid Thinking" — "Тупоумие" в IWDEE → "Застывшее мышление" в BG1EE, BG2EE, IWD2.
+- "Shadow Door" — "Дверь тени" в IWDEE → "Теневая дверь" в BG1EE, BG2EE, IWD2.
+- "Shapechange" — "Изменение формы" в IWDEE → "Перевоплощение" в BG1EE, BG2EE, IWD2.
+- "Shield of the Archons" — "Щит архонтов" в IWDEE → "Щит Архонов" в BG1EE, BG2EE, IWD2.
+- "Shocking Grasp" — "Шокирующий захват" в IWDEE → "Шокирующая хватка" в BG1EE, BG2EE, IWD2.
+- "Slay Living" — "Убить живое" в IWDEE → "Убить живого" в BG1EE, BG2EE, IWD2.
+- "Spell Invulnerability" — "Неуязвимость к заклинаниям" в IWDEE, IWD2 → "Неуязвимость к магии" в BG2EE.
+- "Spell Sequencer" — "Последовательность заклинаний" в IWDEE → "Последовательность" в BG1EE, BG2EE, IWD2.
+- "Spell Thrust" — "Прорыв заклинания" в IWDEE → "Прокол заклинания" в BG1EE, BG2EE, IWD2.
+- "Spell Trigger" — "Активация заклинания" в IWDEE → "Мгновенное заклинание" в BG1EE, BG2EE, IWD2.
+- "Spell Turning" — "Отражение заклинаний" в IWDEE → "Обращение заклинаний" в BG1EE, BG2EE, IWD2.
+- "Spellstrike" — "Магудар" в IWDEE → "Удар по заклинаниям" в BG1EE, BG2EE, IWD2.
+- "Spider Spawn" — "Наплодить пауков" в IWDEE → "Порождение пауков" в BG1EE, BG2EE, IWD2.
+- "Spirit Armor" — "Духовный доспех" в IWDEE → "Духовные доспехи" в BG1EE, BG2EE, IWD2.
+- "Summon Cow" — "Вызвать корову" в IWDEE → "Вызов коровы" в BG1EE, BG2EE, IWD2.
+- "Summon Deva" — "Вызов дэва" в IWDEE → "Призвать деву" в BG2EE, SoD.
+- "Summon Fallen Deva" — "Вызов падшего дэва" в IWDEE → "Призвать падшую деву" в BG2EE.
+- "Summon Hakeashar" — "Вызов хакишара" в IWDEE → "Вызов хейкашара" в BG1EE, BG2EE, IWD2.
+- "Summon Insects" — "Призвать насекомых" в IWDEE → "Вызов насекомых" в BG1EE, BG2EE.
+- "Tenser's Transformation" — "Трансформация Тенсера" в IWDEE → "Преобразование Тензера" в BG1EE, BG2EE, IWD2.
+- "Time Stop" — "Остановить время" в IWDEE → "Остановка времени" в BG1EE, BG2EE, IWD2.
+- "Unholy Blight" — "Порча" в IWDEE → "Дьявольская порча" в BG1EE, BG2EE, IWDEE, IWD2.
+- "Unholy Word" — "Нечистое слово" в IWDEE → "Дьявольское слово" в BG1EE, BG2EE, IWD2.
+- "Wail of the Banshee" — "Вопль баньши" в IWDEE → "Вопль банши" в BG1EE, BG2EE, IWD2.
+- "Wondrous Recall" — "Дивное воспоминание" в IWDEE → "Чудесное возвращение" в BG1EE, BG2EE.
+- "Wyvern Call" — "Призыв виверны" в IWDEE → "Вызов виверны" в BG1EE, BG2EE, IWD2.
+- "Zone of Sweet Air" — "Зона свежего воздуха" в IWDEE → "Зона чистого воздуха" в BG1EE, BG2EE.
+- "Strength of One" — "Сила единого" в IWDEE → "Сила Единого" в BG1EE, BG2EE, IWD2.
+- "Alicorn Lance" — "Копьё Аликорна" в IWDEE, но аликорн это не имя собственное - это чтото типа пегаса с рогом. В iwd2 я его перевел с маленькой буквы.
+- "Undead Ward" — "Оберег от нежити" в IWDEE, "Ограждение от нежити" в IWD2, мне ограждение нравится больше, но тут сделаю под твой вариант (измененный или нет).
+
+В BG2EE рассмотри плиз правку "Abi-Dalzim's Horrid Wilting" в Жуткое увядание, оно сейчас там Ужасное, а в других переводах (включая ИВДЕЕ) - Жуткое... . Ну или я везде у себя поправлю, если тебе Ужасное нравится больше.
+
+
