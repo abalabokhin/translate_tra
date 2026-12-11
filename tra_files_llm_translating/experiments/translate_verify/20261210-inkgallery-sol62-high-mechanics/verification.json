@@ -1,0 +1,46 @@
+{
+  "model": "gpt-6.2-sol",
+  "effort": "high",
+  "method": "both",
+  "calls_completed": 13,
+  "entries_updated": [
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "setup_entries_preserved": 181,
+  "signed_values_and_percentages_preserved": 13,
+  "identical_protagonist_pairs": 13,
+  "prompts_with_spell_header_example": 0,
+  "summed_request_seconds": 68.041,
+  "usage": {
+    "input_tokens": 213637,
+    "cached_input_tokens": 25344,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1138,
+    "reasoning_output_tokens": 462
+  },
+  "baseline_commit": "a840b2d",
+  "glossary_entries": {
+    "Lore": "Знание легенд",
+    "Missile Damage Resistance": "Сопротивление метательному урону"
+  },
+  "prompts_with_mechanics_glossary": [
+    "@101",
+    "@102"
+  ],
+  "byte_identical_baseline_prompts": 11,
+  "baseline_canonical_term_matches": 0,
+  "treatment_canonical_term_matches": 2,
+  "other_russian_translations_identical_to_baseline": 11
+}

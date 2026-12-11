@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a262ea-b386-7e22-a27f-9d92b146f71c"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Получено +5% сопротивления кислоте\",\"female\":\"Получено +5% сопротивления кислоте\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16444,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":40,"reasoning_output_tokens":0}}
