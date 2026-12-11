@@ -2,7 +2,7 @@
 
 ## Spell names checkpoint
 
-The [mechanics dictionary](mechanics_dict.csv) includes 495 English spell names.
+The [mechanics dictionary](mechanics_dict.csv) includes 551 English spell names.
 Each spell has one Russian title across games. Priority is BG1EE and BG2EE,
 then SoD, IWDEE, and IWD2, with BG1EE breaking ties. Preserve lower-priority
 forms in the review CSV when adding titles from the remaining sources.
@@ -11,14 +11,11 @@ spell names case-sensitively. The prompt and TRA exporter support Russian
 «guillemets» around the matched names. `Deafness` is «Оглушение» as a spell
 name and глухота as a condition.
 
-**Next session needs the English `lang/en_US/dialog.tlk` or an equivalent
-TRA export for BG2EE and IWDEE.** The user will provide these from another PC.
-The two Russian repositories supplied corroborated shared names. Use the
-missing English tables to verify game-exclusive names and confirm any
-provisional cross-game alignments. The [spell-name review](reference/spell_name_review.csv)
-records regional forms and likely text errors, including the held BG2EE
-`Dispel Magic` entry @12145. Source links and versions are in the
-[README](README.md#localized-spell-names).
+The audit used the local English and Russian TRA exports for all five games.
+The BG2EE English export confirms `Remove Magic` at @12145 and
+`Dispel Magic` at @12199. The [spell-name review](reference/spell_name_review.csv)
+records preferred forms, source variants, and reassigned references.
+The [README](README.md#localized-spell-names) lists the source files.
 
 ## Mechanics glossary reviewed
 

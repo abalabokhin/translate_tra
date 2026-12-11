@@ -643,20 +643,22 @@ same path to `update_tra_from_csv.py`.
 
 The glossary uses one rendering per spell across games. Priority follows
 BG1EE/BG2EE, SoD, IWDEE, and IWD2, with BG1EE breaking ties. The
-[spell-name review](reference/spell_name_review.csv) records lower-priority
-renderings and likely errors. If a custom dictionary contains multiple spell
-name rows with the same English spelling, the first takes precedence.
+[spell-name review](reference/spell_name_review.csv) records the preferred
+titles, alternative renderings, likely errors, and corrected references.
+If a custom dictionary contains multiple spell name rows with the same
+English spelling, the first takes precedence.
 
-- BG1EE spell descriptions use the bundled English and Russian TRA files.
-- SoD and IWD2 use paired English and Russian description strings.
-  [SoD source](https://github.com/abalabokhin/sod_rus/tree/f249846bcb61d64616a9544afe76c6fe07ff1f95/sodrus/tra)
-  · [IWD2 source](https://github.com/abalabokhin/iwd2_rus/tree/1c75b36942a9c448513a24234a1f879cd3c0d6ee/iwd2tra)
-- BG2EE and IWDEE currently corroborate shared names by matching string
-  references and titles or comparing the corresponding spell descriptions.
-  Their full English string tables are needed for exclusive names and
-  verification across each game.
-  [BG2EE Russian source](https://github.com/EugVV/BG2EE-russian/tree/0fdb1ba51977175187a8a24a5a9923a794fc11b4/bg2eer/tra)
-  · [IWDEE Russian source](https://github.com/EugVV/IWDEE-russian/tree/c88cc755fd60af1a928a7082028d701b1734bb0c/iwdeetra/tra)
+The audit matched descriptions by TRA number within each game's English and
+Russian tables. The references identify spell titles in the source exports,
+which also contain inherited and unfinished descriptions.
+
+| Game | Source folder | English TRA | Russian TRA |
+| --- | --- | --- | --- |
+| BG1EE | `BG1RUS-EET/bgeetextpackeetnames/tra` | `bg1-english.tra` | `bgee.tra` |
+| BG2EE | `BG2EE-russian/bg2eer/tra` | `bg2ee-english.tra` | `bg2ee-russian.tra` |
+| SoD | `sod_rus/sodrus/tra` | `sod-english.tra` | `sod-russian.tra` |
+| IWDEE | `IWDEE-russian/iwdeetra/tra` | `dialog-english-sil.tra` | `dialog-russian-sil.tra` and `rec.tra` |
+| IWD2 | `iwd2_rus/iwd2tra` | `English/tra/rec.tra` | `Russian/tra/rec_utf8.tra` |
 
 CSVs are processed sequentially. `--resume` skips a source CSV if a same-name
 file already exists in the target folder, including the legacy unused-lines CSV.

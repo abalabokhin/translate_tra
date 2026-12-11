@@ -1,129 +1,703 @@
 English,Observed Russian,Reference,Preferred Russian,Decision,Note
+Abi-Dalzim's Horrid Wilting,Жуткое увядание Аби-Далзима,BG1EE:@26646,Жуткое увядание Аби-Далзима,Kept,BG2EE @7680 was previously listed under Horrid Wilting. IWDEE @7680 was previously listed under Horrid Wilting.
+Abi-Dalzim's Horrid Wilting,Ужасное увядание Аби-Далзима,BG2EE:@7680,Жуткое увядание Аби-Далзима,Dropped,Lower-priority source
+Abi-Dalzim's Horrid Wilting,Жуткое увядание Аби-Дальзима,IWDEE:@7680,Жуткое увядание Аби-Далзима,Dropped,Lower-priority source
 Absolute Immunity,Абсолютная неуязвимость,BG1EE:@26660 | BG2EE:@7620 | IWD2:@7620,Абсолютная неуязвимость,Kept,Preferred form
 Absolute Immunity,Полная неуязвимость,IWDEE:@7620,Абсолютная неуязвимость,Dropped,Lower-priority source
+Acclamation,Возвышение,BG1EE:@32369 | BG2EE:@103014 | SoD:@56944,Возвышение,Kept,SoD @56941 calls this ability Exaltation in the Priest of Tyr description. The Russian titles now agree.
+Acid Fog,Кислотный туман,IWD2:@7622,Кислотный туман,Kept,Preferred form
+Acid Storm,Кислотная буря,IWDEE:@7578 | IWD2:@7578,Кислотная буря,Kept,Preferred form
+Aegis,Эгида,IWD2:@11815,Эгида,Kept,Preferred form
+Aerial Servant,Бесплотный слуга,BG1EE:@26260 | BG2EE:@25740 | IWD2:@25740,Бесплотный слуга,Kept,Preferred form
+Aerial Servant,Воздушный слуга,IWDEE:@25740,Бесплотный слуга,Dropped,Lower-priority source
+Aganazzar's Scorcher,Выстрел Аганназара,IWD2:@12173,Выстрел Аганназара,Kept,Preferred form
+Agannazar's Scorcher,Выстрел Аганназара,BG1EE:@12173 | BG2EE:@12173 | IWDEE:@12173,Выстрел Аганназара,Kept,Preferred form
+Aid,Помощь,BG1EE:@12322 | BG2EE:@12322 | IWDEE:@12322 | IWD2:@12322,Помощь,Kept,Preferred form
+Alarm,Тревога,BG2EE:@38585 | IWDEE:@38585,Тревога,Kept,Added from paired TRA strings.
+Alicorn Lance,Копьё Аликорна,IWDEE:@12139,Копьё Аликорна,Kept,Preferred form
+Alicorn Lance,Копьё аликорна,IWD2:@12139,Копьё Аликорна,Dropped,Lower-priority source
+Animal Friendship,Звериная дружба,BG2EE:@38565 | IWDEE:@38565,Звериная дружба,Kept,Added from paired TRA strings.
+Animal Rage,Ярость зверя,IWDEE:@24251,Ярость зверя,Kept,Preferred form
+Animal Rage,Ярость Зверя,IWD2:@24251,Ярость зверя,Dropped,Lower-priority source
+Animal Summoning I,Вызов животных I,BG1EE:@12214 | BG2EE:@12214,Вызов животных I,Kept,Preferred form
+Animal Summoning I,Призывание животных I,IWDEE:@12214,Вызов животных I,Dropped,Lower-priority source
+Animal Summoning II,Вызов животных II,BG1EE:@12215 | BG2EE:@12215,Вызов животных II,Kept,Preferred form
+Animal Summoning II,Призывание животных II,IWDEE:@12215,Вызов животных II,Dropped,Lower-priority source
+Animal Summoning III,Вызов животных III,BG1EE:@26262 | BG2EE:@16362,Вызов животных III,Kept,Preferred form
+Animal Summoning III,Призывание животных III,IWDEE:@16362,Вызов животных III,Dropped,Lower-priority source
+Animate Dead,Создание нежити,BG1EE:@9746 | BG2EE:@9746 | IWD2:@9746,Создание нежити,Kept,Preferred form
+Animate Dead,Создать нежить,IWDEE:@9746,Создание нежити,Dropped,Lower-priority source
+Antimagic Field,Антимагическая оболочка,IWD2:@7538,Антимагическая оболочка,Kept,Preferred form
+Antimagic Shell,Антимагическая оболочка,IWDEE:@7538,Антимагическая оболочка,Kept,Added from paired TRA strings. IWDEE @7538 was previously listed under Antimagic Field.
+Armor,Доспехи,BG1EE:@12140 | BG2EE:@12140,Доспехи,Kept,Preferred form
+Armor,Доспех,IWDEE:@12140,Доспехи,Dropped,Lower-priority source
+Armor of Faith,Доспехи веры,BG1EE:@26137 | BG2EE:@25603 | IWD2:@25603,Доспехи веры,Kept,Preferred form
+Armor of Faith,Доспех веры,IWDEE:@25603,Доспехи веры,Dropped,Lower-priority source
+Aura of Flaming Death,Аура пламенной смерти,BG2EE:@63843,Аура пламенной смерти,Kept,Added from paired TRA strings.
+Aura of Flaming Death,Аура пламенеющей смерти,IWDEE:@36427,Аура пламенной смерти,Dropped,Lower-priority source
+Aura of Vitality,Аура жизненной энергии,IWD2:@17897,Аура жизненной энергии,Kept,Preferred form
+Ball Lightning,Шаровая молния,IWD2:@18361,Шаровая молния,Kept,Preferred form
+Bane,Проклятие,IWD2:@7903,Проклятие,Kept,Preferred form
+Banishment,Изгнание,IWD2:@18358,Изгнание,Kept,Preferred form
+Barkskin,Кожа-кора,BG1EE:@12209 | BG2EE:@12209 | IWDEE:@12209 | IWD2:@12209,Кожа-кора,Kept,Preferred form
+Beast Claw,Коготь зверя,IWDEE:@7560 | IWD2:@7560,Коготь зверя,Kept,Preferred form
+Beltyn's Burning Blood,Горящая кровь Бельтина,IWDEE:@6513 | IWD2:@6513,Горящая кровь Бельтина,Kept,Preferred form
+Bigby's Clenched Fist,Сжатый кулак Бигби,BG1EE:@26652 | BG2EE:@63098 | IWDEE:@35885,Сжатый кулак Бигби,Kept,Preferred form
+Bigby's Crushing Hand,Крушащая рука Бигби,BG1EE:@26676 | BG2EE:@63152 | IWDEE:@35887,Крушащая рука Бигби,Kept,Preferred form
 Black Blade of Disaster,Чёрный клинок несчастья,BG1EE:@26669 | BG2EE:@7852 | IWD2:@7852,Чёрный клинок несчастья,Kept,Preferred form
 Black Blade of Disaster,Чёрный меч беды,IWDEE:@7852,Чёрный клинок несчастья,Dropped,Lower-priority source
+Blade Barrier,Барьер клинков,BG1EE:@26264 | BG2EE:@25743 | IWDEE:@25743,Барьер клинков,Kept,Preferred form
+Blasphemy,Богохульство,IWD2:@24914,Богохульство,Kept,Preferred form
+Bless,Благословение,BG1EE:@12216 | BG2EE:@12216 | IWDEE:@12216 | IWD2:@12216,Благословение,Kept,Preferred form
 Blindness,Ослепление,BG1EE:@6622 | BG2EE:@6622 | IWD2:@6622,Ослепление,Kept,Preferred form
 Blindness,Слепота,IWDEE:@6622,Ослепление,Dropped,Lower-priority source
-Breach,Пролом,BG1EE:@26514 | BG2EE:@25915 | IWD2:@25915,Пролом,Kept,Preferred form
+Blink,Мерцание,IWD2:@18339,Мерцание,Kept,Preferred form
+Blood Rage,Кровавая ярость,IWDEE:@24810 | IWD2:@24810,Кровавая ярость,Kept,Preferred form
+Blur,Размытие,BG1EE:@6619 | BG2EE:@6619 | IWDEE:@6619 | IWD2:@6619,Размытие,Kept,Preferred form
+Bolt of Glory,Стрела славы,BG1EE:@26281 | BG2EE:@38576 | IWDEE:@36374,Стрела славы,Kept,Preferred form
+Boon of Lathander,Дар Латандера,BG1EE:@32250 | BG2EE:@100378 | IWDEE:@36062,Дар Латандера,Kept,Added from paired TRA strings.
+Breach,Пролом,BG1EE:@26514 | BG2EE:@25915 | IWDEE:@35746 | IWD2:@25915,Пролом,Kept,Preferred form
 Breach,Брешь,IWDEE:@25915,Пролом,Dropped,Lower-priority source
-Chain Contingency,Цепь случайностей,BG1EE:@26663 | IWDEE:@26330,Цепь случайностей,Kept,Preferred form
+Bull's Strength,Сила быка,IWD2:@12197,Сила быка,Kept,Preferred form
+Burning Hands,Горящие руки,BG1EE:@12141 | BG2EE:@12141 | IWDEE:@12141 | IWD2:@12141,Горящие руки,Kept,Preferred form
+Cacofiend,Какодемон,BG1EE:@26602 | BG2EE:@17348 | IWDEE:@17348 | IWD2:@17348,Какодемон,Kept,Preferred form
+Call Lightning,Вызов молнии,BG1EE:@26164 | BG2EE:@12212 | IWD2:@12212,Вызов молнии,Kept,Preferred form
+Call Lightning,Вызвать молнию,IWDEE:@12212,Вызов молнии,Dropped,Lower-priority source
+Call Woodland Beings,Вызов лесного создания,BG1EE:@26214 | BG2EE:@25616 | IWD2:@25616,Вызов лесного создания,Kept,Preferred form
+Call Woodland Beings,Призвать тварей леса,IWDEE:@25616,Вызов лесного создания,Dropped,Lower-priority source
+Carrion Summons,Вызов падальщика,BG1EE:@26586 | BG2EE:@29212 | IWDEE:@29212 | IWD2:@29212,Вызов падальщика,Kept,Preferred form
+Cat's Grace,Кошачья грация,IWDEE:@24242 | IWD2:@24242,Кошачья грация,Kept,Preferred form
+Cause Critical Wounds,Нанесение критических ран,BG1EE:@26244 | BG2EE:@11194,Нанесение критических ран,Kept,BG2EE @11194 was previously listed under Inflict Critical Wounds.
+Cause Critical Wounds,Нанести критические раны,IWDEE:@11194,Нанесение критических ран,Dropped,Lower-priority source
+Cause Disease,Наслать болезнь,IWDEE:@21478,Наслать болезнь,Kept,Added from paired TRA strings. IWDEE @21478 was previously listed under Contagion.
+Cause Light Wounds,Нанесение лёгких ран,IWDEE:@25920,Нанесение лёгких ран,Kept,Added from paired TRA strings. IWDEE @25920 was previously listed under Inflict Light Wounds.
+Cause Medium Wounds,Нанесение средних ран,IWDEE:@40254,Нанесение средних ран,Kept,Added from paired TRA strings.
+Cause Moderate Wounds,Нанесение средних ран,IWDEE:@7533,Нанесение средних ран,Kept,Added from paired TRA strings. IWDEE @7533 was previously listed under Inflict Moderate Wounds.
+Cause Serious Wounds,Нанесение серьёзных ран,BG1EE:@26221 | BG2EE:@11185,Нанесение серьёзных ран,Kept,BG2EE @11185 was previously listed under Inflict Serious Wounds.
+Cause Serious Wounds,Нанести серьёзные раны,IWDEE:@11185,Нанесение серьёзных ран,Dropped,Lower-priority source
+Chain Contingency,Цепь случайностей,BG1EE:@26663 | BG2EE:@26330 | IWDEE:@26330,Цепь случайностей,Kept,Preferred form
 Chain Contingency,Цепная последовательность,IWD2:@26330,Цепь случайностей,Dropped,Lower-priority source
+Chain Lightning,Цепь молний,BG1EE:@25798 | BG2EE:@25940 | IWDEE:@25940 | IWD2:@25940,Цепь молний,Kept,Preferred form
+Champion's Strength,Сила победителя,BG1EE:@22834 | BG2EE:@22834 | IWD2:@22834,Сила победителя,Kept,Preferred form
+Champion's Strength,Сила героя,IWDEE:@22834,Сила победителя,Dropped,Lower-priority source
+Chant,Песнь,BG1EE:@12217 | BG2EE:@12217 | IWDEE:@12217 | IWD2:@12217,Песнь,Kept,Preferred form
+Chaos,Хаос,BG1EE:@22611 | BG2EE:@22611 | IWDEE:@22611 | IWD2:@22611,Хаос,Kept,Preferred form
+Chaos Shield,Щит хаоса,BG1EE:@31240 | BG2EE:@64320 | IWDEE:@36527,Щит хаоса,Kept,Preferred form
 Chaotic Commands,Хаотичные приказы,BG1EE:@22904 | BG2EE:@22904 | IWD2:@22904,Хаотичные приказы,Kept,Preferred form
 Chaotic Commands,Хаотичные команды,IWDEE:@22904,Хаотичные приказы,Dropped,Lower-priority source
+Charm Animal,Очаровать животное,BG1EE:@32228 | BG2EE:@100356 | IWDEE:@36018,Очаровать животное,Kept,Added from paired TRA strings.
 Charm Person,Очаровать персонажа,BG1EE:@12165 | BG2EE:@12165 | IWD2:@12165,Очаровать персонажа,Kept,Preferred form
 Charm Person,Очаровать персону,IWDEE:@12165,Очаровать персонажа,Dropped,Lower-priority source
+Charm Person or Animal,Очаровать теплокровного,IWD2:@12223,Очаровать теплокровного,Kept,Preferred form
+Charm Person or Mammal,Очаровать теплокровного,BG1EE:@12223 | BG2EE:@12223,Очаровать теплокровного,Kept,Preferred form
+Charm Person or Mammal,Очаровать персону или зверя,IWDEE:@12223,Очаровать теплокровного,Dropped,Lower-priority source
+Chill Touch,Леденящее прикосновение,BG1EE:@12186 | BG2EE:@12186 | IWDEE:@12186 | IWD2:@12186,Леденящее прикосновение,Kept,Preferred form
 Chromatic Orb,Цветная сфера,BG1EE:@12174 | BG2EE:@12174 | IWD2:@12174,Цветная сфера,Kept,Preferred form
 Chromatic Orb,Цветной шар,IWDEE:@12174,Цветная сфера,Dropped,Lower-priority source
+Circle of Blades,Круг клинков,IWD2:@25743,Круг клинков,Kept,Preferred form
+Circle of Bones,Костяной круг,IWDEE:@21467 | IWD2:@21467,Костяной круг,Kept,Preferred form
+Circle of Death,Круг смерти,IWD2:@7918,Круг смерти,Kept,Preferred form
+Circle of Protection,Круг защиты,BG2EE:@25606 | IWDEE:@25606 | IWD2:@25606,Круг защиты,Kept,Preferred form
+Clairvoyance,Ясновидение,BG1EE:@12159 | BG2EE:@12159 | IWDEE:@12159 | IWD2:@12159,Ясновидение,Kept,Preferred form
+Cloak of Fear,Плащ страха,BG1EE:@26225 | BG2EE:@38567 | IWDEE:@7911 | IWD2:@7911,Плащ страха,Kept,Preferred form
+Cloud of Pestilence,Облако чумы,IWDEE:@24250 | IWD2:@24250,Облако чумы,Kept,Preferred form
+Cloudburst,Ливень,IWDEE:@21459,Ливень,Kept,Added from paired TRA strings. IWDEE @21459 was previously listed under Rainstorm.
 Cloudkill,Облако-убийца,BG1EE:@12175 | BG2EE:@12175 | IWD2:@12175,Облако-убийца,Kept,Preferred form
 Cloudkill,Облако смерти,IWDEE:@12175,Облако-убийца,Dropped,Lower-priority source
+Color Spray,Цветные брызги,BG1EE:@12191 | BG2EE:@12191 | IWDEE:@12191 | IWD2:@12191,Цветные брызги,Kept,Preferred form
+Comet,Комета,BG1EE:@26683 | BG2EE:@63584 | IWDEE:@36757,Комета,Kept,Preferred form
 Command,Повеление,BG1EE:@12224 | BG2EE:@12224 | IWD2:@12224,Повеление,Kept,Preferred form
 Command,Приказ,IWDEE:@12224,Повеление,Dropped,Lower-priority source
-Contagion,Инфекция,BG1EE:@26452 | IWD2:@732,Инфекция,Kept,Preferred form
-Contagion,Наслать болезнь,IWDEE:@21478,Инфекция,Dropped,Lower-priority source
+Cone of Cold,Конус холода,BG1EE:@12176 | BG2EE:@12176 | IWDEE:@12176 | IWD2:@12176,Конус холода,Kept,Preferred form
+Confusion,Замешательство,BG1EE:@12166 | BG2EE:@10985 | IWDEE:@10985 | IWD2:@10985,Замешательство,Kept,Preferred form
+Conjure Air Elemental,Вызов элементаля воздуха,BG1EE:@26583 | BG2EE:@24840,Вызов элементаля воздуха,Kept,Preferred form
+Conjure Air Elemental,Призвать элементаля воздуха,IWDEE:@24840,Вызов элементаля воздуха,Dropped,Lower-priority source
+Conjure Animals,Призыв животных,BG1EE:@26266 | BG2EE:@16363 | IWD2:@16363,Призыв животных,Kept,Preferred form
+Conjure Animals,Вызов животных,IWDEE:@16363,Призыв животных,Dropped,Lower-priority source
+Conjure Earth Elemental,Вызов элементаля земли,BG1EE:@26290 | BG2EE:@15181,Вызов элементаля земли,Kept,Preferred form
+Conjure Earth Elemental,Призвать элементаля земли,IWDEE:@15181,Вызов элементаля земли,Dropped,Lower-priority source
+Conjure Fire Elemental,Вызов элементаля огня,BG1EE:@26268 | BG2EE:@15212,Вызов элементаля огня,Kept,Preferred form
+Conjure Fire Elemental,Призвать элементаля огня,IWDEE:@15212,Вызов элементаля огня,Dropped,Lower-priority source
+Conjure Lesser Air Elemental,Вызов малого элементаля воздуха,BG1EE:@26541 | BG2EE:@24800,Вызов малого элементаля воздуха,Kept,Preferred form
+Conjure Lesser Air Elemental,Призвать малого элементаля воздуха,IWDEE:@24800,Вызов малого элементаля воздуха,Dropped,Lower-priority source
+Conjure Lesser Earth Elemental,Вызов малого элементаля земли,BG1EE:@26543 | BG2EE:@24797,Вызов малого элементаля земли,Kept,Preferred form
+Conjure Lesser Earth Elemental,Призвать малого элементаля земли,IWDEE:@24797,Вызов малого элементаля земли,Dropped,Lower-priority source
+Conjure Lesser Fire Elemental,Вызов малого элементаля огня,BG1EE:@26531 | BG2EE:@24799,Вызов малого элементаля огня,Kept,Preferred form
+Conjure Lesser Fire Elemental,Призвать малого элементаля огня,IWDEE:@24799,Вызов малого элементаля огня,Dropped,Lower-priority source
+Conjure Water Elemental,Призвать элементаля воды,IWDEE:@7536,Призвать элементаля воды,Kept,Added from paired TRA strings.
+Contact Other Plane,Связь с другим планом,IWDEE:@24244 | IWD2:@24244,Связь с другим планом,Kept,Preferred form
+Contagion,Инфекция,BG1EE:@26452 | BG2EE:@38591 | IWDEE:@35874 | IWD2:@732,Инфекция,Kept,Preferred form
+Contingency,Случайность,BG1EE:@26578 | BG2EE:@25943 | IWDEE:@25943 | IWD2:@25943,Случайность,Kept,Preferred form
+Control Undead,Управление нежитью,BG1EE:@26622 | BG2EE:@32410 | IWD2:@32410,Управление нежитью,Kept,Preferred form
+Control Undead,Власть над нежитью,IWDEE:@32410,Управление нежитью,Dropped,Lower-priority source
+Creeping Doom,Ползучая смерть,BG1EE:@25949 | BG2EE:@25751 | IWD2:@25751,Ползучая смерть,Kept,Preferred form
+Creeping Doom,Ползучий рок,IWDEE:@25751,Ползучая смерть,Dropped,Lower-priority source
 Cure Critical Wounds,Исцеление критических ран,BG1EE:@18729 | BG2EE:@18729 | IWD2:@7954,Исцеление критических ран,Kept,Preferred form
 Cure Critical Wounds,Лечение критических ран,IWDEE:@18729,Исцеление критических ран,Dropped,Lower-priority source
+Cure Disease,Излечение от болезни,BG1EE:@26194 | BG2EE:@2447,Излечение от болезни,Kept,IWDEE @18613 was previously listed under Remove Disease.
+Cure Disease,Излечить болезнь,IWDEE:@18613,Излечение от болезни,Dropped,Lower-priority source
 Cure Light Wounds,Исцеление лёгких ран,BG1EE:@12323 | BG2EE:@12323 | IWD2:@12323,Исцеление лёгких ран,Kept,Preferred form
 Cure Light Wounds,Лечение лёгких ран,IWDEE:@12323,Исцеление лёгких ран,Dropped,Lower-priority source
 Cure Medium Wounds,Исцеление средних ран,BG1EE:@26192 | BG2EE:@3807 | IWD2:@3807,Исцеление средних ран,Kept,Preferred form
 Cure Medium Wounds,Лечение средних ран,IWDEE:@3807,Исцеление средних ран,Dropped,Lower-priority source
+Cure Moderate Wounds,Лечение умеренных ран,IWDEE:@7896,Лечение умеренных ран,Kept,Preferred form
+Cure Moderate Wounds,Исцеление умеренных ран,IWD2:@7896,Лечение умеренных ран,Dropped,Lower-priority source
 Cure Serious Wounds,Исцеление серьёзных ран,BG1EE:@12325 | BG2EE:@12325 | IWD2:@12325,Исцеление серьёзных ран,Kept,Preferred form
 Cure Serious Wounds,Лечение серьёзных ран,IWDEE:@12325,Исцеление серьёзных ран,Dropped,Lower-priority source
+Curse,Проклятие,IWDEE:@7903,Проклятие,Kept,Added from paired TRA strings. IWDEE @7903 was previously listed under Bane.
+Dancing Lights,Танцующие огоньки,SoD:@52371,Танцующие огоньки,Kept,Preferred form
+Dark Taint,Тёмная сущность,BG2EE:@71982,Тёмная сущность,Kept,Added from paired TRA strings.
+"Darkness, 15' Radius",Темнота в радиусе 15 футов,SoD:@52367,Темнота в радиусе 15 футов,Kept,Preferred form
+Darts of Bone,Костяные дротики,IWDEE:@21465 | IWD2:@21465,Костяные дротики,Kept,Preferred form
+Deafness,Оглушение,BG1EE:@26409 | IWD2:@511,Оглушение,Kept,Preferred form
+Deafness,Глухота,BG2EE:@38593 | IWDEE:@35862,Оглушение,Dropped,Lower-priority source
+Death Armor,Доспехи смерти,IWD2:@18319,Доспехи смерти,Kept,Preferred form
+Death Fog,Туман смерти,BG1EE:@26576 | BG2EE:@7622,Туман смерти,Kept,Preferred form
+Death Fog,Смертельный туман,IWDEE:@7622,Туман смерти,Dropped,Lower-priority source
+Death Spell,Заклинание смерти,BG1EE:@26563 | BG2EE:@7918 | IWDEE:@7918,Заклинание смерти,Kept,Preferred form
 Death Ward,Ограждение от смерти,BG1EE:@26212 | BG2EE:@5790 | IWD2:@5790,Ограждение от смерти,Kept,Preferred form
 Death Ward,Защита от смерти,IWDEE:@5790,Ограждение от смерти,Dropped,Lower-priority source
+Decastave,Мегапосох,IWDEE:@6394 | IWD2:@6394,Мегапосох,Kept,Preferred form
+Defensive Harmony,Защитная гармония,BG1EE:@22830 | BG2EE:@22830 | IWDEE:@22830 | IWD2:@22830,Защитная гармония,Kept,Preferred form
+Delay Poison,Замедлить яд,IWD2:@12324,Замедлить яд,Kept,Preferred form
+Delayed Blast Fireball,Задержанный взрыв огненного шара,BG1EE:@26610 | BG2EE:@25959 | IWD2:@25959,Задержанный взрыв огненного шара,Kept,Preferred form
+Delayed Blast Fireball,Огненный шар замедленного действия,IWDEE:@25959,Задержанный взрыв огненного шара,Dropped,Lower-priority source
+Demi-Shadow Monsters,Чудовища полутени,IWDEE:@7521,Чудовища полутени,Kept,Added from paired TRA strings.
+Destruction,Уничтожение,IWDEE:@21477 | IWD2:@21477,Уничтожение,Kept,Preferred form
 Detect Evil,Обнаружение зла,BG1EE:@12160 | BG2EE:@12160 | IWD2:@12160,Обнаружение зла,Kept,Preferred form
 Detect Evil,Обнаружить зло,IWDEE:@12160,Обнаружение зла,Dropped,Lower-priority source
-Dispel Magic,Развеять магию,BG1EE:@12145 | BG2EE:@12199 | IWDEE:@12145 | IWD2:@12145,Развеять магию,Kept,Preferred form
-Dispel Magic,Снять магию,BG2EE:@12145,Развеять магию,Held,BG2EE @12145 differs from other BG2EE records and also matches the established Remove Magic title. Held for English-table verification.
+Detect Illusion,Обнаружение иллюзий,BG1EE:@26439 | BG2EE:@25872 | IWD2:@25872,Обнаружение иллюзий,Kept,Preferred form
+Detect Illusion,Обнаружение иллюзии,IWDEE:@25872,Обнаружение иллюзий,Dropped,Lower-priority source
+Detect Invisibility,Видеть невидимое,BG1EE:@12163 | BG2EE:@12163 | IWDEE:@12163,Видеть невидимое,Kept,Preferred form
+Dimension Door,Дверь измерений,BG1EE:@12192 | BG2EE:@12192 | IWDEE:@12192 | IWD2:@12192,Дверь измерений,Kept,Preferred form
+Dire Charm,Дикое очарование,BG1EE:@12168 | BG2EE:@12168 | IWD2:@12168,Дикое очарование,Kept,Preferred form
+Dire Charm,Жуткое очарование,IWDEE:@12168,Дикое очарование,Dropped,Lower-priority source
+Disintegrate,Распыление,BG1EE:@26343 | BG2EE:@25941 | IWDEE:@25941 | IWD2:@25941,Распыление,Kept,Preferred form
+Dismissal,Возвращение,IWD2:@18355,Возвращение,Kept,Preferred form
+Dispel Magic,Развеять магию,BG1EE:@12145 | BG2EE:@12199 | IWDEE:@12145 | IWD2:@12145,Развеять магию,Kept,BG2EE @12199 explicitly names Dispel Magic.
+Divine Favor,Божественное покровительство,BG1EE:@32371 | BG2EE:@103015,Божественное покровительство,Kept,Added from paired TRA strings.
+Divine Favor,Божественная милость,SoD:@56945 | IWDEE:@40686,Божественное покровительство,Dropped,Lower-priority source
+Divine Shell,Божественный панцирь,IWD2:@8056,Божественный панцирь,Kept,Preferred form
+Dolorous Decay,Мучительное гниение,BG1EE:@26277 | BG2EE:@38572 | IWD2:@1635,Мучительное гниение,Kept,Preferred form
+Dolorous Decay,Болезненное разложение,IWDEE:@36370,Мучительное гниение,Dropped,Lower-priority source
+Dominate Person,Подчинение,IWD2:@22615,Подчинение,Kept,Preferred form
+Domination,Подчинение,BG1EE:@22615 | BG2EE:@22615 | IWDEE:@22615,Подчинение,Kept,Preferred form
+Doom,Рок,BG1EE:@26139 | BG2EE:@3352 | IWDEE:@3352 | IWD2:@3352,Рок,Kept,Preferred form
+Dragon's Breath,Дыхание дракона,BG2EE:@63220 | IWDEE:@36751,Дыхание дракона,Kept,Added from paired TRA strings.
 Draw Upon Holy Might,Призыв священной мощи,BG1EE:@12320 | BG2EE:@12320 | IWD2:@12320,Призыв священной мощи,Kept,Preferred form
 Draw Upon Holy Might,Призыв святой силы,IWDEE:@12320,Призыв священной мощи,Dropped,Lower-priority source
+Eagle's Splendor,Величие орла,IWD2:@12169,Величие орла,Kept,Preferred form
+Earth Elemental Transformation,Превращение в элементаля земли,BG2EE:@63883 | IWDEE:@36431,Превращение в элементаля земли,Kept,Added from paired TRA strings.
+Earthquake,Землетрясение,BG1EE:@26320 | BG2EE:@45055 | IWDEE:@24811,Землетрясение,Kept,IWDEE @24811 was previously listed under Tremor.
+Elemental Barrier,Защита от стихий,IWD2:@7599,Защита от стихий,Kept,Preferred form
+Elemental Legion,Легион элементалей,IWD2:@29143,Легион элементалей,Kept,Preferred form
+Elemental Summoning,Призывание элементаля,BG2EE:@63747,Призывание элементаля,Kept,Added from paired TRA strings.
+Elemental Summoning,Призвать элементаля,IWDEE:@36417,Призывание элементаля,Dropped,Lower-priority source
+Emotion,Эмоция,IWD2:@22174,Эмоция,Kept,Preferred form
+"Emotion, Courage","Эмоция, Отвага",IWDEE:@7510,"Эмоция, Отвага",Kept,Added from paired TRA strings.
+"Emotion, Fear","Эмоция, Страх",IWDEE:@7512,"Эмоция, Страх",Kept,Added from paired TRA strings.
+"Emotion, Hope","Эмоция, Надежда",IWDEE:@7514,"Эмоция, Надежда",Kept,Added from paired TRA strings.
+"Emotion, Hopelessness",Эмоция: Безнадёжность,BG1EE:@22174,Эмоция: Безнадёжность,Kept,Preferred form
+"Emotion, Hopelessness","Эмоция, Безнадёжность",IWDEE:@6502,Эмоция: Безнадёжность,Dropped,Lower-priority source
+Emotion: Despair,Эмоция: Отчаяние,IWD2:@6502,Эмоция: Отчаяние,Kept,Preferred form
+Emotion: Fear,Эмоция: Страх,IWD2:@7512,Эмоция: Страх,Kept,Preferred form
+Emotion: Hope,Эмоция: Надежда,IWD2:@7514,Эмоция: Надежда,Kept,Preferred form
+Emotion: Hopelessness,Эмоция: Безнадёжность,BG2EE:@22174,Эмоция: Безнадёжность,Kept,"Added from paired TRA strings. BG2EE @22174 was previously listed under Emotion, Hopelessness."
+Emotion: Rage,Эмоция: Ярость,IWD2:@7510,Эмоция: Ярость,Kept,Preferred form
+Enchanted Weapon,Зачарованное оружие,BG1EE:@26466 | BG2EE:@25905 | IWDEE:@25905 | IWD2:@25905,Зачарованное оружие,Kept,Preferred form
+Energy Blades,Энергетические клинки,BG1EE:@26322 | BG2EE:@63616 | IWDEE:@36412,Энергетические клинки,Kept,Preferred form
 Energy Drain,Отток энергии,BG1EE:@26667 | BG2EE:@26357 | IWD2:@26357,Отток энергии,Kept,Preferred form
 Energy Drain,Высасывание сил,IWDEE:@26357,Отток энергии,Dropped,Lower-priority source
-Exaltation,Экзальтация,IWDEE:@6621,Экзальтация,Kept,Preferred form
-Exaltation,Возвышение,IWD2:@6621,Экзальтация,Dropped,Lower-priority source
+Entangle,Запутывание,BG1EE:@12208 | BG2EE:@12208 | IWD2:@12208,Запутывание,Kept,Preferred form
+Entangle,Опутать,IWDEE:@12208,Запутывание,Dropped,Lower-priority source
+Entropy Shield,Щит энтропии,IWDEE:@8056,Щит энтропии,Kept,Added from paired TRA strings.
+Ether Gate,Врата эфира,BG1EE:@32361 | BG2EE:@103079 | SoD:@35363 | IWDEE:@40906,Врата эфира,Kept,Preferred form
+Ethereal Retribution,Эфирное возмездие,BG1EE:@32363 | BG2EE:@103081 | SoD:@36712 | IWDEE:@40908,Эфирное возмездие,Kept,Preferred form
+Exaltation,Возвышение,BG1EE:@32369 | BG2EE:@103014 | IWD2:@6621,Возвышение,Kept,BG1EE @32368 and BG2EE @93788 also use this standalone title.
+Exaltation,Экзальтация,IWDEE:@6621,Возвышение,Dropped,IWDEE @40841 also uses this title.
+Executioner's Eyes,Глаза палача,IWD2:@11817,Глаза палача,Kept,Preferred form
+Expeditious Retreat,Быстрое отступление,IWDEE:@24243 | IWD2:@24243,Быстрое отступление,Kept,Preferred form
 Faerie Fire,Волшебный огонь,SoD:@52369,Волшебный огонь,Kept,Preferred form
 Faerie Fire,Огонь фей,IWD2:@16977,Волшебный огонь,Dropped,Lower-priority source
+False Dawn,Ложная заря,BG1EE:@26275 | BG2EE:@38570 | IWDEE:@36368,Ложная заря,Kept,Preferred form
+Farsight,Предвидение,BG1EE:@26223 | BG2EE:@38135,Предвидение,Kept,Preferred form
+Farsight,Провидение,IWDEE:@35879,Предвидение,Dropped,Lower-priority source
+Favor of Ilmater,Милость Ильматера,IWDEE:@40772,Милость Ильматера,Kept,Added from paired TRA strings.
+Favored of the Spirits,Благосклонность духов,BG1EE:@32365 | BG2EE:@103065 | SoD:@70253 | IWDEE:@40892,Благосклонность духов,Kept,Preferred form
+Feeblemind,Слабоумие,BG1EE:@22613 | BG2EE:@22613 | IWDEE:@22613 | IWD2:@22613,Слабоумие,Kept,Preferred form
+Fiery Cloud,Жгучее облако,IWD2:@7664,Жгучее облако,Kept,Preferred form
+Find Familiar,Завести приживалу,BG1EE:@26376 | BG2EE:@45889,Завести приживалу,Kept,Preferred form
+Find Familiar,Найти спутника,IWDEE:@35712,Завести приживалу,Dropped,Lower-priority source
+Find Traps,Поиск ловушек,BG1EE:@12220 | BG2EE:@12220 | IWDEE:@12220 | IWD2:@12220,Поиск ловушек,Kept,Preferred form
+Finger of Death,Перст смерти,BG1EE:@26007 | BG2EE:@7672 | IWDEE:@7672 | IWD2:@7672,Перст смерти,Kept,Preferred form
+Fire Elemental Transformation,Превращение в элементаля огня,BG2EE:@63874 | IWDEE:@36429,Превращение в элементаля огня,Kept,Added from paired TRA strings.
+Fire Seeds,Огненные семена,BG1EE:@26270 | BG2EE:@14254 | IWDEE:@14254 | IWD2:@14254,Огненные семена,Kept,Preferred form
+Fire Shield (Blue),Огненный щит (синий),IWD2:@25879,Огненный щит (синий),Kept,Preferred form
+Fire Shield (Red),Огненный щит (красный),IWD2:@25881,Огненный щит (красный),Kept,Preferred form
+Fire Storm,Огненная буря,BG1EE:@26297 | BG2EE:@25755 | IWDEE:@25755 | IWD2:@25755,Огненная буря,Kept,Preferred form
+Fireball,Огненный шар,BG1EE:@12177 | BG2EE:@12177 | IWDEE:@12177 | IWD2:@12177,Огненный шар,Kept,Preferred form
+Fireshield (Blue),Огненный щит (синий),BG1EE:@25701 | BG2EE:@25879 | IWDEE:@25879,Огненный щит (синий),Kept,BG2EE @25879 was previously listed under Fire Shield (Blue). IWDEE @25879 was previously listed under Fire Shield (Blue).
+Fireshield (Red),Огненный щит (красный),BG1EE:@26327 | BG2EE:@25881 | IWDEE:@25881,Огненный щит (красный),Kept,BG2EE @25881 was previously listed under Fire Shield (Red). IWDEE @25881 was previously listed under Fire Shield (Red).
+Flame Arrow,Огненная стрела,BG1EE:@12152 | BG2EE:@12152 | IWDEE:@12152 | IWD2:@12152,Огненная стрела,Kept,Preferred form
+Flame Blade,Огненный клинок,BG1EE:@12318 | BG2EE:@12318 | IWDEE:@12318 | IWD2:@12318,Огненный клинок,Kept,Preferred form
 Flame Strike,Удар пламени,BG1EE:@12319 | BG2EE:@12319 | IWD2:@12319,Удар пламени,Kept,Preferred form
 Flame Strike,Огненный удар,IWDEE:@12319,Удар пламени,Dropped,Lower-priority source
+Flaying,Сдирание кожи,IWD2:@18654,Сдирание кожи,Kept,Preferred form
+Flesh to Stone,Плоть в камень,BG1EE:@25995 | BG2EE:@8065 | IWDEE:@8065 | IWD2:@8065,Плоть в камень,Kept,Preferred form
+Free Action,Свобода действий,BG1EE:@17645 | BG2EE:@17645 | IWDEE:@17645,Свобода действий,Kept,Preferred form
+Freedom,Свобода,BG1EE:@26674 | BG2EE:@35555 | IWDEE:@35858,Свобода,Kept,Preferred form
+Freedom of Movement,Свобода действий,IWD2:@17645,Свобода действий,Kept,Preferred form
+Friends,Дружба,BG1EE:@12169 | BG2EE:@12169,Дружба,Kept,Preferred form
+Friends,Друзья,IWDEE:@12169,Дружба,Dropped,Lower-priority source
+Frost Fingers,Ледяные пальцы,IWD2:@16929,Ледяные пальцы,Kept,Preferred form
+Gaseous Form,Газообразная форма,IWD2:@12144,Газообразная форма,Kept,Preferred form
+Gate,Врата,BG1EE:@26292 | BG2EE:@14315 | IWDEE:@14315 | IWD2:@14315,Врата,Kept,Preferred form
+Gedlee's Electric Loop,Электрическая петля Гедли,IWD2:@18314,Электрическая петля Гедли,Kept,Preferred form
 Ghost Armor,Призрачные доспехи,BG1EE:@12153 | BG2EE:@12153 | IWD2:@12153,Призрачные доспехи,Kept,Preferred form
 Ghost Armor,Призрачный доспех,IWDEE:@12153,Призрачные доспехи,Dropped,Lower-priority source
+Ghoul Touch,Прикосновение упыря,BG1EE:@12187 | BG2EE:@12187 | IWDEE:@12187 | IWD2:@12187,Прикосновение упыря,Kept,Preferred form
+Giant Insect,Гигантское насекомое,IWDEE:@7912,Гигантское насекомое,Kept,Added from paired TRA strings. IWDEE @7912 was previously listed under Giant Vermin.
+Giant Vermin,Гигантское насекомое,IWD2:@7912,Гигантское насекомое,Kept,Preferred form
+Glitterdust,Сверкающая пыль,BG1EE:@26411 | BG2EE:@38595 | IWDEE:@35864,Сверкающая пыль,Kept,Preferred form
+Globe of Blades,Сфера клинков,BG2EE:@63802 | SoD:@62047 | IWDEE:@36421,Сфера клинков,Kept,Preferred form
+Globe of Invulnerability,Сфера неуязвимости,BG1EE:@26559 | BG2EE:@8064 | IWDEE:@8064 | IWD2:@8064,Сфера неуязвимости,Kept,Preferred form
 Glyph of Warding,Охранный символ,BG1EE:@12200 | BG2EE:@12200 | IWD2:@12200,Охранный символ,Kept,Preferred form
 Glyph of Warding,Символ защиты,IWDEE:@12200,Охранный символ,Dropped,Lower-priority source
 Goodberry,Ягоды,BG1EE:@12327 | BG2EE:@12327,Ягоды,Kept,Preferred form
 Goodberry,Ягода жизни,IWDEE:@12327,Ягоды,Dropped,Lower-priority source
 Goodberry,Ягода,IWD2:@12327,Ягоды,Dropped,Lower-priority source
+Grease,Слизь,BG1EE:@12154 | BG2EE:@12154 | IWDEE:@12154 | IWD2:@12154,Слизь,Kept,Preferred form
+Great Shout,Великий крик,IWDEE:@21470 | IWD2:@21470,Великий крик,Kept,Preferred form
 Greater Command,Великое повеление,BG1EE:@26248 | BG2EE:@6939 | IWD2:@6939,Великое повеление,Kept,Preferred form
 Greater Command,Великий приказ,IWDEE:@6939,Великое повеление,Dropped,Lower-priority source
-Hold Person,Удержание персонажа,BG1EE:@12170 | BG2EE:@12170 | IWD2:@12170,Удержание персонажа,Kept,Preferred form
+Greater Elemental Summoning,Великое призывание элементаля,BG2EE:@63769,Великое призывание элементаля,Kept,Added from paired TRA strings.
+Greater Elemental Summoning,Призвать великого элементаля,IWDEE:@36419,Великое призывание элементаля,Dropped,Lower-priority source
+Greater Malison,Великое проклятие,BG1EE:@22186 | BG2EE:@22186,Великое проклятие,Kept,Preferred form
+Greater Malison,Великая порча,IWDEE:@22186,Великое проклятие,Dropped,Lower-priority source
+Greater Restoration,Великое восстановление,BG1EE:@26311 | BG2EE:@35604 | IWDEE:@36402 | IWD2:@1774,Великое восстановление,Kept,Preferred form
+Greater Shadow Conjuration,Великие чудовища тени,IWD2:@7521,Великие чудовища тени,Kept,Preferred form
+Greater Shield of Lathander,Великий щит Латандера,IWDEE:@21476 | IWD2:@21476,Великий щит Латандера,Kept,Preferred form
+Halt Undead,Остановить Нежить,IWD2:@32375,Остановить Нежить,Kept,Preferred form
+Hand of Murder,Рука убийцы,BG2EE:@71990,Рука убийцы,Kept,Added from paired TRA strings.
+Harm,Вред,BG1EE:@26273 | BG2EE:@11202 | IWDEE:@11202 | IWD2:@11202,Вред,Kept,Preferred form
+Harper's Call,Зов Арфиста,BG1EE:@26121 | BG2EE:@44701 | IWDEE:@36212,Зов Арфиста,Kept,Preferred form
+Haste,Спешка,BG1EE:@12193 | BG2EE:@12193 | IWD2:@12193,Спешка,Kept,Preferred form
+Haste,Ускорение,IWDEE:@12193,Спешка,Dropped,Lower-priority source
+Heal,Исцеление,BG1EE:@25932 | BG2EE:@8788 | IWDEE:@8788 | IWD2:@8788,Исцеление,Kept,Preferred form
+Healing Circle,Круг исцеления,IWD2:@7469,Круг исцеления,Kept,Preferred form
+Hold Animal,Удержание животного,BG1EE:@12314 | BG2EE:@12314 | IWD2:@12314,Удержание животного,Kept,Preferred form
+Hold Animal,Удержать животное,IWDEE:@12314,Удержание животного,Dropped,Lower-priority source
+Hold Monster,Удержание монстра,BG1EE:@22617 | BG2EE:@22617 | IWD2:@22617,Удержание монстра,Kept,Preferred form
+Hold Monster,Удержать монстра,IWDEE:@22617,Удержание монстра,Dropped,Lower-priority source
+Hold Person,Удержание персонажа,BG1EE:@12170 | BG2EE:@12170 | IWD2:@12315,Удержание персонажа,Kept,Preferred form
 Hold Person,Удержать персону,IWDEE:@12170,Удержание персонажа,Dropped,Lower-priority source
+Hold Person,Удержание Персонажа,IWD2:@12170,Удержание персонажа,Dropped,Lower-priority source
+Hold Undead,Удержание нежити,BG1EE:@26440 | BG2EE:@32375,Удержание нежити,Kept,Preferred form
+Hold Undead,Удержать нежить,IWDEE:@32375,Удержание нежити,Dropped,Lower-priority source
+Holy Aura,Аура святости,IWD2:@38565,Аура святости,Kept,Preferred form
+Holy Power,Святая сила,BG1EE:@26218 | BG2EE:@6088 | IWDEE:@6088 | IWD2:@6088,Святая сила,Kept,Preferred form
 Holy Smite,Святой удар,BG1EE:@26188 | BG2EE:@3963 | IWD2:@3963,Святой удар,Kept,Preferred form
 Holy Smite,Святая кара,IWDEE:@3963,Святой удар,Dropped,Lower-priority source
 Holy Sword,Священный меч,BG2EE:@6925,Священный меч,Kept,Preferred form
 Holy Sword,Святой меч,IWDEE:@6925 | IWD2:@6925,Священный меч,Dropped,Lower-priority source
-Horrid Wilting,Ужасное увядание Аби-Далзима,BG2EE:@7680,Ужасное увядание Аби-Далзима,Kept,Preferred form
-Horrid Wilting,Жуткое увядание Аби-Дальзима,IWDEE:@7680,Ужасное увядание Аби-Далзима,Dropped,Lower-priority source
-Horrid Wilting,Жуткое увядание,IWD2:@7680,Ужасное увядание Аби-Далзима,Dropped,Lower-priority source
+Holy Word,Святое слово,BG1EE:@26304 | BG2EE:@25764 | IWDEE:@25764 | IWD2:@25764,Святое слово,Kept,Preferred form
+Horrid Wilting,Жуткое увядание,IWD2:@7680,Жуткое увядание Аби-Далзима,Dropped,English short form of Abi-Dalzim's Horrid Wilting. Uses the BG1EE title.
+Horrid Wilting,Жуткое увядание Аби-Далзима,BG1EE:@26646,Жуткое увядание Аби-Далзима,Kept,Preferred title for Abi-Dalzim's Horrid Wilting. Applied to its English short form.
+Horror,Ужас,BG1EE:@12188 | BG2EE:@12188 | IWDEE:@12188 | IWD2:@12188,Ужас,Kept,Preferred form
+Ice Blade,Ледяной клинок,IWD2:@17464,Ледяной клинок,Kept,Preferred form
+Ice Dagger,Ледяной кинжал,IWD2:@16866,Ледяной кинжал,Kept,Preferred form
+Ice Storm,Ледяной шторм,BG1EE:@12178 | BG2EE:@12178 | IWDEE:@6401 | IWD2:@6401,Ледяной шторм,Kept,Preferred form
+Icelance,Ледяное копьё,IWDEE:@6399 | IWD2:@6399,Ледяное копьё,Kept,Preferred form
+Identify,Опознание,BG1EE:@12161 | BG2EE:@12161 | IWDEE:@12161 | IWD2:@12161,Опознание,Kept,Preferred form
+Impervious Sanctity of Mind,Непроницаемая чистота разума,IWDEE:@8101 | IWD2:@8101,Непроницаемая чистота разума,Kept,Preferred form
+Implosion,Взрыв,BG2EE:@63821 | IWDEE:@36423,Взрыв,Kept,Added from paired TRA strings.
+Imprisonment,Заточение,BG1EE:@26001 | BG2EE:@18150 | IWD2:@18150,Заточение,Kept,Preferred form
+Imprisonment,Заключение,IWDEE:@18150,Заточение,Dropped,Lower-priority source
+Improved Alacrity,Улучшенная готовность,BG2EE:@63218 | IWDEE:@36749,Улучшенная готовность,Kept,Added from paired TRA strings.
+Improved Chaos Shield,Улучшенный щит хаоса,BG1EE:@31243 | BG2EE:@64326 | IWDEE:@36706,Улучшенный щит хаоса,Kept,Preferred form
+Improved Haste,Улучшенная спешка,BG1EE:@26574 | BG2EE:@25938,Улучшенная спешка,Kept,Preferred form
+Improved Haste,Улучшенное ускорение,IWDEE:@25938,Улучшенная спешка,Dropped,Lower-priority source
+Improved Invisibility,Улучшенная невидимость,BG1EE:@4736 | BG2EE:@4736 | IWDEE:@4736 | IWD2:@4736,Улучшенная невидимость,Kept,Preferred form
 Improved Mantle,Улучшенная мантия,BG1EE:@26638 | BG2EE:@7618 | IWD2:@7618,Улучшенная мантия,Kept,Preferred form
 Improved Mantle,Улучшенный кокон,IWDEE:@7618,Улучшенная мантия,Dropped,Lower-priority source
-Insect Plague,Рой насекомых,BG1EE:@26258 | IWD2:@7978,Рой насекомых,Kept,Preferred form
+Incendiary Cloud,Жгучее облако,BG1EE:@26643 | BG2EE:@7664,Жгучее облако,Kept,BG2EE @7664 was previously listed under Fiery Cloud.
+Incendiary Cloud,Воспламеняющееся облако,IWDEE:@7664,Жгучее облако,Dropped,Lower-priority source
+Inflict Critical Wounds,Нанесение критических ран,IWD2:@11194,Нанесение критических ран,Kept,Preferred form
+Inflict Light Wounds,Нанесение лёгких ран,IWD2:@25920,Нанесение лёгких ран,Kept,Preferred form
+Inflict Moderate Wounds,Нанесение средних ран,IWD2:@7533,Нанесение средних ран,Kept,Preferred form
+Inflict Serious Wounds,Нанесение серьёзных ран,IWD2:@11185,Нанесение серьёзных ран,Kept,Preferred form
+Infravision,Инфравидение,BG1EE:@12162 | BG2EE:@12162 | IWDEE:@12162 | IWD2:@12162,Инфравидение,Kept,Preferred form
+Insect Plague,Рой насекомых,BG1EE:@26258 | BG2EE:@45051 | IWD2:@7978,Рой насекомых,Kept,Preferred form
 Insect Plague,Нашествие насекомых,IWDEE:@7978,Рой насекомых,Dropped,Lower-priority source
+Invisibility,Невидимость,BG1EE:@2969 | BG2EE:@2969 | IWDEE:@2969 | IWD2:@2969,Невидимость,Kept,Preferred form
+Invisibility Purge,Снять невидимость,BG1EE:@12221 | BG2EE:@12221 | IWDEE:@12221 | IWD2:@12221,Снять невидимость,Kept,Preferred form
+Invisibility Sphere,Сфера невидимости,IWD2:@32429,Сфера невидимости,Kept,Preferred form
+"Invisibility, 10' Radius",Невидимость в радиусе 10 футов,BG1EE:@25757 | BG2EE:@32429,Невидимость в радиусе 10 футов,Kept,Preferred form
+"Invisibility, 10' Radius","Невидимость, Радиус 10 футов",IWDEE:@32429,Невидимость в радиусе 10 футов,Dropped,Lower-priority source
+Invisible Stalker,Невидимый охотник,BG1EE:@26557 | BG2EE:@8062 | IWDEE:@8062,Невидимый охотник,Kept,BG2EE @8062 was previously listed under Summon Invisible Stalker. IWDEE @8062 was previously listed under Summon Invisible Stalker.
+Iron Body,Железное тело,IWDEE:@21471 | IWD2:@21471,Железное тело,Kept,Preferred form
+Iron Skins,Железная кожа,BG1EE:@26235 | BG2EE:@44943 | IWD2:@157,Железная кожа,Kept,Preferred form
+Iron Skins,Железные кожи,IWDEE:@36331,Железная кожа,Dropped,Lower-priority source
 Khelben's Warding Whip,Защитный хлыст Хелбена,BG1EE:@26600 | BG2EE:@25948 | IWD2:@25948,Защитный хлыст Хелбена,Kept,Preferred form
 Khelben's Warding Whip,Охранный хлыст Хелбена,IWDEE:@25948,Защитный хлыст Хелбена,Dropped,Lower-priority source
+Knock,Стук,BG1EE:@12194 | BG2EE:@12194 | IWDEE:@12194 | IWD2:@12194,Стук,Kept,Preferred form
+Know Alignment,Узнать характер,BG1EE:@12164 | BG2EE:@12164 | IWDEE:@12164 | IWD2:@12164,Узнать характер,Kept,Preferred form
+Lance of Disruption,Копьё разрушения,IWDEE:@24812 | IWD2:@24812,Копьё разрушения,Kept,Preferred form
+Larloch's Minor Drain,Малый отток Ларлоха,BG1EE:@12189 | BG2EE:@12189 | IWDEE:@12189 | IWD2:@12189,Малый отток Ларлоха,Kept,Preferred form
+Lesser Planar Binding: Air Elemental,Малые планарные узы: элементаль воздуха,IWD2:@24800,Малые планарные узы: элементаль воздуха,Kept,Preferred form
+Lesser Planar Binding: Earth Elemental,Малые планарные узы: элементаль земли,IWD2:@24797,Малые планарные узы: элементаль земли,Kept,Preferred form
+Lesser Planar Binding: Fire Elemental,Малые планарные узы: элементаль огня,IWD2:@24799,Малые планарные узы: элементаль огня,Kept,Preferred form
+Lesser Planar Binding: Water Elemental,Малые планарные узы: элементаль воды,IWD2:@1646,Малые планарные узы: элементаль воды,Kept,Preferred form
+Lesser Restoration,Меньшее восстановление,BG1EE:@26227 | BG2EE:@55845 | IWDEE:@35958,Меньшее восстановление,Kept,Preferred form
+Lich Touch,Прикосновение лича,IWDEE:@7548 | IWD2:@7548,Прикосновение лича,Kept,Preferred form
 Lightning Bolt,Разряд молнии,BG1EE:@12179 | BG2EE:@12179 | IWD2:@12179,Разряд молнии,Kept,Preferred form
 Lightning Bolt,Молния,IWDEE:@12179,Разряд молнии,Dropped,Lower-priority source
+Limited Wish,Ограниченное желание,BG1EE:@26626 | BG2EE:@38600 | IWDEE:@35866,Ограниченное желание,Kept,Preferred form
+Lower Resistance,Снижение сопротивления,BG1EE:@26515 | BG2EE:@29221 | IWDEE:@29221 | IWD2:@29221,Снижение сопротивления,Kept,Preferred form
+Luck,Удача,BG1EE:@12171 | BG2EE:@12171 | IWDEE:@12171 | IWD2:@12171,Удача,Kept,Preferred form
+Lutzaen's Frequent Jaunt,Прыжок Луцаэна,IWD2:@18365,Прыжок Луцаэна,Kept,Preferred form
+Mage Armor,Доспехи мага,IWD2:@12140,Доспехи мага,Kept,Preferred form
+Magic Circle Against Evil,Круг защиты от зла,IWD2:@22832,Круг защиты от зла,Kept,Preferred form
+Magic Missile,Магический снаряд,BG1EE:@12180 | BG2EE:@12180 | IWDEE:@12180 | IWD2:@12180,Магический снаряд,Kept,Preferred form
+Magic Resistance,Сопротивление магии,BG1EE:@26242 | BG2EE:@26784 | IWDEE:@26784,Сопротивление магии,Kept,Preferred form
+Magic Stone,Магический камень,IWD2:@12317,Магический камень,Kept,Preferred form
+Magic Tattoo,Магическая татуировка,BG2EE:@25929 | IWDEE:@25929 | IWD2:@25929,Магическая татуировка,Kept,Preferred form
+Magical Stone,Магический камень,BG1EE:@12317 | BG2EE:@12317 | IWDEE:@12317,Магический камень,Kept,Preferred form
+Malavon's Rage,Ярость Малавона,IWDEE:@7576 | IWD2:@7576,Ярость Малавона,Kept,Preferred form
+Malison,Проклятие,IWD2:@22186,Проклятие,Kept,Preferred form
 Mantle,Мантия,BG1EE:@26604 | BG2EE:@7613 | IWD2:@7613,Мантия,Kept,Preferred form
 Mantle,Кокон,IWDEE:@7613,Мантия,Dropped,Lower-priority source
-Mental Domination,Подчинения разума,BG1EE:@22619,Подчинение разума,Held,Likely wrong case in the standalone title. The glossary uses the attested nominative form.
-Mental Domination,Подчинение разума,BG2EE:@22619 | IWD2:@22619,Подчинение разума,Kept,Preferred form
+Mass Cause Light Wounds,Массовое нанесение лёгких ран,IWDEE:@40831,Массовое нанесение лёгких ран,Kept,Added from paired TRA strings.
+Mass Cure,Массовое лечение,BG1EE:@26252 | BG2EE:@7469,Массовое лечение,Kept,Preferred form
+Mass Cure Light Wounds,Общее исцеление,IWDEE:@7469,Общее исцеление,Kept,Added from paired TRA strings.
+Mass Dominate,Массовое подчинение,IWD2:@18657,Массовое подчинение,Kept,Preferred form
+Mass Haste,Массовая спешка,IWD2:@25938,Массовая спешка,Kept,Preferred form
+Mass Heal,Массовое исцеление,IWD2:@38563,Массовое исцеление,Kept,Preferred form
+Mass Healing,Массовое лечение,BG2EE:@71985,Массовое лечение,Kept,Added from paired TRA strings.
+Mass Invisibility,Массовая невидимость,BG1EE:@26624 | BG2EE:@32428 | IWDEE:@32428 | IWD2:@32428,Массовая невидимость,Kept,Preferred form
+Mass Raise Dead,Поднять всех мёртвых,BG1EE:@26325 | BG2EE:@65415 | IWDEE:@36425,Поднять всех мёртвых,Kept,Preferred form
+Maze,Лабиринт,BG1EE:@25994 | BG2EE:@18143 | IWDEE:@18143 | IWD2:@18143,Лабиринт,Kept,Preferred form
+Melf's Acid Arrow,Кислотная стрела Мелфа,BG1EE:@12155 | BG2EE:@12155 | IWDEE:@12155 | IWD2:@12155,Кислотная стрела Мелфа,Kept,Preferred form
+Melf's Minute Meteors,Мелкие метеоры Мелфа,BG1EE:@26442 | BG2EE:@38589 | IWDEE:@35868 | IWD2:@730,Мелкие метеоры Мелфа,Kept,Preferred form
+Mental Domination,Подчинение разума,BG1EE:@22619 | BG2EE:@22619 | IWD2:@22619,Подчинение разума,Kept,The current BG1EE export has the nominative title at @22619.
+Mental Domination,Ментальное подчинение,IWDEE:@22619,Подчинение разума,Dropped,Lower-priority source
+Meteor Swarm,Метеоритный дождь,BG1EE:@25977 | BG2EE:@26347 | IWDEE:@26347 | IWD2:@26347,Метеоритный дождь,Kept,Preferred form
+Mind Blank,Очистка разума,IWDEE:@7585 | IWD2:@7585,Очистка разума,Kept,Preferred form
+Minor Elemental Barrier,Малый барьер стихий,IWD2:@12210,Малый барьер стихий,Kept,Preferred form
+Minor Globe of Invulnerability,Малая сфера неуязвимости,BG1EE:@12146 | BG2EE:@12146 | IWDEE:@12146 | IWD2:@12146,Малая сфера неуязвимости,Kept,Preferred form
+Minor Mirror Image,Малый зеркальный образ,IWD2:@25867,Малый зеркальный образ,Kept,Preferred form
+Minor Sequencer,Малая последовательность,BG1EE:@26470 | BG2EE:@25890 | IWDEE:@25890 | IWD2:@25890,Малая последовательность,Kept,Preferred form
+Minor Spell Deflection,Малое отклонение заклинаний,BG1EE:@26331 | BG2EE:@10862 | IWDEE:@10862 | IWD2:@10862,Малое отклонение заклинаний,Kept,Preferred form
 Minor Spell Turning,Малое обращение заклинаний,BG1EE:@26544 | BG2EE:@10851 | IWD2:@10851,Малое обращение заклинаний,Kept,Preferred form
 Minor Spell Turning,Малое отражение заклинаний,IWDEE:@10851,Малое обращение заклинаний,Dropped,Lower-priority source
+Mirror Image,Зеркальный образ,BG1EE:@12142 | BG2EE:@12142 | IWDEE:@12142 | IWD2:@12142,Зеркальный образ,Kept,Preferred form
+Miscast Magic,Неправильная магия,BG1EE:@12316 | BG2EE:@12316 | IWD2:@12316,Неправильная магия,Kept,Preferred form
+Miscast Magic,Провал магии,IWDEE:@12316,Неправильная магия,Dropped,Lower-priority source
 Mislead,Заблуждение,BG1EE:@26568 | BG2EE:@25933 | IWD2:@25933,Заблуждение,Kept,Preferred form
 Mislead,Путаница,IWDEE:@25933,Заблуждение,Dropped,Lower-priority source
+Mist of Eldath,Туман Эльдат,IWDEE:@21474 | IWD2:@21474,Туман Эльдат,Kept,Preferred form
+Mold Touch,Прикосновение плесени,IWDEE:@21458 | IWD2:@21458,Прикосновение плесени,Kept,Preferred form
+Monster Summoning I,Вызов монстров I,BG1EE:@12156 | BG2EE:@12156,Вызов монстров I,Kept,Preferred form
+Monster Summoning I,Призывание монстров I,IWDEE:@12156,Вызов монстров I,Dropped,Lower-priority source
+Monster Summoning II,Вызов монстров II,BG1EE:@12157 | BG2EE:@12157,Вызов монстров II,Kept,Preferred form
+Monster Summoning II,Призывание монстров II,IWDEE:@12157,Вызов монстров II,Dropped,Lower-priority source
+Monster Summoning III,Вызов монстров III,BG1EE:@12158 | BG2EE:@12158,Вызов монстров III,Kept,Preferred form
+Monster Summoning III,Призывание монстров III,IWDEE:@12158,Вызов монстров III,Dropped,Lower-priority source
+Monster Summoning IV,Вызов монстров IV,BG2EE:@16165,Вызов монстров IV,Kept,Added from paired TRA strings.
+Monster Summoning IV,Призывание монстров IV,IWDEE:@16165,Вызов монстров IV,Dropped,Lower-priority source
+Monster Summoning V,Вызов монстров V,BG2EE:@16170,Вызов монстров V,Kept,Added from paired TRA strings.
+Monster Summoning V,Призывание монстров V,IWDEE:@16170,Вызов монстров V,Dropped,Lower-priority source
+Monster Summoning VI,Вызов монстров VI,BG2EE:@16358,Вызов монстров VI,Kept,Added from paired TRA strings.
+Monster Summoning VI,Призывание монстров VI,IWDEE:@16358,Вызов монстров VI,Dropped,Lower-priority source
+Monster Summoning VII,Вызов монстров VII,BG2EE:@16359,Вызов монстров VII,Kept,Added from paired TRA strings.
+Monster Summoning VII,Призывание монстров VII,IWDEE:@16359,Вызов монстров VII,Dropped,Lower-priority source
+Moon Motes,Лунная пыль,IWD2:@39417,Лунная пыль,Kept,Preferred form
+Moonblade,Лунный клинок,IWDEE:@24256 | IWD2:@24256,Лунный клинок,Kept,Preferred form
+Mordenkainen's Force Missiles,Силовые снаряды Морденкайнена,IWDEE:@24246 | IWD2:@24246,Силовые снаряды Морденкайнена,Kept,Preferred form
+Mordenkainen's Sword,Меч Морденкайнена,BG1EE:@26614 | BG2EE:@7832 | IWDEE:@7832 | IWD2:@7832,Меч Морденкайнена,Kept,Preferred form
+Nahal's Reckless Dweomer,Безрассудный двеомер Нагала,BG1EE:@26378 | BG2EE:@8212 | IWDEE:@36495,Безрассудный двеомер Нагала,Kept,Preferred form
+Nature's Beauty,Природная красота,BG1EE:@26294 | BG2EE:@44946 | IWDEE:@36384,Природная красота,Kept,Preferred form
+Negative Energy Protection,Защита от негативной энергии,IWD2:@17177,Защита от негативной энергии,Kept,Preferred form
+Negative Plane Protection,Защита от негативного плана,BG1EE:@26220 | BG2EE:@55843 | IWDEE:@36322,Защита от негативного плана,Kept,Preferred form
 Neutralize Poison,Нейтрализация яда,BG1EE:@17646 | BG2EE:@17646 | IWD2:@17646,Нейтрализация яда,Kept,Preferred form
 Neutralize Poison,Нейтрализовать яд,IWDEE:@17646,Нейтрализация яда,Dropped,Lower-priority source
+Non-Detection,Необнаружение,BG1EE:@12147 | BG2EE:@12147,Необнаружение,Kept,Preferred form
+Non-Detection,Незаметность,IWDEE:@12147,Необнаружение,Dropped,Lower-priority source
+Nondetection,Необнаружение,IWD2:@12147,Необнаружение,Kept,Preferred form
+Oracle,Оракул,BG1EE:@26529 | BG2EE:@25922 | IWDEE:@25922 | IWD2:@25922,Оракул,Kept,Preferred form
+Otiluke's Freezing Sphere,Замораживающая сфера Отилука,IWDEE:@7552 | IWD2:@7552,Замораживающая сфера Отилука,Kept,Preferred form
+Otiluke's Resilient Sphere,Упругая сфера Отилука,BG1EE:@22180 | BG2EE:@22180 | IWDEE:@22180 | IWD2:@22180,Упругая сфера Отилука,Kept,Preferred form
+Otto's Irresistible Dance,Поразительный танец Отто,IWDEE:@26276,Поразительный танец Отто,Kept,Preferred form
+Otto's Irresistible Dance,Поразительный Танец Отто,IWD2:@26276,Поразительный танец Отто,Dropped,Lower-priority source
+Phantom Blade,Призрачный клинок,BG1EE:@26536 | BG2EE:@7788 | IWDEE:@7788 | IWD2:@7788,Призрачный клинок,Kept,Preferred form
+Physical Mirror,Материальное зеркало,BG1EE:@26283 | BG2EE:@38578 | IWDEE:@36376,Материальное зеркало,Kept,Preferred form
 Pierce Magic,Пронзание магии,BG1EE:@26571,Пронзание магии,Kept,Preferred form
 Pierce Magic,Пронзающая магия,BG2EE:@25935 | IWD2:@25935,Пронзание магии,Dropped,Lower-priority source
+Pierce Magic,Пробой магии,IWDEE:@25935,Пронзание магии,Dropped,Lower-priority source
+Pierce Shield,Пронзить щит,BG1EE:@26634 | BG2EE:@26242 | IWD2:@26242,Пронзить щит,Kept,Preferred form
+Pierce Shield,Пробой щита,IWDEE:@26242,Пронзить щит,Dropped,Lower-priority source
+Pixie Dust,Пыльца фей,BG1EE:@26256 | BG2EE:@45007 | IWDEE:@36349,Пыльца фей,Kept,Preferred form
+Planar Ally: Earth Elemental,Планарный союзник: элементаль земли,IWD2:@15181,Планарный союзник: элементаль земли,Kept,Preferred form
+Planar Ally: Fire Elemental,Планарный союзник: Элементаль огня,IWD2:@15212,Планарный союзник: Элементаль огня,Kept,Preferred form
+Planar Binding: Air Elemental,Планарные узы: элементаль воздуха,IWD2:@24840,Планарные узы: элементаль воздуха,Kept,Preferred form
+Planar Binding: Earth Elemental,Планарные узы: элементаль земли,IWD2:@24842,Планарные узы: элементаль земли,Kept,Preferred form
+Planar Binding: Fire Elemental,Планарные узы: элементаль огня,IWD2:@24838,Планарные узы: элементаль огня,Kept,Preferred form
+Planar Binding: Water Elemental,Планарные узы: элементаль воды,IWD2:@7536,Планарные узы: элементаль воды,Kept,Preferred form
+Poison,Яд,BG1EE:@26216 | BG2EE:@6065 | IWDEE:@24249 | IWD2:@24249,Яд,Kept,Preferred form
+Poison,[Врата Балдура 2]]Яд,IWD2:@6065,Яд,Held,The IWD2 string carries a BG2 annotation.
 Polymorph Other,Превращение другого,BG1EE:@22311 | BG2EE:@22311 | IWD2:@22311,Превращение другого,Kept,Preferred form
 Polymorph Other,Превратить другого,IWDEE:@22311,Превращение другого,Dropped,Lower-priority source
+Polymorph Self,Превращение себя,BG1EE:@22322 | BG2EE:@22322 | IWDEE:@22322 | IWD2:@22322,Превращение себя,Kept,Preferred form
+Power Word Blind,Слово силы: Ослепить,IWD2:@7784,Слово силы: Ослепить,Kept,Preferred form
+"Power Word, Blind","Слово силы, Ослепить",BG1EE:@26648 | BG2EE:@7784 | IWDEE:@7784,"Слово силы, Ослепить",Kept,Preferred form
+"Power Word, Kill","Слово силы, Убить",BG1EE:@26665 | BG2EE:@18140 | IWDEE:@18140,"Слово силы, Убить",Kept,Preferred form
+"Power Word, Silence","Слово силы, Тишина",BG1EE:@26572 | BG2EE:@7779 | IWDEE:@7779,"Слово силы, Тишина",Kept,Preferred form
+"Power Word, Sleep","Слово силы, Усыпить",BG1EE:@26404 | BG2EE:@7481 | IWDEE:@7481,"Слово силы, Усыпить",Kept,Preferred form
+"Power Word, Stun","Слово силы, Ошеломить",BG1EE:@26080 | BG2EE:@7782 | IWDEE:@7782,"Слово силы, Ошеломить",Kept,Preferred form
+Power Word: Kill,Слово силы: Убить,IWD2:@18140,Слово силы: Убить,Kept,Preferred form
+Power Word: Silence,Слово силы: Тишина,IWD2:@7779,Слово силы: Тишина,Kept,Preferred form
+Power Word: Sleep,Слово силы: Усыпить,IWD2:@7481,Слово силы: Усыпить,Kept,Preferred form
+Power Word: Stun,Слово силы: Ошеломить,IWD2:@7782,Слово силы: Ошеломить,Kept,Preferred form
+Prayer,Молитва,IWDEE:@7910 | IWD2:@7910,Молитва,Kept,Preferred form
+Prismatic Spray,Радужные брызги,BG1EE:@26612 | BG2EE:@25961 | IWD2:@25961,Радужные брызги,Kept,Preferred form
+Prismatic Spray,Призматические брызги,IWDEE:@25961,Радужные брызги,Dropped,Lower-priority source
+Produce Fire,Создать огонь,IWDEE:@7913 | IWD2:@7913,Создать огонь,Kept,Preferred form
 Project Image,Проекция образа,BG1EE:@26597 | BG2EE:@25945 | IWD2:@25945,Проекция образа,Kept,Preferred form
 Project Image,Проекция,IWDEE:@25945,Проекция образа,Dropped,Lower-priority source
+Protection Circle,Защитный круг,BG2EE:@34643,Защитный круг,Kept,Added from paired TRA strings. The TRA title is paired. The BG2EE description is a placeholder.
+Protection From Acid,Защита от кислоты,BG1EE:@26533 | BG2EE:@7564 | IWDEE:@7564 | IWD2:@7564,Защита от кислоты,Kept,Preferred form
+Protection from Arrows,Защита от стрел,IWD2:@12149,Защита от стрел,Kept,Preferred form
+Protection From Cold,Защита от холода,BG1EE:@26433 | BG2EE:@7540 | IWDEE:@7540 | IWD2:@7540,Защита от холода,Kept,Preferred form
+Protection From Electricity,Защита от электричества,BG1EE:@26511 | BG2EE:@7572 | IWDEE:@7572 | IWD2:@7572,Защита от электричества,Kept,Preferred form
+Protection From Energy,Защита от энергии,BG1EE:@26628 | BG2EE:@7601 | IWDEE:@7601 | IWD2:@7601,Защита от энергии,Kept,Preferred form
+Protection From Evil,Защита от зла,BG1EE:@12148 | BG2EE:@12148 | IWDEE:@12148 | IWD2:@12148,Защита от зла,Kept,Preferred form
+"Protection From Evil, 10' Radius",Защита от зла в радиусе 10 футов,BG1EE:@22832 | BG2EE:@22832 | IWDEE:@22832,Защита от зла в радиусе 10 футов,Kept,Preferred form
+Protection From Fire,Защита от огня,BG1EE:@12202 | BG2EE:@7535 | IWDEE:@7535 | IWD2:@7535,Защита от огня,Kept,Preferred form
+Protection From Good,Защита от добра,IWDEE:@40252,Защита от добра,Kept,Added from paired TRA strings.
+Protection From Lightning,Защита от молний,BG1EE:@22621 | BG2EE:@22621 | IWDEE:@22621 | IWD2:@22621,Защита от молний,Kept,Preferred form
+Protection From Magic Energy,Защита от магической энергии,BG1EE:@26565 | BG2EE:@7931 | IWDEE:@7931 | IWD2:@7931,Защита от магической энергии,Kept,Preferred form
+Protection From Magical Weapons,Защита от магического оружия,BG1EE:@25943 | BG2EE:@7611 | IWDEE:@7611 | IWD2:@7611,Защита от магического оружия,Kept,Preferred form
+Protection From Normal Missiles,Защита от обычных снарядов,BG1EE:@12149 | BG2EE:@12149 | IWDEE:@12149,Защита от обычных снарядов,Kept,Preferred form
+Protection From Normal Weapons,Защита от обычного оружия,BG1EE:@26506 | BG2EE:@7607 | IWDEE:@7607 | IWD2:@7607,Защита от обычного оружия,Kept,Preferred form
 Protection From Petrification,Защита от окаменения,BG1EE:@12150 | BG2EE:@12150 | IWDEE:@12150,Защита от окаменения,Kept,Preferred form
-Protection From Petrification,Защита то окаменения,IWD2:@12150,Защита от окаменения,Held,Likely transposition of the letters in the preposition. The glossary uses the BG form.
+Protection From Petrification,Защита то окаменения,IWD2:@12150,Защита от окаменения,Held,Typo in the preposition.
+Protection From The Elements,Защита от стихий,BG1EE:@26595 | BG2EE:@7599 | IWDEE:@7599,Защита от стихий,Kept,BG2EE @7599 was previously listed under Elemental Barrier. IWDEE @7599 was previously listed under Elemental Barrier.
+Rainstorm,Ливень,IWD2:@21459,Ливень,Kept,Preferred form
+Raise Dead,Оживление мёртвого,BG1EE:@12326 | BG2EE:@12326 | IWD2:@12326,Оживление мёртвого,Kept,Preferred form
+Raise Dead,Оживление,IWDEE:@12326,Оживление мёртвого,Dropped,Lower-priority source
 Ray of Enfeeblement,Луч слабости,BG1EE:@26406 | BG2EE:@7726 | IWD2:@7726,Луч слабости,Kept,Preferred form
 Ray of Enfeeblement,Луч ослабления,IWDEE:@7726,Луч слабости,Dropped,Lower-priority source
-Remove Disease,Излечить болезнь,IWDEE:@18613,Излечить болезнь,Kept,Preferred form
-Remove Disease,Излечение болезни,IWD2:@18613,Излечить болезнь,Dropped,Lower-priority source
+Recall Spirit,Возврат духа,BG1EE:@32357 | BG2EE:@103074 | SoD:@70256 | IWDEE:@40902,Возврат духа,Kept,Preferred form
+Recitation,Декламация,IWDEE:@7916 | IWD2:@7916,Декламация,Kept,Preferred form
+Reflected Image,Отражённый образ,BG1EE:@26375 | BG2EE:@25867,Отражённый образ,Kept,Preferred form
+Reflected Image,Отражение,IWDEE:@25867,Отражённый образ,Dropped,Lower-priority source
+Regeneration,Регенерация,BG1EE:@26306 | BG2EE:@10997 | IWDEE:@10997 | IWD2:@10997,Регенерация,Kept,Preferred form
+Remove Curse,Снять проклятие,BG1EE:@12203 | BG2EE:@12203 | IWDEE:@12203 | IWD2:@12203,Снять проклятие,Kept,Preferred form
+Remove Disease,Излечение болезни,IWD2:@18613,Излечение болезни,Kept,Preferred form
+Remove Fatigue,Снять усталость,IWD2:@24248,Снять усталость,Kept,Preferred form
+Remove Fear,Снять страх,BG1EE:@12204 | BG2EE:@12204 | IWDEE:@12204 | IWD2:@12204,Снять страх,Kept,Preferred form
+Remove Magic,Снять магию,BG1EE:@25899 | BG2EE:@12145 | IWDEE:@35872,Снять магию,Kept,BG2EE @12145 explicitly names Remove Magic. BG2EE @12145 was previously listed under Dispel Magic.
+Remove Paralysis,Снять паралич,BG1EE:@12205 | BG2EE:@12205 | IWDEE:@12205 | IWD2:@12205,Снять паралич,Kept,Preferred form
+Repulse Undead,Отразить нежить,BG1EE:@26254 | BG2EE:@2372 | IWDEE:@36347,Отразить нежить,Kept,Preferred form
+Resist Fear,Сопротивление страху,BG1EE:@12151 | BG2EE:@12151 | IWDEE:@12151 | IWD2:@12151,Сопротивление страху,Kept,Preferred form
+Resist Fire and Cold,Сопротивление огню/холоду,BG1EE:@26158 | BG2EE:@12210 | IWDEE:@36254,Сопротивление огню/холоду,Kept,BG2EE @12210 was previously listed under Resist Fire/Resist Cold.
+Resist Fire/Cold,Сопротивление огню/холоду,IWDEE:@12210,Сопротивление огню/холоду,Kept,Added from paired TRA strings. IWDEE @12210 was previously listed under Resist Fire/Resist Cold.
+Resist Fire/Resist Cold,Сопротивление огню/холоду,BG1EE:@12210,Сопротивление огню/холоду,Kept,Preferred form
+Restoration,Восстановление,IWD2:@16338,Восстановление,Kept,Preferred form
+Resurrection,Воскрешение,BG1EE:@26309 | BG2EE:@25766 | IWDEE:@25766 | IWD2:@25766,Воскрешение,Kept,Preferred form
 Reveal Magic,Распознание магии,BG2EE:@25870 | IWD2:@25870,Распознание магии,Kept,Preferred form
 Reveal Magic,Показать магию,IWDEE:@25870,Распознание магии,Dropped,Lower-priority source
+Righteous Magic,Праведная магия,BG1EE:@26250 | BG2EE:@7080 | IWDEE:@7080 | IWD2:@7080,Праведная магия,Kept,Preferred form
+Righteous Wrath of the Faithful,Праведный гнев верующих,IWDEE:@8020 | IWD2:@8020,Праведный гнев верующих,Kept,Preferred form
+Rigid Thinking,Застывшее мышление,BG1EE:@17644 | BG2EE:@17644 | IWD2:@17644,Застывшее мышление,Kept,Preferred form
+Rigid Thinking,Тупоумие,IWDEE:@17644,Застывшее мышление,Dropped,Lower-priority source
+Ruby Ray Of Reversal,Рубиновый луч отмены,BG1EE:@26598 | BG2EE:@25946 | IWDEE:@25946 | IWD2:@25946,Рубиновый луч отмены,Kept,Preferred form
+Ruby Ray Of Reversal,Рубиновый луч устранения,IWDEE:@35794,Рубиновый луч отмены,Dropped,Lower-priority source
+Safana's Kiss,Поцелуй Сафаны,BG1EE:@32396,Поцелуй Сафаны,Kept,Preferred form
+Sanctuary,Святилище,BG1EE:@12206 | BG2EE:@12206 | IWDEE:@12206 | IWD2:@12206,Святилище,Kept,Preferred form
+Sandform,Песчаная форма,BG2EE:@26324 | IWDEE:@26324,Песчаная форма,Kept,Preferred form
+Sandform,Песчаная Форма,IWD2:@26324,Песчаная форма,Dropped,Lower-priority source
+Secret Word,Тайное слово,BG1EE:@26468 | BG2EE:@25885 | IWDEE:@25885 | IWD2:@25885,Тайное слово,Kept,Preferred form
+See Invisibility,Видеть невидимое,IWD2:@12163,Видеть невидимое,Kept,Preferred form
+Seeking Sword,Ищущий меч,BG1EE:@32249 | BG2EE:@100377 | IWDEE:@36060,Ищущий меч,Kept,Added from paired TRA strings.
+Set Natural Snare,Установить природную ловушку,IWD2:@8746,Установить природную ловушку,Kept,Preferred form
+Seven Eyes,Семь глаз,IWDEE:@21466 | IWD2:@21466,Семь глаз,Kept,Preferred form
+Shades,Тени,IWDEE:@7554 | IWD2:@7554,Тени,Kept,Preferred form
+Shadow Conjuration,Чудовища тени,IWD2:@6515,Чудовища тени,Kept,Preferred form
 Shadow Door,Теневая дверь,BG1EE:@12143 | BG2EE:@12143 | IWD2:@12143,Теневая дверь,Kept,Preferred form
 Shadow Door,Дверь тени,IWDEE:@12143,Теневая дверь,Dropped,Lower-priority source
+Shadow Monsters,Чудовища тени,IWDEE:@6515,Чудовища тени,Kept,Added from paired TRA strings. IWDEE @6515 was previously listed under Shadow Conjuration.
+Shambler,Ползун,IWD2:@24913,Ползун,Kept,Preferred form
 Shapechange,Перевоплощение,BG1EE:@26671 | BG2EE:@26362 | IWD2:@26362,Перевоплощение,Kept,Preferred form
 Shapechange,Изменение формы,IWDEE:@26362,Перевоплощение,Dropped,Lower-priority source
+Shield,Щит,BG1EE:@12182 | BG2EE:@12182 | IWDEE:@12182 | IWD2:@12182,Щит,Kept,Preferred form
+Shield of Lathander,Щит Латандера,IWDEE:@21475 | IWD2:@21475,Щит Латандера,Kept,Preferred form
 Shield of the Archons,Щит Архонов,BG1EE:@26287 | BG2EE:@11015 | IWD2:@11015,Щит Архонов,Kept,Preferred form
 Shield of the Archons,Щит архонтов,IWDEE:@11015,Щит Архонов,Dropped,Lower-priority source
+Shillelagh,Дубинка,BG1EE:@12207 | BG2EE:@12207 | IWDEE:@12207 | IWD2:@12207,Дубинка,Kept,Preferred form
+Shining Bolt,Сияющий Болт,SoD:@70210,Сияющий Болт,Kept,Preferred form
+Shocking Grasp,Шокирующая хватка,BG1EE:@12195 | BG2EE:@12195 | IWD2:@12195,Шокирующая хватка,Kept,Preferred form
+Shocking Grasp,Шокирующий захват,IWDEE:@12195,Шокирующая хватка,Dropped,Lower-priority source
+Shout,Крик,IWDEE:@21468 | IWD2:@21468,Крик,Kept,Preferred form
+Shroud of Flame,Саван пламени,IWDEE:@7516 | IWD2:@7516,Саван пламени,Kept,Preferred form
+Silence,Тишина,IWD2:@12211,Тишина,Kept,Preferred form
+"Silence, 15' Radius",Тишина в радиусе 15 футов,BG1EE:@12211 | BG2EE:@12211 | IWDEE:@12211,Тишина в радиусе 15 футов,Kept,Preferred form
+Simulacrum,Подобие,BG1EE:@26631 | BG2EE:@26235 | IWDEE:@26235 | IWD2:@26235,Подобие,Kept,IWDEE rec.tra has Подобие at @26235 and @35820.
+Simulacrum,Симулякр,IWDEE:@26235,Подобие,Dropped,Alternate IWDEE export dialog-russian-sil.tra.
+Skull Trap,Череп-ловушка,BG1EE:@17647 | BG2EE:@17647 | IWDEE:@17647 | IWD2:@17647,Череп-ловушка,Kept,Preferred form
+Slay Living,Убить живого,BG1EE:@26246 | BG2EE:@6930 | IWD2:@6930,Убить живого,Kept,Preferred form
+Slay Living,Убить живое,IWDEE:@6930,Убить живого,Dropped,Lower-priority source
+Sleep,Сон,BG1EE:@12172 | BG2EE:@12172 | IWDEE:@12172 | IWD2:@12172,Сон,Kept,Preferred form
+Slow,Замедление,BG1EE:@12196 | BG2EE:@12196 | IWDEE:@12196 | IWD2:@12196,Замедление,Kept,Preferred form
+Slow Poison,Замедлить яд,BG1EE:@12324 | BG2EE:@12324 | IWDEE:@12324,Замедлить яд,Kept,Preferred form
+Smashing Wave,Сокрушительная волна,IWDEE:@24252 | IWD2:@24252,Сокрушительная волна,Kept,Preferred form
+Smite Evil,Сокрушить зло,IWDEE:@40020,Сокрушить зло,Kept,Added from paired TRA strings.
+Snakebite,Укус змеи,IWD2:@17474,Укус змеи,Kept,Preferred form
+Snilloc's Snowball Swarm,Снегопад Сниллока,IWDEE:@6392 | IWD2:@6392,Снегопад Сниллока,Kept,Preferred form
+Sol's Searing Orb,Обжигающий шар Сола,BG1EE:@26285 | BG2EE:@38580 | IWDEE:@8055 | IWD2:@8055,Обжигающий шар Сола,Kept,Preferred form
+Soul Eater,Пожиратель душ,IWDEE:@21461 | IWD2:@21461,Пожиратель душ,Kept,Preferred form
+Spacewarp,Искривление пространства,BG2EE:@2575,Искривление пространства,Kept,Added from paired TRA strings.
+Spell Deflection,Отклонение заклинаний,BG1EE:@25971 | BG2EE:@10889 | IWDEE:@10889 | IWD2:@10889,Отклонение заклинаний,Kept,Preferred form
+Spell Immunity,Иммунитет к заклинаниям,BG1EE:@26504 | BG2EE:@25913 | IWDEE:@25913 | IWD2:@25913,Иммунитет к заклинаниям,Kept,Preferred form
 Spell Invulnerability,Неуязвимость к магии,BG2EE:@26296,Неуязвимость к магии,Kept,Preferred form
 Spell Invulnerability,Неуязвимость к заклинаниям,IWDEE:@26296 | IWD2:@26296,Неуязвимость к магии,Dropped,Lower-priority source
+Spell Resistance,Сопротивление заклинаниям,IWD2:@26784,Сопротивление заклинаниям,Kept,Preferred form
+Spell Sequencer,Последовательность,BG1EE:@26472 | BG2EE:@25952 | IWD2:@25952,Последовательность,Kept,Preferred form
+Spell Sequencer,Последовательность заклинаний,IWDEE:@25952,Последовательность,Dropped,Lower-priority source
+Spell Shield,Щит заклинаний,BG1EE:@26538 | BG2EE:@26229 | IWDEE:@26229 | IWD2:@26229,Щит заклинаний,Kept,Preferred form
 Spell Thrust,Прокол заклинания,BG1EE:@26436 | BG2EE:@25874 | IWD2:@25874,Прокол заклинания,Kept,Preferred form
 Spell Thrust,Прорыв заклинания,IWDEE:@25874,Прокол заклинания,Dropped,Lower-priority source
+Spell Trap,Ловушка заклинаний,BG1EE:@26654 | BG2EE:@26305 | IWDEE:@26305 | IWD2:@26305,Ловушка заклинаний,Kept,Preferred form
+Spell Trigger,Мгновенное заклинание,BG1EE:@26641 | BG2EE:@26244 | IWD2:@26244,Мгновенное заклинание,Kept,Preferred form
+Spell Trigger,Активация заклинания,IWDEE:@26244,Мгновенное заклинание,Dropped,Lower-priority source
 Spell Turning,Обращение заклинаний,BG1EE:@26592 | BG2EE:@10872 | IWD2:@10872,Обращение заклинаний,Kept,Preferred form
 Spell Turning,Отражение заклинаний,IWDEE:@10872,Обращение заклинаний,Dropped,Lower-priority source
 Spellstrike,Удар по заклинаниям,BG1EE:@26657 | BG2EE:@26315 | IWD2:@26315,Удар по заклинаниям,Kept,Preferred form
 Spellstrike,Магудар,IWDEE:@26315,Удар по заклинаниям,Dropped,Lower-priority source
-Spider Spawn,Порождение пауков,BG1EE:@26476 | IWD2:@29208,Порождение пауков,Kept,Preferred form
+Sphere of Chaos,Сфера хаоса,BG1EE:@26608 | BG2EE:@25954 | IWDEE:@25954 | IWD2:@25954,Сфера хаоса,Kept,Preferred form
+Spider Spawn,Порождение пауков,BG1EE:@26476 | BG2EE:@29208 | IWD2:@29208,Порождение пауков,Kept,Preferred form
 Spider Spawn,Наплодить пауков,IWDEE:@29208,Порождение пауков,Dropped,Lower-priority source
+Spike Growth,Растущие шипы,IWDEE:@21460 | IWD2:@21460,Растущие шипы,Kept,Preferred form
+Spike Stones,Шипастые камни,IWDEE:@8040 | IWD2:@8040,Шипастые камни,Kept,Preferred form
 Spirit Armor,Духовные доспехи,BG1EE:@22609 | BG2EE:@22609 | IWD2:@22609,Духовные доспехи,Kept,Preferred form
 Spirit Armor,Духовный доспех,IWDEE:@22609,Духовные доспехи,Dropped,Lower-priority source
-Spook,Привидение,BG1EE:@26380,Привидение,Kept,Preferred form
-Spook,Приведение,IWD2:@486,Привидение,Held,Likely one-letter typo in the Russian noun. The glossary uses the BG form.
+Spirit Fire,Огонь духов,BG1EE:@32355 | BG2EE:@103072 | SoD:@35361 | IWDEE:@40900,Огонь духов,Kept,Preferred form
+Spirit Form,Форма духа,BG1EE:@32751 | BG2EE:@103139 | SoD:@35365 | IWDEE:@40890,Форма духа,Kept,Preferred form
+Spirit Ward,Оберег духа,BG1EE:@32349 | BG2EE:@103063 | SoD:@70130 | IWDEE:@40894,Оберег духа,Kept,Preferred form
+Spiritual Clarity,Духовная ясность,BG1EE:@32353 | BG2EE:@103070 | SoD:@70261 | IWDEE:@40898,Духовная ясность,Kept,Preferred form
+Spiritual Hammer,Духовный молот,BG1EE:@12321 | BG2EE:@12321 | IWDEE:@12321,Духовный молот,Kept,Preferred form
+Spiritual Lock,Духовный замок,BG1EE:@32359 | BG2EE:@103076 | SoD:@35358 | IWDEE:@40905,Духовный замок,Kept,Preferred form
+Spiritual Weapon,Духовное оружие,IWD2:@12321,Духовное оружие,Kept,Preferred form
+Spiritual Wrath,Духовный гнев,IWDEE:@21473 | IWD2:@21473,Духовный гнев,Kept,Preferred form
+Spook,Привидение,BG1EE:@26380 | BG2EE:@38587 | IWDEE:@35870,Привидение,Kept,Preferred form
+Spook,Приведение,IWD2:@486,Привидение,Held,Typo in the Russian title.
+Stalker,Преследователь,IWDEE:@24913,Преследователь,Kept,Added from paired TRA strings. The IWDEE spell summons shambling mounds. The ranger kit shares the English title.
+Star Metal Cudgel,Дубинка из звёздного металла,IWDEE:@24254 | IWD2:@24254,Дубинка из звёздного металла,Kept,Preferred form
+Static Charge,Статический заряд,IWDEE:@7914,Статический заряд,Kept,Preferred form
+Static Charge,Статический разряд,IWD2:@7914,Статический заряд,Dropped,Lower-priority source
+Stinking Cloud,Зловонное облако,BG1EE:@12181 | BG2EE:@12181 | IWDEE:@12181 | IWD2:@12181,Зловонное облако,Kept,Preferred form
+Stone to Flesh,Камень в плоть,BG1EE:@26590 | BG2EE:@32394 | IWDEE:@32394 | IWD2:@32394,Камень в плоть,Kept,Preferred form
+Stoneskin,Каменная кожа,BG1EE:@25955 | BG2EE:@25876 | IWDEE:@25876 | IWD2:@25876,Каменная кожа,Kept,Preferred form
+Storm of Vengeance,Буря мести,BG2EE:@63743 | IWDEE:@36415,Буря мести,Kept,Added from paired TRA strings.
+Storm Shell,Оболочка бури,IWDEE:@24255 | IWD2:@24255,Оболочка бури,Kept,Preferred form
+Storm Shield,Щит бури,BG1EE:@32248 | BG2EE:@100376 | IWDEE:@36057,Щит бури,Kept,Added from paired TRA strings.
+Strength,Сила,BG1EE:@12197 | BG2EE:@12197 | IWDEE:@12197,Сила,Kept,Preferred form
+Strength of One,Сила Единого,BG1EE:@12213 | BG2EE:@12213 | IWD2:@12213,Сила Единого,Kept,Preferred form
+Strength of One,Сила единого,IWDEE:@12213,Сила Единого,Dropped,Lower-priority source
+Suffocate,Удушение,IWDEE:@21469 | IWD2:@21469,Удушение,Kept,Preferred form
 Summon Cow,Вызов коровы,BG1EE:@10137 | BG2EE:@10137 | IWD2:@10137,Вызов коровы,Kept,Preferred form
 Summon Cow,Вызвать корову,IWDEE:@10137,Вызов коровы,Dropped,Lower-priority source
-Summon Hakeashar,Вызов хейкашара,BG1EE:@26620 | IWD2:@29220,Вызов хейкашара,Kept,Preferred form
+Summon Dark Planetar,Призвать тёмного планетара,BG1EE:@26681 | BG2EE:@63237 | IWDEE:@36755,Призвать тёмного планетара,Kept,Preferred form
+Summon Deva,Призвать деву,BG2EE:@63829 | SoD:@45197,Призвать деву,Kept,Preferred form
+Summon Deva,Вызов дэва,IWDEE:@36115,Призвать деву,Dropped,Lower-priority source
+Summon Djinni,Вызов джинни,BG1EE:@26618 | BG2EE:@29218 | IWDEE:@29218 | IWD2:@29218,Вызов джинни,Kept,Preferred form
+Summon Efreet,Вызов ифрита,IWDEE:@29216,Вызов ифрита,Kept,Added from paired TRA strings. IWDEE @29216 was previously listed under Summon Efreeti.
+Summon Efreeti,Вызов ифрита,BG1EE:@26616 | BG2EE:@29216 | IWDEE:@35808 | IWD2:@29216,Вызов ифрита,Kept,Preferred form
+Summon Fallen Deva,Призвать падшую деву,BG2EE:@63831,Призвать падшую деву,Kept,Added from paired TRA strings.
+Summon Fallen Deva,Вызов падшего дэва,IWDEE:@36123,Призвать падшую деву,Dropped,Lower-priority source
+Summon Fiend,Вызов демона,BG1EE:@26636 | BG2EE:@17361 | IWDEE:@17361 | IWD2:@17361,Вызов демона,Kept,Preferred form
+Summon Ghostly Defender,Призыв призрачного защитника,SoD:@70402,Призыв призрачного защитника,Kept,Preferred form
+Summon Hakeashar,Вызов хейкашара,BG1EE:@26620 | BG2EE:@29220 | IWD2:@29220,Вызов хейкашара,Kept,Preferred form
 Summon Hakeashar,Вызов хакишара,IWDEE:@29220,Вызов хейкашара,Dropped,Lower-priority source
+Summon Insects,Вызов насекомых,BG1EE:@26198 | BG2EE:@45047,Вызов насекомых,Kept,Preferred form
+Summon Insects,Призвать насекомых,IWDEE:@36302,Вызов насекомых,Dropped,Lower-priority source
+Summon Invisible Stalker,Невидимый охотник,IWD2:@8062,Невидимый охотник,Kept,Preferred form
+Summon Monster I,Вызов монстров I,IWD2:@38550,Вызов монстров I,Kept,Preferred form
+Summon Monster II,Вызов монстров II,IWD2:@38548,Вызов монстров II,Kept,Preferred form
+Summon Monster III,Вызов монстров III,IWD2:@12156,Вызов монстров III,Kept,Preferred form
+Summon Monster IV,Вызов монстров IV,IWD2:@12157,Вызов монстров IV,Kept,Preferred form
+Summon Monster IX,Вызов монстров IX,IWD2:@16359,Вызов монстров IX,Kept,Preferred form
+Summon Monster V,Вызов монстров V,IWD2:@12158,Вызов монстров V,Kept,Preferred form
+Summon Monster VI,Вызов монстров VI,IWD2:@16165,Вызов монстров VI,Kept,Preferred form
+Summon Monster VII,Вызов монстров VII,IWD2:@16170,Вызов монстров VII,Kept,Preferred form
+Summon Monster VIII,Вызов монстров VIII,IWD2:@16358,Вызов монстров VIII,Kept,Preferred form
+Summon Nature's Ally I,Призыв природных союзников I,IWD2:@12214,Призыв природных союзников I,Kept,Preferred form
+Summon Nature's Ally II,Призыв природных союзников II,IWD2:@12215,Призыв природных союзников II,Kept,Preferred form
+Summon Nature's Ally III,Призыв природных союзников III,IWD2:@16362,Призыв природных союзников III,Kept,Preferred form
+Summon Nature's Ally IV,Призыв природных союзников IV,IWD2:@39856,Призыв природных союзников IV,Kept,Preferred form
+Summon Nature's Ally IX,Призыв природных союзников IX,IWD2:@39867,Призыв природных союзников IX,Kept,Preferred form
+Summon Nature's Ally V,Призыв природных союзников V,IWD2:@39859,Призыв природных союзников V,Kept,Preferred form
+Summon Nature's Ally VI,Призыв природных союзников VI,IWD2:@39861,Призыв природных союзников VI,Kept,Preferred form
+Summon Nature's Ally VII,Призыв природных союзников VII,IWD2:@39863,Призыв природных союзников VII,Kept,Preferred form
+Summon Nature's Ally VIII,Призыв природных союзников VIII,IWD2:@39865,Призыв природных союзников VIII,Kept,Preferred form
+Summon Nishru,Вызов нишруу,IWD2:@29214,Вызов нишруу,Kept,Preferred form
+Summon Nishruu,Вызов нишруу,BG1EE:@26588 | BG2EE:@29214 | IWDEE:@29214,Вызов нишруу,Kept,IWDEE @29214 was previously listed under Summon Nishru.
+Summon Planetar,Призвать планетара,BG2EE:@63232 | IWDEE:@36753,Призвать планетара,Kept,Added from paired TRA strings.
+Summon Shadow,Призвать тень,IWDEE:@7518 | IWD2:@7518,Призвать тень,Kept,Preferred form
+Sunbeam,Солнечный луч,IWD2:@14285,Солнечный луч,Kept,Preferred form
+Sunfire,Солнечный огонь,BG1EE:@26547 | BG2EE:@39965 | IWDEE:@24915 | IWD2:@24915,Солнечный огонь,Kept,Preferred form
+Sunray,Солнечный луч,BG1EE:@26301 | BG2EE:@14285 | IWDEE:@14285,Солнечный луч,Kept,BG2EE @14285 was previously listed under Sunbeam. IWDEE @14285 was previously listed under Sunbeam.
+Sunscorch,Солнечный ожог,IWDEE:@21479 | IWD2:@21479,Солнечный ожог,Kept,Preferred form
+Symbol of Death,Символ смерти,IWD2:@1938,Символ смерти,Kept,Preferred form
+Symbol of Fear,Символ страха,IWD2:@17362,Символ страха,Kept,Preferred form
+Symbol of Hopelessness,Символ безнадёжности,IWD2:@8100,Символ безнадёжности,Kept,Preferred form
+Symbol of Pain,Символ боли,IWD2:@8099,Символ боли,Kept,Preferred form
+Symbol of Stunning,Символ ошеломления,IWD2:@1936,Символ ошеломления,Kept,Preferred form
+"Symbol, Death","Символ, Смерть",BG1EE:@26318 | BG2EE:@39967 | IWDEE:@35881,"Символ, Смерть",Kept,Preferred form
+"Symbol, Fear","Символ, Страх",BG1EE:@26299 | BG2EE:@14320 | IWDEE:@14320 | IWD2:@14320,"Символ, Страх",Kept,Preferred form
+"Symbol, Hopelessness","Символ, Безнадёжность",IWDEE:@8100,"Символ, Безнадёжность",Kept,Added from paired TRA strings.
+"Symbol, Pain","Символ, Боль",IWDEE:@8099,"Символ, Боль",Kept,Added from paired TRA strings.
+"Symbol, Stun","Символ, Ошеломление",BG1EE:@26316 | BG2EE:@39957 | IWDEE:@35883,"Символ, Ошеломление",Kept,Preferred form
+Tattoos of Power,Татуировки силы,BG2EE:@25950 | IWDEE:@25950 | IWD2:@25950,Татуировки силы,Kept,Preferred form
+Teleport Field,Поле телепортации,BG1EE:@26474 | BG2EE:@25894 | IWDEE:@25894 | IWD2:@25894,Поле телепортации,Kept,Preferred form
+Tenser's Transformation,Преобразование Тензера,BG1EE:@26561 | BG2EE:@7808 | IWD2:@7808,Преобразование Тензера,Kept,Preferred form
+Tenser's Transformation,Трансформация Тенсера,IWDEE:@7808,Преобразование Тензера,Dropped,Lower-priority source
+Thorn Spray,Колючие брызги,IWDEE:@24253 | IWD2:@24253,Колючие брызги,Kept,Preferred form
+Time Stop,Остановка времени,BG1EE:@26023 | BG2EE:@26334 | IWD2:@26334,Остановка времени,Kept,Preferred form
+Time Stop,Остановить время,IWDEE:@26334,Остановка времени,Dropped,Lower-priority source
+Tortoise Shell,Черепаший панцирь,IWD2:@17101,Черепаший панцирь,Kept,Preferred form
+Translocation Trick,Перемена мест,IWD2:@18367,Перемена мест,Kept,Preferred form
+Tremor,Землетрясение,IWD2:@24811,Землетрясение,Kept,Preferred form
+Trollish Fortitude,Стойкость тролля,IWDEE:@21464 | IWD2:@21464,Стойкость тролля,Kept,Preferred form
+True Seeing,Истинное видение,BG1EE:@25823 | BG2EE:@25623 | IWDEE:@25623 | IWD2:@25623,Истинное видение,Kept,Preferred form
+True Sight,Истинное зрение,BG1EE:@25939 | BG2EE:@25936 | IWDEE:@25936 | IWD2:@25936,Истинное зрение,Kept,Preferred form
+True Sight,Истинное видение,IWDEE:@35770,Истинное зрение,Dropped,Lower-priority source
 Undead Ward,Оберег от нежити,IWDEE:@24247,Оберег от нежити,Kept,Preferred form
 Undead Ward,Ограждение от нежити,IWD2:@24247,Оберег от нежити,Dropped,Lower-priority source
+Unfailing Endurance,Бесконечная выносливость,IWDEE:@24248,Бесконечная выносливость,Kept,Added from paired TRA strings.
 Unholy Blight,Дьявольская порча,BG1EE:@26190 | BG2EE:@4350 | IWD2:@4350,Дьявольская порча,Kept,Preferred form
 Unholy Blight,Порча,IWDEE:@4350,Дьявольская порча,Dropped,Lower-priority source
-Unholy Word,Дьявольское слово,BG1EE:@26313,Дьявольское слово,Kept,Preferred form
+Unholy Word,Дьявольское слово,BG1EE:@26313 | BG2EE:@35658,Дьявольское слово,Kept,Preferred form
+Unholy Word,Нечистое слово,IWDEE:@24914,Дьявольское слово,Dropped,Lower-priority source
 Unholy Word,Нечистое Слово,IWD2:@39416,Дьявольское слово,Dropped,Lower-priority source
+Vampiric Touch,Прикосновение вампира,BG1EE:@12190 | BG2EE:@12190 | IWDEE:@12190 | IWD2:@12190,Прикосновение вампира,Kept,Preferred form
+Vipergout,Поток змей,IWD2:@18638,Поток змей,Kept,Preferred form
+Vitriolic Sphere,Кислотный шар,IWDEE:@24245 | IWD2:@24245,Кислотный шар,Kept,Preferred form
+Vocalize,Озвучивание,BG1EE:@12198 | BG2EE:@12198 | IWDEE:@12198 | IWD2:@12198,Озвучивание,Kept,Preferred form
+Wail of the Banshee,Вопль банши,BG1EE:@25935 | BG2EE:@7712 | IWD2:@7712,Вопль банши,Kept,Preferred form
+Wail of the Banshee,Вопль баньши,IWDEE:@7712,Вопль банши,Dropped,Lower-priority source
+Wall of Fire,Стена огня,BG1EE:@12183 | BG2EE:@12183 | IWDEE:@12183 | IWD2:@12183,Стена огня,Kept,Preferred form
+Wall of Moonlight,Стена лунного света,IWDEE:@21462 | IWD2:@21462,Стена лунного света,Kept,Preferred form
+Web,Паутина,BG1EE:@12184 | BG2EE:@12184 | IWDEE:@12184 | IWD2:@12184,Паутина,Kept,Preferred form
+Whirlwind,Вихрь,IWDEE:@21472 | IWD2:@21472,Вихрь,Kept,Preferred form
+Wish,Желание,BG1EE:@26678 | BG2EE:@63158 | IWDEE:@35889,Желание,Kept,Preferred form
+Wither,Иссушение,IWDEE:@40834,Иссушение,Kept,Added from paired TRA strings.
+Wizard Eye,Глаз волшебника,BG1EE:@26478 | BG2EE:@38597 | IWDEE:@35860,Глаз волшебника,Kept,Preferred form
+Wondrous Recall,Чудесное возвращение,BG1EE:@26279 | BG2EE:@38574,Чудесное возвращение,Kept,Preferred form
+Wondrous Recall,Дивное воспоминание,IWDEE:@36372,Чудесное возвращение,Dropped,Lower-priority source
+Wraithform,Призрачная форма,BG1EE:@12144 | BG2EE:@12144 | IWDEE:@12144,Призрачная форма,Kept,Preferred form
+Writhing Fog,Извивающийся туман,BG1EE:@32351 | BG2EE:@103068 | SoD:@35356 | IWDEE:@40896,Извивающийся туман,Kept,Preferred form
 Wyvern Call,Вызов виверны,BG1EE:@26580 | BG2EE:@24786,Вызов виверны,Kept,Preferred form
 Wyvern Call,Призыв виверны,IWDEE:@24786 | IWD2:@24786,Вызов виверны,Dropped,Lower-priority source
+Zone of Sweet Air,Зона чистого воздуха,BG1EE:@26197 | BG2EE:@38582,Зона чистого воздуха,Kept,Preferred form
+Zone of Sweet Air,Зона свежего воздуха,IWDEE:@36300,Зона чистого воздуха,Dropped,Lower-priority source
