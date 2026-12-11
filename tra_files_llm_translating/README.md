@@ -641,10 +641,11 @@ Russian title in «guillemets». Existing quote checks allow these extra title
 pairs. If you used a custom `--mechanics-dictionary` to translate, give the
 same path to `update_tra_from_csv.py`.
 
-The first rendering is preferred when the source gives no game context.
-Priority follows BG1EE/BG2EE, SoD, IWDEE, and IWD2, with BG1EE the default tie
-breaker. The [spell-name review](reference/spell_name_review.csv) records
-different Russian renderings and likely errors.
+The glossary uses one rendering per spell across games. Priority follows
+BG1EE/BG2EE, SoD, IWDEE, and IWD2, with BG1EE breaking ties. The
+[spell-name review](reference/spell_name_review.csv) records lower-priority
+renderings and likely errors. If a custom dictionary contains multiple spell
+name rows with the same English spelling, the first takes precedence.
 
 - BG1EE spell descriptions use the bundled English and Russian TRA files.
 - SoD and IWD2 use paired English and Russian description strings.

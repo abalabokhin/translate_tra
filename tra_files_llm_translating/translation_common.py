@@ -55,7 +55,7 @@ def _spell_name_index(path):
             if len(row) > 3 and row[3].strip() == SPELL_NAME_SCOPE:
                 english, russian, context = (value.strip() for value in row[:3])
                 if english and russian:
-                    names.setdefault(english, []).append((russian, context))
+                    names.setdefault(english, (russian, context))
     pattern = None
     if names:
         alternatives = '|'.join(re.escape(name) for name in sorted(names, key=len, reverse=True))
@@ -75,11 +75,11 @@ def _added_spell_title_quotes(source, translated, mechanics_dict_file):
     matched, existing = Counter(), Counter()
     unquoted = 0
     for match in pattern.finditer(source):
-        forms = {russian.casefold() for russian, _ in names[match[0]]}
-        matched.update(forms)
+        russian = names[match[0]][0].casefold()
+        matched[russian] += 1
         if (match.start() > 0 and match.end() < len(source)
                 and TITLE_QUOTE_PAIRS.get(source[match.start() - 1]) == source[match.end()]):
-            existing.update(forms)
+            existing[russian] += 1
         else:
             unquoted += 1
     quoted = Counter(title.casefold() for title in RUSSIAN_TITLE_QUOTES.findall(translated))

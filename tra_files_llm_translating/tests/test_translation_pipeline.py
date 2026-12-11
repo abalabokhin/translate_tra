@@ -536,15 +536,18 @@ class PipelineTests(unittest.TestCase):
         source = self.dialogue([
             ['NPC', '1', '', 'Cast Web near the web.', '@1', 'TRA:test.tra:@1'],
             ['NPC', '2', '', 'The web is dusty.', '@2', 'TRA:test.tra:@2'],
+            ['NPC', '3', '', 'In Icewind Dale, cast Absolute Immunity.', '@3', 'TRA:test.tra:@3'],
         ])
         translator = self.translator(method='both')
         translated = {'1': 'Сотвори заклинание «Паутина» у паутины.',
-                      '2': 'Паутина покрыта пылью.'}
+                      '2': 'Паутина покрыта пылью.',
+                      '3': 'В Долине Ледяного Ветра сотвори «Абсолютная неуязвимость».'}
 
         def reply(prompt, schema, csv_file, gender):
-            named, ordinary = json.loads(prompt)['dialogue']
-            self.assertIn('«Паутина»', named['spell_names']['Web'][0])
+            named, ordinary, icewind = json.loads(prompt)['dialogue']
+            self.assertTrue(named['spell_names']['Web'].startswith('«Паутина»'))
             self.assertNotIn('spell_names', ordinary)
+            self.assertTrue(icewind['spell_names']['Absolute Immunity'].startswith('«Абсолютная неуязвимость»'))
             return json.dumps({'translations': {
                 line: {'male': text, 'female': text} for line, text in translated.items()
             }})
@@ -552,7 +555,8 @@ class PipelineTests(unittest.TestCase):
         with patch.object(translator, '_call_model', side_effect=reply):
             translator.translate_dialog_file(source)
         (self.tra / 'test.tra').write_text(
-            '@1 = ~Cast Web near the web.~\n@2 = ~The web is dusty.~\n', encoding='utf-8')
+            '@1 = ~Cast Web near the web.~\n@2 = ~The web is dusty.~\n'
+            '@3 = ~In Icewind Dale, cast Absolute Immunity.~\n', encoding='utf-8')
         updater = TraUpdater(self.tra, self.target, self.output)
         updater.load_translations_from_csvs()
         updater.update_all_tra_files()
@@ -561,6 +565,7 @@ class PipelineTests(unittest.TestCase):
         for english, russian in (
             ('The web is dusty.', '«Паутина» покрыта пылью.'),
             ('Cast Web.', 'Сотвори «Чужое заклинание».'),
+            ('Cast Absolute Immunity.', 'Сотвори «Полная неуязвимость».'),
             ('Cast "Web".', 'Сотвори заклинание «Паутина» у «леса».'),
             ('Cast "Web".', 'Сотвори «Паутина» у «Паутина».'),
         ):

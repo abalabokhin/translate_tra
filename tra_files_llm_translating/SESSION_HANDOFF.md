@@ -3,8 +3,10 @@
 ## Spell names checkpoint
 
 The [mechanics dictionary](mechanics_dict.csv) includes 495 English spell names.
-The default priority is BG1EE and BG2EE, then SoD, IWDEE, and IWD2. BG1EE
-breaks ties when the target game is unknown. The dictionary matches English
+Each spell has one Russian title across games. Priority is BG1EE and BG2EE,
+then SoD, IWDEE, and IWD2, with BG1EE breaking ties. Preserve lower-priority
+forms in the review CSV when adding titles from the remaining sources.
+The dictionary matches English
 spell names case-sensitively. The prompt and TRA exporter support Russian
 «guillemets» around the matched names. `Deafness` is «Оглушение» as a spell
 name and глухота as a condition.

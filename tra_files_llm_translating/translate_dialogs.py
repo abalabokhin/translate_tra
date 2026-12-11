@@ -94,10 +94,9 @@ Any engine token still present in the English, including bare gender tags such a
 and <HESHE>, stays verbatim. Those tags can refer to an actor other than Player1.
 Outside item STATISTICS sections, preserve the source's quotation marks except for spell titles
 listed in spell_names for english, or spell_names_female when english_female differs. When a
-matched term names the spell, use its first listed Russian title in «guillemets», even if the
-English title was unquoted. Use a listed game-specific alternative if the source establishes that
-game. These titles take precedence only for spell names. Translate ordinary uses and status
-effects by context.
+matched term names the spell, use its listed Russian title in «guillemets», even if the English
+title was unquoted. Use this title across games. These titles take precedence only for spell
+names. Translate ordinary uses and status effects by context.
 Preserve existing quoted passages, including narration's
 outer quotes. JSON string delimiters and escaping are transport syntax, not text quotation marks.
 For item descriptions containing a STATISTICS heading, apply the supplied item statistics
@@ -204,9 +203,8 @@ class DialogTranslator:
         spell_names = match_spell_names(english, self.mechanics_dict_file)
         if spell_names:
             line['spell_names' + suffix] = {
-                term: [f'«{russian}» ({context})' if context else f'«{russian}»'
-                       for russian, context in translations]
-                for term, translations in spell_names
+                english_title: f'«{russian}» ({context})' if context else f'«{russian}»'
+                for english_title, (russian, context) in spell_names
             }
         statistics = statistics_section(english)
         if line.get('text_type', '').strip().casefold().startswith('spell_') or spell_header(english):
