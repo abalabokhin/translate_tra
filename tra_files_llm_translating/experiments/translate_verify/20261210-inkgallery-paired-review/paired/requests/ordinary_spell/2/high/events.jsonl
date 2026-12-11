@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2624a-c488-75f0-9a9a-4ceacd683cac"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Получено +1 к спасброску от смерти/яда\",\"female\":\"Получено +1 к спасброску от смерти/яда\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16075,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":179,"reasoning_output_tokens":129}}

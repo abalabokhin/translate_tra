@@ -1,0 +1,33 @@
+{
+  "low": {
+    "exportable": 36,
+    "calls": 36,
+    "request_seconds": 524.699,
+    "input_tokens": 633085,
+    "cached_input_tokens": 27904,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 19809,
+    "reasoning_output_tokens": 435
+  },
+  "high": {
+    "exportable": 36,
+    "calls": 36,
+    "request_seconds": 988.3300000000004,
+    "input_tokens": 632343,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 43297,
+    "reasoning_output_tokens": 23759
+  },
+  "audit": {
+    "exportable": 36,
+    "calls": 36,
+    "request_seconds": 877.8160000000003,
+    "input_tokens": 638512,
+    "cached_input_tokens": 78592,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 37934,
+    "reasoning_output_tokens": 25523,
+    "patches_applied": 57
+  }
+}

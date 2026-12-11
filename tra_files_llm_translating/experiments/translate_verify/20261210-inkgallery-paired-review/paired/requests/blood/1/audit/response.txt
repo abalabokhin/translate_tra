@@ -1,0 +1,28 @@
+{
+  "patches": [
+    {
+      "id": "1",
+      "reason": "L#IGCS6 has no established gender, so «бурлила» and «чувствовала» introduce unsupported feminine agreement. «Engraved» does not explicitly mean «навеки», «my vessel» is a direct address, and «rushed through» describes motion along the veins.",
+      "male": "Чувствуешь трепет, что запечатлелся в этом месте? Здесь мы убили нашего брата. Здесь меня несло по твоим жилам, мой сосуд! Меня переполняло это чувство. Мы чувствовали себя такими живыми.",
+      "female": "Чувствуешь трепет, что запечатлелся в этом месте? Здесь мы убили нашего брата. Здесь меня несло по твоим жилам, мой сосуд! Меня переполняло это чувство. Мы чувствовали себя такими живыми."
+    },
+    {
+      "id": "5",
+      "reason": "«Those others you speak of» refers to the people Player1 just mentioned. The draft adds «судьба».",
+      "male": "Дело всегда было не только в тех, о ком ты говоришь. Не лги собственной крови!",
+      "female": "Дело всегда было не только в тех, о ком ты говоришь. Не лги собственной крови!"
+    },
+    {
+      "id": "8",
+      "reason": "«If you are the first to raise your blade» asks whether Player1 raises their own blade first. «Кто бы ни поднял» shifts the condition to whoever raises a blade first.",
+      "male": "Наша история написана кровью, <CHARNAME>, и что бы ты ни делал, так будет всегда. Поднимешь ли ты свой клинок первым или нет, держать его последним будешь ты.",
+      "female": "Наша история написана кровью, <CHARNAME>, и что бы ты ни делала, так будет всегда. Поднимешь ли ты свой клинок первой или нет, держать его последней будешь ты."
+    },
+    {
+      "id": "18",
+      "reason": "«RUSH THROUGH YOUR VEINS» repeats the image of swift motion along the veins from line 1. «БУРЛИТЬ В ТВОИХ ЖИЛАХ» conveys churning within them.",
+      "male": "Продолжай писать свою историю. Дыши! Питай меня! И ДАЙ МНЕ НЕСТИСЬ ПО ТВОИМ ЖИЛАМ!",
+      "female": "Продолжай писать свою историю. Дыши! Питай меня! И ДАЙ МНЕ НЕСТИСЬ ПО ТВОИМ ЖИЛАМ!"
+    }
+  ]
+}

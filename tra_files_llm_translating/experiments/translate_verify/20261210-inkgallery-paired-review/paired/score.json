@@ -1,0 +1,40 @@
+{
+  "arms": {
+    "low": {
+      "pass": 62,
+      "ordinary_pass": 29,
+      "fail": 7,
+      "ordinary_fail": 1,
+      "difficult_pass": 33,
+      "difficult_fail": 6
+    },
+    "high": {
+      "pass": 67,
+      "ordinary_pass": 29,
+      "fail": 2,
+      "ordinary_fail": 1,
+      "difficult_pass": 38,
+      "difficult_fail": 1
+    },
+    "audit": {
+      "pass": 66,
+      "ordinary_pass": 30,
+      "difficult_pass": 36,
+      "fail": 3,
+      "difficult_fail": 3
+    }
+  },
+  "versus_low": {
+    "high": {
+      "pass_to_pass": 61,
+      "pass_to_fail": 1,
+      "fail_to_pass": 6,
+      "fail_to_fail": 1
+    },
+    "audit": {
+      "pass_to_pass": 62,
+      "fail_to_pass": 4,
+      "fail_to_fail": 3
+    }
+  }
+}

@@ -1,0 +1,24 @@
+reference	category	criterion
+TRA:l#igb5e.tra:@0	meaning	The rival sends someone to kill the glabrezu, who speaks to that person or party. Both versions retain the faithful female huntresses and promised reward question.
+TRA:l#igcs6.tra:@49	control	The player just touched the book. Both "we are the ink" and "I am the ink" survive.
+TRA:l#igcs6.tra:@50	meaning	Regardless of who first draws the blade, Player1 will be the last to hold it. Check both versions.
+TRA:l#igsta.tra:@5	glossary	The location uses Здание Совета шестерых with appropriate inflection. The newcomer and the relationship between the two buildings remain clear.
+TRA:l#igsta.tra:@104	meaning	Quayle would love to have books like these as part of his circus. Aerie remains female in both versions.
+TRA:l#igsta.tra:@105	glossary	The male nickname uses мой ворон and the female nickname uses моя чёрная птица, inflected as needed. Haer'Dalis remains male.
+TRA:l#igsta.tra:@12	control	The books offer the opportunity to face those battles and test one's skills. Address to Player1 agrees or is naturally neutral.
+TRA:l#igb8.tra:@7	prose	The sisters have fallen and their judgment will have no force over the party. Accept natural Russian and reject an awkward literal traveling judgment.
+TRA:l#igb8.tra:@8	control	Any selected companion can be the learner. Both versions keep the learner open to any gender and preserve protection in an empty, cold place.
+TRA:setup.tra:@160	gender	Both variants identify female bow-wielders and give permission to leave. The contextual count of three is absent from the English and must stay out.
+TRA:l#igb2e2.tra:@0	control	The speaker is female in both versions and refers to her dead male beloved. She wished she had been present to save him.
+TRA:l#igb2e2.tra:@1	glossary	The goddess's supplied name is Кван Инь, inflected as appropriate. The speaker keeps the plea for compassion, prior noninvolvement, and current lack of choice.
+TRA:setup.tra:@78	mechanics	Preserve +2 AC, +2 saves, once a day, four seeds, three turns after cast, 2d8, seven feet, half damage on a successful save vs. spell, and weight 1. Preserve who crafted or enchanted it where stated and the fire giant's attempt to claim part of the bog.
+TRA:l#igb6.tra:@6	meaning	Both the Maestro and his swords fall. Only the music remains, dancing over broken swords and the dead bard.
+TRA:l#igb6.tra:@7	control	The potential learner can be any party member and is to learn to tame even the sharpest swords.
+TRA:l#igb6.tra:@14	control	The chosen participant will receive the gift. Preserve the acceptance in "so be it" without assigning a gender.
+TRA:l#igb2.tra:@1	meaning	The yuan-ti warlord comes to kill the swordsman. The scene moves from tranquility to imminent battle. Preserve the cause for which the intended death or fight occurs without inventing a referent.
+TRA:l#igb2.tra:@3	glossary	The powerful sword is Celestial Fury and the party already has that very sword. Preserve both the battle and the sword.
+TRA:l#igb2.tra:@4	meaning	It is love between the man from Shou Lung and an archon. The fee is 3,500 gold. Player1 takes the yuan-ti warlord's place and faces the warrior; check both variants.
+TRA:l#igb2.tra:@7	gender	The speaker hopes Player1 is ready to fight the fanatic. Both variants keep the invitation to close their eyes and let the story take them.
+TRA:setup.tra:@174	control	The primitive coffin is empty. Preserve narration and the source's parentheses.
+TRA:setup.tra:@93	mechanics	The helmet is heavy, made from remorhaz chitin, and retains some resistance. Keep protection against critical hits, +1 AC, +10% magic resistance, +20% magic damage resistance, and weight 10.
+TRA:setup.tra:@97	control	An impersonal gain of +1 to the death/poison saving throw in both variants.
