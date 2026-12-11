@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a262df-ede1-7371-9325-a8955b4e5cd0"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\n  \"translations\": {\n    \"1\": {\n      \"male\": \"Получено +5% сопротивления урону от снарядов\",\n      \"female\": \"Получено +5% сопротивления урону от снарядов\"\n    }\n  }\n}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16446,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":166,"reasoning_output_tokens":96}}

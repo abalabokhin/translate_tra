@@ -1,0 +1,9 @@
+{
+  "started_utc": "2026-12-11T02:12:06.242436+00:00",
+  "backend": "codex",
+  "model": "gpt-6.2-sol",
+  "method": "both",
+  "reasoning_effort": "high",
+  "source_folder": "/home/paladin/source/translate_tra/tra_files_llm_translating/experiments/translate_verify/20261210-inkgallery-sol62-high-spells/source",
+  "target_folder": "/home/paladin/source/translate_tra/tra_files_llm_translating/experiments/translate_verify/20261210-inkgallery-sol62-high-spells/russian_csv"
+}

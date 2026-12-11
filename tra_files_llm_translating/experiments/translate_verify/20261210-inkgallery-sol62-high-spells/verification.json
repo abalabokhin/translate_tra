@@ -1,0 +1,33 @@
+{
+  "model": "gpt-6.2-sol",
+  "effort": "high",
+  "method": "both",
+  "calls_completed": 13,
+  "entries_updated": [
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "setup_entries_preserved": 181,
+  "signed_values_and_percentages_preserved": 13,
+  "identical_protagonist_pairs": 13,
+  "prompts_with_spell_header_example": 0,
+  "summed_request_seconds": 74.975,
+  "usage": {
+    "input_tokens": 213784,
+    "cached_input_tokens": 13952,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1295,
+    "reasoning_output_tokens": 615
+  }
+}

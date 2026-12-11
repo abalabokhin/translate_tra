@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a262e0-520f-7890-ba52-ce9315827949"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Получено +1 к спасброскам против заклинаний\",\"female\":\"Получено +1 к спасброскам против заклинаний\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16444,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":129,"reasoning_output_tokens":79}}
