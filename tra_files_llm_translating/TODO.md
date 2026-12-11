@@ -18,11 +18,11 @@ Current target: InkGallery v1.5. See [README.md](README.md) for commands and wor
 - [x] Verify the two-entry mechanics dictionary in a live Sol 6.2 high
   [spell-message rerun](experiments/translate_verify/20261210-inkgallery-sol62-high-mechanics/REPORT.md).
 - [x] Collect 268 BG1EE and SoD mechanics glossary candidates.
-- [ ] Review the [candidate glossary](reference/mechanics_glossary_review.csv) and
+- [x] Review the [candidate glossary](reference/mechanics_glossary_decisions.csv) and
   add approved terms to `mechanics_dict.csv`.
-- [ ] After glossary review, translate all 227 InkGallery scene-context CSVs
+- [ ] Translate all 227 InkGallery scene-context CSVs
   with `gpt-6.2-sol` at `high` effort, both protagonist variants in one pass.
-  Export and audit the 26 TRA files. See the [handoff](SESSION_HANDOFF.md#stopped-at-mechanics-glossary-review).
+  Export and audit the 26 TRA files. See the [handoff](SESSION_HANDOFF.md#mechanics-glossary-reviewed).
 - [ ] Review Russian output for meaning, omissions, gender, shared strings,
   glossary consistency and item statistics.
 - [ ] Review InkGallery's 13 spell bonus messages (`setup.tra` @97–@109): preserve

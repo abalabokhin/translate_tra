@@ -532,6 +532,42 @@ class PipelineTests(unittest.TestCase):
         single = json.loads(translator._create_translation_prompt(content.getvalue(), 'female', '', ''))
         self.assertEqual(single['dialogue'][0]['mechanics_glossary']['terms'], female['terms'])
 
+    def test_spell_title_quotes_round_trip_with_case_sensitive_matching(self):
+        source = self.dialogue([
+            ['NPC', '1', '', 'Cast Web near the web.', '@1', 'TRA:test.tra:@1'],
+            ['NPC', '2', '', 'The web is dusty.', '@2', 'TRA:test.tra:@2'],
+        ])
+        translator = self.translator(method='both')
+        translated = {'1': 'Сотвори заклинание «Паутина» у паутины.',
+                      '2': 'Паутина покрыта пылью.'}
+
+        def reply(prompt, schema, csv_file, gender):
+            named, ordinary = json.loads(prompt)['dialogue']
+            self.assertIn('«Паутина»', named['spell_names']['Web'][0])
+            self.assertNotIn('spell_names', ordinary)
+            return json.dumps({'translations': {
+                line: {'male': text, 'female': text} for line, text in translated.items()
+            }})
+
+        with patch.object(translator, '_call_model', side_effect=reply):
+            translator.translate_dialog_file(source)
+        (self.tra / 'test.tra').write_text(
+            '@1 = ~Cast Web near the web.~\n@2 = ~The web is dusty.~\n', encoding='utf-8')
+        updater = TraUpdater(self.tra, self.target, self.output)
+        updater.load_translations_from_csvs()
+        updater.update_all_tra_files()
+        self.assertIn(translated['1'], (self.output / 'test.tra').read_text(encoding='utf-8'))
+
+        for english, russian in (
+            ('The web is dusty.', '«Паутина» покрыта пылью.'),
+            ('Cast Web.', 'Сотвори «Чужое заклинание».'),
+            ('Cast "Web".', 'Сотвори заклинание «Паутина» у «леса».'),
+            ('Cast "Web".', 'Сотвори «Паутина» у «Паутина».'),
+        ):
+            with self.subTest(english=english, russian=russian):
+                with self.assertRaisesRegex(ValueError, 'changed number of quotation marks'):
+                    validate_text(english, russian)
+
     def test_tra_import_after_two_json_passes(self):
         self.dialogue([['NPC','1','','You returned!','@1','TRA:test.tra:@1']])
         translator = self.translator()

@@ -1,0 +1,269 @@
+English,Decision,Russian,Glossary context,Review note
+Creates a globe of anti-magic around the user,Shorten,,,Use Anti-magic. Translate the effect and its target in context.
+"slashing or piercing, whichever is better",Shorten,,,Keep slashing and piercing as damage types. Translate the choice in context.
+Chance to score a critical hit,Shorten,,,Critical Hit is the reusable part. Let the wording around it vary.
+Visual range of the caster,Discard,,,The spell range template handles this value. Preserve the caster reference from the source.
+Save vs. Spell for none,Shorten,,,Use Save vs. Spell. Translate what the successful save prevents in context.
+Save vs. Spell for half,Shorten,,,Use Save vs. Spell. Translate the damage reduction separately.
+Save vs. Wand for half,Shorten,,,Use Save vs. Wand. Translate the damage reduction separately.
+Save vs. Breath for half,Shorten,,,Use Save vs. Breath. Translate the damage reduction separately.
+Line of sight of caster,Shorten,,,Use Line of Sight. Translate whose line of sight separately.
+Save vs. Death for none,Shorten,,,Use Save vs. Death. Translate what the successful save prevents in context.
+Saving Throws vs. Necromancy spells,Discard,,,A save against one spell school is a specific effect. Keep the school name as a separate term.
+Locked door or chest,Discard,,,A particular spell target described in ordinary language.
+Damage done to user,Discard,,,The recipient and phrasing depend on the effect.
+Resistance to Magic Damage,Keep,сопротивление магическому урону,,Alias of Magic Damage Resistance with the same Russian form.
+Resistance to Missile Damage,Keep,сопротивление метательному урону,,Alias of Missile Damage Resistance with the same Russian form.
+Save vs. Alteration spells,Discard,,,A save against one spell school is a specific effect. The school terminology varies in BG1EE headers.
+Save vs. Breath halves,Shorten,,,Use Save vs. Breath. Translate the outcome separately instead of adopting the SoD phrasing.
+Save vs. Enchantment spells,Discard,,,A save against one spell school is a specific effect. Keep the school name separate.
+Save vs. Illusion spells,Discard,,,A save against one spell school is a specific effect. Translate the construction in context.
+Save vs. Invocation spells,Discard,,,The SoD wording gives two school alternatives. It cannot establish a fixed translation for the entire save.
+Save vs. Spell negates,Shorten,,,Use Save vs. Spell. Translate what the successful save prevents in context.
+Target receives Acid Resistance,Shorten,,,Keep Acid Resistance. Translate the target and whether the effect grants or increases resistance in context.
+Target receives Cold Resistance,Shorten,,,Keep Cold Resistance. Translate the target and whether the effect grants or increases resistance in context.
+Target receives Electrical Resistance,Shorten,,,Keep Electrical Resistance. Translate the target and whether the effect grants or increases resistance in context.
+Target receives Fire Resistance,Shorten,,,Keep Fire Resistance. Translate the target and whether the effect grants or increases resistance in context.
+Area of Effect,Keep,зона действия,,Established effects label in both sources.
+Save vs. Spell,Keep,спасбросок против заклинаний,,Use the singular base form and inflect for the source number.
+Line of Sight,Keep,поле зрения,,The recurring BG1EE wording is поле зрения.
+Once per Day,Discard,,,Ordinary frequency phrase. The model can choose between раз в день and один раз в день.
+Save vs. Death,Keep,спасбросок против смерти,,Game saving-throw category.
+Attacks per Round,Keep,атаки в раунд,,Established combat statistic.
+Save vs. Breath,Keep,спасбросок против дыхания,,Game saving-throw category.
+Hide In Shadows,Keep,скрыться в тенях,название навыка в характеристиках,The skill label is attested in both releases.
+Save vs. Wand,Keep,спасбросок против жезлов,,Game saving-throw category.
+Save vs. Poison,Keep,спасбросок против яда,,Preserve the poison qualifier where the mod uses it.
+Damage type (melee),Shorten,,,Keep Damage type. Translate the qualifier as the mode of attack.
+Damage type (thrown),Shorten,,,Keep Damage type. Translate the thrown mode in context.
+Maximum Hit Points,Keep,максимальный запас здоровья,максимальное число пунктов здоровья,The generic Hit Points term does not capture the cap. BG1EE @12189 expresses the cap as a maximum.
+Missile Damage Resistance,Keep,Сопротивление метательному урону,,Previously verified in the InkGallery rerun.
+Slashing Damage Resistance,Keep,сопротивление рубящему урону,,Use сопротивление consistently for resistances. This form is attested under Slashing Resistance.
+Critical Hit Chance,Keep,вероятность критического удара,,Use the same critical-hit term as the BG1EE-based Critical Hit entry.
+Save vs. Petrification/Polymorph,Keep,спасбросок против окаменения/превращения,,Named combined category. BG1EE @10036 and @25926 attest both components.
+Save vs. Polymorph,Keep,спасбросок против превращения,,Preserve the separate qualifier when the source uses it.
+Magic Damage Resistance,Keep,сопротивление магическому урону,,A distinct statistic from Magic Resistance. Normalize the attested resistance phrase.
+Permanent until discharged,Discard,,,The duration depends on what is discharged. Translate the complete duration in context.
+Physical Damage Resistance,Keep,сопротивление физическому урону,,Normalize the SoD resistance phrase to the same Russian headword as other damage types.
+"Protection, Elemental (Fire)",Discard,,,A combination of spell spheres that belongs with the structured spell header.
+Speed Factor (melee),Shorten,,,Keep Speed Factor. Render the melee qualifier in context.
+Damage Type (ranged),Shorten,,,Keep Damage type. The SoD rendering бросок would incorrectly make all ranged attacks thrown.
+"Elemental (Earth), Summoning",Discard,,,A combination of spell spheres that belongs with the structured spell header.
+"Elemental (Fire), Summoning",Discard,,,A combination of spell spheres that belongs with the structured spell header.
+One exterior area,Discard,,,The observed поле зрения заклинателя loses the outdoor-area condition.
+Permanent until triggered,Discard,,,A duration phrase whose wording can follow the trigger and the sentence.
+Piercing Damage Resistance,Keep,сопротивление колющему урону,,Normalize the attested SoD form to the shared resistance terminology.
+Save vs. Petrification,Keep,спасбросок против окаменения,,Preserve the separate qualifier where the source uses it.
+Speed Factor (ranged),Shorten,,,Keep Speed Factor. The SoD rendering бросок would incorrectly make all ranged attacks thrown.
+Speed Factor (thrown),Shorten,,,Keep Speed Factor. Translate the thrown mode in context.
+Turn Undead Level,Keep,уровень изгнания нежити,,Specific ability statistic. Drop the incidental quotation marks.
+Weapon Speed Factor,Keep,фактор скорости оружия,,The weapon qualifier belongs to this named statistic.
+Saving Throw,Keep,спасбросок,,Established game rule term.
+Casting Time,Keep,время чтения,время чтения заклинания,Established spell header label in BG1EE and SoD.
+Equipped abilities,Keep,свойства экипировки,,Established item-statistics label.
+Proficiency Type,Keep,навык,,Established item-statistics label.
+Speed Factor,Keep,фактор скорости,,Established item-statistics label.
+Armor Class,Keep,класс защиты,,Established combat statistic.
+Per Level,Discard,,,An ordinary construction. Russian depends on whether this is a header formula or prose.
+Combat abilities,Keep,боевые возможности,,Established item-statistics label.
+Hit Points,Keep,пункты здоровья,,Attested in both sources. Inflect for Russian numbers and cases.
+Charge abilities,Keep,свойства зарядов,,Established item-statistics label.
+The caster,Discard,,,The sentence may need a noun or a reflexive construction.
+Caster Level,Keep,уровень заклинателя,,Established mechanic distinct from Spell Level.
+Dispel Magic,Keep,развеять магию,,BG1EE spell name. The same root works when this describes the action.
+Magic Resistance,Keep,сопротивление магии,,Established statistic distinct from Magic Damage Resistance.
+Damage type,Keep,тип урона,,Established item-statistics label.
+Critical Hit,Keep,критический удар,,Use the BG1EE preference for consistency with Critical Hit Chance.
+Attack Roll,Keep,бросок атаки,,Restore the nominative form from the attested set.
+Fire Damage,Keep,урон от огня,,Use the prevalent BG1EE damage phrase.
+Saving Throws,Keep,спасброски,,Explicit plural because the English plural changes both words.
+Fire Resistance,Keep,сопротивление огню,,Specific resistance. This leaves ordinary uses of fire flexible.
+Find Traps,Keep,поиск ловушек,название навыка или способности,Attested skill term in both releases.
+Long Sword,Keep,длинный меч,тип оружия или оружейный навык,Attested weapon category.
+Move Silently,Keep,тихое движение,название навыка,Attested skill label in both releases.
+Pick Pockets,Keep,карманная кража,название навыка,Attested skill label in both releases.
+Cold Damage,Keep,урон от холода,,Use the prevalent BG1EE damage phrase.
+Two-handed Sword,Keep,двуручный меч,тип оружия или оружейный навык,Attested weapon category.
+Flail/Morning Star,Keep,цеп/моргенштерн,,Preserve the combined proficiency label.
+Short Sword,Keep,короткий меч,тип оружия или оружейный навык,Attested weapon category.
+War Hammer,Keep,боевой молот,тип оружия или оружейный навык,Attested weapon category.
+Open Locks,Keep,взлом замков,название навыка,Attested skill label in both releases.
+Spell Immunity,Keep,иммунитет к заклинаниям,,Attested mechanic and spell name.
+Electrical Damage,Keep,урон от электричества,,Use the prevalent BG1EE damage phrase.
+Half Damage,Discard,,,The Russian construction depends on the sentence. The required half remains in the source.
+Level Drain,Keep,вытягивание уровней,,Verified against the named BG1EE entries @25924 and @26025.
+Cold Resistance,Keep,сопротивление холоду,,Established damage resistance.
+Poison Damage,Keep,урон от яда,,BG1EE attests this form. The SoD variant урон ядом describes the same type.
+Spell Level,Keep,уровень заклинаний,,Restore nominative. Inflect according to which spells the source describes.
+Magic Damage,Keep,магический урон,,Established damage type.
+Missile Damage,Keep,метательный урон,,Established damage type and consistent with Missile Damage Resistance.
+Movement Rate,Keep,скорость передвижения,,Established statistic.
+Spellcasting Failure,Keep,провал чтения заклинания,,When the source expresses a chance it supplies that meaning separately.
+Acid Damage,Keep,урон от кислоты,,BG1EE @12155 attests this wording. Use it consistently with other elemental damage types.
+Bastard Sword,Keep,полуторный меч,,Established weapon category where a literal translation would mislead.
+Damage Roll,Keep,бросок урона,,Restore the nominative form from the attested phrase.
+Special Abilities,Keep,особые возможности,раздел характеристик предмета,Use the localized label in that section.
+"Animal, Summoning",Discard,,,A combination of spell spheres that belongs with the structured spell header.
+Electrical Resistance,Keep,сопротивление электричеству,,Established damage resistance.
+Any School,Discard,,,General quantifier. The header and sentence establish how to render it.
+Detect Illusion,Keep,обнаружение иллюзий,название навыка или способности,Attested skill terminology.
+Physical Damage,Keep,физический урон,,Use the same damage terminology as in Physical Damage Resistance.
+Piercing Damage,Keep,колющий урон,,Established damage type.
+Elemental (Fire),Discard,,,A spell sphere value that could also be read as a creature type in prose.
+Movement Speed,Keep,скорость передвижения,,Alias of Movement Rate.
+Slashing Damage,Keep,рубящий урон,,Established damage type.
+Acid Resistance,Keep,сопротивление кислоте,,Established damage resistance.
+Critical Miss,Keep,критический промах,,Restore nominative from the attested inflected form.
+"Abjuration, Evocation",Shorten,,,The spell schools can be matched separately. Leave their order to the header.
+"Alteration, Evocation",Discard,,,The combined header uses Изменение while the standalone school generally uses Преобразование.
+"Combat, Plant",Discard,,,A combination of spell spheres that belongs with the structured spell header.
+Damage (melee),Discard,,,Ordinary label plus a qualifier. The item template can show the correct mode.
+"Divination, Alteration",Discard,,,This combination uses a contextual form of Alteration.
+"Guardian, Creation",Discard,,,A sphere combination with inconsistent Russian wording across the references.
+missile (crushing),Keep,метательный (дробящий),значение поля типа урона,Keep both modes in this observed compound damage type.
+"Necromancy, Conjuration",Discard,,,BG1EE uses Призывание here. The combined value belongs with the structured header.
+"Protection, Plant",Discard,,,A combination of spell spheres that belongs with the structured spell header.
+"Protection, Weather",Discard,,,A combination of spell spheres that belongs with the structured spell header.
+Set Traps,Keep,установка ловушек,название навыка или способности,Attested skill label.
+Slashing Resistance,Keep,сопротивление рубящему урону,,Alias of Slashing Damage Resistance.
+The creature,Discard,,,The observed one-creature wording introduces a quantity absent from the candidate surface form.
+"Abjuration, Enchantment",Discard,,,The reference drops Enchantment. The two school terms are available separately.
+Active abilities,Discard,,,The single observed form collapses this into Combat abilities. A new source may intend a different heading.
+"Alteration, Illusion",Discard,,,The combined header uses Изменение. Keep it in the structured spell examples.
+"Alteration, Necromancy",Discard,,,The combined header uses Изменение. Keep it in the structured spell examples.
+Backstab Multiplier,Keep,множитель удара в спину,,Specific rogue mechanic with a straightforward attested SoD label.
+Casting failure,Keep,провал чтения заклинания,если это строка характеристики с процентом допустимо «вероятность провала чтения заклинания»,Alias of Spellcasting Failure. The comment covers the attested percentage label.
+Casting Speed,Keep,скорость чтения заклинаний,,Specific statistic distinct from Casting Time.
+"Charm, Creation",Discard,,,A combination of spell spheres that belongs with the structured spell header.
+"Combat, Necromantic",Discard,,,A combination of spell spheres that belongs with the structured spell header.
+"Combat, Summoning",Discard,,,A combination of spell spheres that belongs with the structured spell header.
+"Conjuration/Summoning, Invocation/Evocation",Shorten,,,The two established slash forms can match independently.
+Creature touched,Discard,,,The observed translation loses the touch requirement. Translate from the source.
+Crushing Damage,Keep,дробящий урон,,Established damage type. Restore nominative.
+Damage (ranged),Discard,,,The observed бросок implies throwing and is too narrow.
+Damage (thrown),Discard,,,Ordinary label plus a qualifier. Leave the attack mode to context.
+Damage Resistance,Keep,сопротивление урону,,General game statistic. Specific resistance terms take precedence where they match.
+Electricity Resistance,Keep,сопротивление электричеству,,Alias of Electrical Resistance.
+Elemental (Earth),Discard,,,A spell sphere value that could also be read as a creature type in prose.
+"Evocation, Alteration",Discard,,,The combined header uses Изменение. Keep it in the structured spell examples.
+Passive abilities,Discard,,,The single observed form collapses this into Equipped abilities. Passive abilities can have a wider scope.
+Pick Locks,Keep,взлом замков,название навыка,Alias of Open Locks.
+"Protection, Necromantic",Discard,,,A combination of spell spheres that belongs with the structured spell header.
+The party,Discard,,,Can refer to a group or the player party. The model can select the right noun.
+Until triggered,Discard,,,Ordinary duration wording. The trigger determines the best wording.
+Weight,Discard,,,Ordinary noun with an established item template label.
+Duration,Discard,,,The spell header covers the label. General prose may use different constructions.
+Range,Discard,,,Can mean distance or a span of values. The spell header already supplies Дистанция.
+Level,Discard,,,A common noun for gameplay and spatial concepts. Keep specific phrases such as Caster Level.
+School,Discard,,,Generic word. The header identifies when it denotes a school of magic.
+Strength,Keep,сила,характеристика персонажа,One of the named ability scores.
+Requires,Discard,,,Ordinary verb. Requirements can be worded differently in labels and sentences.
+Creature,Discard,,,Can refer to a being or a creature type. A fixed noun adds little.
+None,Discard,,,Generic pronoun or field value that must follow its context.
+Damage,Discard,,,Too broad. Keep typed damage terms and the relevant statistics labels.
+Round,Keep,раунд,единица игрового времени или боя,The rule applies to rounds of time and combat.
+Caster,Discard,,,The glossary already covers Caster Level. The player-facing sentence can choose a noun or reflexive.
+THAC0,Keep,THAC0,,Preserve the engine's stat acronym and its capitalization.
+Type,Discard,,,Generic noun. Damage type supplies the reusable technical phrase.
+Special,Discard,,,Generic adjective with case and gender that depend on the label or noun.
+One-handed,Discard,,,Adjective shared by many nouns. The item template supplies the weapon label.
+Sphere,Discard,,,Can be a spell sphere or a geometric volume. Header context already supplies the correct field.
+Radius,Discard,,,A straightforward geometric term whose Russian phrasing depends on the field and sentence.
+Turn,Discard,,,Ordinary verb and noun overlap with the game time unit. Use the spell duration template for the unit.
+Abjuration,Keep,отречение,название школы магии,BG1EE and the general glossary agree.
+Two-handed,Discard,,,Adjective shared by many nouns. Keep named types such as Two-handed Sword.
+Instant,Discard,,,Scope as a duration is narrower than the dictionary matcher. The header covers мгновенно.
+Touch,Discard,,,A common verb and noun. The spell range header covers the field value.
+Neg.,Discard,,,An abbreviation meaningful only in its structured saving-throw field.
+slashing,Keep,рубящий,только как тип урона,Useful alone when the damage type appears without Damage.
+Conjuration/Summoning,Keep,призывание/вызывание,название школы магии,Canonical slash form seen throughout BG1EE.
+Missile,Discard,,,Can mean a projectile or describe a damage type. Keep Missile Damage and its resistance.
+crushing,Keep,дробящий,только как тип урона,Useful alone when the damage type appears without Damage.
+Alteration,Discard,,,BG1EE uses Преобразование alone and Изменение in combined headers. Leave the distinction to spell context.
+Necromancy,Keep,некромантия,название школы магии или самой некромантии,The term remains stable across the observed contexts.
+Enchantment/Charm,Keep,чародейство/очарование,название школы магии,Canonical slash form seen throughout BG1EE.
+Evocation,Keep,проявление,только как название школы магии,BG1EE consistently uses this for the named school.
+Permanent,Discard,,,Ordinary adjective or duration field value. Leave the grammatical choice to context.
+piercing,Keep,колющий,только как тип урона,Useful alone when the damage type appears without Damage.
+Intelligence,Keep,интеллект,характеристика персонажа,One of the named ability scores.
+Launcher,Discard,,,The item value is a compatible weapon. Оружие would be too broad for other uses of launcher.
+Invisibility,Keep,невидимость,игровой эффект или заклинание,Stable mechanic and matching spell name.
+Dexterity,Keep,ловкость,характеристика персонажа,One of the named ability scores.
+Divination,Keep,прорицание,название школы или сферы магии,Stable in the attested categories.
+Illusion/Phantasm,Keep,иллюзия/фантом,название школы магии,Canonical slash form seen throughout BG1EE.
+Quarterstaff,Keep,посох,тип оружия или оружейный навык,Specific localized weapon category.
+Combat,Discard,,,Can denote a spell sphere or combat in prose. The heading Combat abilities remains available.
+Crossbow,Keep,арбалет,тип оружия или оружейный навык,Stable in the proficiency and launcher fields.
+Confusion,Keep,замешательство,игровое состояние или название заклинания,BG1EE @12166 and SoD item descriptions agree.
+Axe,Discard,,,Ordinary weapon noun. The proficiency label is clear from the item field.
+Charisma,Keep,харизма,характеристика персонажа,One of the named ability scores.
+Protection,Discard,,,Common noun. A sphere label and a spell title can require different wording.
+Dagger,Discard,,,Ordinary weapon noun. The proficiency label is clear from the item field.
+Charm,Discard,,,The standalone form may be a name or refer to an effect or object. The slash school label remains available.
+Healing,Discard,,,Common word in descriptions. The sphere reading is specific to its header.
+Stun,Keep,оглушение,"состояние оглушения или эффект, который его вызывает",Keep distinct from the Deafness status.
+Blindness,Keep,ослепление,игровое состояние или заклинание,The base form works for the status and named spell.
+Bow,Discard,,,Can also mean a gesture or a verb. The launcher field establishes the weapon sense.
+Constitution,Keep,телосложение,характеристика персонажа,One of the named ability scores.
+Petrification,Keep,окаменение,игровое состояние или эффект,Restore nominative from the attested Russian inflections.
+Sling,Keep,праща,тип оружия или оружейный навык,Specific weapon terminology when the context is mechanical.
+Spear,Discard,,,Ordinary weapon noun. The proficiency label is clear from its field.
+Necromantic,Discard,,,The attested noun is a sphere label. Prose commonly needs an adjective.
+Summoning,Discard,,,Ordinary spell prose can require призыв or призывание. The slash school label remains available.
+Scimitar/Wakizashi/Ninjato,Keep,скимитар/вакизаши/ниндзя-то,,Keep the combined proficiency label.
+Wisdom,Keep,мудрость,характеристика персонажа,One of the named ability scores.
+Club,Discard,,,Generic weapon category with several nonweapon meanings.
+Dart,Keep,дротик,тип оружия или оружейный навык,Keep the distinct projectile weapon category.
+Haste,Keep,ускорение | Спешка,игровой эффект | только точное название заклинания,Use the BG1EE spell title from @12193 and @25687. Keep ускорение for the effect.
+Longbow,Keep,длинный лук,тип оружия или оружейный навык,Preserve the specific bow category.
+Scimitar/Wakizashi/Ninjatō,Keep,скимитар/вакизаши/ниндзя-то,,SoD spelling variant with the same localized proficiency label.
+Slow,Discard,,,The adjective and verb are common. A global noun gloss would interfere with other effects and spell names.
+Halberd,Keep,алебарда,тип оружия или оружейный навык,Stable weapon category.
+Invocation/Evocation,Keep,воплощение/проявление,название школы магии,Canonical slash form in BG1EE and SoD.
+Mace,Keep,булава,тип оружия или оружейный навык,Keep the specific weapon category.
+Paralysis,Keep,паралич,игровое состояние или эффект,Use the attested base noun rather than an inflected result.
+Shortbow,Keep,короткий лук,тип оружия или оружейный навык,Preserve the specific bow category.
+Cone,Discard,,,Ordinary geometric description. Its construction depends on the area and measurements.
+Conjuration,Discard,,,BG1EE uses both Призывание and Вызывание. The stable slash school form remains available.
+Deafness,Keep,глухота | Оглушение,игровое состояние | только точное название заклинания,Use глухота for the condition and Оглушение only for the named BG1EE spell @26409.
+Law,Discard,,,Порядок is an attested sphere name. Other meanings include law and an alignment component.
+Guardian,Discard,,,A sphere label or a creature role. Keep the spell sphere meaning in the header.
+Silence,Discard,,,Can be ordinary silence or a spell effect. The BG1EE spell title includes a radius.
+Katana,Keep,катана,тип оружия или оружейный навык,Stable localized weapon category.
+Usage,Discard,,,Generic label. The evidence includes different Russian forms.
+Animal,Discard,,,The observed plural is a sphere label. Prose can require a singular or adjective.
+Chaos,Discard,,,A sphere and a spell may share this word with ordinary prose.
+Invocation,Discard,,,BG1EE exhibits different standalone forms. Keep the attested slash school name.
+magic,Discard,,,The damage-field adjective could corrupt ordinary nouns. Keep Magic Damage and Magic Resistance.
+Wards,Discard,,,Опека is a spell sphere and a poor default for magical barriers in prose.
+Enchantment,Keep,чародейство,только как название школы магии,The school has stable wording. An item enchantment retains its contextual meaning.
+Fear,Discard,,,A status or ordinary emotion. The relevant spell title can differ from the generic status wording.
+Plant,Discard,,,The observed plural is a sphere label. The word is also an ordinary noun and verb.
+Elemental,Discard,,,Стихии describes the spell sphere. A creature can be an элементаль.
+fire,Discard,,,The observed instrumental form is specific to one damage field. Keep Fire Damage and Fire Resistance.
+Lore,Keep,Знание легенд,,Previously verified in the InkGallery rerun.
+Sun,Discard,,,The spell sphere label adds no useful instruction for the ordinary noun.
+acid,Discard,,,An ordinary noun or damage shorthand. Keep Acid Damage and Acid Resistance.
+All,Discard,,,Generic quantifier.
+Cube,Discard,,,Ordinary geometric description. The spell context determines the right construction.
+n/a,Discard,,,The meaning depends on the field. Preserve the appropriate absence or inapplicability.
+Negates,Discard,,,A saving-throw field value or an ordinary verb. The object matters in prose.
+Self,Discard,,,The range or area value may need на себя or заклинатель. The description can determine the form.
+Sight,Discard,,,The observed whole range label would corrupt incidental uses of sight. Keep Line of Sight.
+Thought,Discard,,,The observed sphere has conflicting evidence. The ordinary noun also occurs in spell prose.
+Travelers,Discard,,,Путешествия is a sphere name. In prose the word can name people.
+Unlimited,Discard,,,The observed особая loses the source meaning. Translate in context.
+Weather,Discard,,,The spell sphere label adds no useful instruction for the ordinary noun.
+Anti-magic,Keep,антимагия,по контексту допустимо прилагательное «антимагический»,BG1EE @17283 uses both the noun and adjective. Keep the term without the effect sentence.
+cold,Discard,,,Can name a sensation or modify a noun. Keep Cold Damage and Cold Resistance.
+Cursed,Discard,,,The Russian noun in one item label would force a part-of-speech change elsewhere.
+electrical,Discard,,,A broad adjective. Keep Electrical Damage and Electrical Resistance.
+Etherealness,Keep,бесплотность,игровое состояние или название способности,BG1EE @30725 gives the distinct effect name.
+Luck,Keep,удача,игровая характеристика или название заклинания,The localized stat or spell term agrees with the game use.
+missile/crushing,Keep,метательный/дробящий,значение поля типа урона,Preserve the attested compound damage-type label.
+missile/piercing,Keep,метательный/колющий,значение поля типа урона,Preserve the attested compound damage-type label.
+Numbers,Discard,,,Числа is a sphere name and an ordinary noun. The header supplies the context.
+random,Discard,,,The observed verbal phrase is local to a damage field. Other contexts may need an adjective.
+Stealth,Keep,скрытность,название навыка или игровой режим,Attested game skill terminology.
+War,Discard,,,Бой is an observed sphere translation. A literal war in the text requires different wording.
+Wings,Discard,,,Ordinary noun seen in a single item field.

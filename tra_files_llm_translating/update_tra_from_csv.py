@@ -10,19 +10,24 @@ import sys
 from pathlib import Path
 from typing import Dict, Optional
 from collections import defaultdict
+from functools import partial
 from tra_format import TraEntry, parse_tra, read_text, replace_entry
-from translation_common import (DIALOGUE_COLUMNS, TRANSLATION_COLUMNS, atomic_write,
-                                female_source, parse_reference, read_csv, validate_translation)
+from translation_common import (DEFAULT_MECHANICS_DICTIONARY, DIALOGUE_COLUMNS, TRANSLATION_COLUMNS,
+                                atomic_write, female_source, parse_reference, read_csv,
+                                validate_translation)
 
 
 
 class TraUpdater:
     """Updates TRA files with translations from CSV files."""
 
-    def __init__(self, tra_folder: str, csv_folder: str, output_folder: str = None):
+    def __init__(self, tra_folder: str, csv_folder: str, output_folder: str = None, *,
+                 mechanics_dict_file=DEFAULT_MECHANICS_DICTIONARY):
         self.tra_folder = Path(tra_folder)
         self.csv_folder = Path(csv_folder)
         self.output_folder = Path(output_folder) if output_folder else self.tra_folder
+        self._validate_translation = partial(validate_translation, allow_legacy=True,
+                                             mechanics_dict_file=mechanics_dict_file)
 
         # Translations storage: tra_filename -> @number -> {'male': text, 'female': text, 'neutral': text}
         self.translations = defaultdict(lambda: defaultdict(dict))
@@ -105,9 +110,9 @@ class TraUpdater:
             male = row['Russian_Male'] if combined else row['Dialogue_Text']
             female = row['Russian_Female'] if combined else male
             if combined:
-                validate_translation(row['Dialogue_Text'], male, f'{csv_file}:{line_id}/male', allow_legacy=True)
-                validate_translation(female_source(row, row['Dialogue_Text']), female,
-                                     f'{csv_file}:{line_id}/female', female=True, allow_legacy=True)
+                self._validate_translation(row['Dialogue_Text'], male, f'{csv_file}:{line_id}/male')
+                self._validate_translation(female_source(row, row['Dialogue_Text']), female,
+                                           f'{csv_file}:{line_id}/female', female=True)
             lines[line_id] = {'text': male, 'female_text': female, 'tra_ref': tra_ref,
                              'tra_file': tra_file, 'tra_number': tra_number,
                              'reference': row['Additional_Info'],
@@ -128,10 +133,9 @@ class TraUpdater:
                 if row['English_Text'].strip() and not male.strip():
                     print(f"Warning: retaining untranslated {row['Reference']}", file=sys.stderr)
                     continue
-            validate_translation(row['English_Text'], male, f"{unused_file}:{row['Reference']}/male",
-                                 allow_legacy=True)
-            validate_translation(female_source(row, row['English_Text']), female,
-                                 f"{unused_file}:{row['Reference']}/female", female=True, allow_legacy=True)
+            self._validate_translation(row['English_Text'], male, f"{unused_file}:{row['Reference']}/male")
+            self._validate_translation(female_source(row, row['English_Text']), female,
+                                       f"{unused_file}:{row['Reference']}/female", female=True)
             self._register(row['Reference'], male, female, unused_file)
 
     def parse_tra_file(self, tra_file: Path) -> Dict[int, TraEntry]:
@@ -153,10 +157,9 @@ class TraUpdater:
         for number in sorted(tra_translations, key=lambda n: original_entries[n].variants[0].start, reverse=True):
             data = tra_translations[number]
             entry = original_entries[number]
-            validate_translation(entry.variants[0].text, data['male'], f'{tra_file}:@{number}/male',
-                                 allow_legacy=True)
-            validate_translation(entry.variants[-1].text, data['female'], f'{tra_file}:@{number}/female',
-                                 female=True, allow_legacy=True)
+            self._validate_translation(entry.variants[0].text, data['male'], f'{tra_file}:@{number}/male')
+            self._validate_translation(entry.variants[-1].text, data['female'], f'{tra_file}:@{number}/female',
+                                       female=True)
             updated_content = replace_entry(updated_content, entry, data['male'], data['female'])
         if parse_tra(updated_content, allow_references=True, duplicate_policy='last').keys() != original_entries.keys():
             raise ValueError(f"{tra_file}: generated TRA entries differ from original")
@@ -199,13 +202,16 @@ def main():
     parser.add_argument('tra_folder', help='Folder containing original TRA files')
     parser.add_argument('csv_folder', help='Folder containing translated CSV files')
     parser.add_argument('--output', help='Output folder for updated TRA files (default: same as tra_folder)')
+    parser.add_argument('--mechanics-dictionary', type=Path, default=DEFAULT_MECHANICS_DICTIONARY,
+                        help='Mechanics dictionary used to translate the CSV files')
 
     args = parser.parse_args()
 
     updater = TraUpdater(
         tra_folder=args.tra_folder,
         csv_folder=args.csv_folder,
-        output_folder=args.output
+        output_folder=args.output,
+        mechanics_dict_file=args.mechanics_dictionary,
     )
 
     try:

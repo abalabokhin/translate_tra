@@ -1,6 +1,24 @@
 # Session handoff — start here
 
-## Stopped at mechanics glossary review
+## Spell names checkpoint
+
+The [mechanics dictionary](mechanics_dict.csv) includes 495 English spell names.
+The default priority is BG1EE and BG2EE, then SoD, IWDEE, and IWD2. BG1EE
+breaks ties when the target game is unknown. The dictionary matches English
+spell names case-sensitively. The prompt and TRA exporter support Russian
+«guillemets» around the matched names. `Deafness` is «Оглушение» as a spell
+name and глухота as a condition.
+
+**Next session needs the English `lang/en_US/dialog.tlk` or an equivalent
+TRA export for BG2EE and IWDEE.** The user will provide these from another PC.
+The two Russian repositories supplied corroborated shared names. Use the
+missing English tables to verify game-exclusive names and confirm any
+provisional cross-game alignments. The [spell-name review](reference/spell_name_review.csv)
+records regional forms and likely text errors, including the held BG2EE
+`Dispel Magic` entry @12145. Source links and versions are in the
+[README](README.md#localized-spell-names).
+
+## Mechanics glossary reviewed
 
 The [mechanics glossary collector](collect_mechanics_glossary.py) scanned 981
 paired item statistics blocks and 503 paired spell descriptions from BG1EE
@@ -11,20 +29,22 @@ observed Russian forms, and examples. Eighteen Russian suggestions are blank
 because the evidence was tied or missing. The collector reproduced the same
 CSV on rerun, and all 283 offline tests passed.
 
-The active [mechanics dictionary](mechanics_dict.csv) contains the two
-approved entries, `Lore` and `Missile Damage Resistance`. The
+The [row-by-row review](reference/mechanics_glossary_decisions.csv) kept 129
+terms in the active [mechanics dictionary](mechanics_dict.csv). It dropped
+context-dependent words and one-off effects or shortened them to terms such as
+`Anti-magic`. It checked doubtful SoD wording against BG1EE and distinguishes
+the `Deafness` condition (глухота) from the named spell (Оглушение). The
 [Sol 6.2 high rerun](experiments/translate_verify/20261210-inkgallery-sol62-high-mechanics/REPORT.md)
-used the intended BG1EE terms for both entries. The other 11 spell messages
-matched the earlier high-effort run verbatim.
+verified the initial two entries, `Lore` and `Missile Damage Resistance`.
+The other 11 spell messages matched the earlier high-effort run verbatim.
 
-1. Review the candidate CSV and add the approved entries to `mechanics_dict.csv`.
-2. After glossary review, translate all of InkGallery v1.5 with one-pass
-   `gpt-6.2-sol` at `high` effort, using both protagonist variants and the
-   existing scene-context CSVs. Use a fresh target folder for the high-effort
-   draft. Export and audit all 26 TRA files for coverage of the 595 eligible
-   entries. The three installer-only entries stay English.
+Translate all of InkGallery v1.5 with one-pass `gpt-6.2-sol` at `high` effort,
+using both protagonist variants and the existing scene-context CSVs. Use a
+fresh target folder for the high-effort draft. Export and audit all 26 TRA
+files for coverage of the 595 eligible entries. The three installer-only
+entries stay English.
 
-Run the full translation from the repository root after step 1 completes.
+Run the full translation from the repository root.
 
 ```bash
 venv/bin/python -B -u tra_files_llm_translating/translate_dialogs.py \

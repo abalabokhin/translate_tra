@@ -6,12 +6,17 @@ import os
 import re
 import tempfile
 from collections import Counter
+from functools import lru_cache
 from pathlib import Path
 from find_closest_item import statistics_section, statistics_parts, statistics_numbers
 
 DIALOGUE_COLUMNS = ['Actor', 'Line_ID', 'Predecessors', 'Dialogue_Text',
                     'TRA_Reference', 'Additional_Info']
 TRANSLATION_COLUMNS = ['Russian_Male', 'Russian_Female']
+DEFAULT_MECHANICS_DICTIONARY = Path(__file__).resolve().with_name('mechanics_dict.csv')
+SPELL_NAME_SCOPE = 'spell_name'
+RUSSIAN_TITLE_QUOTES = re.compile(r'«([^«»\r\n]+)»')
+TITLE_QUOTE_PAIRS = {'"': '"', '«': '»', '“': '”', '„': '”'}
 # Engine substitutions, printf substitutions, literal escapes and colour controls.
 # A percent sign directly after a number is prose ("5% Electric Resistance"),
 # not the start of a printf conversion such as "% E".
@@ -42,14 +47,54 @@ def expand_player1_tokens(text, *, female=False):
     return PLAYER1_TOKEN_PATTERN.sub(lambda match: PLAYER1_TOKENS[match[0].upper()][female], text)
 
 
-def validate_translation(source, translated, label='translation', *, female=False, allow_legacy=False):
+@lru_cache(maxsize=8)
+def _spell_name_index(path):
+    names = {}
+    with path.open(encoding='utf-8-sig', newline='') as handle:
+        for row in csv.reader(handle):
+            if len(row) > 3 and row[3].strip() == SPELL_NAME_SCOPE:
+                english, russian, context = (value.strip() for value in row[:3])
+                if english and russian:
+                    names.setdefault(english, []).append((russian, context))
+    pattern = None
+    if names:
+        alternatives = '|'.join(re.escape(name) for name in sorted(names, key=len, reverse=True))
+        pattern = re.compile(r'(?<!\w)(?:' + alternatives + r')(?!\w)')
+    return names, pattern
+
+
+def match_spell_names(text, mechanics_dict_file=DEFAULT_MECHANICS_DICTIONARY):
+    names, pattern = _spell_name_index(Path(mechanics_dict_file))
+    return [(m[0], names[m[0]]) for m in pattern.finditer(text)] if pattern else []
+
+
+def _added_spell_title_quotes(source, translated, mechanics_dict_file):
+    names, pattern = _spell_name_index(Path(mechanics_dict_file))
+    if pattern is None:
+        return 0
+    matched, existing = Counter(), Counter()
+    unquoted = 0
+    for match in pattern.finditer(source):
+        forms = {russian.casefold() for russian, _ in names[match[0]]}
+        matched.update(forms)
+        if (match.start() > 0 and match.end() < len(source)
+                and TITLE_QUOTE_PAIRS.get(source[match.start() - 1]) == source[match.end()]):
+            existing.update(forms)
+        else:
+            unquoted += 1
+    quoted = Counter(title.casefold() for title in RUSSIAN_TITLE_QUOTES.findall(translated))
+    return min(unquoted, sum(((matched & quoted) - existing).values()))
+
+
+def validate_translation(source, translated, label='translation', *, female=False, allow_legacy=False,
+                         mechanics_dict_file=DEFAULT_MECHANICS_DICTIONARY):
     """Validate new text against its expanded source, or old exports against the original."""
     if not (allow_legacy and isinstance(translated, str) and PLAYER1_TOKEN_PATTERN.search(translated)):
         source = expand_player1_tokens(source, female=female)
-    validate_text(source, translated, label)
+    validate_text(source, translated, label, mechanics_dict_file=mechanics_dict_file)
 
 
-def validate_text(source, translated, label='translation'):
+def validate_text(source, translated, label='translation', *, mechanics_dict_file=DEFAULT_MECHANICS_DICTIONARY):
     if not isinstance(translated, str):
         raise ValueError(f'{label}: expected a string')
     if bool(source.strip()) != bool(translated.strip()):
@@ -71,8 +116,13 @@ def validate_text(source, translated, label='translation'):
         if a.count(marker) != b.count(marker):
             raise ValueError(f'{label}: changed number of {marker!r} markers')
     quote_chars = '\"«»“”„'
-    if sum(source_layout.count(c) for c in quote_chars) != sum(translated_layout.count(c) for c in quote_chars):
-        raise ValueError(f'{label}: changed number of quotation marks')
+    extra = sum(translated_layout.count(c) - source_layout.count(c) for c in quote_chars)
+    if not extra:
+        return
+    if extra > 0 and extra % 2 == 0:
+        if extra // 2 <= _added_spell_title_quotes(source_layout, translated_layout, mechanics_dict_file):
+            return
+    raise ValueError(f'{label}: changed number of quotation marks')
 
 
 def parse_reference(value):

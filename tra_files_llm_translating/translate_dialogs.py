@@ -22,12 +22,12 @@ from find_closest_item import (DEFAULT_ENGLISH, DEFAULT_RUSSIAN, ITEM_INSTRUCTIO
                                ItemTemplateIndex, statistics_section)
 from find_closest_spell import SPELL_INSTRUCTION, SpellTemplateIndex, spell_header
 
-from translation_common import (DIALOGUE_COLUMNS, TRANSLATION_COLUMNS, expand_player1_tokens,
-                                female_source, merge_dialogue_rows, parse_reference, read_csv,
+from translation_common import (DEFAULT_MECHANICS_DICTIONARY, DIALOGUE_COLUMNS, SPELL_NAME_SCOPE,
+                                TRANSLATION_COLUMNS, expand_player1_tokens, female_source,
+                                match_spell_names, merge_dialogue_rows, parse_reference, read_csv,
                                 strict_json, validate_translation, write_csv)
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-DEFAULT_MECHANICS_DICTIONARY = SCRIPT_DIR / 'mechanics_dict.csv'
 MECHANICS_GLOSSARY_INSTRUCTION = (
     'Apply these terms to the specified scope of the specified English variant when they '
     'denote game mechanics. Inflect the Russian forms naturally. In this scope, the '
@@ -92,9 +92,13 @@ become "Это ты его победила". Keep explicit distinctions when th
 e.g. the contempt in "Worthless male/female!" or the kinship in "son/daughter".
 Any engine token still present in the English, including bare gender tags such as <MALEFEMALE>
 and <HESHE>, stays verbatim. Those tags can refer to an actor other than Player1.
-Outside item STATISTICS sections, keep exactly the same number of quotation-mark characters
-as in the corresponding source text. Do not add quotation marks around book titles, proper names or interjections
-that are unquoted in English. Preserve existing quoted passages, including narration's
+Outside item STATISTICS sections, preserve the source's quotation marks except for spell titles
+listed in spell_names for english, or spell_names_female when english_female differs. When a
+matched term names the spell, use its first listed Russian title in «guillemets», even if the
+English title was unquoted. Use a listed game-specific alternative if the source establishes that
+game. These titles take precedence only for spell names. Translate ordinary uses and status
+effects by context.
+Preserve existing quoted passages, including narration's
 outer quotes. JSON string delimiters and escaping are transport syntax, not text quotation marks.
 For item descriptions containing a STATISTICS heading, apply the supplied item statistics
 instructions and paired example ONLY to that section. Statistics may adopt the reference's
@@ -160,8 +164,9 @@ class DialogTranslator:
         self.test_mode = test_mode
         self.actors = self._load_actors()
         self.dictionary = self._load_dictionary(self.dict_file)
-        self.mechanics_dictionary = self._load_dictionary(
-            Path(mechanics_dict_file) if mechanics_dict_file is not None else DEFAULT_MECHANICS_DICTIONARY)
+        self.mechanics_dict_file = (Path(mechanics_dict_file) if mechanics_dict_file is not None
+                                    else DEFAULT_MECHANICS_DICTIONARY)
+        self.mechanics_dictionary = self._load_dictionary(self.mechanics_dict_file, mechanics=True)
         self.item_templates = item_templates
         self.item_reference_english = item_reference_english or DEFAULT_ENGLISH
         self.item_reference_russian = item_reference_russian or DEFAULT_RUSSIAN
@@ -196,6 +201,13 @@ class DialogTranslator:
     def _add_mechanics_glossary(self, line, suffix=''):
         source_key = 'english' + suffix
         english = line[source_key]
+        spell_names = match_spell_names(english, self.mechanics_dict_file)
+        if spell_names:
+            line['spell_names' + suffix] = {
+                term: [f'«{russian}» ({context})' if context else f'«{russian}»'
+                       for russian, context in translations]
+                for term, translations in spell_names
+            }
         statistics = statistics_section(english)
         if line.get('text_type', '').strip().casefold().startswith('spell_') or spell_header(english):
             text, scope = english, 'spell terms used as game mechanics'
@@ -224,7 +236,7 @@ class DialogTranslator:
         return actors
     
     @staticmethod
-    def _load_dictionary(path: Path) -> Dict[str, List[Tuple[str, str]]]:
+    def _load_dictionary(path: Path, *, mechanics=False) -> Dict[str, List[Tuple[str, str]]]:
         """Load a glossary CSV.
         Returns dict mapping English -> list of (Russian translation, Russian comment) tuples
         Supports multiple translations for the same word with different contexts
@@ -235,6 +247,8 @@ class DialogTranslator:
         with path.open('r', encoding='utf-8-sig', newline='') as f:
             reader = csv.reader(f)
             for row in reader:
+                if mechanics and len(row) > 3 and row[3].strip() == SPELL_NAME_SCOPE:
+                    continue
                 if len(row) >= 2 and row[0].strip() and row[1].strip():
                     english = row[0].strip()
                     russian = row[1].strip()
@@ -590,7 +604,8 @@ class DialogTranslator:
                     'required': ids, 'properties': {i: {'type': 'string'} for i in ids}}}}
 
     @staticmethod
-    def _parse_translation(translation_text, rows, female=False):
+    def _parse_translation(translation_text, rows, female=False, *,
+                           mechanics_dict_file=DEFAULT_MECHANICS_DICTIONARY):
         result = strict_json(translation_text)
         if not isinstance(result, dict) or set(result) != {'translations'}:
             raise ValueError('Expected one JSON object containing only translations')
@@ -603,7 +618,8 @@ class DialogTranslator:
         for i, row in enumerate(rows[1:], 1):
             source = dict(zip(rows[0], row))
             text = female_source(source, row[3]) if female else row[3]
-            validate_translation(text, values[str(i)], f'line {i}', female=female)
+            validate_translation(text, values[str(i)], f'line {i}', female=female,
+                                 mechanics_dict_file=mechanics_dict_file)
         return values
 
     def _both_request(self, csv_content, rows, actor_info, dict_context, standalone=False):
@@ -657,7 +673,7 @@ class DialogTranslator:
         return json.dumps(data, ensure_ascii=False), schema
 
     @staticmethod
-    def _parse_both(translation_text, rows):
+    def _parse_both(translation_text, rows, *, mechanics_dict_file=DEFAULT_MECHANICS_DICTIONARY):
         data = strict_json(translation_text)
         if not isinstance(data, dict) or set(data) != {'translations'}:
             raise ValueError('Expected only translations')
@@ -676,7 +692,7 @@ class DialogTranslator:
             payload = {'translations': {key: pair[gender] for key, pair in values.items()
                                        if gender != 'female' or key not in empty}}
             result[gender] = DialogTranslator._parse_translation(
-                json.dumps(payload), rows, female=gender == 'female')
+                json.dumps(payload), rows, female=gender == 'female', mechanics_dict_file=mechanics_dict_file)
         return result['male'], result['female']
 
     def _translate_rows(self, csv_content, rows, actor_info, dict_context, csv_file, standalone=False):
@@ -685,7 +701,7 @@ class DialogTranslator:
             prompt, schema = self._both_request(csv_content, rows, actor_info, dict_context, standalone)
             reply = self._call_model(prompt, schema, csv_file, 'both')
             try:
-                return self._parse_both(reply, rows)
+                return self._parse_both(reply, rows, mechanics_dict_file=self.mechanics_dict_file)
             except ValueError as exc:
                 raw = self.target_folder / f'{csv_file.stem}.both.rejected.txt'
                 raw.write_text(reply, encoding='utf-8')
@@ -722,7 +738,8 @@ class DialogTranslator:
     def _parse_or_keep(self, translation_text, rows, csv_file: Path, female=False):
         """Validate a reply; on failure keep the raw reply for diagnosis (no retry)."""
         try:
-            return self._parse_translation(translation_text, rows, female=female)
+            return self._parse_translation(translation_text, rows, female=female,
+                                           mechanics_dict_file=self.mechanics_dict_file)
         except ValueError as exc:
             raw = self._rejected_path(csv_file, female)
             try:
@@ -772,9 +789,10 @@ class DialogTranslator:
                 pair = row[3], female_source(current, row[3])
                 if pair != original:
                     raise ValueError(f'{csv_file}: source text differs from existing translation in {origin}')
-                validate_translation(pair[0], old_male, f'{origin} reused male {row[5]}', allow_legacy=True)
+                validate_translation(pair[0], old_male, f'{origin} reused male {row[5]}',
+                                     allow_legacy=True, mechanics_dict_file=self.mechanics_dict_file)
                 validate_translation(pair[1], old_female, f'{origin} reused female {row[5]}',
-                                     female=True, allow_legacy=True)
+                                     female=True, allow_legacy=True, mechanics_dict_file=self.mechanics_dict_file)
                 male[str(i)], female[str(i)] = old_male, old_female
             self._save_translation_result(male, self.target_folder / csv_file.name, rows, female)
             self._write_shared_strings_review(csv_file, rows, male, female)
@@ -812,9 +830,9 @@ class DialogTranslator:
                 if old_sources != current_sources:
                     raise ValueError(f"{csv_file}: source text differs from existing translation in {source} for {row[5]}")
                 validate_translation(current_sources[0], old_male, f'{source} reused male {row[5]}',
-                                     allow_legacy=True)
+                                     allow_legacy=True, mechanics_dict_file=self.mechanics_dict_file)
                 validate_translation(current_sources[1], old_female, f'{source} reused female {row[5]}',
-                                     female=True, allow_legacy=True)
+                                     female=True, allow_legacy=True, mechanics_dict_file=self.mechanics_dict_file)
                 male[str(i)], female[str(i)] = old_male, old_female
                 sources.add(source)
         if sources:

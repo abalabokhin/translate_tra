@@ -627,6 +627,36 @@ attested damage phrases to dictionary forms. Ties and terms with no plausible
 paired Russian wording have a blank suggestion. Review the candidates before
 adding approved rows to `mechanics_dict.csv`.
 
+The [glossary decisions](reference/mechanics_glossary_decisions.csv) record the
+review of all 268 generated candidates and the context for approved forms.
+Check base-game terminology when SoD wording differs or changes the mechanics.
+
+#### Localized spell names
+
+Rows with `spell_name` in column four of `mechanics_dict.csv` are
+case-sensitive English spell names. Column three gives translation context,
+and column five records game and string reference. The prompt applies these
+names in dialogue and descriptions when they refer to a spell and encloses the
+Russian title in «guillemets». Existing quote checks allow these extra title
+pairs. If you used a custom `--mechanics-dictionary` to translate, give the
+same path to `update_tra_from_csv.py`.
+
+The first rendering is preferred when the source gives no game context.
+Priority follows BG1EE/BG2EE, SoD, IWDEE, and IWD2, with BG1EE the default tie
+breaker. The [spell-name review](reference/spell_name_review.csv) records
+different Russian renderings and likely errors.
+
+- BG1EE spell descriptions use the bundled English and Russian TRA files.
+- SoD and IWD2 use paired English and Russian description strings.
+  [SoD source](https://github.com/abalabokhin/sod_rus/tree/f249846bcb61d64616a9544afe76c6fe07ff1f95/sodrus/tra)
+  · [IWD2 source](https://github.com/abalabokhin/iwd2_rus/tree/1c75b36942a9c448513a24234a1f879cd3c0d6ee/iwd2tra)
+- BG2EE and IWDEE currently corroborate shared names by matching string
+  references and titles or comparing the corresponding spell descriptions.
+  Their full English string tables are needed for exclusive names and
+  verification across each game.
+  [BG2EE Russian source](https://github.com/EugVV/BG2EE-russian/tree/0fdb1ba51977175187a8a24a5a9923a794fc11b4/bg2eer/tra)
+  · [IWDEE Russian source](https://github.com/EugVV/IWDEE-russian/tree/c88cc755fd60af1a928a7082028d701b1734bb0c/iwdeetra/tra)
+
 CSVs are processed sequentially. `--resume` skips a source CSV if a same-name
 file already exists in the target folder, including the legacy unused-lines CSV.
 This is deliberately a filename check: it does not inspect the output, compare

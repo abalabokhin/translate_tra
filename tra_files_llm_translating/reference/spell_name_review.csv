@@ -1,0 +1,129 @@
+English,Observed Russian,Reference,Preferred Russian,Decision,Note
+Absolute Immunity,Абсолютная неуязвимость,BG1EE:@26660 | BG2EE:@7620 | IWD2:@7620,Абсолютная неуязвимость,Kept,Game-specific wording
+Absolute Immunity,Полная неуязвимость,IWDEE:@7620,Абсолютная неуязвимость,Kept,Game-specific wording
+Black Blade of Disaster,Чёрный клинок несчастья,BG1EE:@26669 | BG2EE:@7852 | IWD2:@7852,Чёрный клинок несчастья,Kept,Game-specific wording
+Black Blade of Disaster,Чёрный меч беды,IWDEE:@7852,Чёрный клинок несчастья,Kept,Game-specific wording
+Blindness,Ослепление,BG1EE:@6622 | BG2EE:@6622 | IWD2:@6622,Ослепление,Kept,Game-specific wording
+Blindness,Слепота,IWDEE:@6622,Ослепление,Kept,Game-specific wording
+Breach,Пролом,BG1EE:@26514 | BG2EE:@25915 | IWD2:@25915,Пролом,Kept,Game-specific wording
+Breach,Брешь,IWDEE:@25915,Пролом,Kept,Game-specific wording
+Chain Contingency,Цепь случайностей,BG1EE:@26663 | IWDEE:@26330,Цепь случайностей,Kept,Game-specific wording
+Chain Contingency,Цепная последовательность,IWD2:@26330,Цепь случайностей,Kept,Game-specific wording
+Chaotic Commands,Хаотичные приказы,BG1EE:@22904 | BG2EE:@22904 | IWD2:@22904,Хаотичные приказы,Kept,Game-specific wording
+Chaotic Commands,Хаотичные команды,IWDEE:@22904,Хаотичные приказы,Kept,Game-specific wording
+Charm Person,Очаровать персонажа,BG1EE:@12165 | BG2EE:@12165 | IWD2:@12165,Очаровать персонажа,Kept,Game-specific wording
+Charm Person,Очаровать персону,IWDEE:@12165,Очаровать персонажа,Kept,Game-specific wording
+Chromatic Orb,Цветная сфера,BG1EE:@12174 | BG2EE:@12174 | IWD2:@12174,Цветная сфера,Kept,Game-specific wording
+Chromatic Orb,Цветной шар,IWDEE:@12174,Цветная сфера,Kept,Game-specific wording
+Cloudkill,Облако-убийца,BG1EE:@12175 | BG2EE:@12175 | IWD2:@12175,Облако-убийца,Kept,Game-specific wording
+Cloudkill,Облако смерти,IWDEE:@12175,Облако-убийца,Kept,Game-specific wording
+Command,Повеление,BG1EE:@12224 | BG2EE:@12224 | IWD2:@12224,Повеление,Kept,Game-specific wording
+Command,Приказ,IWDEE:@12224,Повеление,Kept,Game-specific wording
+Contagion,Инфекция,BG1EE:@26452 | IWD2:@732,Инфекция,Kept,Game-specific wording
+Contagion,Наслать болезнь,IWDEE:@21478,Инфекция,Kept,Game-specific wording
+Cure Critical Wounds,Исцеление критических ран,BG1EE:@18729 | BG2EE:@18729 | IWD2:@7954,Исцеление критических ран,Kept,Game-specific wording
+Cure Critical Wounds,Лечение критических ран,IWDEE:@18729,Исцеление критических ран,Kept,Game-specific wording
+Cure Light Wounds,Исцеление лёгких ран,BG1EE:@12323 | BG2EE:@12323 | IWD2:@12323,Исцеление лёгких ран,Kept,Game-specific wording
+Cure Light Wounds,Лечение лёгких ран,IWDEE:@12323,Исцеление лёгких ран,Kept,Game-specific wording
+Cure Medium Wounds,Исцеление средних ран,BG1EE:@26192 | BG2EE:@3807 | IWD2:@3807,Исцеление средних ран,Kept,Game-specific wording
+Cure Medium Wounds,Лечение средних ран,IWDEE:@3807,Исцеление средних ран,Kept,Game-specific wording
+Cure Serious Wounds,Исцеление серьёзных ран,BG1EE:@12325 | BG2EE:@12325 | IWD2:@12325,Исцеление серьёзных ран,Kept,Game-specific wording
+Cure Serious Wounds,Лечение серьёзных ран,IWDEE:@12325,Исцеление серьёзных ран,Kept,Game-specific wording
+Death Ward,Ограждение от смерти,BG1EE:@26212 | BG2EE:@5790 | IWD2:@5790,Ограждение от смерти,Kept,Game-specific wording
+Death Ward,Защита от смерти,IWDEE:@5790,Ограждение от смерти,Kept,Game-specific wording
+Detect Evil,Обнаружение зла,BG1EE:@12160 | BG2EE:@12160 | IWD2:@12160,Обнаружение зла,Kept,Game-specific wording
+Detect Evil,Обнаружить зло,IWDEE:@12160,Обнаружение зла,Kept,Game-specific wording
+Dispel Magic,Развеять магию,BG1EE:@12145 | BG2EE:@12199 | IWDEE:@12145 | IWD2:@12145,Развеять магию,Kept,Game-specific wording
+Dispel Magic,Снять магию,BG2EE:@12145,Развеять магию,Held,BG2EE @12145 differs from other BG2EE records and also matches the established Remove Magic title. Held for English-table verification.
+Draw Upon Holy Might,Призыв священной мощи,BG1EE:@12320 | BG2EE:@12320 | IWD2:@12320,Призыв священной мощи,Kept,Game-specific wording
+Draw Upon Holy Might,Призыв святой силы,IWDEE:@12320,Призыв священной мощи,Kept,Game-specific wording
+Energy Drain,Отток энергии,BG1EE:@26667 | BG2EE:@26357 | IWD2:@26357,Отток энергии,Kept,Game-specific wording
+Energy Drain,Высасывание сил,IWDEE:@26357,Отток энергии,Kept,Game-specific wording
+Exaltation,Экзальтация,IWDEE:@6621,Экзальтация,Kept,Game-specific wording
+Exaltation,Возвышение,IWD2:@6621,Экзальтация,Kept,Game-specific wording
+Faerie Fire,Волшебный огонь,SoD:@52369,Волшебный огонь,Kept,Game-specific wording
+Faerie Fire,Огонь фей,IWD2:@16977,Волшебный огонь,Kept,Game-specific wording
+Flame Strike,Удар пламени,BG1EE:@12319 | BG2EE:@12319 | IWD2:@12319,Удар пламени,Kept,Game-specific wording
+Flame Strike,Огненный удар,IWDEE:@12319,Удар пламени,Kept,Game-specific wording
+Ghost Armor,Призрачные доспехи,BG1EE:@12153 | BG2EE:@12153 | IWD2:@12153,Призрачные доспехи,Kept,Game-specific wording
+Ghost Armor,Призрачный доспех,IWDEE:@12153,Призрачные доспехи,Kept,Game-specific wording
+Glyph of Warding,Охранный символ,BG1EE:@12200 | BG2EE:@12200 | IWD2:@12200,Охранный символ,Kept,Game-specific wording
+Glyph of Warding,Символ защиты,IWDEE:@12200,Охранный символ,Kept,Game-specific wording
+Goodberry,Ягоды,BG1EE:@12327 | BG2EE:@12327,Ягоды,Kept,Game-specific wording
+Goodberry,Ягода жизни,IWDEE:@12327,Ягоды,Kept,Game-specific wording
+Goodberry,Ягода,IWD2:@12327,Ягоды,Kept,Game-specific wording
+Greater Command,Великое повеление,BG1EE:@26248 | BG2EE:@6939 | IWD2:@6939,Великое повеление,Kept,Game-specific wording
+Greater Command,Великий приказ,IWDEE:@6939,Великое повеление,Kept,Game-specific wording
+Hold Person,Удержание персонажа,BG1EE:@12170 | BG2EE:@12170 | IWD2:@12170,Удержание персонажа,Kept,Game-specific wording
+Hold Person,Удержать персону,IWDEE:@12170,Удержание персонажа,Kept,Game-specific wording
+Holy Smite,Святой удар,BG1EE:@26188 | BG2EE:@3963 | IWD2:@3963,Святой удар,Kept,Game-specific wording
+Holy Smite,Святая кара,IWDEE:@3963,Святой удар,Kept,Game-specific wording
+Holy Sword,Священный меч,BG2EE:@6925,Священный меч,Kept,Game-specific wording
+Holy Sword,Святой меч,IWDEE:@6925 | IWD2:@6925,Священный меч,Kept,Game-specific wording
+Horrid Wilting,Ужасное увядание Аби-Далзима,BG2EE:@7680,Ужасное увядание Аби-Далзима,Kept,Game-specific wording
+Horrid Wilting,Жуткое увядание Аби-Дальзима,IWDEE:@7680,Ужасное увядание Аби-Далзима,Kept,Game-specific wording
+Horrid Wilting,Жуткое увядание,IWD2:@7680,Ужасное увядание Аби-Далзима,Kept,Game-specific wording
+Improved Mantle,Улучшенная мантия,BG1EE:@26638 | BG2EE:@7618 | IWD2:@7618,Улучшенная мантия,Kept,Game-specific wording
+Improved Mantle,Улучшенный кокон,IWDEE:@7618,Улучшенная мантия,Kept,Game-specific wording
+Insect Plague,Рой насекомых,BG1EE:@26258 | IWD2:@7978,Рой насекомых,Kept,Game-specific wording
+Insect Plague,Нашествие насекомых,IWDEE:@7978,Рой насекомых,Kept,Game-specific wording
+Khelben's Warding Whip,Защитный хлыст Хелбена,BG1EE:@26600 | BG2EE:@25948 | IWD2:@25948,Защитный хлыст Хелбена,Kept,Game-specific wording
+Khelben's Warding Whip,Охранный хлыст Хелбена,IWDEE:@25948,Защитный хлыст Хелбена,Kept,Game-specific wording
+Lightning Bolt,Разряд молнии,BG1EE:@12179 | BG2EE:@12179 | IWD2:@12179,Разряд молнии,Kept,Game-specific wording
+Lightning Bolt,Молния,IWDEE:@12179,Разряд молнии,Kept,Game-specific wording
+Mantle,Мантия,BG1EE:@26604 | BG2EE:@7613 | IWD2:@7613,Мантия,Kept,Game-specific wording
+Mantle,Кокон,IWDEE:@7613,Мантия,Kept,Game-specific wording
+Mental Domination,Подчинения разума,BG1EE:@22619,Подчинение разума,Held,Likely wrong case in the standalone title. The glossary uses the attested nominative form.
+Mental Domination,Подчинение разума,BG2EE:@22619 | IWD2:@22619,Подчинение разума,Kept,Game-specific wording
+Minor Spell Turning,Малое обращение заклинаний,BG1EE:@26544 | BG2EE:@10851 | IWD2:@10851,Малое обращение заклинаний,Kept,Game-specific wording
+Minor Spell Turning,Малое отражение заклинаний,IWDEE:@10851,Малое обращение заклинаний,Kept,Game-specific wording
+Mislead,Заблуждение,BG1EE:@26568 | BG2EE:@25933 | IWD2:@25933,Заблуждение,Kept,Game-specific wording
+Mislead,Путаница,IWDEE:@25933,Заблуждение,Kept,Game-specific wording
+Neutralize Poison,Нейтрализация яда,BG1EE:@17646 | BG2EE:@17646 | IWD2:@17646,Нейтрализация яда,Kept,Game-specific wording
+Neutralize Poison,Нейтрализовать яд,IWDEE:@17646,Нейтрализация яда,Kept,Game-specific wording
+Pierce Magic,Пронзание магии,BG1EE:@26571,Пронзание магии,Kept,Game-specific wording
+Pierce Magic,Пронзающая магия,BG2EE:@25935 | IWD2:@25935,Пронзание магии,Kept,Game-specific wording
+Polymorph Other,Превращение другого,BG1EE:@22311 | BG2EE:@22311 | IWD2:@22311,Превращение другого,Kept,Game-specific wording
+Polymorph Other,Превратить другого,IWDEE:@22311,Превращение другого,Kept,Game-specific wording
+Project Image,Проекция образа,BG1EE:@26597 | BG2EE:@25945 | IWD2:@25945,Проекция образа,Kept,Game-specific wording
+Project Image,Проекция,IWDEE:@25945,Проекция образа,Kept,Game-specific wording
+Protection From Petrification,Защита от окаменения,BG1EE:@12150 | BG2EE:@12150 | IWDEE:@12150,Защита от окаменения,Kept,Game-specific wording
+Protection From Petrification,Защита то окаменения,IWD2:@12150,Защита от окаменения,Held,Likely transposition of the letters in the preposition. The glossary uses the BG form.
+Ray of Enfeeblement,Луч слабости,BG1EE:@26406 | BG2EE:@7726 | IWD2:@7726,Луч слабости,Kept,Game-specific wording
+Ray of Enfeeblement,Луч ослабления,IWDEE:@7726,Луч слабости,Kept,Game-specific wording
+Remove Disease,Излечить болезнь,IWDEE:@18613,Излечить болезнь,Kept,Game-specific wording
+Remove Disease,Излечение болезни,IWD2:@18613,Излечить болезнь,Kept,Game-specific wording
+Reveal Magic,Распознание магии,BG2EE:@25870 | IWD2:@25870,Распознание магии,Kept,Game-specific wording
+Reveal Magic,Показать магию,IWDEE:@25870,Распознание магии,Kept,Game-specific wording
+Shadow Door,Теневая дверь,BG1EE:@12143 | BG2EE:@12143 | IWD2:@12143,Теневая дверь,Kept,Game-specific wording
+Shadow Door,Дверь тени,IWDEE:@12143,Теневая дверь,Kept,Game-specific wording
+Shapechange,Перевоплощение,BG1EE:@26671 | BG2EE:@26362 | IWD2:@26362,Перевоплощение,Kept,Game-specific wording
+Shapechange,Изменение формы,IWDEE:@26362,Перевоплощение,Kept,Game-specific wording
+Shield of the Archons,Щит Архонов,BG1EE:@26287 | BG2EE:@11015 | IWD2:@11015,Щит Архонов,Kept,Game-specific wording
+Shield of the Archons,Щит архонтов,IWDEE:@11015,Щит Архонов,Kept,Game-specific wording
+Spell Invulnerability,Неуязвимость к магии,BG2EE:@26296,Неуязвимость к магии,Kept,Game-specific wording
+Spell Invulnerability,Неуязвимость к заклинаниям,IWDEE:@26296 | IWD2:@26296,Неуязвимость к магии,Kept,Game-specific wording
+Spell Thrust,Прокол заклинания,BG1EE:@26436 | BG2EE:@25874 | IWD2:@25874,Прокол заклинания,Kept,Game-specific wording
+Spell Thrust,Прорыв заклинания,IWDEE:@25874,Прокол заклинания,Kept,Game-specific wording
+Spell Turning,Обращение заклинаний,BG1EE:@26592 | BG2EE:@10872 | IWD2:@10872,Обращение заклинаний,Kept,Game-specific wording
+Spell Turning,Отражение заклинаний,IWDEE:@10872,Обращение заклинаний,Kept,Game-specific wording
+Spellstrike,Удар по заклинаниям,BG1EE:@26657 | BG2EE:@26315 | IWD2:@26315,Удар по заклинаниям,Kept,Game-specific wording
+Spellstrike,Магудар,IWDEE:@26315,Удар по заклинаниям,Kept,Game-specific wording
+Spider Spawn,Порождение пауков,BG1EE:@26476 | IWD2:@29208,Порождение пауков,Kept,Game-specific wording
+Spider Spawn,Наплодить пауков,IWDEE:@29208,Порождение пауков,Kept,Game-specific wording
+Spirit Armor,Духовные доспехи,BG1EE:@22609 | BG2EE:@22609 | IWD2:@22609,Духовные доспехи,Kept,Game-specific wording
+Spirit Armor,Духовный доспех,IWDEE:@22609,Духовные доспехи,Kept,Game-specific wording
+Spook,Привидение,BG1EE:@26380,Привидение,Kept,Game-specific wording
+Spook,Приведение,IWD2:@486,Привидение,Held,Likely one-letter typo in the Russian noun. The glossary uses the BG form.
+Summon Cow,Вызов коровы,BG1EE:@10137 | BG2EE:@10137 | IWD2:@10137,Вызов коровы,Kept,Game-specific wording
+Summon Cow,Вызвать корову,IWDEE:@10137,Вызов коровы,Kept,Game-specific wording
+Summon Hakeashar,Вызов хейкашара,BG1EE:@26620 | IWD2:@29220,Вызов хейкашара,Kept,Game-specific wording
+Summon Hakeashar,Вызов хакишара,IWDEE:@29220,Вызов хейкашара,Kept,Game-specific wording
+Undead Ward,Оберег от нежити,IWDEE:@24247,Оберег от нежити,Kept,Game-specific wording
+Undead Ward,Ограждение от нежити,IWD2:@24247,Оберег от нежити,Kept,Game-specific wording
+Unholy Blight,Дьявольская порча,BG1EE:@26190 | BG2EE:@4350 | IWD2:@4350,Дьявольская порча,Kept,Game-specific wording
+Unholy Blight,Порча,IWDEE:@4350,Дьявольская порча,Kept,Game-specific wording
+Unholy Word,Дьявольское слово,BG1EE:@26313,Дьявольское слово,Kept,Game-specific wording
+Unholy Word,Нечистое Слово,IWD2:@39416,Дьявольское слово,Kept,Game-specific wording
+Wyvern Call,Вызов виверны,BG1EE:@26580 | BG2EE:@24786,Вызов виверны,Kept,Game-specific wording
+Wyvern Call,Призыв виверны,IWDEE:@24786 | IWD2:@24786,Вызов виверны,Kept,Game-specific wording
