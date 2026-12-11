@@ -1,0 +1,1394 @@
+{
+  "paired_spells": 486,
+  "skipped_unpaired": [],
+  "english": [
+    {
+      "field": "area of effect",
+      "keyword": "Area of Effect",
+      "spells": 486
+    },
+    {
+      "field": "casting time",
+      "keyword": "Casting Time",
+      "spells": 486
+    },
+    {
+      "field": "duration",
+      "keyword": "Duration",
+      "spells": 486
+    },
+    {
+      "field": "level",
+      "keyword": "Level",
+      "spells": 484
+    },
+    {
+      "field": "range",
+      "keyword": "Range",
+      "spells": 486
+    },
+    {
+      "field": "saving throw",
+      "keyword": "Saving Throw",
+      "spells": 486
+    },
+    {
+      "field": "school",
+      "keyword": "School",
+      "spells": 484
+    },
+    {
+      "field": "sphere",
+      "keyword": "Sphere",
+      "spells": 167
+    }
+  ],
+  "russian": [
+    {
+      "field": "area of effect",
+      "keyword": "Зона действия",
+      "spells": 486
+    },
+    {
+      "field": "casting time",
+      "keyword": "Время чтения",
+      "spells": 486
+    },
+    {
+      "field": "duration",
+      "keyword": "Длительность",
+      "spells": 486
+    },
+    {
+      "field": "level",
+      "keyword": "Уровень",
+      "spells": 484
+    },
+    {
+      "field": "range",
+      "keyword": "Дистанция",
+      "spells": 486
+    },
+    {
+      "field": "saving throw",
+      "keyword": "Спасбросок",
+      "spells": 486
+    },
+    {
+      "field": "school",
+      "keyword": "Школа",
+      "spells": 484
+    },
+    {
+      "field": "sphere",
+      "keyword": "Сфера",
+      "spells": 170
+    }
+  ],
+  "english_value_keywords": [
+    {
+      "field": "area of effect",
+      "keyword": "anyone",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "keyword": "arc",
+      "spells": 6
+    },
+    {
+      "field": "area of effect",
+      "keyword": "blade",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "keyword": "caster",
+      "spells": 66
+    },
+    {
+      "field": "area of effect",
+      "keyword": "chest",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "keyword": "cloud",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "keyword": "club",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "keyword": "cone",
+      "spells": 5
+    },
+    {
+      "field": "area of effect",
+      "keyword": "creature",
+      "spells": 179
+    },
+    {
+      "field": "area of effect",
+      "keyword": "cube",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "keyword": "degree",
+      "spells": 6
+    },
+    {
+      "field": "area of effect",
+      "keyword": "door",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "keyword": "enemy",
+      "spells": 7
+    },
+    {
+      "field": "area of effect",
+      "keyword": "familiar",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "keyword": "foot",
+      "spells": 135
+    },
+    {
+      "field": "area of effect",
+      "keyword": "item",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "keyword": "jet",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "keyword": "like",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "keyword": "line",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "keyword": "locked",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "keyword": "long",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "keyword": "mammal",
+      "spells": 4
+    },
+    {
+      "field": "area of effect",
+      "keyword": "member",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "keyword": "normal",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "keyword": "oaken",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "keyword": "party",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "keyword": "person",
+      "spells": 10
+    },
+    {
+      "field": "area of effect",
+      "keyword": "radius",
+      "spells": 116
+    },
+    {
+      "field": "area of effect",
+      "keyword": "self",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "keyword": "sight",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "keyword": "special",
+      "spells": 87
+    },
+    {
+      "field": "area of effect",
+      "keyword": "spellcasting",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "keyword": "sphere",
+      "spells": 5
+    },
+    {
+      "field": "area of effect",
+      "keyword": "sword",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "keyword": "target",
+      "spells": 4
+    },
+    {
+      "field": "area of effect",
+      "keyword": "touched",
+      "spells": 1
+    },
+    {
+      "field": "casting time",
+      "keyword": "special",
+      "spells": 3
+    },
+    {
+      "field": "duration",
+      "keyword": "discharged",
+      "spells": 2
+    },
+    {
+      "field": "duration",
+      "keyword": "hour",
+      "spells": 31
+    },
+    {
+      "field": "duration",
+      "keyword": "instant",
+      "spells": 84
+    },
+    {
+      "field": "duration",
+      "keyword": "level",
+      "spells": 159
+    },
+    {
+      "field": "duration",
+      "keyword": "minute",
+      "spells": 2
+    },
+    {
+      "field": "duration",
+      "keyword": "permanent",
+      "spells": 50
+    },
+    {
+      "field": "duration",
+      "keyword": "round",
+      "spells": 192
+    },
+    {
+      "field": "duration",
+      "keyword": "second",
+      "spells": 1
+    },
+    {
+      "field": "duration",
+      "keyword": "special",
+      "spells": 40
+    },
+    {
+      "field": "duration",
+      "keyword": "tremors",
+      "spells": 1
+    },
+    {
+      "field": "duration",
+      "keyword": "triggered",
+      "spells": 2
+    },
+    {
+      "field": "duration",
+      "keyword": "turn",
+      "spells": 95
+    },
+    {
+      "field": "duration",
+      "keyword": "until",
+      "spells": 4
+    },
+    {
+      "field": "level",
+      "keyword": "quest",
+      "spells": 1
+    },
+    {
+      "field": "range",
+      "keyword": "area",
+      "spells": 1
+    },
+    {
+      "field": "range",
+      "keyword": "caster",
+      "spells": 69
+    },
+    {
+      "field": "range",
+      "keyword": "exterior",
+      "spells": 1
+    },
+    {
+      "field": "range",
+      "keyword": "foot",
+      "spells": 189
+    },
+    {
+      "field": "range",
+      "keyword": "level",
+      "spells": 3
+    },
+    {
+      "field": "range",
+      "keyword": "line",
+      "spells": 2
+    },
+    {
+      "field": "range",
+      "keyword": "one",
+      "spells": 1
+    },
+    {
+      "field": "range",
+      "keyword": "range",
+      "spells": 67
+    },
+    {
+      "field": "range",
+      "keyword": "self",
+      "spells": 1
+    },
+    {
+      "field": "range",
+      "keyword": "sight",
+      "spells": 2
+    },
+    {
+      "field": "range",
+      "keyword": "special",
+      "spells": 9
+    },
+    {
+      "field": "range",
+      "keyword": "touch",
+      "spells": 85
+    },
+    {
+      "field": "range",
+      "keyword": "unlimited",
+      "spells": 2
+    },
+    {
+      "field": "range",
+      "keyword": "visual",
+      "spells": 67
+    },
+    {
+      "field": "saving throw",
+      "keyword": "half",
+      "spells": 22
+    },
+    {
+      "field": "saving throw",
+      "keyword": "negates",
+      "spells": 87
+    },
+    {
+      "field": "saving throw",
+      "keyword": "none",
+      "spells": 339
+    },
+    {
+      "field": "saving throw",
+      "keyword": "special",
+      "spells": 38
+    },
+    {
+      "field": "school",
+      "keyword": "abjuration",
+      "spells": 94
+    },
+    {
+      "field": "school",
+      "keyword": "alteration",
+      "spells": 66
+    },
+    {
+      "field": "school",
+      "keyword": "any school",
+      "spells": 5
+    },
+    {
+      "field": "school",
+      "keyword": "charm",
+      "spells": 52
+    },
+    {
+      "field": "school",
+      "keyword": "conjuration",
+      "spells": 86
+    },
+    {
+      "field": "school",
+      "keyword": "divination",
+      "spells": 30
+    },
+    {
+      "field": "school",
+      "keyword": "enchantment",
+      "spells": 56
+    },
+    {
+      "field": "school",
+      "keyword": "evocation",
+      "spells": 65
+    },
+    {
+      "field": "school",
+      "keyword": "illusion",
+      "spells": 26
+    },
+    {
+      "field": "school",
+      "keyword": "invocation",
+      "spells": 14
+    },
+    {
+      "field": "school",
+      "keyword": "necromancy",
+      "spells": 63
+    },
+    {
+      "field": "school",
+      "keyword": "phantasm",
+      "spells": 25
+    },
+    {
+      "field": "school",
+      "keyword": "summoning",
+      "spells": 80
+    },
+    {
+      "field": "sphere",
+      "keyword": "all",
+      "spells": 2
+    },
+    {
+      "field": "sphere",
+      "keyword": "animal",
+      "spells": 12
+    },
+    {
+      "field": "sphere",
+      "keyword": "chaos",
+      "spells": 5
+    },
+    {
+      "field": "sphere",
+      "keyword": "charm",
+      "spells": 12
+    },
+    {
+      "field": "sphere",
+      "keyword": "combat",
+      "spells": 20
+    },
+    {
+      "field": "sphere",
+      "keyword": "creation",
+      "spells": 2
+    },
+    {
+      "field": "sphere",
+      "keyword": "divination",
+      "spells": 8
+    },
+    {
+      "field": "sphere",
+      "keyword": "earth",
+      "spells": 2
+    },
+    {
+      "field": "sphere",
+      "keyword": "elemental",
+      "spells": 12
+    },
+    {
+      "field": "sphere",
+      "keyword": "fire",
+      "spells": 7
+    },
+    {
+      "field": "sphere",
+      "keyword": "guardian",
+      "spells": 8
+    },
+    {
+      "field": "sphere",
+      "keyword": "healing",
+      "spells": 19
+    },
+    {
+      "field": "sphere",
+      "keyword": "law",
+      "spells": 8
+    },
+    {
+      "field": "sphere",
+      "keyword": "necromantic",
+      "spells": 15
+    },
+    {
+      "field": "sphere",
+      "keyword": "numbers",
+      "spells": 1
+    },
+    {
+      "field": "sphere",
+      "keyword": "plant",
+      "spells": 8
+    },
+    {
+      "field": "sphere",
+      "keyword": "protection",
+      "spells": 27
+    },
+    {
+      "field": "sphere",
+      "keyword": "summoning",
+      "spells": 17
+    },
+    {
+      "field": "sphere",
+      "keyword": "sun",
+      "spells": 3
+    },
+    {
+      "field": "sphere",
+      "keyword": "thought",
+      "spells": 2
+    },
+    {
+      "field": "sphere",
+      "keyword": "travelers",
+      "spells": 1
+    },
+    {
+      "field": "sphere",
+      "keyword": "war",
+      "spells": 1
+    },
+    {
+      "field": "sphere",
+      "keyword": "wards",
+      "spells": 3
+    },
+    {
+      "field": "sphere",
+      "keyword": "weather",
+      "spells": 3
+    }
+  ],
+  "english_value_patterns": [
+    {
+      "field": "area of effect",
+      "pattern": "# creature",
+      "spells": 168
+    },
+    {
+      "field": "area of effect",
+      "pattern": "# creature and any enemy within # foot",
+      "spells": 7
+    },
+    {
+      "field": "area of effect",
+      "pattern": "# familiar",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "pattern": "# foot long, sword-like blade",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "pattern": "# item",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "pattern": "# normal oaken club",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "pattern": "# person",
+      "spells": 6
+    },
+    {
+      "field": "area of effect",
+      "pattern": "# person or mammal",
+      "spells": 4
+    },
+    {
+      "field": "area of effect",
+      "pattern": "# spellcasting creature",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "pattern": "# target",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "pattern": "# target and anyone within # foot",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "pattern": "#-degree arc",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "pattern": "#-foot by #-foot jet",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "pattern": "#-foot cone with #-degree arc",
+      "spells": 4
+    },
+    {
+      "field": "area of effect",
+      "pattern": "#-foot cube",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "pattern": "#-foot radius",
+      "spells": 110
+    },
+    {
+      "field": "area of effect",
+      "pattern": "#-foot radius cloud",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "pattern": "#-foot radius sphere",
+      "spells": 5
+    },
+    {
+      "field": "area of effect",
+      "pattern": "#-foot-long cone",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "pattern": "creature touched",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "pattern": "line of sight",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "pattern": "locked door or chest",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "pattern": "self",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "pattern": "special",
+      "spells": 87
+    },
+    {
+      "field": "area of effect",
+      "pattern": "the caster",
+      "spells": 66
+    },
+    {
+      "field": "area of effect",
+      "pattern": "the creature",
+      "spells": 2
+    },
+    {
+      "field": "area of effect",
+      "pattern": "the party",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "pattern": "up to # party member",
+      "spells": 1
+    },
+    {
+      "field": "area of effect",
+      "pattern": "up to #-foot cube",
+      "spells": 1
+    },
+    {
+      "field": "casting time",
+      "pattern": "#",
+      "spells": 483
+    },
+    {
+      "field": "casting time",
+      "pattern": "special",
+      "spells": 3
+    },
+    {
+      "field": "duration",
+      "pattern": "# hour",
+      "spells": 31
+    },
+    {
+      "field": "duration",
+      "pattern": "# minute",
+      "spells": 2
+    },
+    {
+      "field": "duration",
+      "pattern": "# round",
+      "spells": 56
+    },
+    {
+      "field": "duration",
+      "pattern": "# round + # round/# level",
+      "spells": 5
+    },
+    {
+      "field": "duration",
+      "pattern": "# round + # round/level",
+      "spells": 48
+    },
+    {
+      "field": "duration",
+      "pattern": "# round + # round/level after #th",
+      "spells": 6
+    },
+    {
+      "field": "duration",
+      "pattern": "# round + # turn/# level",
+      "spells": 1
+    },
+    {
+      "field": "duration",
+      "pattern": "# round/# level",
+      "spells": 4
+    },
+    {
+      "field": "duration",
+      "pattern": "# round/level",
+      "spells": 60
+    },
+    {
+      "field": "duration",
+      "pattern": "# second",
+      "spells": 1
+    },
+    {
+      "field": "duration",
+      "pattern": "# tremors",
+      "spells": 1
+    },
+    {
+      "field": "duration",
+      "pattern": "# turn",
+      "spells": 61
+    },
+    {
+      "field": "duration",
+      "pattern": "# turn + # round/level",
+      "spells": 10
+    },
+    {
+      "field": "duration",
+      "pattern": "# turn/level",
+      "spells": 23
+    },
+    {
+      "field": "duration",
+      "pattern": "#d# round + # round/level",
+      "spells": 2
+    },
+    {
+      "field": "duration",
+      "pattern": "instant",
+      "spells": 84
+    },
+    {
+      "field": "duration",
+      "pattern": "permanent",
+      "spells": 47
+    },
+    {
+      "field": "duration",
+      "pattern": "permanent until discharged",
+      "spells": 2
+    },
+    {
+      "field": "duration",
+      "pattern": "permanent until triggered",
+      "spells": 1
+    },
+    {
+      "field": "duration",
+      "pattern": "special",
+      "spells": 40
+    },
+    {
+      "field": "duration",
+      "pattern": "until triggered",
+      "spells": 1
+    },
+    {
+      "field": "level",
+      "pattern": "#",
+      "spells": 483
+    },
+    {
+      "field": "level",
+      "pattern": "quest",
+      "spells": 1
+    },
+    {
+      "field": "range",
+      "pattern": "# foot",
+      "spells": 186
+    },
+    {
+      "field": "range",
+      "pattern": "# foot + # foot/level",
+      "spells": 2
+    },
+    {
+      "field": "range",
+      "pattern": "# foot/level",
+      "spells": 1
+    },
+    {
+      "field": "range",
+      "pattern": "0",
+      "spells": 128
+    },
+    {
+      "field": "range",
+      "pattern": "line of sight of caster",
+      "spells": 2
+    },
+    {
+      "field": "range",
+      "pattern": "n/a",
+      "spells": 2
+    },
+    {
+      "field": "range",
+      "pattern": "one exterior area",
+      "spells": 1
+    },
+    {
+      "field": "range",
+      "pattern": "self",
+      "spells": 1
+    },
+    {
+      "field": "range",
+      "pattern": "special",
+      "spells": 9
+    },
+    {
+      "field": "range",
+      "pattern": "touch",
+      "spells": 85
+    },
+    {
+      "field": "range",
+      "pattern": "unlimited",
+      "spells": 2
+    },
+    {
+      "field": "range",
+      "pattern": "visual range of the caster",
+      "spells": 67
+    },
+    {
+      "field": "saving throw",
+      "pattern": "half",
+      "spells": 22
+    },
+    {
+      "field": "saving throw",
+      "pattern": "negates",
+      "spells": 87
+    },
+    {
+      "field": "saving throw",
+      "pattern": "none",
+      "spells": 339
+    },
+    {
+      "field": "saving throw",
+      "pattern": "special",
+      "spells": 38
+    },
+    {
+      "field": "school",
+      "pattern": "abjuration",
+      "spells": 91
+    },
+    {
+      "field": "school",
+      "pattern": "abjuration, enchantment",
+      "spells": 1
+    },
+    {
+      "field": "school",
+      "pattern": "abjuration, evocation",
+      "spells": 2
+    },
+    {
+      "field": "school",
+      "pattern": "alteration",
+      "spells": 59
+    },
+    {
+      "field": "school",
+      "pattern": "alteration, evocation",
+      "spells": 2
+    },
+    {
+      "field": "school",
+      "pattern": "alteration, illusion",
+      "spells": 1
+    },
+    {
+      "field": "school",
+      "pattern": "alteration, necromancy",
+      "spells": 1
+    },
+    {
+      "field": "school",
+      "pattern": "any school",
+      "spells": 5
+    },
+    {
+      "field": "school",
+      "pattern": "conjuration",
+      "spells": 5
+    },
+    {
+      "field": "school",
+      "pattern": "conjuration/summoning",
+      "spells": 78
+    },
+    {
+      "field": "school",
+      "pattern": "conjuration/summoning, invocation/evocation",
+      "spells": 1
+    },
+    {
+      "field": "school",
+      "pattern": "divination",
+      "spells": 28
+    },
+    {
+      "field": "school",
+      "pattern": "divination, alteration",
+      "spells": 2
+    },
+    {
+      "field": "school",
+      "pattern": "enchantment",
+      "spells": 3
+    },
+    {
+      "field": "school",
+      "pattern": "enchantment/charm",
+      "spells": 52
+    },
+    {
+      "field": "school",
+      "pattern": "evocation",
+      "spells": 51
+    },
+    {
+      "field": "school",
+      "pattern": "evocation, alteration",
+      "spells": 1
+    },
+    {
+      "field": "school",
+      "pattern": "illusion/phantasm",
+      "spells": 25
+    },
+    {
+      "field": "school",
+      "pattern": "invocation",
+      "spells": 5
+    },
+    {
+      "field": "school",
+      "pattern": "invocation/evocation",
+      "spells": 8
+    },
+    {
+      "field": "school",
+      "pattern": "necromancy",
+      "spells": 60
+    },
+    {
+      "field": "school",
+      "pattern": "necromancy, conjuration",
+      "spells": 2
+    },
+    {
+      "field": "school",
+      "pattern": "summoning",
+      "spells": 1
+    },
+    {
+      "field": "sphere",
+      "pattern": "all",
+      "spells": 2
+    },
+    {
+      "field": "sphere",
+      "pattern": "animal",
+      "spells": 5
+    },
+    {
+      "field": "sphere",
+      "pattern": "animal, summoning",
+      "spells": 7
+    },
+    {
+      "field": "sphere",
+      "pattern": "chaos",
+      "spells": 5
+    },
+    {
+      "field": "sphere",
+      "pattern": "charm",
+      "spells": 11
+    },
+    {
+      "field": "sphere",
+      "pattern": "charm, creation",
+      "spells": 1
+    },
+    {
+      "field": "sphere",
+      "pattern": "combat",
+      "spells": 16
+    },
+    {
+      "field": "sphere",
+      "pattern": "combat, necromantic",
+      "spells": 1
+    },
+    {
+      "field": "sphere",
+      "pattern": "combat, plant",
+      "spells": 2
+    },
+    {
+      "field": "sphere",
+      "pattern": "combat, summoning",
+      "spells": 1
+    },
+    {
+      "field": "sphere",
+      "pattern": "divination",
+      "spells": 8
+    },
+    {
+      "field": "sphere",
+      "pattern": "elemental",
+      "spells": 3
+    },
+    {
+      "field": "sphere",
+      "pattern": "elemental (earth)",
+      "spells": 1
+    },
+    {
+      "field": "sphere",
+      "pattern": "elemental (earth), summoning",
+      "spells": 1
+    },
+    {
+      "field": "sphere",
+      "pattern": "elemental (fire)",
+      "spells": 4
+    },
+    {
+      "field": "sphere",
+      "pattern": "elemental (fire), summoning",
+      "spells": 1
+    },
+    {
+      "field": "sphere",
+      "pattern": "guardian",
+      "spells": 7
+    },
+    {
+      "field": "sphere",
+      "pattern": "guardian, creation",
+      "spells": 1
+    },
+    {
+      "field": "sphere",
+      "pattern": "healing",
+      "spells": 19
+    },
+    {
+      "field": "sphere",
+      "pattern": "law",
+      "spells": 8
+    },
+    {
+      "field": "sphere",
+      "pattern": "necromantic",
+      "spells": 13
+    },
+    {
+      "field": "sphere",
+      "pattern": "numbers",
+      "spells": 1
+    },
+    {
+      "field": "sphere",
+      "pattern": "plant",
+      "spells": 4
+    },
+    {
+      "field": "sphere",
+      "pattern": "protection",
+      "spells": 20
+    },
+    {
+      "field": "sphere",
+      "pattern": "protection, elemental (fire)",
+      "spells": 2
+    },
+    {
+      "field": "sphere",
+      "pattern": "protection, necromantic",
+      "spells": 1
+    },
+    {
+      "field": "sphere",
+      "pattern": "protection, plant",
+      "spells": 2
+    },
+    {
+      "field": "sphere",
+      "pattern": "protection, weather",
+      "spells": 2
+    },
+    {
+      "field": "sphere",
+      "pattern": "summoning",
+      "spells": 7
+    },
+    {
+      "field": "sphere",
+      "pattern": "sun",
+      "spells": 3
+    },
+    {
+      "field": "sphere",
+      "pattern": "thought",
+      "spells": 2
+    },
+    {
+      "field": "sphere",
+      "pattern": "travelers",
+      "spells": 1
+    },
+    {
+      "field": "sphere",
+      "pattern": "war",
+      "spells": 1
+    },
+    {
+      "field": "sphere",
+      "pattern": "wards",
+      "spells": 3
+    },
+    {
+      "field": "sphere",
+      "pattern": "weather",
+      "spells": 1
+    }
+  ],
+  "school_name_pairs": [
+    {
+      "english": "Abjuration",
+      "russian": "Отречение",
+      "spells": 91
+    },
+    {
+      "english": "Abjuration, Enchantment",
+      "russian": "Отречение",
+      "spells": 1
+    },
+    {
+      "english": "Abjuration, Evocation",
+      "russian": "Отречение, Проявление",
+      "spells": 2
+    },
+    {
+      "english": "Alteration",
+      "russian": "Преобразование",
+      "spells": 59
+    },
+    {
+      "english": "Alteration, Evocation",
+      "russian": "Изменение, Проявление",
+      "spells": 2
+    },
+    {
+      "english": "Alteration, Illusion",
+      "russian": "Изменение, Иллюзия",
+      "spells": 1
+    },
+    {
+      "english": "Alteration, Necromancy",
+      "russian": "Изменение, Некромантия",
+      "spells": 1
+    },
+    {
+      "english": "Any School",
+      "russian": "Любая",
+      "spells": 4
+    },
+    {
+      "english": "Any School",
+      "russian": "Любая школа",
+      "spells": 1
+    },
+    {
+      "english": "Conjuration",
+      "russian": "Вызывание",
+      "spells": 3
+    },
+    {
+      "english": "Conjuration",
+      "russian": "Призывание",
+      "spells": 2
+    },
+    {
+      "english": "Conjuration/Summoning",
+      "russian": "Призывание/Вызывание",
+      "spells": 78
+    },
+    {
+      "english": "Conjuration/Summoning, Invocation/Evocation",
+      "russian": "Призывание/Вызывание, Воплощение/Проявление",
+      "spells": 1
+    },
+    {
+      "english": "Divination",
+      "russian": "Прорицание",
+      "spells": 28
+    },
+    {
+      "english": "Divination, Alteration",
+      "russian": "Прорицание, Изменение",
+      "spells": 2
+    },
+    {
+      "english": "Enchantment",
+      "russian": "Чародейство",
+      "spells": 3
+    },
+    {
+      "english": "Enchantment/Charm",
+      "russian": "Чародейство/Очарование",
+      "spells": 52
+    },
+    {
+      "english": "Evocation",
+      "russian": "Проявление",
+      "spells": 51
+    },
+    {
+      "english": "Evocation, Alteration",
+      "russian": "Проявление, Изменение",
+      "spells": 1
+    },
+    {
+      "english": "Illusion/Phantasm",
+      "russian": "Иллюзия/Фантом",
+      "spells": 25
+    },
+    {
+      "english": "Invocation",
+      "russian": "Воплощение",
+      "spells": 1
+    },
+    {
+      "english": "Invocation",
+      "russian": "Проявление",
+      "spells": 4
+    },
+    {
+      "english": "Invocation/Evocation",
+      "russian": "Воплощение/Проявление",
+      "spells": 8
+    },
+    {
+      "english": "Necromancy",
+      "russian": "Некромантия",
+      "spells": 60
+    },
+    {
+      "english": "Necromancy, Conjuration",
+      "russian": "Некромантия, Призывание",
+      "spells": 2
+    },
+    {
+      "english": "Summoning",
+      "russian": "Призывание",
+      "spells": 1
+    }
+  ]
+}

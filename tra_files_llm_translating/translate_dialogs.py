@@ -20,12 +20,21 @@ from typing import Dict, List, Tuple
 from codex_backend import CodexAllowanceExhausted, failure_kind, run_cli, save, now
 from find_closest_item import (DEFAULT_ENGLISH, DEFAULT_RUSSIAN, ITEM_INSTRUCTION,
                                ItemTemplateIndex, statistics_section)
+from find_closest_spell import SPELL_INSTRUCTION, SpellTemplateIndex, spell_header
 
 from translation_common import (DIALOGUE_COLUMNS, TRANSLATION_COLUMNS, expand_player1_tokens,
                                 female_source, merge_dialogue_rows, parse_reference, read_csv,
                                 strict_json, validate_translation, write_csv)
 
 SCRIPT_DIR = Path(__file__).resolve().parent
+DEFAULT_MECHANICS_DICTIONARY = SCRIPT_DIR / 'mechanics_dict.csv'
+MECHANICS_GLOSSARY_INSTRUCTION = (
+    'Apply these terms to the specified scope of the specified English variant when they '
+    'denote game mechanics. Inflect the Russian forms naturally. In this scope, the '
+    'mechanics glossary takes precedence over the general glossary and reference examples. '
+    'Outside this scope, translate the words normally. If both English variants are '
+    'identical, apply the same terms to both.'
+)
 TRANSLATION_RULES = """Translate English Infinity Engine text into faithful, natural Russian.
 Preserve every sentence, meaning, tense, character voice, humour and stage direction.
 Do not shorten multi-sentence lines or confuse seeing a book with reading it.
@@ -112,7 +121,9 @@ class DialogTranslator:
                  backend: str = 'ollama', method: str = None, effort: str = None,
                  codex_bin: str = 'codex', requests_dir: str = None,
                  item_templates: bool = True, item_reference_english=None,
-                 item_reference_russian=None, resume: bool = False):
+                 item_reference_russian=None, resume: bool = False, *,
+                 spell_templates: bool = True, spell_reference_english=None,
+                 spell_reference_russian=None, mechanics_dict_file=None):
         if backend not in ('ollama', 'codex'):
             raise ValueError('Backend must be ollama or codex')
         self.backend = backend
@@ -148,11 +159,17 @@ class DialogTranslator:
         self.think = think
         self.test_mode = test_mode
         self.actors = self._load_actors()
-        self.dictionary = self._load_dictionary()
+        self.dictionary = self._load_dictionary(self.dict_file)
+        self.mechanics_dictionary = self._load_dictionary(
+            Path(mechanics_dict_file) if mechanics_dict_file is not None else DEFAULT_MECHANICS_DICTIONARY)
         self.item_templates = item_templates
         self.item_reference_english = item_reference_english or DEFAULT_ENGLISH
         self.item_reference_russian = item_reference_russian or DEFAULT_RUSSIAN
         self._item_index = None
+        self.spell_templates = spell_templates
+        self.spell_reference_english = spell_reference_english or DEFAULT_ENGLISH
+        self.spell_reference_russian = spell_reference_russian or DEFAULT_RUSSIAN
+        self._spell_index = None
         self.target_folder.mkdir(parents=True, exist_ok=True)
 
     def _item_template(self, text):
@@ -161,6 +178,38 @@ class DialogTranslator:
         if self._item_index is None:
             self._item_index = ItemTemplateIndex(self.item_reference_english, self.item_reference_russian)
         return self._item_index.closest(text)
+
+    def _add_reference_template(self, line, suffix=''):
+        english = line['english' + suffix]
+        if self.spell_templates and spell_header(english) is not None:
+            if self._spell_index is None:
+                self._spell_index = SpellTemplateIndex(
+                    self.spell_reference_english, self.spell_reference_russian)
+            line['spell_header_instruction'] = SPELL_INSTRUCTION
+            line['spell_header_template' + suffix] = self._spell_index.closest(english)
+            return
+        template = self._item_template(english)
+        if template is not None:
+            line['item_statistics_instruction'] = ITEM_INSTRUCTION
+            line['item_statistics_template' + suffix] = template
+
+    def _add_mechanics_glossary(self, line, suffix=''):
+        source_key = 'english' + suffix
+        english = line[source_key]
+        statistics = statistics_section(english)
+        if line.get('text_type', '').strip().casefold().startswith('spell_') or spell_header(english):
+            text, scope = english, 'spell terms used as game mechanics'
+        elif statistics is not None:
+            text, scope = statistics, 'item STATISTICS block only'
+        else:
+            return
+        terms = self._build_dictionary_context(
+            text, dictionary=self.mechanics_dictionary, case_sensitive_names=False)
+        if terms:
+            line['mechanics_glossary' + suffix] = {
+                'source': source_key, 'scope': scope, 'terms': terms,
+                'instruction': MECHANICS_GLOSSARY_INSTRUCTION,
+            }
 
     def _load_actors(self) -> Dict[str, str]:
         """Load actor information from actors.csv"""
@@ -174,15 +223,16 @@ class DialogTranslator:
                     actors[row[0].strip().casefold()] = row[1].strip()
         return actors
     
-    def _load_dictionary(self) -> Dict[str, List[Tuple[str, str]]]:
-        """Load translation dictionary from dict.csv
+    @staticmethod
+    def _load_dictionary(path: Path) -> Dict[str, List[Tuple[str, str]]]:
+        """Load a glossary CSV.
         Returns dict mapping English -> list of (Russian translation, Russian comment) tuples
         Supports multiple translations for the same word with different contexts
         """
         dictionary = {}
-        if not self.dict_file.is_file():
-            raise ValueError(f"Glossary does not exist: {self.dict_file}")
-        with open(self.dict_file, 'r', encoding='utf-8-sig', newline='') as f:
+        if not path.is_file():
+            raise ValueError(f"Glossary does not exist: {path}")
+        with path.open('r', encoding='utf-8-sig', newline='') as f:
             reader = csv.reader(f)
             for row in reader:
                 if len(row) >= 2 and row[0].strip() and row[1].strip():
@@ -251,13 +301,15 @@ class DialogTranslator:
             return [word + 's', word[:-2] + 'ves']
         return [word + 's']
 
-    def _build_dictionary_context(self, dialog_text: str) -> str:
+    def _build_dictionary_context(self, dialog_text: str, *, dictionary=None,
+                                  case_sensitive_names=True) -> str:
         """Build dictionary context for words that appear in the dialog"""
         relevant_translations = []
         matched_positions = set()  # Track which positions have been matched
 
         # Sort dictionary entries by length (descending) to match longer phrases first
-        sorted_dict_items = sorted(self.dictionary.items(), key=lambda x: len(x[0]), reverse=True)
+        dictionary = self.dictionary if dictionary is None else dictionary
+        sorted_dict_items = sorted(dictionary.items(), key=lambda x: len(x[0]), reverse=True)
 
         for english_word, translations_list in sorted_dict_items:
             # Match whole words/phrases, including entries ending in punctuation,
@@ -267,7 +319,7 @@ class DialogTranslator:
             # Proper nouns (Russian side capitalised too) match case-sensitively, so
             # "Bane" (the god) does not match "the bane of my life". dict.csv
             # capitalises every English entry, so English case alone is not a signal.
-            proper = all(russian[:1].isupper() for russian, _ in translations_list)
+            proper = case_sensitive_names and all(russian[:1].isupper() for russian, _ in translations_list)
             flags = 0 if proper else re.IGNORECASE
 
             for match in re.finditer(pattern, dialog_text, flags):
@@ -439,10 +491,8 @@ class DialogTranslator:
             for column in ('Text_Type', 'Display_Target', 'Resource', 'Field', 'Source_Context', 'Usage_Context'):
                 if source.get(column):
                     line[column.lower()] = source[column]
-            template = self._item_template(line['english'])
-            if template is not None:
-                line['item_statistics_instruction'] = ITEM_INSTRUCTION
-                line['item_statistics_template'] = template
+            self._add_reference_template(line)
+            self._add_mechanics_glossary(line)
             if journal:
                 line['text_type'] = 'journal'
                 line['note'] = JOURNAL_NOTE
@@ -580,10 +630,8 @@ class DialogTranslator:
             line['english_female'] = expand_player1_tokens(
                 female_source(dict(zip(rows[0], row)), row[3]), female=True)
             if line['english_female'] != line['english']:
-                template = self._item_template(line['english_female'])
-                if template is not None:
-                    line['item_statistics_instruction'] = ITEM_INSTRUCTION
-                    line['item_statistics_template_female'] = template
+                self._add_reference_template(line, '_female')
+                self._add_mechanics_glossary(line, '_female')
             speakers = line['speaker'] if isinstance(line['speaker'], list) else [line['speaker']]
             genders = line['speaker_gender']
             genders = genders if isinstance(genders, list) else [genders]
@@ -880,10 +928,16 @@ def main(argv=None):
                         help='Skip source CSVs with an existing same-name CSV in the target folder')
     parser.add_argument('--actors', help='Actor descriptions; default: actors.csv beside the script')
     parser.add_argument('--dictionary', help='Glossary; default: dict.csv beside the script')
+    parser.add_argument('--mechanics-dictionary', type=Path, default=DEFAULT_MECHANICS_DICTIONARY,
+                        help='Scoped spell and item statistics glossary; default: mechanics_dict.csv beside the script')
     parser.add_argument('--item-templates', action=argparse.BooleanOptionalAction, default=True,
                         help='Use paired BG1EE statistics examples for item descriptions (default: enabled)')
     parser.add_argument('--item-reference-english', type=Path, default=DEFAULT_ENGLISH)
     parser.add_argument('--item-reference-russian', type=Path, default=DEFAULT_RUSSIAN)
+    parser.add_argument('--spell-templates', action=argparse.BooleanOptionalAction, default=True,
+                        help='Use paired BG1EE spell header examples (default: enabled)')
+    parser.add_argument('--spell-reference-english', type=Path, default=DEFAULT_ENGLISH)
+    parser.add_argument('--spell-reference-russian', type=Path, default=DEFAULT_RUSSIAN)
     parser.add_argument('--num-ctx', type=int, help='Explicit context override; default: model-native context')
     parser.add_argument('--think', action=argparse.BooleanOptionalAction, default=None,
                         help='Explicit thinking override; default: use the model setting')
@@ -895,7 +949,9 @@ def main(argv=None):
             backend=args.backend, method=args.method, effort=args.effort,
             codex_bin=args.codex_bin, requests_dir=args.requests_dir,
             item_templates=args.item_templates, item_reference_english=args.item_reference_english,
-            item_reference_russian=args.item_reference_russian, resume=args.resume)
+            item_reference_russian=args.item_reference_russian, resume=args.resume,
+            spell_templates=args.spell_templates, spell_reference_english=args.spell_reference_english,
+            spell_reference_russian=args.spell_reference_russian, mechanics_dict_file=args.mechanics_dictionary)
         return 0 if translator.translate_all_dialogs() else 1
     except KeyboardInterrupt:
         print('Interrupted; no automatic retry.', file=sys.stderr)

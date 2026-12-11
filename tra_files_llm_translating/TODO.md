@@ -13,6 +13,8 @@ Current target: InkGallery v1.5. See [README.md](README.md) for commands and wor
   This real-output round trip supersedes the pending no-inference plumbing check.
 - [x] Diagnose formatting failures: fix percentage/printf detection, clarify quote
   preservation and confirm three formerly rejected files pass with the new prompt.
+- [x] Add [spell header templates](README.md#spell-header-templates) for full spell
+  descriptions, with paired base-game examples and a keyword inventory.
 - [ ] Review Russian output for meaning, omissions, gender, shared strings,
   glossary consistency and item statistics.
 - [ ] Review InkGallery's 13 spell bonus messages (`setup.tra` @97–@109): preserve
@@ -23,10 +25,8 @@ Current target: InkGallery v1.5. See [README.md](README.md) for commands and wor
 
 Later:
 
-- [ ] Add spell-description guidance and reference templates, analogous to item
-  support, before translating a mod with actual spell descriptions. Review level,
-  school, range, duration, casting time, area, saving throws and mechanical values.
-  InkGallery installs 15 SPL resources: 13 named bonus effects and two with empty
-  names; its installer supplies no spell descriptions, so this work can wait.
+- [ ] Review a live translation of a mod with full spell descriptions. Check
+  level, school, range, duration, casting time, area, saves, and mechanical values.
+  InkGallery exercises 13 bonus-effect messages.
 - [ ] Make Codex the bare CLI default, as requested; explicit options work now.
 - [ ] Update general CLAUDE.md routing after completing the full translation cycle.

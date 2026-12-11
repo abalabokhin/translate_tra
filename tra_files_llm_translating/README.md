@@ -6,10 +6,33 @@ state, user constraints and pending decisions.
 This is the current reference for these scripts. It also records failed and
 partially successful approaches so they are not accidentally reintroduced.
 
-## Current choice — 2026-11-07
+## Current workflow choice — 2026-12-10
 
-Use **Codex CLI, `gpt-6.1-sol`, explicit `low` effort, both genders in one request**
-for the full-mod trial. The user authorized making this approach selectable in
+Use **Codex CLI, `gpt-6.2-sol`, explicit `high` effort, both protagonist variants
+in one pass** for the next full-mod translation. Give the model the reviewed
+glossary and extracted scene context, then validate and export the translated
+CSVs. The [paired InkGallery pilot](experiments/translate_verify/20261210-inkgallery-paired-review/REPORT.md)
+scored Sol high at 67/69, Sol low with a high-effort audit at 66/69, and Sol low
+at 62/69. One-pass high took about 30% less summed request time than the
+two-stage pipeline. The rubric covered 23 of 75 sampled strings from InkGallery,
+so quality on other mods remains to be measured.
+
+### InkGallery translation status
+
+The three full drafts used low effort. The first used Sol 6.1, and the two later
+drafts used Sol 6.2. The newest full draft includes extracted scene context and
+is available in `work/InkGallery/russian_tra_sol62_scene_context`. Each draft
+covers 595 eligible entries across 26 TRA files. Three installer-only entries
+remain English. The Sol-high pilot covers 75 sampled strings and a full
+Sol-high draft remains pending. Editorial review, Russian language registration,
+and in-game checks remain open. [First draft audit](../work/InkGallery/russian_csv/_completion_audit.json) ·
+[Second draft audit](../work/InkGallery/russian_csv_sol62_pro/_completion_audit.json) ·
+[Scene-context draft audit](../work/InkGallery/russian_csv_sol62_scene_context/_completion_audit.json)
+
+### Earlier workflow choice — 2026-11-07
+
+The first full-mod trial used **Codex CLI, `gpt-6.1-sol`, explicit `low` effort,
+both genders in one request**. The user authorized making this approach selectable in
 the production translator. The [explicit-low reproduction](experiments/codex_translation/20261107-sol-low-one-repeat/SUMMARY.md)
 completed all eight dialogues with both methods, one repeat, 24 requests.
 Simultaneous output passed 338/340 targeted checks, the same rate as historical
@@ -18,10 +41,8 @@ definite gender/meaning error in this sample. Two-pass scored 333/340 and had
 four definite erroneous female lines. See the
 [review](experiments/codex_translation/20261107-sol-low-one-repeat/MANUAL_REVIEW.md).
 
-This supports the next complete-mod translation cycle with editorial review.
-It does not establish unattended translation quality, full parser coverage or
-five-hour subscription capacity. Historical resolved effort was not recorded;
-the CLI version also changed, so the comparison does not isolate effort effects.
+This led to the first complete-mod draft for editorial review. Historical
+resolved effort was unrecorded and the CLI version changed between comparisons.
 InkGallery's translation draft completed on 2026-11-11: 227 CSVs covering 595
 eligible entries, exported to 26 draft TRA files, with no reported quota/time
 exhaustion. Editorial review, Russian language registration and in-game checks
@@ -532,12 +553,12 @@ The same translation/export commands work for both layouts:
 
 ```bash
 python3 tra_files_llm_translating/translate_dialogs.py "$work_dir/english_csv" \
-  --target "$work_dir/russian_csv" --backend codex --model gpt-6.1-sol \
-  --effort low --method both --actors "$work_dir/actors.csv" \
+  --target "$work_dir/russian_csv_sol62_high" --backend codex --model gpt-6.2-sol \
+  --effort high --method both --actors "$work_dir/actors.csv" \
   --dictionary tra_files_llm_translating/dict.csv
 
 python3 tra_files_llm_translating/update_tra_from_csv.py \
-  "$mod_dir/languages/english" "$work_dir/russian_csv" \
+  "$mod_dir/languages/english" "$work_dir/russian_csv_sol62_high" \
   --output "$mod_dir/languages/russian"
 ```
 
@@ -566,18 +587,27 @@ the required Russian entries in `dict.csv` in steps 1 and 2.
 
 ```bash
 python3 tra_files_llm_translating/translate_dialogs.py "$work_dir/english_csv" \
-  --target "$work_dir/russian_csv" \
-  --backend codex --model gpt-6.1-sol --effort low --method both \
+  --target "$work_dir/russian_csv_sol62_high" \
+  --backend codex --model gpt-6.2-sol --effort high --method both \
   --actors "$work_dir/actors.csv" --dictionary "$glossary" --resume
 ```
 
-Codex/Sol/low/both is the agreed workflow choice. The current program's bare
-`--backend` default is still Ollama for compatibility, so the explicit flags above
-are required until the user-requested Codex default is implemented. `--model`,
-`--effort`, `--method`, `--codex-bin` and `--requests-dir` remain configurable.
+Use the explicit flags above to select the Sol-high workflow. The CLI defaults
+are listed under [Backend parameters](#backend-parameters). Use a fresh target
+directory for the first Sol-high run and use `--resume` within that run.
 The installed Codex CLI must already be logged in. `--backend ollama` selects the
 local alternative; its `--url`, `--num-ctx` and `--think` options apply only there.
 Both backends generate JSON text and Python writes CSV metadata/escaping.
+
+The separate [mechanics glossary](mechanics_dict.csv) uses the same CSV format
+as `dict.csv` with English, Russian, and an optional context column. It matches
+whole terms case-insensitively and gives longer phrases priority. For items,
+the translator matches terms within the `STATISTICS:` block. For spells, it
+includes matching terms in the spell prompt and directs the model to use them
+when the English denotes a game mechanic. This also covers short bonus
+messages identified as spell text. In that scope, the mechanics glossary takes
+precedence over the general glossary and the example. Pass
+`--mechanics-dictionary PATH` to use a different file.
 
 CSVs are processed sequentially. `--resume` skips a source CSV if a same-name
 file already exists in the target folder, including the legacy unused-lines CSV.
@@ -689,11 +719,49 @@ force. This does not verify which property each number belongs to, units or
 semantic correctness; those still need review. `--test` remains an English-copy
 plumbing check and is not evidence of Russian item quality.
 
+#### Spell header templates
+
+`find_closest_spell.py` uses paired BG1EE spell headers from the same English and
+Russian TRA references. It recognizes the structured fields at the start of a
+spell description, including a school given in parentheses. The spell title
+and effect prose stay out of both matching and the example. The model still
+translates the complete target spell, including its effect prose.
+
+Matching uses keywords and patterns from the English field values. For
+example, `5-ft. cone with 120-deg. arc` and `15-ft.-long cone` share the keyword
+`cone`. A combined school such as `Invocation/Evocation` supplies both names
+as keywords. Numbers in expressions such as `30 ft.` or `3 rounds/level` are
+generalized, and zero range, touch, and visual range remain distinct. The score
+favors coverage of the target's values and gives rare patterns and keywords
+more weight. Ties favor exact values, similar field layouts, shorter examples,
+and the lower TRA number, in that order. The chosen pair guides terminology and
+layout. The target supplies its own values, units, effects and line breaks.
+
+Templates are enabled for both translation methods and backends. A male and
+female source with different headers can receive different examples. Spell
+names and brief bonus messages use the ordinary translation path. To customize
+the reference files, use `--spell-reference-english` and
+`--spell-reference-russian` with paired TRA exports. Use
+`--no-spell-templates` to disable retrieval.
+
+Inspect a selection or regenerate the
+[keyword inventory](reference/spell_header_keywords.json) from the repository root.
+The inventory includes bilingual field labels, English value keywords and
+patterns with their frequencies, and the observed English/Russian school
+name pairs. In a pattern, `#` represents a number.
+
+```bash
+python3 tra_files_llm_translating/find_closest_spell.py \
+  tra_files_llm_translating/reference/bg1-english.tra --tra-ref 6622
+python3 tra_files_llm_translating/find_closest_spell.py --list-keywords \
+  --output tra_files_llm_translating/reference/spell_header_keywords.json
+```
+
 ### 6. Convert reviewed CSVs into the Russian TRA folder
 
 ```bash
 python3 tra_files_llm_translating/update_tra_from_csv.py \
-  "$mod_dir/languages/english" "$work_dir/russian_csv" \
+  "$mod_dir/languages/english" "$work_dir/russian_csv_sol62_high" \
   --output "$mod_dir/languages/russian"
 ```
 
@@ -743,9 +811,8 @@ uncapped generation and complete-line verifier corrections.
 
 ## Decisions and scope
 
-- `--backend codex`: default to Sol, explicit low effort, simultaneous male/female
-  output. `--backend ollama`: retain Qwen3.5 and male-then-female editing defaults.
-  Select a different model or method explicitly with `--model` / `--method`.
+- The current workflow uses `--backend codex --model gpt-6.2-sol --effort high
+  --method both`. The Ollama backend defaults to Qwen3.5 and male-then-female editing.
 - Send the **complete connected dialogue graph** in each request. Never silently
   partition it into a fixed number of rows or discard context lines.
 - Ask for JSON containing translated text only. Python owns CSV metadata, escaping
@@ -780,8 +847,8 @@ python3 tra_files_llm_translating/parse_d_grammar.py \
   /path/to/dialogue /path/to/languages/english /path/to/english_csv
 
 python3 tra_files_llm_translating/translate_dialogs.py /path/to/english_csv \
-  --target /path/to/russian_csv --backend codex \
-  --model gpt-6.1-sol --effort low --method both \
+  --target /path/to/russian_csv_sol62_high --backend codex \
+  --model gpt-6.2-sol --effort high --method both \
   --actors /path/to/actors.csv --dictionary /path/to/dict.csv
 
 # Local alternative:
@@ -791,7 +858,7 @@ python3 tra_files_llm_translating/translate_dialogs.py /path/to/english_csv \
 
 # After reviewing the translations, export to a separate directory:
 python3 tra_files_llm_translating/update_tra_from_csv.py \
-  /path/to/languages/english /path/to/russian_csv --output /path/to/translated_tra
+  /path/to/languages/english /path/to/russian_csv_sol62_high --output /path/to/translated_tra
 
 python3 -m unittest discover -s tra_files_llm_translating/tests -v
 ```
@@ -800,7 +867,7 @@ python3 -m unittest discover -s tra_files_llm_translating/tests -v
 
 | Parameter | Behavior |
 | --- | --- |
-| `--backend ollama\|codex` | Default `ollama` preserves existing invocations; select `codex` for the recommended trial. |
+| `--backend ollama\|codex` | Default `ollama` preserves existing invocations. The Sol-high workflow selects `codex` explicitly. |
 | `--model ID` | Provider-specific default: `qwen3.5:9b` / `gpt-6.1-sol`. |
 | `--method both\|two-pass` | Available for either backend; default `two-pass` for Ollama, `both` for Codex. |
 | `--effort LEVEL` | Codex only; defaults to explicit `low`. Accepts low, medium, high, xhigh, max, ultra; model/client must support the selection. |

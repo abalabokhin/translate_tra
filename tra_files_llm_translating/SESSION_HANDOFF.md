@@ -1,23 +1,30 @@
 # Session handoff — start here
 
-## Next session — discuss the benchmark
+## Current workflow — one-pass Sol high
 
-The user wants to restart the session and begin by discussing benchmark design.
-Agree on the test mods, scoring, repeats, and cost budget before implementing or
-running the benchmark.
+Use `--backend codex --model gpt-6.2-sol --effort high --method both` for the
+next full-mod translation, with a reviewed glossary, extracted scene context,
+and the existing structural checks. The [December InkGallery pilot](experiments/translate_verify/20261210-inkgallery-paired-review/REPORT.md)
+ran 108 requests on 75 sampled entries. The exported TRA scored 67/69 for
+Sol high, 66/69 for Sol low plus a high-effort audit, and 62/69 for Sol low.
+One-pass high used about 30% less summed request time than the two-stage
+pipeline. The rubric covered 23 entries from a familiar mod. A held-out mod
+comparison with Sol low as the baseline remains open.
 
-The proposed first comparison uses Sol low as the current baseline, Sol high
-for one-pass translation, and Sol low followed by a high-effort automatic audit.
-Give each pipeline the same English sources, reviewed `dict.csv`, and extracted
-scene context. Use held-out mods to measure how well the engine generalizes.
-Prepare reference checks once during engine development, including correct lines
-that an audit should preserve. Score the final exported TRA for factual and
-grammatical errors, regressions, terminology consistency, Russian prose, and cost.
-Include repeats to measure variation between fresh model calls.
+InkGallery's complete drafts used Sol 6.1 low once and Sol 6.2 low twice.
+The newest complete draft is the [scene-context export](../work/InkGallery/russian_tra_sol62_scene_context),
+with 595 eligible entries across 26 TRA files and three installer-only
+entries left in English. The [Sol-high TRA exports](experiments/translate_verify/20261210-inkgallery-paired-review/paired/exports)
+cover the pilot sample. A full Sol-high draft remains pending. Use the
+[translation workflow](README.md#5-translate-csvs-with-codex-as-the-chosen-workflow-default)
+with `work/InkGallery/english_csv_scene_context` and a fresh target folder
+for that run.
 
-The related engine proposals are reliable glossary and structural checks and
-content-keyed reuse of validated translations. Use the benchmark to decide how
-much translation and review effort belongs in the default pipeline.
+For future benchmarks, keep English sources, reviewed glossary, and extracted
+scene context identical across arms. Score the final TRA across repeated calls
+for meaning, grammar, terminology, Russian prose, regressions, and cost.
+Include correct lines as controls for any reviewer. Reliable glossary checks
+and content-keyed reuse of validated translations remain engine proposals.
 
 ## Long-term goal — unattended mod translation
 
@@ -40,7 +47,8 @@ The source-evidence stage already works. The extractor exports dialogue flow,
 speaker and creature gender, D entry and reply conditions, and BAF conditions.
 It traces supported dialogue-start actions and literal global flags to their
 source blocks. InkGallery's third draft exercised this path. The translator also
-uses the existing glossary and paired base-game item-statistics templates.
+uses the existing glossary and paired base-game templates for item statistics
+and [spell headers](README.md#spell-header-templates).
 
 Glossary preparation is part of the existing [mod workflow](README.md#complete-mod-routine-and-readiness-audit--2026-11-07).
 Before translating a mod, run `collect_english_names.py`, then review, complete,

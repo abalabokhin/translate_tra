@@ -489,6 +489,49 @@ class PipelineTests(unittest.TestCase):
                             ('Watchmen', 'watchman'), ('humans', 'human')):
             self.assertIn(f'"{entry}"', translator._build_dictionary_context(text))
 
+    def test_mechanics_glossary_matches_only_the_item_statistics_block(self):
+        translator = self.translator(item_templates=False)
+        rows = [
+            DIALOGUE_COLUMNS + ['Text_Type'],
+            ['NPC', '1', '', 'She knows ancient Lore.', '', '', 'dialogue'],
+            ['NARRATOR', '2', '', 'Ancient Lore.\nSTATISTICS:\nWeight: 1', '', '', 'item_description'],
+            ['NARRATOR', '3', '', 'Ancient Lore.\nSTATISTICS:\nmissile damage resistance: +5%',
+             '', '', 'item_description'],
+        ]
+        content = io.StringIO()
+        csv.writer(content).writerows(rows)
+        data = json.loads(translator._create_translation_prompt(content.getvalue(), 'male', '', ''))
+        dialogue, narrative, statistics = data['dialogue']
+        self.assertNotIn('mechanics_glossary', dialogue)
+        self.assertNotIn('mechanics_glossary', narrative)
+        scoped = statistics['mechanics_glossary']
+        self.assertEqual(scoped['scope'], 'item STATISTICS block only')
+        self.assertIn('Сопротивление метательному урону', scoped['terms'])
+        self.assertNotIn('Знание легенд', scoped['terms'])
+
+    def test_spell_mechanics_glossary_follows_the_english_variant(self):
+        glossary = self.root / 'mechanics.csv'
+        glossary.write_text(
+            'Lore,Знание легенд\nMissile Damage Resistance,Сопротивление метательному урону\n'
+            'Damage Resistance,Сопротивление урону\n', encoding='utf-8')
+        translator = self.translator(mechanics_dict_file=glossary)
+        rows = [
+            DIALOGUE_COLUMNS + ['Text_Type', 'Source_Female_Text', 'Source_Has_Female'],
+            ['NARRATOR', '1', '', 'Gained +5 lore', '', '', 'spell_name',
+             'Gained +5% Missile Damage Resistance', '1'],
+        ]
+        content = io.StringIO()
+        csv.writer(content).writerows(rows)
+        simultaneous, _ = translator._both_request(content.getvalue(), rows, '', '')
+        line = json.loads(simultaneous)['dialogue'][0]
+        self.assertIn('Знание легенд', line['mechanics_glossary']['terms'])
+        female = line['mechanics_glossary_female']
+        self.assertEqual(female['source'], 'english_female')
+        self.assertIn('Сопротивление метательному урону', female['terms'])
+        self.assertNotIn('"Damage Resistance" should', female['terms'])
+        single = json.loads(translator._create_translation_prompt(content.getvalue(), 'female', '', ''))
+        self.assertEqual(single['dialogue'][0]['mechanics_glossary']['terms'], female['terms'])
+
     def test_tra_import_after_two_json_passes(self):
         self.dialogue([['NPC','1','','You returned!','@1','TRA:test.tra:@1']])
         translator = self.translator()
