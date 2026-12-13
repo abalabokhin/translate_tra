@@ -331,5 +331,35 @@
       "male": "сопротивления метательному урону",
       "female": "сопротивления метательному урону"
     }
-  ]
+  ],
+  "targeted_glossary_follow_up": {
+    "glossary_sha256": "ab8a1605b5161da99ca61d4b7537e608bdf292c9fa7dd9c1c5ef516cd74ebb57",
+    "configuration": "gpt-6.2-sol high, requested TRA entries only, both protagonist variants",
+    "requested_refs": [
+      "l#igb2.tra:@8",
+      "l#igsta.tra:@5",
+      "setup.tra:@20",
+      "setup.tra:@56",
+      "setup.tra:@64",
+      "setup.tra:@157"
+    ],
+    "changed_refs": [
+      "l#igb2.tra:@8",
+      "l#igsta.tra:@5",
+      "setup.tra:@64",
+      "setup.tra:@157"
+    ],
+    "unchanged_csv_files": 223,
+    "unchanged_tra_files": 23,
+    "model_requests": {
+      "building": {
+        "path": "_requests/building-chin-targeted/building-1",
+        "recovered_after_reconnect": false
+      },
+      "chin": {
+        "path": "_requests/building-chin-targeted/chin-1",
+        "recovered_after_reconnect": false
+      }
+    }
+  }
 }
