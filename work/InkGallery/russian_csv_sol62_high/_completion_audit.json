@@ -1,0 +1,146 @@
+{
+  "configuration": "gpt-6.2-sol high, one request for both protagonist variants",
+  "input_sha256": {
+    "english_csv": "2c53e803effc6feb58135387496e19ca7fac3451c5f70befefcd11cbc5c9d17e",
+    "english_tra": "213cafa1d7c5027b9119123eb28877cb85293d8d3ee8cabfe0ba72b9e228b33e",
+    "actors": "a82f306360fd3fc1dae9a4549bad77c6a07bfd2a595cc07bf713fa8c2a2cc759",
+    "dictionary": "414ebf6356022905b35c0d7bfb3adcf61d47f5ad338e04dcf2a3dd070c8f2bc0",
+    "mechanics_dictionary": "39c38ae5dd7f2e76fa75503230a08281d41e9a1b10fa1f0b48adfb518f88182a"
+  },
+  "counts": {
+    "csv_files": 227,
+    "csv_rows": 689,
+    "tra_files": 26,
+    "tra_entries": 598,
+    "translated_entries": 595,
+    "tra_entries_with_cyrillic": 534,
+    "gender_pairs": 106
+  },
+  "installer_only_english": [
+    "setup.tra:@0",
+    "setup.tra:@1",
+    "setup.tra:@110"
+  ],
+  "eligible_entries_with_source_text_unchanged": [
+    "l#igb1.tra:@9",
+    "l#igb1.tra:@10",
+    "l#igb1.tra:@11",
+    "l#igb1.tra:@12",
+    "l#igb1.tra:@13",
+    "l#igb1.tra:@14",
+    "l#igb10.tra:@8",
+    "l#igb10.tra:@9",
+    "l#igb10.tra:@10",
+    "l#igb10.tra:@11",
+    "l#igb10.tra:@12",
+    "l#igb10.tra:@13",
+    "l#igb10e.tra:@5",
+    "l#igb12.tra:@8",
+    "l#igb12.tra:@9",
+    "l#igb12.tra:@10",
+    "l#igb12.tra:@11",
+    "l#igb12.tra:@12",
+    "l#igb12.tra:@13",
+    "l#igb2.tra:@13",
+    "l#igb2.tra:@14",
+    "l#igb2.tra:@15",
+    "l#igb2.tra:@16",
+    "l#igb2.tra:@17",
+    "l#igb2.tra:@18",
+    "l#igb3.tra:@8",
+    "l#igb3.tra:@9",
+    "l#igb3.tra:@10",
+    "l#igb3.tra:@11",
+    "l#igb3.tra:@12",
+    "l#igb3.tra:@13",
+    "l#igb4.tra:@8",
+    "l#igb4.tra:@9",
+    "l#igb4.tra:@10",
+    "l#igb4.tra:@11",
+    "l#igb4.tra:@12",
+    "l#igb4.tra:@13",
+    "l#igb5.tra:@12",
+    "l#igb5.tra:@13",
+    "l#igb5.tra:@14",
+    "l#igb5.tra:@15",
+    "l#igb5.tra:@16",
+    "l#igb5.tra:@17",
+    "l#igb6.tra:@8",
+    "l#igb6.tra:@9",
+    "l#igb6.tra:@10",
+    "l#igb6.tra:@11",
+    "l#igb6.tra:@12",
+    "l#igb6.tra:@13",
+    "l#igb7.tra:@8",
+    "l#igb7.tra:@9",
+    "l#igb7.tra:@10",
+    "l#igb7.tra:@11",
+    "l#igb7.tra:@12",
+    "l#igb7.tra:@13",
+    "l#igb8.tra:@9",
+    "l#igb8.tra:@10",
+    "l#igb8.tra:@11",
+    "l#igb8.tra:@12",
+    "l#igb8.tra:@13",
+    "l#igb8.tra:@14"
+  ],
+  "unchanged_eligible_entries_with_words": [],
+  "model_evidence": {
+    "requests": {
+      "completed": 133,
+      "failed": 19
+    },
+    "csv_files_with_completed_model_requests": 147,
+    "csv_files_recovered_from_completed_response": 14,
+    "csv_files_recovered_from_shared_tra": 4,
+    "tokens_in_accepted_responses": {
+      "input_tokens": 2547819,
+      "cached_input_tokens": 496896,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 109689,
+      "reasoning_output_tokens": 60264
+    },
+    "prompt_rows_by_glossary_scope": {
+      "spell titles": 20,
+      "item STATISTICS block only": 14,
+      "spell terms used as game mechanics": 12
+    },
+    "prompt_examples": {
+      "spell titles": "russian_csv_sol62_high/_requests/codex-2_z0ezhu/0012-item__l#igaar-both/prompt.txt",
+      "item STATISTICS block only": "russian_csv_sol62_high/_requests/codex-2_z0ezhu/0012-item__l#igaar-both/prompt.txt",
+      "spell terms used as game mechanics": "russian_csv_sol62_high/_requests/codex-2_z0ezhu/0025-spell__l#igb12r-both/prompt.txt"
+    }
+  },
+  "exported_glossary_samples": [
+    {
+      "ref": "setup.tra:@72",
+      "english": "Remove Curse",
+      "male": "«Снять проклятие»",
+      "female": "«Снять проклятие»"
+    },
+    {
+      "ref": "setup.tra:@81",
+      "english": "Armor Class",
+      "male": "Класс защиты",
+      "female": "Класс защиты"
+    },
+    {
+      "ref": "setup.tra:@81",
+      "english": "Missile Damage Resistance",
+      "male": "Сопротивление метательному урону",
+      "female": "Сопротивление метательному урону"
+    },
+    {
+      "ref": "setup.tra:@101",
+      "english": "Lore",
+      "male": "знанию легенд",
+      "female": "знанию легенд"
+    },
+    {
+      "ref": "setup.tra:@102",
+      "english": "Missile Damage Resistance",
+      "male": "сопротивления метательному урону",
+      "female": "сопротивления метательному урону"
+    }
+  ]
+}

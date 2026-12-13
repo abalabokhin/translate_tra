@@ -20,12 +20,15 @@ Current target: InkGallery v1.5. See [README.md](README.md) for commands and wor
 - [x] Collect 268 BG1EE and SoD mechanics glossary candidates.
 - [x] Review the [candidate glossary](reference/mechanics_glossary_decisions.csv) and
   add approved terms to `mechanics_dict.csv`.
-- [ ] Translate all 227 InkGallery scene-context CSVs
+- [x] Translate all 227 InkGallery scene-context CSVs
   with `gpt-6.2-sol` at `high` effort, both protagonist variants in one pass.
-  Export and audit the 26 TRA files. See the [handoff](SESSION_HANDOFF.md#mechanics-glossary-reviewed).
+  Export and audit the 26 TRA files.
+- [x] Review the repeated-phrase candidates, update both dictionaries and
+  selectively retranslate 118 affected CSV groups. Verify all book titles
+  in the revised export. [Revision report](reviews/InkGallery/20261213_GLOSSARY_REVISION.md)
 - [ ] Review Russian output for meaning, omissions, gender, shared strings,
   glossary consistency and item statistics.
-- [ ] Review InkGallery's 13 spell bonus messages (`setup.tra` @97–@109): preserve
+- [x] Review InkGallery's 13 spell bonus messages (`setup.tra` @97–@109): preserve
   bonuses, percentages and game terminology. All are already in `spell__*.csv`.
 - [ ] Export editorially reviewed Russian TRA files, register Russian in the TP2, check coverage
   and review in game with both protagonist genders.

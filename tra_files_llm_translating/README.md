@@ -19,15 +19,15 @@ so quality on other mods remains to be measured.
 
 ### InkGallery translation status
 
-The three full drafts used low effort. The first used Sol 6.1, and the two later
-drafts used Sol 6.2. The newest full draft includes extracted scene context and
-is available in `work/InkGallery/russian_tra_sol62_scene_context`. Each draft
-covers 595 eligible entries across 26 TRA files. Three installer-only entries
-remain English. The Sol-high pilot covers 75 sampled strings and a full
-Sol-high draft remains pending. Editorial review, Russian language registration,
-and in-game checks remain open. [First draft audit](../work/InkGallery/russian_csv/_completion_audit.json) ·
-[Second draft audit](../work/InkGallery/russian_csv_sol62_pro/_completion_audit.json) ·
-[Scene-context draft audit](../work/InkGallery/russian_csv_sol62_scene_context/_completion_audit.json)
+The latest full draft used Sol 6.2 at high effort with scene context and both
+protagonist variants. A selective revision applied the reviewed glossary with
+48 accepted model responses across 118 affected CSV groups. The other 109
+CSV groups were carried forward byte for byte. The export covers 595 eligible
+entries in 26 TRA files, with three installer-only entries in English.
+Editorial review, Russian language registration and in-game checks remain
+open. [Latest export](../work/InkGallery/russian_tra_sol62_high_reviewed) ·
+[Revision report](reviews/InkGallery/20261213_GLOSSARY_REVISION.md) ·
+[Revision audit](../work/InkGallery/russian_csv_sol62_high_reviewed/_completion_audit.json)
 
 ### Earlier workflow choice — 2026-11-07
 
@@ -206,6 +206,14 @@ All 104 InkGallery TRA files were checked: English, Spanish and Chinese each hav
 The collector accepts paired literals too; their rarity in English does not
 require a special restriction during name collection.
 
+The collector also proposes complete capitalized phrases that appear in at
+least two distinct TRA entries. It allows connectors such as `of the` and
+`&`, so titles such as `The Birth of the Fury` stay whole. Repetitions within
+one entry, including its two variants, count once. The phrase pass skips
+blacklisted expressions, common fragments such as `But I`, and terms already
+in the mechanics glossary. Review spelling variants and give verified aliases
+the same translation when they name the same thing.
+
 **Current dictionary policy (user decision): if an English entry already exists,
 skip it.** Matching is case-insensitive and ignores surrounding key whitespace.
 This applies whether or not the existing row has a translation. Existing
@@ -245,6 +253,13 @@ so leaving them unresolved does not supply terminology to the model.
 Use the source text to check for required names and setting terms that the
 collector missed. Add those terms with their Russian translations during
 glossary review, before the full mod translation starts.
+
+Assign gameplay terms to `mechanics_dict.csv`. Verify established names against
+paired base-game strings and record the localization source in `dict.csv`.
+Use the mod name as provenance for its original names and titles. Give
+verified spelling variants the same Russian form and keep descriptive
+phrases out of the glossary when their wording belongs to the surrounding
+line. [InkGallery review example](../work/InkGallery/dictionary_candidates_repeated_phrases.csv)
 
 #### Required context review of new candidates
 

@@ -1,0 +1,12 @@
+[
+  {
+    "csv": "creature_name__setup__male__001.csv",
+    "method": "saved_response",
+    "response": "_requests/codex-lwzaxkjt/0006-creature_name__setup__male__001-both/response.txt"
+  },
+  {
+    "csv": "creature_name__setup__neither__001.csv",
+    "method": "saved_response",
+    "response": "_requests/codex-jeqxq341/0006-creature_name__setup__neither__001-both/response.txt"
+  }
+]

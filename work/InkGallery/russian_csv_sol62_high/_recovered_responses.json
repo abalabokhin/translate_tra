@@ -1,0 +1,78 @@
+[
+  {
+    "csv": "baf__l#ig00__0ff9b4de__b0060_r01.csv",
+    "response": "_requests/codex-2_z0ezhu/0004-baf__l#ig00__0ff9b4de__b0060_r01-both/response.txt"
+  },
+  {
+    "csv": "baf__l#ig00__0ff9b4de__b0107_r01.csv",
+    "response": "_requests/codex-mretfl8u/0004-baf__l#ig00__0ff9b4de__b0107_r01-both/response.txt"
+  },
+  {
+    "csv": "baf__l#ig00__0ff9b4de__b0136_r01.csv",
+    "response": "_requests/codex-2_z0ezhu/0006-baf__l#ig00__0ff9b4de__b0136_r01-both/response.txt"
+  },
+  {
+    "csv": "baf__l#ig04__123d7e69__b0001_r01.csv",
+    "response": "_requests/codex-jihkj21w/0008-baf__l#ig04__123d7e69__b0001_r01-both/response.txt"
+  },
+  {
+    "csv": "baf__l#ig08__c5f9c224__b0001_r01.csv",
+    "response": "_requests/codex-f1cxqq00/0005-baf__l#ig08__c5f9c224__b0001_r01-both/response.txt"
+  },
+  {
+    "csv": "baf__l#ig11__3fd4ca76__b0001_r01.csv",
+    "response": "_requests/codex-hwz_8067/0008-baf__l#ig11__3fd4ca76__b0001_r01-both/response.txt"
+  },
+  {
+    "csv": "baf__l#ig12__3deb858a__b0001_r01.csv",
+    "response": "_requests/codex-i0q04vk7/0008-baf__l#ig12__3deb858a__b0001_r01-both/response.txt"
+  },
+  {
+    "csv": "baf__l#igb1e__80393702__b0004_r01.csv",
+    "response": "_requests/codex-mretfl8u/0007-baf__l#igb1e__80393702__b0004_r01-both/response.txt"
+  },
+  {
+    "csv": "creature_name__setup__neither__001.csv",
+    "response": "_requests/codex-f1cxqq00/0009-creature_name__setup__neither__001-both/response.txt"
+  },
+  {
+    "csv": "item__l#igb2e2.csv",
+    "response": "_requests/codex-i0q04vk7/0010-item__l#igb2e2-both/response.txt"
+  },
+  {
+    "csv": "item__l#igb4e2.csv",
+    "response": "_requests/codex-mretfl8u/0010-item__l#igb4e2-both/response.txt"
+  },
+  {
+    "csv": "item__l#igdar.csv",
+    "response": "_requests/codex-f1cxqq00/0011-item__l#igdar-both/response.txt"
+  },
+  {
+    "csv": "item__l#igbb.csv",
+    "response": "_requests/codex-jihkj21w/0013-item__l#igbb-both/response.txt"
+  },
+  {
+    "csv": "item__l#igsci.csv",
+    "response": "_requests/codex-hwz_8067/0012-item__l#igsci-both/response.txt"
+  },
+  {
+    "csv": "baf__l#ig00__0ff9b4de__b0093_r01.csv",
+    "method": "shared_tra",
+    "response": "_requests/codex-jihkj21w/0005-baf__l#ig00__0ff9b4de__b0093_r01-both/response.txt"
+  },
+  {
+    "csv": "baf__l#ig00__0ff9b4de__b0122_r01.csv",
+    "method": "shared_tra",
+    "response": "_requests/codex-hwz_8067/0004-baf__l#ig00__0ff9b4de__b0122_r01-both/response.txt"
+  },
+  {
+    "csv": "baf__l#ig00__0ff9b4de__b0137_r01.csv",
+    "method": "shared_tra",
+    "response": "_requests/codex-i0q04vk7/0004-baf__l#ig00__0ff9b4de__b0137_r01-both/response.txt"
+  },
+  {
+    "csv": "baf__l#igcofa__47066588__b0004_r01.csv",
+    "method": "shared_tra",
+    "response": "_requests/codex-2_z0ezhu/0010-baf__l#igcofa__47066588__b0004_r01-both/response.txt"
+  }
+]

@@ -3,12 +3,17 @@ import csv
 import argparse
 import os
 import sys
+from collections import defaultdict
 from wordfreq import zipf_frequency
 from tra_format import parse_tra, read_text
-from translation_common import atomic_write
+from translation_common import DEFAULT_MECHANICS_DICTIONARY, atomic_write
 
 ZIPF_THRESH = 2.5  # threshold for common English words
 TOKEN_OK_RE = re.compile(r"^[A-Z][A-Za-z''-]*$")
+CAPITALIZED_WORD = r"[A-Z][A-Za-z]*(?:[-'’][A-Za-z]+)*"
+PHRASE_JOIN = r"[ \t]+(?:(?:of|the|in|on|for|from|to|at|by|with|and|or|de|van|von|&)[ \t]+)*"
+CAPITALIZED_PHRASE = re.compile(rf"(?<![\w<>]){CAPITALIZED_WORD}(?:{PHRASE_JOIN}{CAPITALIZED_WORD})+(?![\w<>])")
+SENTENCE_FRAGMENTS = {'AND I', 'BUT I', 'OR I', 'SO I', 'YET I'}
 
 
 def is_common_word(word):
@@ -140,7 +145,7 @@ def collect_fantasy_names_from_text(text, min_words=1, location_info=None):
 def load_dictionary(csv_file):
     existing = set()
     csv.field_size_limit(sys.maxsize)
-    with open(csv_file, newline="", encoding="utf-8") as f:
+    with open(csv_file, newline="", encoding="utf-8-sig") as f:
         reader = csv.reader(f)
         for row in reader:
             if row:
@@ -228,8 +233,28 @@ def get_tra_files(path):
     else:
         raise ValueError(f"Path {path} does not exist")
 
+def add_embedded_phrase_locations(candidates):
+    """Count a known phrase inside a longer run without proposing every fragment."""
+    phrases = {key: entry for key, entry in candidates.items() if ' ' in key}
+    lengths_by_first_word = defaultdict(set)
+    for key in phrases:
+        words = key.split()
+        lengths_by_first_word[words[0]].add(len(words))
+
+    for key, entry in phrases.items():
+        words = key.split()
+        for start, first_word in enumerate(words):
+            for length in lengths_by_first_word.get(first_word, ()):
+                if length < len(words) and start + length <= len(words):
+                    embedded = phrases.get(" ".join(words[start:start + length]))
+                    if embedded is not None:
+                        embedded['locations'].update(entry['locations'])
+
+
 def collect_fantasy_names_from_tra_files(tra_path, dictionary_csv=None, blacklist_file=None, comment=""):
     blacklist = load_blacklist(blacklist_file) if blacklist_file else set()
+    mechanics_terms = {term.strip().upper() for term in load_dictionary(DEFAULT_MECHANICS_DICTIONARY)}
+    excluded_phrases = blacklist | mechanics_terms | SENTENCE_FRAGMENTS
 
     # Get list of TRA files to process
     tra_files = get_tra_files(tra_path)
@@ -250,13 +275,14 @@ def collect_fantasy_names_from_tra_files(tra_path, dictionary_csv=None, blacklis
         print(f"Processing: {os.path.basename(tra_file)}")
         abs_path = os.path.abspath(tra_file)
         for tra_number, entry in entries.items():
+            location = f"{abs_path}@{tra_number}"
             for variant in entry.variants:
-                if variant.text:
-                    location = f"{abs_path}@{tra_number}"
-                    word_location_pairs = collect_fantasy_names_from_text(variant.text, location_info=location)
-                    for word, loc in word_location_pairs:
-                        if word.upper() not in blacklist:
-                            all_word_locations.append((word, loc))
+                words = collect_fantasy_names_from_text(variant.text)
+                all_word_locations.extend((word, location) for word in words if word.upper() not in blacklist)
+                for match in CAPITALIZED_PHRASE.finditer(variant.text):
+                    phrase = " ".join(match[0].split())
+                    if phrase.upper() not in excluded_phrases:
+                        all_word_locations.append((phrase, location))
 
     # Group locations by word and handle case normalization
     word_locations_map = {}
@@ -264,23 +290,28 @@ def collect_fantasy_names_from_tra_files(tra_path, dictionary_csv=None, blacklis
         # Normalize case (prefer proper case over all caps)
         key = word.upper()
         if key not in word_locations_map:
-            word_locations_map[key] = {'word': word, 'locations': [location]}
+            word_locations_map[key] = {'word': word, 'locations': {location: None}}
         else:
             # Update word if this version is better (not all caps)
             existing_word = word_locations_map[key]['word']
             if existing_word.isupper() and not word.isupper():
                 word_locations_map[key]['word'] = word
 
-            # Add location if not already present
-            if location not in word_locations_map[key]['locations']:
-                word_locations_map[key]['locations'].append(location)
+            word_locations_map[key]['locations'][location] = None
 
-    # Convert to final format
+    add_embedded_phrase_locations(word_locations_map)
+
+    # Each phrase needs two distinct TRA entries, even if one entry repeats it
+    # in the same text or in both gender variants.
     final_word_locations = []
     for entry in word_locations_map.values():
         word = entry['word']
-        locations = "; ".join(entry['locations'])
-        final_word_locations.append((word, locations))
+        locations = entry['locations']
+        if ' ' in word:
+            if len(locations) < 2:
+                continue
+            locations = sorted(locations)
+        final_word_locations.append((word, "; ".join(locations)))
 
     # Save new words to dictionary file
     if dictionary_csv and final_word_locations:
@@ -291,7 +322,7 @@ def collect_fantasy_names_from_tra_files(tra_path, dictionary_csv=None, blacklis
 # ---------------- CLI ----------------
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
-        description="Extract fantasy names from complete TRA strings, including multiline text and both gender variants"
+        description="Extract rare names and repeated capitalized phrases from complete TRA strings"
     )
     parser.add_argument("tra_path", help="Path to .tra file or folder containing .tra files")
     parser.add_argument("-d", "--dictionary", help="Optional CSV dictionary file (first column = names)")

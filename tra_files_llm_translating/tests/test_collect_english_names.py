@@ -36,6 +36,60 @@ class CollectNamesTests(unittest.TestCase):
             self.assertEqual(by_word['Qyzzorin'][2],f'{source.resolve()}@1; {source.resolve()}@3')
             self.assertEqual(by_word['Vraxxala'][1:],['',f'{source.resolve()}@1','Fixture'])
 
+    def test_cli_collects_full_phrases_repeated_across_distinct_tra_entries(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            source = root / 'english'
+            source.mkdir()
+            first = source / 'a.tra'
+            second = source / 'b.tra'
+            first.write_text(
+                '@1=~The Birth of the Fury. The Birth of the Fury.~ ~The Birth of the Fury.~\n'
+                '@2=~I read Of Seed & Fire and Tale of the Eight-Legged Strider.~\n'
+                '@3=~The Witch of the Wood. The Witch of the Wood.~ ~The Witch of the Wood.~\n',
+                encoding='utf-8',
+            )
+            second.write_text(
+                '@1=~I read The Birth of the Fury.~\n'
+                '@2=~Of Seed & Fire~\n'
+                '@3=~Tale of the Eight-Legged Strider~\n',
+                encoding='utf-8',
+            )
+            dictionary = root / 'dict.csv'
+            result = subprocess.run(
+                [sys.executable, str(SCRIPTS / 'collect_english_names.py'), str(source),
+                 '--dictionary', str(dictionary), '--comment', 'Fixture'],
+                capture_output=True, text=True,
+            )
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            with dictionary.open(encoding='utf-8', newline='') as handle:
+                phrases = {row[0]: row[1:] for row in csv.reader(handle) if ' ' in row[0]}
+            self.assertEqual(phrases, {
+                'The Birth of the Fury': ['', f'{first}@1; {second}@1', 'Fixture'],
+                'Of Seed & Fire': ['', f'{first}@2; {second}@2', 'Fixture'],
+                'Tale of the Eight-Legged Strider': ['', f'{first}@2; {second}@3', 'Fixture'],
+            })
+
+    def test_phrase_collection_filters_noise_and_keeps_distinct_candidate_spellings(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            source = root / 'english.tra'
+            source.write_text(
+                '@1=~But I spoke. Armor Class. Blue Crown. Three Thirsty Rascals.~\n'
+                '@2=~But I spoke. Armor Class. Blue Crown. Three Thirsty Rascals.~\n'
+                '@3=~The Three Thirsty Rascals~\n'
+                '@4=~The Three Thirsty Rascals~\n'
+                '@5=~Sacred\nTome~\n'
+                '@6=~Sacred\nTome~\n',
+                encoding='utf-8',
+            )
+            blacklist = root / 'blacklist.txt'
+            blacklist.write_text('blue crown\n', encoding='utf-8')
+            with contextlib.redirect_stdout(io.StringIO()):
+                words = collector.collect_fantasy_names_from_tra_files(str(source), blacklist_file=blacklist)
+            self.assertEqual([word for word in words if ' ' in word],
+                             ['Three Thirsty Rascals', 'The Three Thirsty Rascals'])
+
     def test_complete_literals_are_read_and_gender_tags_are_allowed(self):
         with tempfile.TemporaryDirectory() as temporary:
             path=Path(temporary)/'english.tra'

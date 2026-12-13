@@ -1,5 +1,19 @@
 # Session handoff — start here
 
+## InkGallery glossary revision completed
+
+The latest complete InkGallery v1.5 draft used Sol 6.2 at high effort with
+both protagonist variants in one pass. The glossary review added 31 general
+entries and three mechanics terms. The selective revision refreshed 118 CSV
+groups with 48 accepted model responses and carried forward 109 CSVs byte
+for byte. The export covers 595 eligible entries across 26 TRA files. All
+12 book titles match the catalogue and their journal entries wherever
+present. All 286 offline tests passed. [Revision report](reviews/InkGallery/20261213_GLOSSARY_REVISION.md) ·
+[Latest TRA export](../work/InkGallery/russian_tra_sol62_high_reviewed)
+
+Editorial review of the revised draft, Russian language registration and
+in-game checks remain open.
+
 ## Spell names checkpoint
 
 On 2026-12-11 the user confirmed sending all spell-name corrections. The
@@ -15,13 +29,11 @@ localizations arrive.
   «Волшебный огонь», and «Ягоды». Use `iwd2tra/Russian/tra/rec_utf8.tra`.
   The spell title for Static Charge is verified. Its description still says
   that a «статический разряд» builds up again after the hit.
-- The latest local comparison had three IWD2 naming differences left.
-  Cure Moderate Wounds has «Исцеление умеренных ран», Undead Ward has
-  «Ограждение от нежити», and Alicorn Lance has «Копьё аликорна». The outgoing
-  draft explains the user's lowercase `аликорн` and preference for «Ограждение от нежити».
-- Reconcile the mechanics dictionary with the verified titles as part of the
-  follow-up. Its spell-name rows for Deafness and Pierce Magic still contain
-  «Оглушение» and «Пронзание магии».
+- The IWDEE and BG2EE maintainer agreed on «Жуткое увядание Аби-Далзима» and
+  the IWD2 forms «Исцеление умеренных ран», «Ограждение от нежити» and
+  «Копьё аликорна». The mechanics dictionary now uses those forms and the
+  verified «Глухота» and «Пронзающая магия». The local IWDEE and BG2EE source
+  exports checked during the revision still had the older affected titles.
 
 The local audit scripts are in `/tmp/translate_tra_spell_audit.py`,
 `/tmp/translate_tra_spell_uses.py`, `/tmp/translate_tra_expand_spell_fixes.py`,
@@ -65,23 +77,6 @@ context-dependent words and one-off effects or shortened them to terms such as
 verified the initial two entries, `Lore` and `Missile Damage Resistance`.
 The other 11 spell messages matched the earlier high-effort run verbatim.
 
-Translate all of InkGallery v1.5 with one-pass `gpt-6.2-sol` at `high` effort,
-using both protagonist variants and the existing scene-context CSVs. Use a
-fresh target folder for the high-effort draft. Export and audit all 26 TRA
-files for coverage of the 595 eligible entries. The three installer-only
-entries stay English.
-
-Run the full translation from the repository root.
-
-```bash
-venv/bin/python -B -u tra_files_llm_translating/translate_dialogs.py \
-  work/InkGallery/english_csv_scene_context \
-  --target work/InkGallery/russian_csv_sol62_high \
-  --backend codex --model gpt-6.2-sol --effort high --method both \
-  --actors work/InkGallery/actors.csv --dictionary tra_files_llm_translating/dict.csv \
-  --mechanics-dictionary tra_files_llm_translating/mechanics_dict.csv --resume
-```
-
 ## Current workflow — one-pass Sol high
 
 Use `--backend codex --model gpt-6.2-sol --effort high --method both` for the
@@ -93,14 +88,13 @@ One-pass high used about 30% less summed request time than the two-stage
 pipeline. The rubric covered 23 entries from a familiar mod. A held-out mod
 comparison with Sol low as the baseline remains open.
 
-InkGallery's complete drafts used Sol 6.1 low once and Sol 6.2 low twice.
-The newest complete draft is the [scene-context export](../work/InkGallery/russian_tra_sol62_scene_context),
-with 595 eligible entries across 26 TRA files and three installer-only
-entries left in English. The [Sol-high TRA exports](experiments/translate_verify/20261210-inkgallery-paired-review/paired/exports)
-cover the pilot sample. A full Sol-high draft remains pending. Use the
+The full InkGallery high-effort draft and its glossary revision used
+`work/InkGallery/english_csv_scene_context`. Keep the source CSVs and the
+matching glossary with each export. The
 [translation workflow](README.md#5-translate-csvs-with-codex-as-the-chosen-workflow-default)
-with `work/InkGallery/english_csv_scene_context` and a fresh target folder
-for that run.
+has the production command. The
+[revision report](reviews/InkGallery/20261213_GLOSSARY_REVISION.md) describes
+how the changed glossary hints determined which groups to refresh.
 
 For future benchmarks, keep English sources, reviewed glossary, and extracted
 scene context identical across arms. Score the final TRA across repeated calls
