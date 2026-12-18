@@ -1,0 +1,194 @@
+@0    = ~v2.0~
+@1    = ~Dendjelion NPC for IWD:EE~
+@2    = ~Murderous Carve~
+@3    = ~Symbol of Bhaal~
+@4    = ~Many devoted servants carry symbols of the deities and entities they serve as a token of their faith. It's not uncommon for them to have some magic properities.
+  
+Weight: 1~
+@5    = ~This symbol of Bhaal is Dendjelion's personal token of dark loyalty. It shows a grinning skull surrounded by drops of blood. It is very well made, carved in solid wood, and reinforced with some metal elements. The eyes of the skull shine like a pair of embers.
+  
+Dendjelion always keep this symbol close to him and he doesn't let anyone else touch it, except for himself. It looks like he is quite proud of his little treasure.
+
+STATISTICS:
+
+Charged abilities:
+– Murderous Carve once per day
+  Special: Dendjelion's next melee attack within 1 round inflicts 1d6 bonus slashing damage per 3 levels and stuns the target for 2 rounds on a failed Saving Throw vs. Death at -2
+
+Equipped abilities:
+– Bhaal's Favor: When Dendjelion kills a target, he is healed for 2% of his maximum hit points and gains a cumulative +1 bonus to THAC0 vs. living creatures for 2 rounds
+– Save vs. Death: +3
+– Armor Class vs. piercing weapons bonus: +1
+
+Weight: 1~
+@6    = ~Whispers-of-Bones~
+@7    = ~This skull pendant once belonged to a powerful Myrkulite necromancer. His transition into undeath bestowed upon it greater powers.
+  
+STATISTICS:
+
+Equipped abilities:
+– Save vs. Death: +5
+– Cold Resistance: +20%
+– Casting Speed: +2 (Necromancers and Undead)
+
+Weight: 1~
+@8    = ~Bastard Sword~
+@9    = ~Bastard Sword +4: Bhaal's Butchery~
+@10   = ~This deadly bastard sword is an artifact of Bhaal, God of Murder. Ancient legends claim that its dull grey sheen comes from the ashes of the dead mixed within the steel used to forge the blade, and then anointed with dark magicks to unleash the tormented souls of the unjustly slain against the Lord of Murder's enemies. When drawn, the blade burns with vicious, malignant flames that can destroy the strongest of armor—truly, it is a weapon that could make the Realms themselves shiver.
+
+STATISTICS:
+
+Equipped abilities:
+– Strength: +1
+– Save vs. Death: +2
+– Strikes as a +5 weapon
+
+Combat abilities:
+– Each hit has a 5% chance to deal an additional 2 acid damage
+– Each hit has a 2% chance to cast Animate Dead
+
+THAC0: +4
+Damage: 2d4+4
+Damage Type: Slashing
+Speed Factor: 7
+Proficiency Type: Bastard Sword
+Type: One-handed
+Requires:
+ 10 Strength
+
+Weight: 8~
+@11   = ~Helmet~
+@12   = ~Skull of Murder~
+@13   = ~The Skull of Murder's name is more than figurative, as the macabre helm is indeed shaped from the skull of a powerful being, and sanctified with a macabre symbol of a red droplet... a drop of blood, perhaps, surrounded by an equally blood-red circle.
+  
+This helm is a powerful artifact worn by servants of Bhaal, and, perhaps through feeding off the emotions of the wearer, will only awaken its dark powers when worn by one of evil intent. Those especially devoted to serving evil gain even greater power, granting them the powers of Murder.
+
+STATISTICS:
+
+Charged abilities:
+– May cast Circle of Bones three times per day
+
+Equipped abilities:
+– Save vs. Death: +2
+– Armor Class: +1, +2 for Blackguards
+– Magic Resistance: 5%, +15% for Blackguards
+– Constitution: +1 (Blackguards)
+– Protects against critical hits
+– May only be removed with a Remove Curse spell
+
+Weight: 2~
+@14   = ~Silver Chains~
+@15   = ~Silver Chains of Joy~
+@16   = ~This armor was created for Noon Silverfeel - an aasimar and a servant of Lliira. It doesn't only protect those who wear it from powerful cuts, but can wake the divine powers of those who wear it. It's quire beautiful and of very good quality.
+
+STATISTICS:
+
+Equipped abilities:
+– Divine spellcasting level bonus: +4
+– Wearer receives +2 Save vs. Spells bonus
+
+Armor Class: 2 (0 vs. slashing, 4 vs. crushing)
+Requires:
+ 8 Strength
+
+Weight: 40~
+@17   = ~Shield~
+@18   = ~Shield of Quicksilver~
+@19   = ~While this sword has nothing to do with actual quicksilver, it was named because of its unusual characteristics for shield abilities. It is believed that the knights that hold this shield move a tiny bit faster than others, creating a big enough difference to save them or to let them reach and protect those in need. 
+  
+This shield must have protected Noon in many battles. It's been scratched here and there.
+
+STATISTICS:
+
+Equipped abilities:
+– Armor Class: +4
+– Movement Speed bonus: +2
+
+Requires:
+ 12 Strength
+
+Weight: 4~
+@20   = ~Bastard Sword of Shifter's Bane~
+@21   = ~This unusual flaming bastard sword is believed to be an bizarre copy of Kondar, a blade created in order to slay shapeshifters like werewolves or doppelgangers. This sword isn't much different in its nature, just much more powerful. The blade should cut flesh of such creatures easily, making this weapon perfect for all those who hunt them.
+  
+This blade was used by Noon in many battles, that is quite certain.
+
+STATISTICS:
+
+Equipped abilities:
+– Charisma bonus: +2
+
+THAC0: +1
+Damage: 2d4+4, +7 vs. shapeshifters
+Damage Type: Slashing
+Speed Factor: 7
+Proficiency Type: Bastard Sword
+Type: One-handed
+Requires:
+ 10 Strength
+
+Weight: 8~
+@22   = ~Noon~
+@23   = ~Statue~
+@24   = ~Malfus the Unliving~
+@25   = ~Dendjelion~
+@26   = ~When asked about his past, DENDJELION says he was born in Westgate, an infamous port on the Sea of Fallen Stars. He doesn't speak much about his family, but he mentions that he received his first job as a mercenary when he was just fifteen years old. During that time, he would peform small shady tasks – and there were plenty of those in the Gateway to the West. As mosts Westhavians, he faced many incarnations of dark business: corruption, blackmail... or even murder. It looks like Westgate was his very first step in becoming a Bhaalist.~
+@27   = ~Damn things...!~ [L#Ddj01]
+@28   = ~Good.~ [L#Ddj02]
+@29   = ~What will you do next? Save puppies...? Damn softie...~ [L#Ddj03]
+@30   = ~I am runnin' out of patience, softie!~ [L#Ddj04]
+@31   = ~I'm done with all this.~ [L#Ddj05]
+@32   = ~Finally. Now we're gonna have some bloody fun.~ [L#Ddj06]
+@33   = ~Agh, I chafed my damn crotch from all that walkin'! I need a break!~ [L#Ddj07]
+@34   = ~For Bhaal's sake, will we finally get movin'?~ [L#Ddj08]
+@35   = ~Murder time!~ [L#Ddj09]
+@36   = ~To the Nine Hells with you!~ [L#Ddj10]
+@37   = ~Die!~ [L#Ddj11]
+@38   = ~This is your last day!~ [L#Ddj12]
+@39   = ~I bring your end!~ [L#Ddj13]
+@40   = ~Agh!~ [L#Ddj14]
+@41   = ~No... Bhaal... please...~ [L#Ddj15]
+@42   = ~Damn things! You... are startin' to piss me off...!~ [L#Ddj16]
+@43   = ~Ugh...~ [L#Ddj17]
+@44   = ~Too many witnesses...~ [L#Ddj18]
+@45   = ~A perfect place to hide a corpse, hehe.~ [L#Ddj19]
+@46   = ~A nice day to spend with comrades on gettin' bloody things done.~ [L#Ddj20]
+@47   = ~A perfect night for some dirty work.~ [L#Ddj21]
+@48   = ~Need someone capable?~ [L#Ddj22]
+@49   = ~Hard work? I'm your guy.~ [L#Ddj23]
+@50   = ~Need somethin'?~ [L#Ddj24]
+@51   = ~I'm right here.~ [L#Ddj25]
+@52   = ~I can see you're up to somethin'...~ [L#Ddj26]
+@53   = ~Yeah?~ [L#Ddj27]
+@54   = ~Fine.~ [L#Ddj28]
+@55   = ~Almost done.~ [L#Ddj29]
+@56   = ~For Bhaal's rocks, what's next...?!~ [L#Ddj30]
+@57   = ~That's all?~ [L#Ddj31]
+@58   = ~Uh, fine.~ [L#Ddj32]
+@59   = ~Mhm.~ [L#Ddj33]
+@60   = ~I may be short, but I'm better than most.~ [L#Ddj35]
+@61   = ~Bhaal knows what I am capable of.~ [L#Ddj36]
+@62   = ~Haha! A perfect blow!~ [L#Ddj37]
+@63   = ~Damn thing, stand still...!~ [L#Ddj38]
+@64   = ~Hey! That one is quite tough...!~ [L#Ddj39]
+@65   = ~Do I look like a mule? Find someone else to carry it!~ [L#Ddj40]
+@66   = ~Damn thing... You're gettin' on my nerves...!~ [L#Ddj41]
+@67   = ~The trap is ready.~ [L#Ddj42]
+@68   = ~You won't even know who killed you...~ [L#Ddj43]
+@69   = ~A nice toy.~ [L#Ddj44]
+
+//NOON ADDED
+
+@100  = ~When asked about his pas, NOON says that just as Dendjelion, he came here from Westgate. However, while Dendjelion's goal was revenge, Noon came here to investigate unusual activity. All in the name of Liira, The Goddess of Joy. Noon doesn't say much more than that. What you can see is that for someone that values joy, he is quite reserved.~
+@101 = ~It is done.~ [L#NOON01]
+@102 = ~Let's get them!~ [L#NOON02]
+@103 = ~I shall do as you ask.~ [L#NOON03]
+@104 = ~We should search this place.~ [L#NOON04]
+@105 = ~You need something?~ [L#NOON05]
+@106 = ~Perhaps we could rest now?~ [L#NOON06]
+@107 = ~I need aid!~ [L#NOON07]
+@108 = ~Quickly! Attack formation!~ [L#NOON08]
+@109 = ~An excellent idea.~ [L#NOON09]
+@110 = ~Argh...!~ [L#NOON10]
+@111 = ~aasimar~
+@112 = ~Aasimar~

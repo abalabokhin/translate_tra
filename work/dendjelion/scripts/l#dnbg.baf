@@ -1,0 +1,131 @@
+// 
+
+IF
+	!See([PC])
+	Global("L#DendjelionStatue","GLOBAL",0)
+THEN
+	RESPONSE #100
+	SetGlobal("L#DendjelionStatue","GLOBAL",1)
+END
+
+IF
+	!StateCheck(Myself,STATE_STONE_DEATH)
+	!Global("L#DendjelionStatue","GLOBAL",2)
+THEN
+	RESPONSE #100
+	SetGlobal("L#DendjelionStatue","GLOBAL",2)
+	StartCutSceneMode()
+	ApplySpell(Myself,RESTORE_FULL_HEALTH)
+	SetName(@0 /* Karakus the Deathbringer */)
+	Wait(1)
+	SwingOnce()
+	Wait(2)
+	StartDialogueNoSet(Player1)
+END
+
+IF
+	See(NearestEnemyOf(Myself))
+	Global("Prebuff","LOCALS",0)
+THEN
+	RESPONSE #100
+		SetGlobal("Prebuff","LOCALS",1)
+		ReallyForceSpell(Myself,CLERIC_PRAYER)  // SPPR316.SPL (Prayer)
+		ReallyForceSpell(Myself,CLERIC_RECITATION)  // SPPR421.SPL (Recitation)
+		ReallyForceSpell(Myself,CLERIC_DRAW_UPON_HOLY_MIGHT)
+		ReallyForceSpell(Myself,CLERIC_HOLY_POWER)
+		ReallyForceSpell(Myself,CLERIC_CHAOTIC_COMMANDS)
+		ReallyForceSpell(Myself,CLERIC_CLOAK_OF_FEAR)
+END
+
+IF
+	HaveSpell(BLACKGUARD_AURA_OF_DESPAIR)  // SPCL103.SPL (Aura of Despair)
+	See(NearestEnemyOf(Myself))
+	Range(LastSeenBy(Myself),10)
+	!GlobalTimerNotExpired("CastSpell","LOCALS")
+THEN
+	RESPONSE #100
+		SetGlobalTimer("CastSpell","LOCALS",6)
+		Spell(Myself,BLACKGUARD_AURA_OF_DESPAIR)  // SPCL103.SPL (Aura of Despair)
+END
+
+IF
+	HaveSpell(CLERIC_HOLD_PERSON)  // SPPR208.SPL (Hold Person)
+	See(NearestEnemyOfType([PC.HUMANOID]))
+	!StateCheck(LastSeenBy(Myself),STATE_HELPLESS)
+	!StateCheck(LastSeenBy(Myself),STATE_SLEEPING)
+	!CheckSpellState(LastSeenBy(Myself),FREE_ACTION)
+	!GlobalTimerNotExpired("CastSpell","LOCALS")
+THEN
+	RESPONSE #100
+		SetGlobalTimer("CastSpell","LOCALS",6)
+		Spell(Myself,CLERIC_HOLD_PERSON)  // SPPR208.SPL (Hold Person)
+END
+
+IF
+	HaveSpell(BLACKGUARD_ABSORB_HEALTH)  // SPCL102.SPL (Life Drain)
+	See(NearestEnemyOf(Myself))
+	!General(LastSeenBy(Myself),UNDEAD)
+	HPPercentLT(Myself,50)
+	!GlobalTimerNotExpired("CastSpell","LOCALS")
+THEN
+	RESPONSE #100
+		SetGlobalTimer("CastSpell","LOCALS",6)
+		Spell(LastSeenBy(Myself),BLACKGUARD_ABSORB_HEALTH)  // SPCL102.SPL (Life Drain)
+END
+
+IF
+	HaveSpell(CLERIC_CAUSE_MEDIUM_WOUNDS)  // sppr330.SPL (Cause Medium Wounds)
+	See(NearestEnemyOf(Myself))
+	!General(LastSeenBy(Myself),UNDEAD)
+	Range(LastSeenBy(Myself),3)
+	!StateCheck(LastSeenBy(Myself),STATE_HELPLESS)
+	!StateCheck(LastSeenBy(Myself),STATE_SLEEPING)
+	!GlobalTimerNotExpired("CastSpell","LOCALS")
+THEN
+	RESPONSE #100
+		SetGlobalTimer("CastSpell","LOCALS",6)
+		Spell(LastSeenBy(Myself),CLERIC_CAUSE_MEDIUM_WOUNDS)  // sppr330.SPL (Cause Medium Wounds)
+END
+
+IF
+	HaveSpell(ASSASSIN_POISON)  // SPCL423.SPL (Poison Weapon)
+	See(NearestEnemyOf(Myself))
+	!General(LastSeenBy(Myself),UNDEAD)
+	!GlobalTimerNotExpired("CastSpell","LOCALS")
+	!GlobalTimerNotExpired("ME_Poisonweapon","LOCALS")
+THEN
+	RESPONSE #100
+		SetGlobalTimer("CastSpell","LOCALS",6)
+		SetGlobalTimer("ME_Poisonweapon","LOCALS",30)
+		Spell(Myself,ASSASSIN_POISON)  // SPCL423.SPL (Poison Weapon)
+END
+
+IF
+	Heard([ANYONE],111)
+THEN
+	RESPONSE #100
+		MoveToObject(NearestEnemyOf(Myself))
+END
+
+IF
+	AttackedBy([GOODCUTOFF],DEFAULT)
+	!Allegiance(Myself,ENEMY)
+THEN
+	RESPONSE #100
+		Enemy()
+END
+
+IF
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		AttackReevaluate(NearestEnemyOf(Myself),30)
+END
+
+IF
+	AttackedBy([ANYONE],DEFAULT)
+THEN
+	RESPONSE #100
+		Attack(LastAttackerOf(Myself))
+END
+

@@ -1,0 +1,336 @@
+///////////////////////////////////
+/////////////// OLD ///////////////
+///////////////////////////////////
+
+IF
+See([PC])
+Global("L#NoonBringHim","GLOBAL",3)
+THEN
+RESPONSE #100
+SetGlobal("L#NoonBringHim","GLOBAL",4)
+ActionOverride("L#DENDJELION",StartDialogueNoSet(Player1))
+END
+
+//attack players
+
+IF
+Global("L#NoonBringHim","GLOBAL",5)
+Global("L#NoonAttack","LOCALS",0)
+THEN
+RESPONSE #100
+ApplySpell(Myself,WIZARD_MIRROR_IMAGE)
+AttackReevaluate(NearestEnemyOf(Myself),30)
+SetGlobal("L#NoonAttack","LOCALS",1)
+END
+
+IF
+Global("L#NoonBringHim","GLOBAL",10)
+Global("L#NoonAttack","LOCALS",0)
+THEN
+RESPONSE #100
+AttackReevaluate("L#DENDJELION",30)
+SetGlobal("L#NoonAttack","LOCALS",1)
+END
+
+//TALK
+
+IF
+Dead("L#DENDJELION")
+Global("L#NoonBringHim","GLOBAL",10)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogueNoSet(Player1)
+END
+
+///////////////////////////////////
+/////////////// XP ////////////////
+///////////////////////////////////
+
+// XP SCRIPTS
+
+IF
+  Global("BD_JOINXP","LOCALS",0)
+  InParty(Myself)
+  XPGT(Player1,1249999)
+  XPLT(Myself,1250000)
+THEN
+  RESPONSE #100
+    SetInterrupt(FALSE)
+    SetGlobal("BD_JOINXP","LOCALS",1)
+    ChangeStat(Myself,XP,1250000,SET)
+    SetInterrupt(TRUE)
+END
+
+IF
+  Global("BD_JOINXP","LOCALS",0)
+  InParty(Myself)
+  XPGT(Player1,999999)
+  XPLT(Myself,1000000)
+THEN
+  RESPONSE #100
+    SetInterrupt(FALSE)
+    SetGlobal("BD_JOINXP","LOCALS",1)
+    ChangeStat(Myself,XP,1000000,SET)
+    SetInterrupt(TRUE)
+END
+
+IF
+  Global("BD_JOINXP","LOCALS",0)
+  InParty(Myself)
+  XPGT(Player1,749999)
+  XPLT(Myself,750000)
+THEN
+  RESPONSE #100
+    SetInterrupt(FALSE)
+    SetGlobal("BD_JOINXP","LOCALS",1)
+    ChangeStat(Myself,XP,750000,SET)
+    SetInterrupt(TRUE)
+END
+
+IF
+  Global("BD_JOINXP","LOCALS",0)
+  InParty(Myself)
+  XPGT(Player1,499999)
+  XPLT(Myself,500000)
+THEN
+  RESPONSE #100
+    SetInterrupt(FALSE)
+    SetGlobal("BD_JOINXP","LOCALS",1)
+    ChangeStat(Myself,XP,500000,SET)
+    SetInterrupt(TRUE)
+END
+
+IF
+  Global("BD_JOINXP","LOCALS",0)
+  InParty(Myself)
+  XPGT(Player1,249999)
+  XPLT(Myself,250000)
+THEN
+  RESPONSE #100
+    SetInterrupt(FALSE)
+    SetGlobal("BD_JOINXP","LOCALS",1)
+    ChangeStat(Myself,XP,250000,SET)
+    SetInterrupt(TRUE)
+END
+
+IF
+  Global("BD_JOINXP","LOCALS",0)
+  InParty(Myself)
+  XPGT(Player1,124999)
+  XPLT(Myself,125000)
+THEN
+  RESPONSE #100
+    SetInterrupt(FALSE)
+    SetGlobal("BD_JOINXP","LOCALS",1)
+    ChangeStat(Myself,XP,125000,SET)
+    SetInterrupt(TRUE)
+END
+
+IF
+  Global("BD_JOINXP","LOCALS",0)
+  InParty(Myself)
+  XPGT(Player1,100001)
+  XPLT(Myself,100000)
+THEN
+  RESPONSE #100
+    SetInterrupt(FALSE)
+    SetGlobal("BD_JOINXP","LOCALS",1)
+    ChangeStat(Myself,XP,100000,SET)
+    SetInterrupt(TRUE)
+END
+
+IF
+  Global("BD_JOINXP","LOCALS",0)
+  InParty(Myself)
+  XPLT(Player1,89001)
+THEN
+  RESPONSE #100
+    SetInterrupt(FALSE)
+    SetGlobal("BD_JOINXP","LOCALS",1)
+    SetInterrupt(TRUE)
+END
+
+//IDENTIFY
+
+IF
+InParty(Myself)
+Global("L#NoonIdentification","LOCALS",0)
+THEN
+RESPONSE #100
+SetItemFlags("L#NOON1",IDENTIFIED,TRUE)
+SetItemFlags("L#NOON2",IDENTIFIED,TRUE)
+SetItemFlags("L#NOON3",IDENTIFIED,TRUE)
+SetItemFlags("UTSWD3B",IDENTIFIED,TRUE)
+SetItemFlags("POTN08",IDENTIFIED,TRUE)
+SetItemFlags("POTN07",IDENTIFIED,TRUE)
+SetGlobal("L#NoonIdentification","LOCALS",1)
+END
+
+///////////////////////////////////
+/////////////// TK ////////////////
+///////////////////////////////////
+
+IF
+InParty(Myself)
+Global("L#NoonFriendshipActive","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#NoonFriendshipActive","GLOBAL",1)
+SetGlobal("L#NoonFriendshipTalk","GLOBAL",1)
+RealSetGlobalTimer("L#NoonTalkTime","GLOBAL",900)
+END
+
+IF
+InParty(Myself)
+!See([ENEMY])
+CombatCounter(0)
+See(Player1)
+Global("L#NoonFriendshipActive","GLOBAL",1)
+Global("L#NoonFriendshipTalk","GLOBAL",1)
+RealGlobalTimerExpired("L#NoonTalkTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#NoonFriendshipTalk","GLOBAL",2)
+END
+
+IF
+Global("L#NoonFriendshipTalk","GLOBAL",2)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogueNoSet(Player1)
+END
+
+//2
+
+IF
+InParty(Myself)
+Global("L#NoonFriendshipActive","GLOBAL",1)
+Global("L#NoonFriendshipTalk","GLOBAL",3)
+THEN
+RESPONSE #100
+SetGlobal("L#NoonFriendshipTalk","GLOBAL",4)
+RealSetGlobalTimer("L#NoonTalkTime","GLOBAL",1800)
+END
+
+IF
+InParty(Myself)
+!See([ENEMY])
+CombatCounter(0)
+See(Player1)
+Global("L#NoonFriendshipActive","GLOBAL",1)
+Global("L#NoonFriendshipTalk","GLOBAL",4)
+RealGlobalTimerExpired("L#NoonTalkTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#NoonFriendshipTalk","GLOBAL",5)
+END
+
+IF
+Global("L#NoonFriendshipTalk","GLOBAL",5)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogueNoSet(Player1)
+END
+
+//3
+
+IF
+InParty(Myself)
+Global("L#NoonFriendshipActive","GLOBAL",1)
+Global("L#NoonFriendshipTalk","GLOBAL",6)
+THEN
+RESPONSE #100
+SetGlobal("L#NoonFriendshipTalk","GLOBAL",7)
+RealSetGlobalTimer("L#NoonTalkTime","GLOBAL",1800)
+END
+
+IF
+InParty(Myself)
+!See([ENEMY])
+CombatCounter(0)
+See(Player1)
+Global("L#NoonFriendshipActive","GLOBAL",1)
+Global("L#NoonFriendshipTalk","GLOBAL",7)
+RealGlobalTimerExpired("L#NoonTalkTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#NoonFriendshipTalk","GLOBAL",8)
+END
+
+IF
+Global("L#NoonFriendshipTalk","GLOBAL",8)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogueNoSet(Player1)
+END
+
+//BURIAL ISLE
+
+IF
+InParty(Myself)
+!See([ENEMY])
+CombatCounter(0)
+See(Player1)
+AreaCheck("AR9300")
+Range("To9400C",28)
+Global("L#NoonBurialTalk","GLOBAL",0)
+!Global("L#NoonFriendshipActive","GLOBAL",3)
+THEN
+RESPONSE #100
+SetGlobal("L#NoonBurialTalk","GLOBAL",1)
+END
+
+IF
+Global("L#NoonBurialTalk","GLOBAL",1)
+THEN
+RESPONSE #100
+StartDialogueNoSet(Player1)
+END
+
+//SKELETON THINGY
+
+IF
+InParty(Myself)
+!See([ENEMY])
+CombatCounter(0)
+See(Player1)
+AreaCheck("AR9602")
+Range("TriggerPoint4",20)
+Global("L#NoonSkeletonTalk","GLOBAL",0)
+!Global("L#NoonFriendshipActive","GLOBAL",3)
+THEN
+RESPONSE #100
+SetGlobal("L#NoonSkeletonTalk","GLOBAL",1)
+END
+
+IF
+Global("L#NoonSkeletonTalk","GLOBAL",1)
+THEN
+RESPONSE #100
+StartDialogueNoSet(Player1)
+END
+
+//FINAL TALK
+
+IF
+InParty(Myself)
+!See([ENEMY])
+CombatCounter(0)
+See(Player1)
+AreaCheck("AR1104")
+Global("L#NoonFinalTalk","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#NoonFinalTalk","GLOBAL",1)
+END
+
+IF
+Global("L#NoonFinalTalk","GLOBAL",1)
+THEN
+RESPONSE #100
+StartDialogueNoSet(Player1)
+END

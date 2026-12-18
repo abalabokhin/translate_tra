@@ -1,0 +1,439 @@
+BACKUP ~Dendjelion/backup~
+AUTHOR ~Lava Del'Vortel~
+README ~Dendjelion/readme.txt~
+
+VERSION ~v2.1~
+
+
+// Translations
+AUTO_TRA ~Dendjelion/translations/%s~
+
+/*
+
+ALWAYS
+  // No exception, everything needs to be converted
+  ACTION_DEFINE_ARRAY Dendjelionnoconvert BEGIN END
+
+  // any tra files used in LANGUAGE need to be reloaded after UTF-8 conversion
+  ACTION_DEFINE_ARRAY Dendjelionreload BEGIN kuldahar END
+
+  LAF HANDLE_CHARSETS
+    INT_VAR
+      infer_charsets = 1
+    STR_VAR
+      tra_path = EVAL ~%MOD_FOLDER%/translations~
+      noconvert_array = Dendjelionnoconvert
+      reload_array = Dendjelionreload
+  END
+END
+
+*/
+
+LANGUAGE ~English~
+         ~english~
+         ~Dendjelion/translations/english/Dendjelion.tra~
+		 
+LANGUAGE ~Polish by norQ~
+         ~Polish~
+         ~Dendjelion/translations/polish/Dendjelion.tra~
+
+BEGIN @1 /* Dendjelion NPC for IWD:EE */
+LABEL L#-DENDJELION-IWD
+
+// CamDawg's code for State.ids
+APPEND ~STATE.IDS~ ~0x80101FEF CD_STATE_NOTVALID~
+UNLESS ~CD_STATE_NOTVALID~
+
+
+////////////////////////////////////////
+/////////PORTRAITS//////////////////////
+////////////////////////////////////////
+
+COPY ~Dendjelion/portrait~ ~override~
+
+////////////////////////////////////////
+/////////RACE///////////////////////////
+////////////////////////////////////////
+
+	COPY_EXISTING "race.ids" override
+	ACTION_IF !FILE_CONTAINS "override/race.ids" "aasimar" BEGIN
+		APPEND "race.ids" "185 AASIMAR"
+		COPY_EXISTING "race.ids" override
+			PRETTY_PRINT_2DA
+		CLEAR_IDS_MAP
+	END
+
+OUTER_SET spec_lcase = RESOLVE_STR_REF(@111)
+OUTER_SET spec_ucase = RESOLVE_STR_REF(@112)
+APPEND ~racetext.2da~ ~AASIMAR   185        %spec_lcase%       -1         %spec_ucase%          -1~ UNLESS ~AASIMAR~
+
+////////////////////////////////////////
+/////////BAMs///////////////////////////
+////////////////////////////////////////
+
+COPY ~Dendjelion/bams~ ~override~
+
+DEFINE_ACTION_FUNCTION cd_new_portrait_icon
+  INT_VAR string = 0
+  STR_VAR bam_file = "****"
+  RET     icon
+  BEGIN
+
+  COPY_EXISTING ~statdesc.2da~ ~override~
+    COUNT_2DA_ROWS 3 count
+    READ_2DA_ENTRY (count - 1) 0 3 icon
+    SET icon += 1
+
+  APPEND ~statdesc.2da~ ~%icon% %string% %bam_file%~ UNLESS ~%bam_file%~
+
+END
+
+LAF cd_new_portrait_icon INT_VAR string = RESOLVE_STR_REF(@2 /* Murderous Carve */) STR_VAR bam_file = l#ddic1 RET l#ddic1 = icon END
+
+////////////////////////////////////////
+/////////AUDIO//////////////////////////
+////////////////////////////////////////
+
+ACTION_IF ("%LANGUAGE%" STR_EQ "Polish") THEN BEGIN
+  COPY ~dendjelion/audio-pl~ ~dendjelion/audio~
+END
+
+ACTION_IF ("%LANGUAGE%" STR_EQ "English") THEN BEGIN
+  COPY ~dendjelion/audio-en~ ~dendjelion/audio~
+END
+
+LAF HANDLE_AUDIO END
+
+
+////////////////////////////////////////
+/////////ITEMS//////////////////////////
+////////////////////////////////////////
+
+COPY ~Dendjelion/items~ ~override~
+
+COPY ~Dendjelion/items/l#ddbha2.spl~ ~override~
+  LPF ALTER_EFFECT
+    INT_VAR
+      match_opcode = 142
+	  parameter2 = l#ddic1
+END
+COPY ~Dendjelion/items/l#ddbha3.spl~ ~override~
+ SAY NAME1 @2 /* Murderous Carve */
+COPY ~Dendjelion/items/l#ddbha.itm~ ~override~
+  SAY NAME1 @3 /* Symbol of Bhaal */
+  SAY NAME2 @3 /* Symbol of Bhaal */
+  SAY UNIDENTIFIED_DESC @4 /* Many devoted servants carry symbols of the deities and entities they serve as a token of their faith. It's not uncommon for them to have some magic properities.
+  
+Weight: 1 */
+  SAY DESC @5 /* This symbol of Bhaal is Dendjelion's personal token of dark loyalty. It shows a grinning skull surrounded by drops of blood. It is very well made, carved in solid wood, and reinforced with some metal elements. The eyes of the skull shine like a pair of embers.
+  
+Dendjelion always keep this symbol close to him and he doesn't let anyone else touch it, except for himself. It looks like he is quite proud of his little treasure.
+
+STATISTICS:
+
+Charged abilities:
+– Murderous Carve once per day
+  Special: Dendjelion's next melee attack within 1 round inflicts 1d6 bonus slashing damage per 3 levels and stuns the target for 2 rounds on a failed Saving Throw vs. Death at -2
+
+Equipped abilities:
+– Bhaal's Favor: When Dendjelion kills a target, he is healed for 2% of his maximum hit points and gains a cumulative +1 bonus to THAC0 vs. living creatures for 2 rounds
+– Save vs. Death: +3
+– Armor Class vs. piercing weapons bonus: +1
+
+Weight: 1 */
+
+COPY ~Dendjelion/items/l#dnns.itm~ ~override~
+  SAY NAME2 @6 /* Whispers-of-Bones */
+  SAY DESC @7 /* This skull pendant once belonged to a powerful Myrkulite necromancer. His transition into undeath bestowed upon it greater powers.
+  
+STATISTICS:
+
+Equipped abilities:
+– Save vs. Death: +5
+– Cold Resistance: +20%
+– Casting Speed: +2 (Necromancers and Undead)
+
+Weight: 1 */
+
+COPY ~Dendjelion/items/l#denddd.itm~ ~override~
+  SAY NAME1 @8 /* Bastard Sword */
+  SAY NAME2 @9 /* Bastard Sword +4: Bhaal's Butchery */
+  SAY UNIDENTIFIED_DESC @4 /* Many devoted servants carry symbols of the deities and entities they serve as a token of their faith. It's not uncommon for them to have some magic properities.
+  
+Weight: 1 */
+  SAY DESC @10 /* This deadly bastard sword is an artifact of Bhaal, God of Murder. Ancient legends claim that its dull grey sheen comes from the ashes of the dead mixed within the steel used to forge the blade, and then anointed with dark magicks to unleash the tormented souls of the unjustly slain against the Lord of Murder's enemies. When drawn, the blade burns with vicious, malignant flames that can destroy the strongest of armor-truly, it is a weapon that could make the Realms themselves shiver.
+
+STATISTICS:
+
+Equipped abilities:
+– Strength: +1
+– Save vs. Death: +2
+– Strikes as a +5 weapon
+
+Combat abilities:
+– Each hit has a 5% chance to deal an additional 2 acid damage
+– Each hit has a 2% chance to cast Animate Dead
+
+THAC0: +4
+Damage: 2d4+4
+Damage Type: Slashing
+Speed Factor: 7
+Proficiency Type: Bastard Sword
+Type: One-handed
+Requires:
+ 10 Strength
+
+Weight: 8 */
+
+COPY ~Dendjelion/items/l#dnds.itm~ ~override~
+  SAY NAME1 @11 /* Helmet */
+  SAY NAME2 @12 /* Skull of Murder */
+  SAY DESC @13 /* The Skull of Murder's name is more than figurative, as the macabre helm is indeed shaped from the skull of a powerful being, and sanctified with a macabre symbol of a red droplet... a drop of blood, perhaps, surrounded by an equally blood-red circle.
+  
+This helm is a powerful artifact worn by servants of Bhaal, and, perhaps through feeding off the emotions of the wearer, will only awaken its dark powers when worn by one of evil intent. Those especially devoted to serving evil gain even greater power, granting them the powers of Murder.
+
+STATISTICS:
+
+Charged abilities:
+– May cast Circle of Bones three times per day
+
+Equipped abilities:
+– Save vs. Death: +2
+– Armor Class: +1, +2 for Blackguards
+– Magic Resistance: 5%, +15% for Blackguards
+– Constitution: +1 (Blackguards)
+– Protects against critical hits
+– May only be removed with a Remove Curse spell
+
+Weight: 2 */
+
+COPY ~Dendjelion/items/l#noon1.itm~ ~override~
+  SAY NAME1 @14 /* Silver Chains */
+  SAY NAME2 @15 /* Silver Chains of Joy */
+  SAY DESC @16 /* These silver chains were once used by a knight from Westgate called Noon Silverfeel – an aasimar and a servant of Lliira. This armor doesn't only protect those who wear it from powerful cuts, but can wake the divine powers of those who wear it.
+
+STATISTICS:
+
+Equipped abilities:
+– Divine spellcasting level bonus: +4
+– Wearer receives +2 Save vs. Spells bonus
+
+Armor Class: 2 (0 vs. slashing, 4 vs. crushing)
+Requires:
+ 8 Strength
+
+Weight: 40 */
+
+COPY ~Dendjelion/items/l#noon2.itm~ ~override~
+  SAY NAME1 @17 /* Shield */
+  SAY NAME2 @18 /* Shield of Quicksilver */
+  SAY DESC @19 /* While this sword has nothing to do with actual quicksilver, it was named because of its unusual characteristics for shield abilities. It is believed that the knights that hold this shield move a tiny bit faster than others, creating a big enough difference to save them or to let them reach and protect those in need. 
+  
+This particular shield belonged to a knight named Noon, who was killed by <PLAYER1> and <PRO_HISHER> companion, Dendjelion.
+
+STATISTICS:
+
+Equipped abilities:
+– Armor Class: +4
+– Movement Speed bonus: +2
+
+Requires:
+ 12 Strength
+
+Weight: 4 */
+
+
+COPY ~Dendjelion/items/l#noon3.itm~ ~override~
+  SAY NAME1 @8 /* Bastard Sword */
+  SAY NAME2 @20 /* Bastard Sword of Shifter's Bane */
+  SAY DESC @21 /* This unusual flaming bastard sword is believed to be an bizarre copy of Kondar, a blade created in order to slay shapeshifters like werewolves or doppelgangers. This sword isn't much different in its nature, just much more powerful. The blade should cut flesh of such creatures easily, making this weapon perfect for all those who hunt them.
+  
+This blade belonged to a knight named Noon, who was killed by <PLAYER1> and <PRO_HISHER> companion, Dendjelion.
+
+STATISTICS:
+
+Equipped abilities:
+– Charisma bonus: +2
+
+THAC0: +1
+Damage: 2d4+4, +7 vs. shapeshifters
+Damage Type: Slashing
+Speed Factor: 7
+Proficiency Type: Bastard Sword
+Type: One-handed
+Requires:
+ 10 Strength
+
+Weight: 8 */
+
+
+////////////////////////////////////////
+/////////DIALOGUES//////////////////////
+////////////////////////////////////////
+
+COMPILE ~Dendjelion/dialogues/L#DENDJB.d~
+COMPILE ~Dendjelion/dialogues/L#DENDJ.d~
+COMPILE ~Dendjelion/dialogues/L#DENDJJ.d~
+COMPILE ~Dendjelion/dialogues/L#NOON.d~
+
+////////////////////////////////////////
+/////////SCRIPTS////////////////////////
+////////////////////////////////////////
+
+COMPILE ~Dendjelion/scripts/L#DENDJ.baf~
+COMPILE ~Dendjelion/scripts/L#DNBG.baf~
+COMPILE ~Dendjelion/scripts/L#DNNC.baf~
+COMPILE ~Dendjelion/scripts/L#DENDJD.baf~
+COMPILE ~Dendjelion/scripts/L#NOON.baf~
+COMPILE ~Dendjelion/scripts/L#DENFIX.baf~
+COMPILE ~Dendjelion/scripts/L#NOOFIX.baf~
+
+EXTEND_BOTTOM ~AR2100.bcs~   ~Dendjelion/scripts/AR2100.baf~
+EXTEND_BOTTOM ~AR7000.bcs~   ~Dendjelion/scripts/AR7000.baf~
+EXTEND_BOTTOM ~AR9300.bcs~   ~Dendjelion/scripts/AR9300.baf~
+EXTEND_BOTTOM ~AR9400.bcs~   ~Dendjelion/scripts/AR9400.baf~
+
+
+////////////////////////////////////////
+/////////CREATURES//////////////////////
+////////////////////////////////////////
+
+COPY ~Dendjelion/creatures/L#noon.cre~ ~override~
+SAY NAME1 @22 /* Noon */
+SAY NAME2 @22 /* Noon */
+SAY BIO @100
+SAY MORALE ~~
+SAY HAPPY ~~
+SAY UNHAPPY_ANNOYED ~~
+SAY UNHAPPY_SERIOUS ~~
+SAY UNHAPPY_BREAKING ~~
+SAY LEADER ~~
+SAY TIRED @106
+SAY BORED ~~
+SAY BATTLE_CRY1 @102
+SAY BATTLE_CRY2 @108
+SAY BATTLE_CRY3 @102
+SAY BATTLE_CRY4 @108
+SAY BATTLE_CRY5 @102
+SAY DAMAGE ~~
+SAY DYING @109
+SAY HURT @107
+SAY AREA_FOREST @104
+SAY AREA_CITY ~~
+SAY AREA_DUNGEON @104
+SAY AREA_DAY ~~
+SAY AREA_NIGHT ~~
+SAY SELECT_COMMON1 @105
+SAY SELECT_COMMON2 @103
+SAY SELECT_COMMON3 @105
+SAY SELECT_COMMON4 @103
+SAY SELECT_COMMON5 @105
+SAY SELECT_COMMON6 @103
+SAY SELECT_ACTION1 @101
+SAY SELECT_ACTION2 @109
+SAY SELECT_ACTION3 @101
+
+SAY SELECT_ACTION4 @103
+SAY SELECT_ACTION5 @105
+SAY SELECT_ACTION6 @103
+SAY SELECT_ACTION7 @103
+
+  SAY 0x1e0 @109 // SAME AS ACTION1
+  SAY 0x1e4 @101 // SAME AS ACTION2
+  SAY 0x1e8 @109 // SAME AS ACTION3
+  SAY 0x1ec @101 // SAME AS ACTION4
+
+SAY SELECT_RARE1 ~~
+SAY SELECT_RARE2 ~~
+SAY CRITICAL_HIT ~~
+SAY CRITICAL_MISS ~~
+SAY TARGET_IMMUNE ~~
+SAY INVENTORY_FULL ~~
+SAY SPELL_DISRUPTED ~~
+SAY SET_A_TRAP ~~
+SAY HIDDEN_IN_SHADOWS ~~
+SAY PICKED_POCKET ~~
+
+APPEND ~pdialog.2da~ ~L#NOON     L#NOONP           L#NOONJ          L#NOOND       L#NOONP           L#NOONJ              L#NOOND              L#NOONJ~
+UNLESS ~L#NOON~
+
+APPEND ~interdia.2da~ ~L#NOON L#NOONB L#NOONB~
+  UNLESS ~L#NOON~
+
+COPY ~Dendjelion/creatures/L#dnbg.cre~ ~override~
+SAY NAME1 @23 /* Statue */
+SAY NAME2 @23 /* Statue */
+
+COPY_EXISTING ~wightba.cre~ ~override/l#dnwi.cre~
+  WRITE_ASCII SCRIPT_RACE ~EFATKMEL~ // override
+
+COPY ~Dendjelion/creatures/L#dnnc.cre~ ~override~
+SAY NAME1 @24 /* Malfus the Unliving */
+SAY NAME2 @24 /* Malfus the Unliving */
+
+COPY ~Dendjelion/creatures/L#DENDJ.cre~ ~override~
+SAY NAME1 @25 /* Dendjelion */
+SAY NAME2 @25 /* Dendjelion */
+SAY BIO @26 /* When asked about his past, DENDJELION says he was born in Westgate, an infamous port on the Sea of Fallen Stars. He doesn't speak much about his family, but he mentions that he received his first job as a mercenary when he was just fifteen years old. During that time, he would peform small shady tasks – and there were plenty of those in the Gateway to the West. As mosts Westhavians, he faced many incarnations of dark business: corruption, blackmail... or even murder. It looks like Westgate was his very first step in becoming a Bhaalist. */
+
+SAY MORALE @27 /* Damn things...! */
+SAY HAPPY @28 /* Good. */
+SAY UNHAPPY_ANNOYED @29 /* What will you do next? Save puppies...? Damn softie... */
+SAY UNHAPPY_SERIOUS @30 /* I am runnin' out of patience, softie! */
+SAY UNHAPPY_BREAKING @31 /* I'm done with all this. */
+SAY LEADER @32 /* Finally. Now we're gonna have some bloody fun. */
+SAY TIRED @33 /* Agh, I chafed my damn crotch from all that walkin'! I need a break! */
+SAY BORED @34 /* For Bhaal's sake, will we finally get movin'? */
+SAY BATTLE_CRY1 @35 /* Murder time! */
+SAY BATTLE_CRY2 @36 /* To the Nine Hells with you! */
+SAY BATTLE_CRY3 @37 /* Die! */
+SAY BATTLE_CRY4 @38 /* This is your last day! */
+SAY BATTLE_CRY5 @39 /* I bring your end! */
+SAY DAMAGE @40 /* Agh! */
+SAY DYING @41 /* No... Bhaal... please... */
+SAY HURT @42 /* Damn things! You... are startin' to piss me off...! */
+SAY AREA_FOREST @43 /* Ugh... */
+SAY AREA_CITY @44 /* Too many witnesses... */
+SAY AREA_DUNGEON @45 /* A perfect place to hide a corpse, hehe. */
+SAY AREA_DAY @46 /* A nice day to spend with comrades on gettin' bloody things done. */
+SAY AREA_NIGHT @47 /* A perfect night for some dirty work. */
+SAY SELECT_COMMON1 @48 /* Need someone capable? */
+SAY SELECT_COMMON2 @49 /* Hard work? I'm your guy. */
+SAY SELECT_COMMON3 @50 /* Need somethin'? */
+SAY SELECT_COMMON4 @51 /* I'm right here. */
+SAY SELECT_COMMON5 @52 /* I can see you're up to somethin'... */
+SAY SELECT_COMMON6 @53 /* Yeah? */
+SAY SELECT_ACTION1 @54 /* Fine. */
+SAY SELECT_ACTION2 @55 /* Almost done. */
+SAY SELECT_ACTION3 @56 /* For Bhaal's rocks, what's next...?! */
+
+SAY SELECT_ACTION4 @51 /* I'm right here. */
+SAY SELECT_ACTION5 @52 /* I can see you're up to somethin'... */
+SAY SELECT_ACTION6 @60 /* I may be short, but I'm better than most. */
+SAY SELECT_ACTION7 @61 /* Bhaal knows what I am capable of. */          
+
+  SAY 0x1e0 @57 /* That's all? */
+  SAY 0x1e4 @58 /* Uh, fine. */
+  SAY 0x1e8 @59 /* Mhm. */
+  SAY 0x1ec @55 /* Almost done. */
+
+SAY SELECT_RARE1 @60 /* I may be short, but I'm better than most. */
+SAY SELECT_RARE2 @61 /* Bhaal knows what I am capable of. */
+SAY CRITICAL_HIT @62 /* Haha! A perfect blow! */
+SAY CRITICAL_MISS @63 /* Damn thing, stand still...! */
+SAY TARGET_IMMUNE @64 /* Hey! That one is quite tough...! */
+SAY INVENTORY_FULL @65 /* Do I look like a mule? Find someone else to carry it! */
+SAY SPELL_DISRUPTED @66 /* Damn thing... You're gettin' on my nerves...! */
+SAY SET_A_TRAP @67 /* The trap is ready. */
+SAY HIDDEN_IN_SHADOWS @68 /* You won't even know who killed you... */
+SAY PICKED_POCKET @69 /* A nice toy. */ 
+
+
+APPEND ~pdialog.2da~ ~L#Dendjelion     L#DENDJP           L#DENDJJ          L#DENDJD       L#DENDJP           L#DENDJJ              L#DENDJD              L#DENDJ~
+UNLESS ~L#Dendjelion~
+
+APPEND ~interdia.2da~ ~L#Dendjelion L#DENDJB L#DENDJB~
+  UNLESS ~L#Dendjelion~
+
+
+

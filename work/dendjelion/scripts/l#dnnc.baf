@@ -1,0 +1,336 @@
+IF
+	See([PC])
+	NumTimesTalkedTo(0)
+THEN
+	RESPONSE #100
+		StartDialogueNoSet([PC])
+END
+
+IF
+	HaveSpell(WIZARD_FINGER_OF_DEATH)  // SPWI713.SPL (Finger of Death)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",1)
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_FINGER_OF_DEATH)  // SPWI713.SPL (Finger of Death)
+		RemoveSpell(WIZARD_FINGER_OF_DEATH)  // SPWI713.SPL (Finger of Death)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_LICH_TOUCH)  // SPWI626.SPL (Lich Touch)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",2)
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_LICH_TOUCH)  // SPWI626.SPL (Lich Touch)
+		RemoveSpell(WIZARD_LICH_TOUCH)  // SPWI626.SPL (Lich Touch)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_DISINTEGRATE)  // SPWI616.SPL (Disintegrate)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",3)
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_DISINTEGRATE)  // SPWI616.SPL (Disintegrate)
+		RemoveSpell(WIZARD_DISINTEGRATE)  // SPWI616.SPL (Disintegrate)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_FEEBLEMIND)  // SPWI509.SPL (Feeblemind)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",4)
+	See(NearestEnemyOf(Myself))
+	!StateCheck(LastSeenBy(Myself),STATE_FEEBLEMINDED)
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_FEEBLEMIND)  // SPWI509.SPL (Feeblemind)
+		RemoveSpell(WIZARD_FEEBLEMIND)  // SPWI509.SPL (Feeblemind)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_DISPEL_MAGIC)  // SPWI302.SPL (Remove Magic)
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_DISPEL_MAGIC)  // SPWI302.SPL (Remove Magic)
+		RemoveSpell(WIZARD_DISPEL_MAGIC)  // SPWI302.SPL (Remove Magic)
+		Wait(2)
+END
+
+IF
+	True()
+THEN
+	RESPONSE #100
+		SetGlobal("LOCAL_CAST_SPELL","LOCALS",0)
+		Continue()
+	RESPONSE #100
+		SetGlobal("LOCAL_CAST_SPELL","LOCALS",1)
+		Continue()
+	RESPONSE #100
+		SetGlobal("LOCAL_CAST_SPELL","LOCALS",2)
+		Continue()
+	RESPONSE #100
+		SetGlobal("LOCAL_CAST_SPELL","LOCALS",3)
+		Continue()
+	RESPONSE #100
+		SetGlobal("LOCAL_CAST_SPELL","LOCALS",4)
+		Continue()
+	RESPONSE #100
+		SetGlobal("LOCAL_CAST_SPELL","LOCALS",5)
+		Continue()
+	RESPONSE #100
+		SetGlobal("LOCAL_CAST_SPELL","LOCALS",6)
+		Continue()
+	RESPONSE #100
+		SetGlobal("LOCAL_CAST_SPELL","LOCALS",7)
+		Continue()
+	RESPONSE #100
+		SetGlobal("LOCAL_CAST_SPELL","LOCALS",8)
+		Continue()
+END
+
+IF
+	HaveSpell(WIZARD_DOMINATION)  // SPWI506.SPL (Domination)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",1)
+	See(NearestEnemyOf(Myself))
+	!StateCheck(LastSeenBy(Myself),STATE_CHARMED)
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_DOMINATION)  // SPWI506.SPL (Domination)
+		RemoveSpell(WIZARD_DOMINATION)  // SPWI506.SPL (Domination)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_CONE_OF_COLD)  // SPWI503.SPL (Cone of Cold)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",2)
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_CONE_OF_COLD)  // SPWI503.SPL (Cone of Cold)
+		RemoveSpell(WIZARD_CONE_OF_COLD)  // SPWI503.SPL (Cone of Cold)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_BELTYNS_BURNING_BLOOD)  // SPWI422.SPL (Beltyn's Burning Blood)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",3)
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_BELTYNS_BURNING_BLOOD)  // SPWI422.SPL (Beltyn's Burning Blood)
+		RemoveSpell(WIZARD_BELTYNS_BURNING_BLOOD)  // SPWI422.SPL (Beltyn's Burning Blood)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_GREATER_MALISON)  // SPWI412.SPL (Greater Malison)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",4)
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_GREATER_MALISON)  // SPWI412.SPL (Greater Malison)
+		RemoveSpell(WIZARD_GREATER_MALISON)  // SPWI412.SPL (Greater Malison)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_CONFUSION)  // SPWI401.SPL (Confusion)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",5)
+	See(NearestEnemyOf(Myself))
+	!StateCheck(LastSeenBy(Myself),STATE_CONFUSED)
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_CONFUSION)  // SPWI401.SPL (Confusion)
+		RemoveSpell(WIZARD_CONFUSION)  // SPWI401.SPL (Confusion)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_ICELANCE)  // SPWI327.SPL (Icelance)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",6)
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_ICELANCE)  // SPWI327.SPL (Icelance)
+		RemoveSpell(WIZARD_ICELANCE)  // SPWI327.SPL (Icelance)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_VAMPIRIC_TOUCH)  // SPWI314.SPL (Vampiric Touch)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",7)
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_VAMPIRIC_TOUCH)  // SPWI314.SPL (Vampiric Touch)
+		RemoveSpell(WIZARD_VAMPIRIC_TOUCH)  // SPWI314.SPL (Vampiric Touch)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_HOLD_PERSON)  // SPWI306.SPL (Hold Person)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",8)
+	See(NearestEnemyOf(Myself))
+	!StateCheck(LastSeenBy(Myself),STATE_HELPLESS)
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_HOLD_PERSON)  // SPWI306.SPL (Hold Person)
+		RemoveSpell(WIZARD_HOLD_PERSON)  // SPWI306.SPL (Hold Person)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_CHAOS)  // SPWI508.SPL (Chaos)
+	See(NearestEnemyOf(Myself))
+	!StateCheck(LastSeenBy(Myself),STATE_CONFUSED)
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_CHAOS)  // SPWI508.SPL (Chaos)
+		RemoveSpell(WIZARD_CHAOS)  // SPWI508.SPL (Chaos)
+		Wait(2)
+END
+
+IF
+	True()
+THEN
+	RESPONSE #100
+		SetGlobal("LOCAL_CAST_SPELL","LOCALS",0)
+		Continue()
+	RESPONSE #100
+		SetGlobal("LOCAL_CAST_SPELL","LOCALS",1)
+		Continue()
+	RESPONSE #100
+		SetGlobal("LOCAL_CAST_SPELL","LOCALS",2)
+		Continue()
+	RESPONSE #100
+		SetGlobal("LOCAL_CAST_SPELL","LOCALS",3)
+		Continue()
+	RESPONSE #100
+		SetGlobal("LOCAL_CAST_SPELL","LOCALS",4)
+		Continue()
+	RESPONSE #100
+		SetGlobal("LOCAL_CAST_SPELL","LOCALS",5)
+		Continue()
+	RESPONSE #100
+		SetGlobal("LOCAL_CAST_SPELL","LOCALS",6)
+		Continue()
+END
+
+IF
+	HaveSpell(WIZARD_GHOUL_TOUCH)  // SPWI218.SPL (Ghoul Touch)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",1)
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		Spell(Myself,WIZARD_GHOUL_TOUCH)  // SPWI218.SPL (Ghoul Touch)
+		RemoveSpell(WIZARD_GHOUL_TOUCH)  // SPWI218.SPL (Ghoul Touch)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_AGANNAZAR_SCORCHER)  // SPWI217.SPL (Agannazar's Scorcher)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",2)
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_AGANNAZAR_SCORCHER)  // SPWI217.SPL (Agannazar's Scorcher)
+		RemoveSpell(WIZARD_AGANNAZAR_SCORCHER)  // SPWI217.SPL (Agannazar's Scorcher)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_HORROR)  // SPWI205.SPL (Horror)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",3)
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_HORROR)  // SPWI205.SPL (Horror)
+		RemoveSpell(WIZARD_HORROR)  // SPWI205.SPL (Horror)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_CHILL_TOUCH)  // SPWI117.SPL (Chill Touch)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",4)
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_CHILL_TOUCH)  // SPWI117.SPL (Chill Touch)
+		RemoveSpell(WIZARD_CHILL_TOUCH)  // SPWI117.SPL (Chill Touch)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_MAGIC_MISSILE)  // SPWI112.SPL (Magic Missile)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",5)
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_MAGIC_MISSILE)  // SPWI112.SPL (Magic Missile)
+		RemoveSpell(WIZARD_MAGIC_MISSILE)  // SPWI112.SPL (Magic Missile)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_CHROMATIC_ORB)  // SPWI118.SPL (Chromatic Orb)
+	GlobalLT("LOCAL_CAST_SPELL","LOCALS",6)
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_CHROMATIC_ORB)  // SPWI118.SPL (Chromatic Orb)
+		RemoveSpell(WIZARD_CHROMATIC_ORB)  // SPWI118.SPL (Chromatic Orb)
+		Wait(2)
+END
+
+IF
+	HaveSpell(WIZARD_LARLOCH_MINOR_DRAIN)  // SPWI119.SPL (Larloch's Minor Drain)
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		Spell(LastSeenBy(Myself),WIZARD_LARLOCH_MINOR_DRAIN)  // SPWI119.SPL (Larloch's Minor Drain)
+		RemoveSpell(WIZARD_LARLOCH_MINOR_DRAIN)  // SPWI119.SPL (Larloch's Minor Drain)
+		Wait(2)
+END
+
+IF
+	See(NearestEnemyOf(Myself))
+THEN
+	RESPONSE #100
+		AttackReevaluate(LastSeenBy(Myself),75)
+END
+
+IF
+	AttackedBy(NearestEnemyOf(Myself),DEFAULT)
+THEN
+	RESPONSE #100
+		FaceObject(LastAttackerOf(Myself))
+		Continue()
+END
+
+IF
+	ActionListEmpty()
+	!NearSavedLocation(Myself,"#savedloc",0)
+THEN
+	RESPONSE #100
+		MoveToSavedLocationn("#savedloc","LOCALS")
+END
+
+IF
+	HasItem("misc01",Myself)  // Winter Wolf Pelt
+THEN
+	RESPONSE #100
+		DestroyItem("misc01")  // Winter Wolf Pelt
+END
+
+IF
+	HasItem("yeti",Myself)  // Yeti Pelt
+THEN
+	RESPONSE #100
+		DestroyItem("yeti")  // Yeti Pelt
+END
+

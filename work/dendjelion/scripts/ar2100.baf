@@ -1,0 +1,9 @@
+IF
+CombatCounter(0)
+AreaCheck("AR2100")
+Global("L#DendjelionSpawns","GLOBAL",0)
+THEN
+RESPONSE #100
+CreateCreature("L#dendj",[3170.2630],1)
+SetGlobal("L#DendjelionSpawns","GLOBAL",1)
+END

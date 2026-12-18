@@ -1,0 +1,7 @@
+IF
+Global("L#SpawnStatue","AR9300",0)
+THEN
+RESPONSE #100
+CreateCreature("L#DNBG",[3131.1090],SW)
+SetGlobal("L#SpawnStatue","AR9300",1)
+END

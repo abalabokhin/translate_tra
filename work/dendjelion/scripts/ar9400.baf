@@ -1,0 +1,7 @@
+IF
+Global("L#SpawnNecromancer","AR9400",0)
+THEN
+RESPONSE #100
+CreateCreature("L#DNNC",[1183.2024],S)
+SetGlobal("L#SpawnNecromancer","AR9400",1)
+END

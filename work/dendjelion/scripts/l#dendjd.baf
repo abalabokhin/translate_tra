@@ -1,0 +1,38 @@
+IF
+InParty(Myself) 
+CombatCounter(0) 
+See(Player1) 
+!StateCheck("L#Dendjelion",CD_STATE_NOTVALID)
+!StateCheck(Player1,CD_STATE_NOTVALID) 
+Global("L#DendjAfter1stSex","GLOBAL",3)
+GlobalTimerExpired("L#DendjelionTenSex","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#DendjAfter1stSex","GLOBAL",4)
+END
+
+IF
+InParty(Myself) 
+CombatCounter(0) 
+See(Player1) 
+!StateCheck("L#Dendjelion",CD_STATE_NOTVALID)
+!StateCheck(Player1,CD_STATE_NOTVALID) 
+Global("L#DendjelionSexActive","GLOBAL",3)
+THEN
+RESPONSE #100
+SetGlobal("L#DendjelionSexActive","GLOBAL",4)
+END
+
+IF
+InParty(Myself) 
+CombatCounter(0) 
+See(Player1) 
+!StateCheck("L#Dendjelion",CD_STATE_NOTVALID)
+!StateCheck(Player1,CD_STATE_NOTVALID) 
+Global("L#DendjelionSexActive","GLOBAL",6)
+THEN
+RESPONSE #100
+SetGlobal("L#DendjelionSexActive","GLOBAL",7)
+END
+
+

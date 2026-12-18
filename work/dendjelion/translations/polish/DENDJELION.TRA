@@ -1,0 +1,198 @@
+@0    = ~v1.4~
+@1    = ~Dmuzawiec Towarzysz do IWD:EE~
+@2    = ~Morderczy instynkt~
+@3    = ~Symbol Bhaala~
+@4    = ~Ci, którzy oddani są sprawie bóstwa bądź innego nadnaturalnego bytu, często noszą medaliony symbolizujące ich wiarę. Przedmioty tego rodzaju zazwyczaj obdarzone są magicznymi właściwościami.
+
+Waga: 1~
+@5    = ~Ta mroczna odznaka symbolizuje oddanie Dmużawca względem mrocznego boga mordu – Bhaala. Niewielki, drewniany krążek wzmocniony jest kawałkami metalu, a stopień szczegółowości wskazuje na prawdziwie rzetelną, wręcz artystyczną robotę. Na emblemacie wyobrażona jest szczerząca się czaszka, otoczona kroplami krwi. Jej ślepia zdają się jarzyć czerwonym światłem, przypominającym to, które odbijają rubiny.
+
+Dmużawiec nigdy nie rozstaje się z odznaką, nie pozwala też nikomu jej dotknąć.
+
+PARAMETRY:
+
+Specjalne:
+– Łaska Bhaala: Każda istota, którą zgładzi Dmużawiec, przywraca 2% punktów życia i zapewnia premię +1 do testów trafienia przeciw żyjącym celom.
+– Rzuty obronne: +3 przeciw śmierci
+– Klasa Pancerza: +1 przeciw pociskom
+
+Właściwości ładunków:
+– Morderczy instynkt, raz dziennie
+Kolejny atak w zwarciu zadaje dodatkowe 1k6 obrażeń siecznych na każde 3. poziomy i ogłusza cel na 2 rundy (rzut obronny przeciw śmierci z modyfikatorem -2 neguje)
+
+
+Waga: 1~
+@6    = ~Szept kości~
+@7    = ~Ten wisiorek należał niegdyś do potężnego nekromanty na służbie Myrkula. Przemiana w nieumarłego zapewniła mu dodatkową moc, która przeniosła się również na ten przedmiot.
+
+PARAMETRY:
+
+Specjalne:
+– Rzuty obronne przeciw śmierci: +5
+– Odporność na zimno: +20%
+– Szybkość rzucania zaklęć: +2 (tylko w przypadku nekromantów i nieumarłych)
+
+Waga: 1~
+@8    = ~Miecz półtoraręczny~
+@9    = ~Rzeźnik Bhaala +4~
+@10   = ~Ta śmiercionośna broń jest jednym z potężnych artefaktów boga mordu – Bhaala. Starodawne podania głoszą, że źródłem nietypowego, szarawego połysku broni są zmielone kości licznych ofiar użyte do jej wykucia. Gdy dobędzie się miecza, słychać zawodzenia tych, którzy zostali niesłusznie pomordowani w imię mrocznego boga. Sama broń jarzy się złowrogim płomieniem zdolnym do spopielenia nawet najwytrzymalszej zbroi. Nie ma wątpliwości, że jeśli oręż znajdzie się w rękach kogoś o złych intencjach, Krainy zadrżą w posadach.
+
+PARAMETRY:
+
+Specjalne:
+– Siła: +1
+– Rzuty obronne: +2 przeciw śmierci
+– Uderza jak broń +5
+– 5% szans na 2 dodatkowe obrażenia od kwasu, po trafieniu
+– 2% szans na rzucenie zaklęcia Animacja martwego, po trafieniu
+
+Obrażenia: 2k4 +4
+TraK0: +4
+Typ obrażeń: sieczne
+Opóźnienie: 7
+Rodzaj biegłości: miecz półtoraręczny
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 10
+
+Waga: 8~
+
+
+@11   = ~Hełm~
+@12   = ~Czaszka mordu~
+@13   = ~Ten makabryczny hełm jest w istocie czaszką potężnej istoty, której imię dawno zaginęło w pomroce dziejów. Ohydny czerep naznaczony jest symbolem Bhaala: krwawymi łzami zataczającymi krąg.
+
+Choć hełm może założyć dowolny wojownik, to pełnię jego potencjału doceni tylko ktoś o prawdziwie nikczemnym charakterze. Czaszka żywi się bowiem negatywnymi emocjami i żądzą mordu, znaną tylko tym, którzy w pełni oddali się na służbę zła.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Krąg kości, trzy razy dziennie
+
+Specjalne:
+– Kondycja: +1 (tylko w przypadku Czarnych strażników)
+– Klasa Pancerza: +1, +2 (w przypadku Czarnych strażników)
+– Rzuty obronne: +2 przeciw śmierci
+– Odporność na magię: +5%, +15% (w przypadku Czarnych strażników)
+– Chroni przed trafieniami krytycznymi
+– Można zdjąć tylko po rzuceniu czaru Zdjęcie klątwy
+
+Waga: 2~
+@14   = ~Srebrna kolczuga~
+@15   = ~Koszulka kolcza radości~
+@16   = ~Zbroja ta dotknięta jest magią Liiry, bogini radości. Prawdopodobnie podarowana była Połudnemu przez innych rycerzy Liiry. Pancerz zapewnia niezłę ochronę, choć jego cechą szczególną jest zwiększenie mocy użytkowników magii objawień.
+
+PARAMETRY:
+
+Specjalne:
+– Poziom czarującego: +4 (w przypadku magii objawień)
+– Rzuty obronne: +2 przeciw czarom
+
+Klasa Pancerza: 2 (0 przeciw broniom siecznym, 4 przeciw broniom obuchowym)
+
+Wymagania:
+– Siła: 8
+
+Waga: 40~
+@17   = ~Tarcza~
+@18   = ~Żywe srebro~
+@19   = ~Choć tarcza nie ma nic wspólnego ze srebrem, nosi swoje miano ze względu na szczególne właściwości bojowe, którymi jest obdarzona. Wyposażeni w nią rycerze są w stanie przemieszczać się nieco szybciej niż inni, dzięki czemu mogą uniknąć ciosu lub na czas dotrzeć do tych, którzy wymagają pomocy.
+
+Tarcza ta musiała niejednokronie uchonić Połudnego w walce, wskazują na to rysy na tarcze. Jednak żadna tarcza nie czyni właściciela nieśmiertelnym.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +4
+– Prędkość poruszania się: +2
+
+Wymagania:
+– Siła: 12
+
+Waga: 4~
+@20   = ~Zguba zmiennokształtnych~
+@21   = ~Ten nietypowy, tlący się miecz zdaje się być kopią ostrza o nazwie Kondar. Owa klinga stworzona została z myślą o polowaniach na zmiennokształtne potwory takie jak sobowtórniaki czy wilkołaki. Zguba zmiennokształtnych przypomina swój pierwowzór w niemal każdym aspekcie – zasadniczą różnicą jest jej skuteczność, znacznie przekraczająca możliwości Kondara. Istoty o niestałej naturze winny wystrzegać się tej broni, jako że jest zdolna do rozczłonkowania ich w mgnieniu oka.
+
+Do najsławniejszych użytkowników tej klingi można zaliczyć Połudnego, paladyna Liiry.
+
+PARAMETRY:
+
+Specjalne:
+– Charyzma: +2
+
+Obrażenia: 2k4 +4, +7 przeciw zmiennokształtnym
+TraK0: +1
+Typ obrażeń: sieczne
+Opóźnienie: 7
+Rodzaj biegłości: miecz półtoraręczny
+Typ broni: 1-ręczna
+
+"Wymagania:
+– Siła: 10"
+
+Waga: 8~
+@22   = ~Połudny~
+@23   = ~Posąg~
+@24   = ~Malfus Truposz~
+@25   = ~Dmużawiec~
+@26   = ~Zapytany o swoją przeszłość, DMUŻAWIEC odpowiada zdawkowo, że urodził się we Wrotach Zachodu, niesławnym porcie położonym nad Morzem Spadających Gwiazd. Niziołek nie jest zbyt wylewny, jeśli chodzi o rodzinę, za to chętnie wspomina o swojej najemniczej przeszłości. Co zaskakujące pierwszą robotę otrzymał już jako podrostek, zaledwie w wieku piętnastu lat. W czasie swego pobytu w rodzinnym mieście imał się różnych zajęć, choć większość z nich miała raczej dość podejrzany charakter. Podobnie jak reszta mieszkańców dzielnicy Wrót, w której mieszkał, miał nieszczęście zetknąć się z najmroczniejszą twarzą miasta. Poznał czym są korupcja, wymuszenie, szantaż czy nawet morderstwo. Podejrzewasz, że to właśnie plugawa natura Wrót Zachodu skłoniła Dmużawca do oddania się na służbę Pana Mordu, Bhaala.~
+@27   = ~Cholerne kreatury...!~ [L#Ddj01]
+@28   = ~Dobrze.~ [L#Ddj02]
+@29   = ~Może uratujemy jeszcze jakiegoś szczeniaczka, co? Paskudne mięczaki...! ~ [L#Ddj03]
+@30   = ~Moja cierpliwość jest już na wyczerpaniu, mięczaku!~ [L#Ddj04]
+@31   = ~Mam tego DOŚĆ!~ [L#Ddj05]
+@32   = ~Najwyższa pora odrobinę się rozerwać!~ [L#Ddj06]
+@33   = ~Od tego łażenia zaraz odpadną mi kulasy! Zatrzymamy się w końcu czy nie?!~ [L#Ddj07]
+@34   = ~Na jaja Bhaala, ruszmy się wreszcie!~ [L#Ddj08]
+@35   = ~Czas na MORD!~ [L#Ddj09]
+@36   = ~Poślę cię do Dziewięciu Piekieł!~ [L#Ddj10]
+@37   = ~Zdychaj!~ [L#Ddj11]
+@38   = ~To twój ostatni dzień!~ [L#Ddj12]
+@39   = ~Nadszedł twój koniec!~ [L#Ddj13]
+@40   = ~Ach!~ [L#Ddj14]
+@41   = ~Jeszcze nie teraz... Bhaalu, proszę...~ [L#Ddj15]
+@42   = ~Zatracone pokraki! Zaczynacie... naprawdę działać mi na nerwy...!~ [L#Ddj16]
+@43   = ~Uch...~ [L#Ddj17]
+@44   = ~Hmm, zbyt wielu tu świadków...~ [L#Ddj18]
+@45   = ~Toż to idealne miejsce na ukrycie zwłok. He, he, he!~ [L#Ddj19]
+@46   = ~Ach, świetny dniu! Jakże chętnie rozsmakuję się z wami w krwawym dziele! Co wy na to, towarzysze, hę? Ha, ha, ha!~ [L#Ddj20]
+@47   = ~Noc, tak ciemna jak ta, sprzyja krwawej robocie. He, he, he!~ [L#Ddj21]
+@48   = ~Trzeba ci kogoś kompetentnego, co?~ [L#Ddj22]
+@49   = ~Masz dla mnie jakąś robotę?~ [L#Ddj23]
+@50   = ~Trzeba ci czegoś?~ [L#Ddj24]
+@51   = ~Tu jestem.~ [L#Ddj25]
+@52   = ~Ach, znać, że coś kombinujesz...~ [L#Ddj26]
+@53   = ~Tja?~ [L#Ddj27]
+@54   = ~Niech będzie.~ [L#Ddj28]
+@55   = ~Uznaj to za zrobione.~ [L#Ddj29]
+@56   = ~Na jaja Bhaala, CZEGO CHCESZ TYM RAZEM...?!~ [L#Ddj30]
+@57   = ~I to wszystko?~ [L#Ddj31]
+@58   = ~Ech, jak sobie chcesz.~ [L#Ddj32]
+@59   = ~Mhm.~ [L#Ddj33]
+@60   = ~Może i jestem mały, ale wierzaj, że lepiej ze mną nie zadzierać.~ [L#Ddj35]
+@61   = ~Bhaal jeden wie, do czego jestem zdolny.~ [L#Ddj36]
+@62   = ~Ha, ha! Oto i cios, co się zowie!~ [L#Ddj37]
+@63   = ~Przestań się ruszać, paskudo...!~ [L#Ddj38]
+@64   = ~Hejże! Ten mi wygląda na twardziela...!~ [L#Ddj39]
+@65   = ~Nie jestem osłem, tylko niziołkiem, durniu! Dźwigaj to sam!~ [L#Ddj40]
+@66   = ~Gnidy...! Zapłacicie za to!~ [L#Ddj41]
+@67   = ~Pułapka zastawiona.~ [L#Ddj42]
+@68   = ~Moje ostrze uderzy szybko i chicho...~ [L#Ddj43]
+@69   = ~Hmm, niezgorsza błyskotka...~ [L#Ddj44]
+
+//NOON ADDED
+
+@100  = ~Zapytany o swą przeszłość, Połudny powiada, że podobnie jak żądny zemsty Dmużawiec, wywodzi się z Wrót Zachodu. Połudny zawitał do Doliny Lodowego Wichru, aby zbadać niepokoje nękające mieszkańców Dziesięciu Miast. Wszystko zaś w imię Liiry – Pani Radości. Zauważasz, iż choć Połudny jest wyznawcą Świętującej Pani, jest dosyć skryty, i nie przejawia entuzjazmu typowego dla jej wyznawców.~
+@101 = ~Zrobione.~ [L#NOON01]
+@102 = ~Bierzmy ich!~ [L#NOON02]
+@103 = ~Zrobię, o co prosisz.~ [L#NOON03]
+@104 = ~Powinniśmy przeszukać to miejsce.~ [L#NOON04]
+@105 = ~Potrzebujesz czegoś?~ [L#NOON05]
+@106 = ~Chyba powinniśmy odpocząć?~ [L#NOON06]
+@107 = ~Potrzebuję pomocy!~ [L#NOON07]
+@108 = ~Szybko! Szyk bojowy!~ [L#NOON08]
+@109 = ~Wyśmienity pomysł.~ [L#NOON09]
+@110 = ~Ach...!~ [L#NOON10]
+@111 = ~aasimar~
+@112 = ~Aasimar~
