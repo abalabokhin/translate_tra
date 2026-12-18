@@ -99,6 +99,94 @@ CHAIN SECOND same
         self.assert_edge(lines, 'Second start.', 'Second comment.')
         self.assertEqual(lines['Second comment.'].predecessors, [lines['Second start.'].line_id])
 
+    def test_unreferenced_duplicate_chain_labels_keep_independent_entry_states(self):
+        states, lines, groups = self.parse('''BEGIN NPC
+CHAIN IF ~Global("Joined","GLOBAL",1)~ THEN NPC leave
+~Leaving.~ == NPC ~First continuation.~ END
+++ ~Goodbye.~ EXIT
+CHAIN IF ~Global("Joined","GLOBAL",0)~ THEN NPC leave
+~Rejoining.~ == NPC ~Second continuation.~ END
+++ ~Welcome back.~ EXIT
+''')
+        self.assertEqual(len(groups), 2)
+        self.assertEqual(len(states), 4)
+        self.assert_edge(lines, 'Leaving.', 'First continuation.')
+        self.assert_edge(lines, 'First continuation.', 'Goodbye.')
+        self.assert_edge(lines, 'Rejoining.', 'Second continuation.')
+        self.assert_edge(lines, 'Second continuation.', 'Welcome back.')
+        self.assertEqual(lines['Second continuation.'].predecessors, [lines['Rejoining.'].line_id])
+        conditions = {state.state_id: state.condition for state in states}
+        self.assertEqual(conditions[lines['Leaving.'].state_id], 'Global("Joined","GLOBAL",1)')
+        self.assertEqual(conditions[lines['Rejoining.'].state_id], 'Global("Joined","GLOBAL",0)')
+
+    def test_unreferenced_duplicate_plain_labels_are_separate_states(self):
+        states, lines, groups = self.parse('''BEGIN NPC
+IF ~FirstCondition~ THEN BEGIN same SAY ~First.~ IF ~~ THEN EXIT END
+APPEND NPC
+IF ~SecondCondition~ THEN BEGIN same SAY ~Second.~ IF ~~ THEN EXIT END
+END
+''')
+        self.assertEqual(len(groups), 2)
+        self.assertEqual(len(states), 2)
+        self.assertNotEqual(lines['First.'].state_id, lines['Second.'].state_id)
+
+    def test_referencing_duplicate_labels_is_ambiguous(self):
+        for destination in ('GOTO same', 'EXTERN NPC same'):
+            with self.subTest(destination=destination):
+                with self.assertRaisesRegex(ValueError, 'ambiguous dialogue target NPC:same'):
+                    self.parse(f'''BEGIN NPC
+IF ~~ THEN BEGIN same SAY ~First.~ IF ~~ THEN EXIT END
+CHAIN NPC same ~Second.~ EXIT
+APPEND NPC
+IF ~~ THEN BEGIN other SAY ~Go.~ IF ~~ THEN {destination} END
+END
+''')
+        with self.assertRaisesRegex(ValueError, 'ambiguous dialogue target NPC:same'):
+            self.parse('''CHAIN NPC same ~First.~ EXIT
+CHAIN NPC same ~Second.~ EXIT
+CHAIN NPC other ~Go.~ EXTERN NPC same
+''')
+
+    def test_extending_duplicate_labels_is_ambiguous(self):
+        with self.assertRaisesRegex(ValueError, 'ambiguous dialogue target NPC:same'):
+            self.parse('''BEGIN NPC
+IF ~~ THEN BEGIN same SAY ~First.~ IF ~~ THEN EXIT END
+CHAIN NPC same ~Second.~ EXIT
+EXTEND_BOTTOM NPC same
+++ ~Reply.~ EXIT
+END
+''')
+
+    def test_generated_state_identity_cannot_shadow_a_source_label(self):
+        chain = 'CHAIN NPC start ~Chain start.~ = ~Continuation.~ EXIT\n'
+        state = 'APPEND NPC IF ~~ THEN BEGIN start_INITIAL_0 SAY ~Actual target.~ IF ~~ THEN EXIT END END\n'
+        for definitions in (chain + state, state + chain):
+            with self.subTest(definitions=definitions):
+                _, lines, groups = self.parse('BEGIN NPC\n' + definitions +
+                                              'CHAIN NPC other ~Go.~ EXTERN NPC start_INITIAL_0\n')
+                self.assertEqual(len(groups), 2)
+                self.assert_edge(lines, 'Chain start.', 'Continuation.')
+                self.assert_edge(lines, 'Go.', 'Actual target.')
+                self.assertEqual(lines['Chain start.'].predecessors, [])
+
+    def test_generated_state_name_is_not_a_public_label(self):
+        parser, lines, groups = self.parse_mod({
+            'one.d': 'CHAIN NPC start ~Chain start.~ EXIT\n'
+                     'CHAIN NPC other ~Go.~ EXTERN NPC start_INITIAL_0'})
+        self.assertEqual(len(groups), 2)
+        self.assertEqual(lines['Chain start.'].predecessors, [])
+        self.assertEqual(parser.graph_report['external_targets'][0]['target'], 'NPC:start_INITIAL_0')
+
+    def test_quoted_goto_labels_are_resolved_as_source_symbols(self):
+        _, lines, groups = self.parse('''BEGIN NPC
+IF ~~ THEN BEGIN first SAY ~First.~ IF ~~ THEN GOTO ~part:two~ END
+IF ~~ THEN BEGIN ~part:two~ SAY ~Second.~ IF ~~ THEN GOTO ~EXIT~ END
+IF ~~ THEN BEGIN ~EXIT~ SAY ~Last.~ IF ~~ THEN EXIT END
+''')
+        self.assertEqual(len(groups), 1)
+        self.assert_edge(lines, 'First.', 'Second.')
+        self.assert_edge(lines, 'Second.', 'Last.')
+
     def test_plain_state_labels_and_local_gotos_are_scoped_to_actor(self):
         _, lines, groups = self.parse('''BEGIN FIRST
 IF ~~ THEN BEGIN start SAY ~First start.~ IF ~~ THEN GOTO next END
@@ -144,6 +232,19 @@ END
         self.assert_edge(lines, 'First.', 'Reply.')
         self.assert_edge(lines, 'Reply.', 'Second.')
         self.assertNotIn(lines['Second.'].line_id, lines['Reply.'].predecessors)
+
+    def test_extend_before_definition_preserves_added_replies(self):
+        _, lines, groups = self.parse('''BEGIN NPC
+EXTEND_BOTTOM NPC same
+++ ~New reply.~ EXIT
+END
+APPEND_EARLY NPC
+IF ~~ THEN BEGIN same SAY ~Question.~ ++ ~Original reply.~ EXIT END
+END
+''')
+        self.assertEqual(len(groups), 1)
+        self.assert_edge(lines, 'Question.', 'Original reply.')
+        self.assert_edge(lines, 'Question.', 'New reply.')
 
     def test_backward_chain_extern_and_cycle_resolve_after_all_states_are_read(self):
         _, lines, groups = self.parse('''CHAIN NPC first ~First.~ EXTERN NPC second
@@ -255,6 +356,16 @@ CHAIN NPC second ~Second.~ EXTERN NPC first
         self.assertEqual(len(groups), 2)
         self.assert_edge(lines, 'One.', 'Two.')
         self.assertEqual(lines['Three.'].predecessors, [])
+
+    def test_duplicate_label_in_same_compilation_unit_is_ambiguous_even_if_local(self):
+        with self.assertRaisesRegex(ValueError, 'ambiguous dialogue target NPC:same'):
+            self.parse_mod({
+                'one.d': 'BEGIN NPC IF ~~ THEN BEGIN same SAY ~First.~ IF ~~ THEN EXIT END '
+                         'CHAIN NPC other ~Go.~ EXTERN NPC same',
+                'two.d': 'CHAIN NPC same ~Second.~ EXIT'},
+                translations={'setup.tra': '@1=~Unused~'},
+                installer='LANGUAGE ~English~ ~english~ ~english/setup.tra~\n'
+                          'COMPILE ~d/one.d~ ~d/two.d~')
 
     def test_nested_source_folders_are_linked(self):
         _, lines, groups = self.parse_mod({

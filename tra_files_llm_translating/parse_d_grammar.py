@@ -13,6 +13,7 @@ from typing import List, Dict, Optional, Set
 from antlr4 import *
 from DLexer import DLexer
 from DParser import DParser
+from dialogue_graph import StateLabel
 from tra_format import parse_tra, read_text
 from weidu_usage import WeiduUsage
 from antlr4.error.ErrorListener import ErrorListener
@@ -40,7 +41,7 @@ class DialogueLine:
     state_id: str # State this line belongs to
     line_type: str # "SAY" or "REPLY"
     predecessors: List[str] # Lines that can lead to this line
-    targets: List[str] # Lines this line can lead to
+    targets: List[str | StateLabel] # State destinations before linking, line IDs afterwards
     original_ref: Optional[str] = None  # Original @NUMBER reference if any
     source_info: str = ""  # Source file and location info for translation
     condition: str = ""  # A local CHAIN element or REPLY condition
@@ -53,7 +54,7 @@ class DialogueState:
     speaker: str
     condition: str
     lines: List[DialogueLine]
-    transitions: List[str]
+    transitions: List[str | StateLabel]
 
 
 class ImprovedDialogueListener(ParseTreeListener):
@@ -82,9 +83,9 @@ class ImprovedDialogueListener(ParseTreeListener):
         # Transition tracking
         self.state_transitions = {}  # state_id -> [target_states]
         
-        # Chain tracking
-        self.chain_roots = {}  # (speaker, label) -> root_state_id
-        self.public_states = {}  # actual source labels -> entry state, including CHAIN roots
+        # A label can name multiple states until a reference needs resolving.
+        self.public_states = defaultdict(list)  # (speaker, label) -> state IDs
+        self.extension_states = {}  # (speaker, label) -> EXTEND placeholder ID
         self.automatic_transitions = defaultdict(list)
         self.created_dialogues = set()
         self.unknown_numeric_layout = set()
@@ -324,11 +325,7 @@ class ImprovedDialogueListener(ParseTreeListener):
         speaker = self.get_speaker_from_file_rule(ctx.dlg)
         
         # Get states being extended
-        target_states = []
-        if ctx.states:
-            for state_ctx in ctx.states:
-                state_id = self.state_key(speaker, self.resolve_text(state_ctx))
-                target_states.append(state_id)
+        target_labels = [self.resolve_text(state_ctx) for state_ctx in ctx.states]
         
         # Ensure speaker initialized
         self.ensure_speaker_initialized(speaker)
@@ -336,10 +333,13 @@ class ImprovedDialogueListener(ParseTreeListener):
         # Process transitions (REPLYs)
         if ctx.transitions:
             for trans_ctx in ctx.transitions:
-                for state_id in target_states:
+                for label in target_labels:
                     # Create/update state if it doesn't exist
                     # This allows capturing lines for states defined externally
-                    if state_id not in self.all_states_by_id:
+                    key = (speaker, label)
+                    if key not in self.extension_states:
+                        state_id = self.unique_state_id(self.state_key(speaker, label))
+                        self.extension_states[key] = state_id
                         state_obj = DialogueState(
                             state_id=state_id,
                             speaker=speaker,
@@ -350,6 +350,7 @@ class ImprovedDialogueListener(ParseTreeListener):
                         self.all_states_by_id[state_id] = state_obj
                         self.all_states.append(state_obj)
                         self.all_speakers[speaker][state_id] = state_obj
+                    state_id = self.extension_states[key]
                     
                     # Extract replies linking to this state
                     reply_lines = self.extract_replies_from_transition(trans_ctx, state_id)
@@ -378,8 +379,7 @@ class ImprovedDialogueListener(ParseTreeListener):
 
         last_state_id = None
         if ctx.body:
-            last_state_id = self.process_chain_dlg_rule(ctx.body, chain_label)
-            root = self.chain_roots.get((self.current_speaker, chain_label))
+            root, last_state_id = self.process_chain_dlg_rule(ctx.body, chain_label)
             if root:
                 self.all_states_by_id[root].condition = ' '.join(
                     self.resolve_text(trigger) for trigger in (ctx.trigger, ctx.body.trigger) if trigger)
@@ -393,21 +393,19 @@ class ImprovedDialogueListener(ParseTreeListener):
     def process_chain_dlg_rule(self, chain_ctx, chain_label):
         """Process chainDlgRule context."""
         if not chain_ctx:
-            return None
+            return None, None
             
-        # Record chain root if not already recorded
-        root_recorded = False
+        root = None
         last_state_id = None
             
         # Process initial speaker lines
         if hasattr(chain_ctx, 'initialSpeakerLines') and chain_ctx.initialSpeakerLines:
             for i, element in enumerate(chain_ctx.initialSpeakerLines):
-                state_id = self.state_key(self.current_speaker, f"{chain_label}_INITIAL_{i}")
-                if not root_recorded:
+                state_id = self.unique_state_id(self.state_key(self.current_speaker, f"{chain_label}_INITIAL_{i}"))
+                if root is None:
                     print(f"DEBUG: Registering chain root: ({self.current_speaker}, {chain_label}) -> {state_id}")
-                    self.chain_roots[(self.current_speaker, chain_label)] = state_id
                     self.register_public_state(self.current_speaker, chain_label, state_id)
-                    root_recorded = True
+                    root = state_id
                 
                 # Connect from previous state if exists
                 if last_state_id:
@@ -429,7 +427,7 @@ class ImprovedDialogueListener(ParseTreeListener):
                 if exit_state:
                     last_state_id = exit_state
 
-        return last_state_id
+        return root, last_state_id
     
     def ensure_speaker_initialized(self, speaker):
         """Ensure speaker exists in all_speakers dictionary."""
@@ -497,7 +495,7 @@ class ImprovedDialogueListener(ParseTreeListener):
                 block_speaker = self.current_speaker
 
             for i, element in enumerate(block_ctx.elements):
-                element_state_id = f"{state_id}_ELEMENT_{i}"
+                element_state_id = self.unique_state_id(f"{state_id}_ELEMENT_{i}")
                 
                 if not entry_state:
                     entry_state = element_state_id
@@ -544,7 +542,7 @@ class ImprovedDialogueListener(ParseTreeListener):
                                    DParser.EndChainActionEpilogContext)):
             speaker = self.get_speaker_from_file_rule(epilog_ctx.dlg)
             label = self.resolve_text(epilog_ctx.label)
-            self.add_transition(parent_state_id, self.state_key(speaker, label))
+            self.add_transition(parent_state_id, StateLabel(speaker, label))
             return
 
         # Check if this is an endWithTransitionsChainActionEpilog (has transitions)
@@ -593,7 +591,7 @@ class ImprovedDialogueListener(ParseTreeListener):
             return
             
         label = self.resolve_text(ctx.label)
-        state_id = self.state_key(self.current_speaker, label)
+        state_id = self.unique_state_id(self.state_key(self.current_speaker, label))
         self.register_public_state(self.current_speaker, label, state_id)
         self.current_state_id = state_id
         self.current_state_context = ctx
@@ -733,10 +731,16 @@ class ImprovedDialogueListener(ParseTreeListener):
         return replies
     
     def register_public_state(self, speaker, label, state_id):
-        key = (speaker.casefold(), label)
-        if key in self.public_states:
-            raise ValueError(f'{self.d_filename}: duplicate state label {speaker}:{label}')
-        self.public_states[key] = state_id
+        self.public_states[(speaker.casefold(), label)].append(state_id)
+
+    def unique_state_id(self, base):
+        """Keep each physical state separate, even when its label is reused."""
+        state_id = base
+        occurrence = 2
+        while state_id in self.all_states_by_id:
+            state_id = f"{base}#{occurrence}"
+            occurrence += 1
+        return state_id
 
     def add_transition(self, from_state, to_state, automatic=True):
         """Add a transition between states."""
@@ -758,11 +762,11 @@ class ImprovedDialogueListener(ParseTreeListener):
                     if hasattr(target_ctx, 'label') and target_ctx.label:
                         state_id = self.resolve_text(target_ctx.label)
                         print(f"DEBUG: Extracted EXTERN target: {speaker}:{state_id}")
-                        targets.append(f"{speaker}:{state_id}")
+                        targets.append(StateLabel(speaker, state_id))
                 elif hasattr(target_ctx, 'label') and target_ctx.label:
                     target_id = self.resolve_text(target_ctx.label)
                     print(f"DEBUG: Extracted label target: {target_id}")
-                    targets.append(target_id)
+                    targets.append(StateLabel(None, target_id))
                 elif str(type(target_ctx)).find('ExitTransitionTargetContext') != -1:
                     targets.append('EXIT')
         

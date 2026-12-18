@@ -274,9 +274,9 @@ class BackendTests(unittest.TestCase):
             e=runner.experiment(checks,self.root/name)
             system,user,schema=runner.both_request(e)
             saved=historical/name/'model-1/both/1/both'
-            # Archived experiment instructions stay unchanged. Production
-            # instructions now also cover unspecified party slots/narration;
-            # compare the source graph, metadata and schema independently.
+            # Archived prompts predate unspecified-gender notes and spell-name
+            # hints. Compare the source graph, metadata and schema independently;
+            # the translation pipeline tests cover spell-name hints directly.
             saved_user=(saved/'prompt.txt').read_text().split('\n\nDIALOGUE DATA:\n',1)[1]
             current_data, saved_data = json.loads(user), json.loads(saved_user)
             current_data.pop('instruction')
@@ -285,6 +285,8 @@ class BackendTests(unittest.TestCase):
                 if line.get('note') == UNSPECIFIED_GENDER_NOTE:
                     self.assertNotIn(line['speaker_gender'], ('MALE', 'FEMALE', 'male', 'female'))
                     line.pop('note')
+                line.pop('spell_names', None)
+                line.pop('spell_names_female', None)
             self.assertEqual(current_data,saved_data)
             self.assertEqual(schema,json.loads((saved/'schema.json').read_text()))
             self.assertEqual(system,TRANSLATION_RULES)

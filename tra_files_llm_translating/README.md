@@ -565,9 +565,11 @@ python3 tra_files_llm_translating/update_tra_from_csv.py \
 All D sources are parsed before building the combined graph. Direct CHAIN endings
 (`EXTERN dialogue label` and `END dialogue label`), ordinary EXTERN/GOTO transitions
 and EXTEND additions can connect across files. State identities include source file
-and dialogue actor, so reused labels do not merge unrelated scenes. Local definitions
-take precedence; TP2 compilation groups disambiguate targets when available.
-Ambiguous definitions stop extraction rather than selecting an arbitrary file.
+and dialogue actor, so reused labels do not merge unrelated scenes. Each state
+keeps its own identity even if its symbolic label is repeated in the same D file.
+TP2 compilation groups take precedence when resolving references, with local
+definitions preferred when compilation context is unavailable. Ambiguous label
+references stop extraction; unreferenced duplicate labels are accepted, as in WeiDU.
 Numeric destinations across separate compilation actions are linked only when a
 complete BEGIN resource establishes their state indices; APPEND-only resources
 have an unknown base-game state count.

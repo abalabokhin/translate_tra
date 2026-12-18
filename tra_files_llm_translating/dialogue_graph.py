@@ -1,9 +1,16 @@
 """Link D files after parsing, preserving source identity and physical TRA provenance."""
 from collections import defaultdict
-from dataclasses import replace
+from dataclasses import dataclass, replace
 import hashlib
 from pathlib import Path
 import re
+
+
+@dataclass(frozen=True)
+class StateLabel:
+    """A symbolic destination in D source. A bare GOTO uses the current actor."""
+    actor: str | None
+    label: str
 
 
 class ModDialogueGraph:
@@ -28,8 +35,8 @@ class ModDialogueGraph:
             self.prefixes[path] = f'{path.stem}_{suffix}'
             for state_id, state in listener.all_states_by_id.items():
                 self.states[(path, state_id)] = state
-            for symbol, state_id in listener.public_states.items():
-                self.definitions[symbol].append((path, state_id))
+            for symbol, state_ids in listener.public_states.items():
+                self.definitions[symbol].extend((path, state_id) for state_id in state_ids)
         # A complete BEGIN resource has known state indices. APPEND-only game
         # resources have an unknown base-state count and cannot be numbered here.
         creators = defaultdict(list)
@@ -52,15 +59,11 @@ class ModDialogueGraph:
                 self.numeric_states[(actor, index)] = (path, state.state_id)
         # EXTEND placeholders refer to the original state's entry, not a new
         # file-local dialogue state. Join them only to an unambiguous definition.
-        for (path, state_id), state in self.states.items():
-            if state_id in self.listeners[path].public_states.values():
-                continue
-            if any(line.line_type == 'SAY' for line in state.lines):
-                continue
-            actor, label = state_id.split(':', 1)
-            target = self.choose(path, actor, label)
-            if target:
-                self.aliases[(path, state_id)] = target
+        for path, listener in self.listeners.items():
+            for (actor, label), state_id in listener.extension_states.items():
+                target = self.choose(path, actor, label)
+                if target:
+                    self.aliases[(path, state_id)] = target
 
     def qualified(self, node):
         path, state_id = node
@@ -69,11 +72,11 @@ class ModDialogueGraph:
     def choose(self, source, actor, label):
         candidates = list(dict.fromkeys(self.definitions.get((actor.casefold(), label), [])))
         local = [node for node in candidates if node[0] == source]
-        if local:
-            return local[0]
         same_unit = [node for node in candidates if self.units.get(source, set()) & self.units.get(node[0], set())]
         if same_unit:
             candidates = same_unit
+        elif local:
+            candidates = local
         elif re.fullmatch(r'-?\d+', label) and self.units.get(source):
             # Numeric references into an already-compiled DLG are state indices.
             # A numeric label in another compilation action need not have that
@@ -83,8 +86,8 @@ class ModDialogueGraph:
                 return known_index
             candidates = [node for node in candidates if not self.units.get(node[0])]
         if len(candidates) > 1:
-            files = ', '.join(str(path) for path, _ in candidates)
-            raise ValueError(f'{source}: ambiguous dialogue target {actor}:{label}; definitions in {files}')
+            definitions = ', '.join(f'{path} ({state_id})' for path, state_id in candidates)
+            raise ValueError(f'{source}: ambiguous dialogue target {actor}:{label}; definitions in {definitions}')
         if candidates:
             return candidates[0]
         return self.numeric_states.get((actor.casefold(), int(label))) if re.fullmatch(r'-?\d+', label) else None
@@ -93,20 +96,23 @@ class ModDialogueGraph:
         if raw == 'EXIT':
             return None
         listener = self.listeners[path]
-        if raw in listener.all_states_by_id:
+        if not isinstance(raw, StateLabel):
+            # CHAIN continuation edges already point to a particular state.
             node = path, raw
             return self.aliases.get(node, node)
-        if ':' in raw:
-            actor, label = raw.split(':', 1)
-        else:
-            actor, label = state.speaker, raw
-        node = self.choose(path, actor, label)
+        actor = raw.actor or state.speaker
+        node = self.choose(path, actor, raw.label)
         if node:
             return node
+        extension = listener.extension_states.get((actor, raw.label))
+        # Keep explicit EXTERN links to local extensions of unavailable DLGs.
+        if extension and raw.actor is not None:
+            return path, extension
         key = (path, state.state_id, raw)
         if key not in self._frontier_keys:
             self._frontier_keys.add(key)
-            self.frontiers.append({'source': str(path), 'state': state.state_id, 'target': raw,
+            label = f'{raw.actor}:{raw.label}' if raw.actor else raw.label
+            self.frontiers.append({'source': str(path), 'state': state.state_id, 'target': label,
                                    'reason': 'Target is not defined in the available D compilation sources'})
         return None
 
