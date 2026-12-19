@@ -615,7 +615,7 @@ the extraction command (example for IWDEE):
 
 ```bash
 --game-d-folder tra_files_llm_translating/reference/iwdee_d \
---game-english-tra ../IWDEE-russian/iwdeetra/tra/dialog-eng-sil.tra \
+--game-english-tra tra_files_llm_translating/reference/iwdee-english.tra \
 --game-russian-tra ../IWDEE-russian/iwdeetra/tra/rec.tra
 ```
 
@@ -714,15 +714,19 @@ entries and an apparent inherited description. The audit verifies the
 localization exports by TRA number. Whether a given entry appears in-game
 requires checking the game's resources.
 
-The audit used these files from the sibling localization folders.
+The five English base-game exports are available in `reference/` with their
+original string numbers and formatting. They were copied and verified against
+the English files in the sibling localization checkouts listed below. For
+current Russian terminology and game-dialogue context, use the Russian TRA
+files from those checkouts so localization updates are picked up.
 
-| Game | Source folder | English TRA | Russian TRA |
-| --- | --- | --- | --- |
-| BG1EE | `BG1RUS-EET/bgeetextpackeetnames/tra` | `bg1-english.tra` | `bgee.tra` |
-| BG2EE | `BG2EE-russian/bg2eer/tra` | `bg2ee_en.tra` | `bg2eer.tra` |
-| SoD | `sod_rus/sodrus/tra` | `sod-english.tra` | `sod-russian.tra` |
-| IWDEE | `IWDEE-russian/iwdeetra/tra` | `dialog-eng-sil.tra` | `rec.tra` |
-| IWD2 | `iwd2_rus/iwd2tra` | `English/tra/rec.tra` | `Russian/tra/rec_utf8.tra` |
+| Game | English reference | Sibling source folder | Original English TRA | Current Russian TRA |
+| --- | --- | --- | --- | --- |
+| BGEE | `reference/bg1-english.tra` | `BG1RUS-EET/bgeetextpackeetnames/tra` | `bg1-english.tra` | `bgee.tra` |
+| BG2EE | `reference/bg2ee-english.tra` | `BG2EE-russian/bg2eer/tra` | `bg2ee_en.tra` | `bg2eer.tra` |
+| SoD | `reference/sod-english.tra` | `sod_rus/sodrus/tra` | `sod-english.tra` | `sod-russian.tra` |
+| IWDEE | `reference/iwdee-english.tra` | `IWDEE-russian/iwdeetra/tra` | `dialog-eng-sil.tra` | `rec.tra` |
+| IWD2 | `reference/iwd2-english.tra` | `iwd2_rus/iwd2tra` | `English/tra/rec.tra` | `Russian/tra/rec_utf8.tra` |
 
 CSVs are processed sequentially. `--resume` skips a source CSV if a same-name
 file already exists in the target folder, including the legacy unused-lines CSV.
