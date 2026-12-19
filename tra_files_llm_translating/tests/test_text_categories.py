@@ -257,6 +257,140 @@ COPY ~mod/item.itm~ ~override~ INCLUDE ~mod/description.tph~
         description = next(r for r in self.rows if r['TRA_Reference'] == '@2')
         self.assertEqual(description['Text_Type'], 'item_description')
 
+    def test_scripted_sound_and_name_assignments_keep_actor_field_and_all_uses(self):
+        self.cre('voice', 'WOMAN', 2, 'voice')
+        self.cre('other', 'MAN', 1, 'other')
+        (self.mod / 'fix.baf').write_text('''IF True() THEN RESPONSE #100
+CutSceneId("WOMAN")
+SetName(@1)
+SetPlayerSound(Myself,@2,MORALE)
+SetPlayerSound(Myself,@2,SELECT_COMMON1)
+SetPlayerSound("MAN",@3,BATTLE_CRY1)
+ActionOverride("MAN",ActionOverride(Myself,SetName(@4)))
+SetPlayerSound(Myself,@5,EXISTANCE5)
+SetPlayerSound(Myself,@6,74)
+SetPlayerSound(Player2,@7,HAPPY)
+SetPlayerSound(LastSeenBy(Myself),@8,HAPPY)
+SetPlayerSound(Myself,~~,HAPPY)
+SetPlayerSound(Myself,12345,TIRED)
+END''')
+        (self.d / 'talk.d').write_text('BEGIN NPC IF ~~ THEN BEGIN s SAY @9 '
+                                     'IF ~~ THEN DO ~ActionOverride("WOMAN",SetPlayerSound(Myself,@10,HURT)) '
+                                     'SetName(@11)~ EXIT END')
+        self.script('COPY ~mod/voice.cre~ ~override~ SAY NAME1 @1 SAY MORALE @2\n'
+                    'COMPILE ~mod/fix.baf~ ~mod/dialogue/talk.d~',
+                    ' '.join(f'@{i}=~Text {i}~' for i in range(1, 12)))
+        manifest = self.build()
+        by_ref = {ref: [row for row in self.rows if row['TRA_Reference'] == ref]
+                  for ref in {row['TRA_Reference'] for row in self.rows}}
+        self.assertEqual(manifest['exported_distinct_entries'], 11)
+        self.assertEqual({row['Text_Type'] for row in by_ref['@1']}, {'creature_name'})
+        self.assertEqual({row['Actor'] for row in by_ref['@1']}, {'WOMAN'})
+        self.assertEqual({row['Field'] for row in by_ref['@2']}, {'MORALE', 'SELECT_COMMON1'})
+        self.assertEqual({row['Speaker_Gender'] for row in by_ref['@2']}, {'FEMALE'})
+        self.assertEqual({row['Text_Type'] for row in by_ref['@2']}, {'character_sound'})
+        self.assertTrue(any('SAY MORALE' in row['Source_Context'] for row in by_ref['@2']))
+        self.assertTrue(any('SetPlayerSound' in row['Source_Context'] for row in by_ref['@2']))
+        self.assertTrue(all('Same physical TRA' in row['Usage_Context'] for row in by_ref['@2']))
+        for ref in ('@3', '@4'):
+            self.assertEqual(by_ref[ref][0]['Actor'], 'MAN')
+            self.assertEqual(by_ref[ref][0]['Speaker_Gender'], 'MALE')
+        for ref in ('@5', '@6'):
+            self.assertEqual(by_ref[ref][0]['Text_Type'], 'biography')
+        for ref in ('@7', '@8', '@11'):
+            self.assertEqual(by_ref[ref][0]['Speaker_Gender'], 'unknown')
+        self.assertEqual(by_ref['@7'][0]['Actor'], 'Player2')
+        self.assertEqual(by_ref['@10'][0]['Actor'], 'WOMAN')
+        self.assertEqual(by_ref['@10'][0]['Field'], 'HURT')
+        self.assertEqual(manifest['hardcoded_context'], [])
+        self.assertEqual(len(manifest['native_tlk_uses']), 1)
+
+    def test_equivalent_sounds_require_matching_actor_audio_text_and_variants(self):
+        self.cre('voice', 'VOICE', 2, 'voice')
+        self.cre('other', 'OTHER', 1, 'other')
+        (self.mod / 'fix.baf').write_text('''IF True() THEN RESPONSE #100
+CutSceneId("VOICE")
+SetPlayerSound(Myself,@1,MORALE)
+SetPlayerSound(Myself,@2,MORALE)
+SetPlayerSound(Myself,@3,MORALE)
+SetPlayerSound("OTHER",@4,MORALE)
+SetPlayerSound(Myself,@5,MORALE)
+SetPlayerSound(Myself,@6,MORALE)
+SetPlayerSound(Myself,@7,MORALE)
+DisplayStringHead(Myself,@7)
+SetPlayerSound(Myself,@8,MORALE)
+SetPlayerSound(Player2,@9,MORALE)
+END''')
+        self.script('COPY ~mod/voice.cre~ ~override~ SAY MORALE @20 SAY HAPPY @21\n'
+                    'COMPILE ~mod/fix.baf~',
+                    '@20=~Ready.~ [VOICE1] ~Waiting.~ [VOICE2]\n@21=~Ready.~')
+        (self.tra / 'fix.tra').write_text('''@1=~Ready.~ [voice1] ~Waiting.~ [voice2]
+@2=~Ready.~ [VOICE1] ~Waiting.~ [DIFFERENT]
+@3=~Ready.~ [DIFFERENT] ~Waiting.~ [VOICE2]
+@4=~Ready.~ [VOICE1] ~Waiting.~ [VOICE2]
+@5=~Ready.~ [VOICE1] ~Ready.~ [VOICE2]
+@6=~Ready.~
+@7=~Ready.~ [VOICE1] ~Waiting.~ [VOICE2]
+@8=~Different.~ [VOICE1] ~Waiting.~ [VOICE2]
+@9=~Ready.~ [VOICE1] ~Waiting.~ [VOICE2]
+''')
+        self.build()
+        linked = {row['Additional_Info']: row['Translation_Reference']
+                  for row in self.rows if row.get('Translation_Reference')}
+        self.assertEqual(linked, {'TRA:setup.tra:@20': 'TRA:fix.tra:@1',
+                                  'TRA:fix.tra:@1': 'TRA:fix.tra:@1'})
+
+        target = self.root / 'ru'
+        translator = DialogTranslator(str(self.output), str(target), str(self.actors), str(self.dictionary), method='both')
+        prompts = []
+        def reply(prompt, schema):
+            data = json.loads(prompt)
+            prompts.append(data)
+            return json.dumps({'translations': {line['id']: {'male': f'Реплика {len(prompts)}-{line["id"]}',
+                                                               'female': f'Вариант {len(prompts)}-{line["id"]}'}
+                                                for line in data['dialogue']}})
+        with contextlib.redirect_stdout(io.StringIO()), patch.object(translator, '_call_ollama', side_effect=reply):
+            self.assertTrue(translator.translate_all_dialogs())
+            updater = TraUpdater(str(self.tra), str(target), str(self.root / 'russian'))
+            updater.load_translations_from_csvs()
+            updater.update_all_tra_files()
+        exported = {row['Additional_Info']: (row['Russian_Male'], row['Russian_Female'])
+                    for path in target.glob('*.csv') for row in read_csv(path, TRANSLATION_COLUMNS)[1]}
+        self.assertEqual(exported['TRA:setup.tra:@20'], exported['TRA:fix.tra:@1'])
+        for number in range(2, 10):
+            self.assertNotEqual(exported[f'TRA:fix.tra:@{number}'], exported['TRA:fix.tra:@1'])
+        original = parse_tra((self.root / 'russian/setup.tra').read_text())[20]
+        restored = parse_tra((self.root / 'russian/fix.tra').read_text())[1]
+        self.assertEqual([variant.text for variant in original.variants], [variant.text for variant in restored.variants])
+        self.assertEqual([variant.sound for variant in original.variants], ['[VOICE1]', '[VOICE2]'])
+        self.assertEqual([variant.sound for variant in restored.variants], ['[voice1]', '[voice2]'])
+        expected_prompt_rows = len({row['Additional_Info'] for row in self.rows}) - 1
+        # The display and sound use of @7 occupy separate files and share their final translation.
+        self.assertEqual(sum(len(data['dialogue']) for data in prompts), expected_prompt_rows + 1)
+
+    def test_equivalent_names_reuse_across_files_and_conflicting_edits_fail_export(self):
+        self.cre('voice', 'VOICE', 1, 'voice')
+        (self.mod / 'fix.baf').write_text('IF True() THEN RESPONSE #100 CutSceneId("VOICE") SetName(@1) END')
+        self.script('COPY ~mod/voice.cre~ ~override~ SAY NAME1 @20\nCOMPILE ~mod/fix.baf~', '@20=~Keeper~')
+        (self.tra / 'fix.tra').write_text('@1=~Keeper~')
+        self.build()
+        self.assertEqual(len({row['csv'] for row in self.rows}), 2)
+        target = self.root / 'ru'
+        translator = DialogTranslator(str(self.output), str(target), str(self.actors), str(self.dictionary), method='both')
+        with contextlib.redirect_stdout(io.StringIO()), patch.object(translator, '_call_ollama', return_value=json.dumps(
+                {'translations': {'1': {'male': 'Хранитель', 'female': 'Хранитель'}}})) as model:
+            self.assertTrue(translator.translate_all_dialogs())
+            self.assertEqual(model.call_count, 1)
+        paths = sorted(target.glob('*.csv'))
+        for path in paths:
+            _, rows = read_csv(path, TRANSLATION_COLUMNS)
+            self.assertEqual(rows[0]['Russian_Male'], 'Хранитель')
+        header, rows = read_csv(paths[-1], TRANSLATION_COLUMNS)
+        rows[0]['Russian_Male'] = 'Сторож'
+        write_csv(paths[-1], header, rows)
+        with self.assertRaisesRegex(ValueError, 'Conflicting translations for equivalent TRA entries'):
+            TraUpdater(str(self.tra), str(target), str(self.root / 'russian')).load_translations_from_csvs()
+
     def test_display_and_journal_actions_embedded_in_d_do_strings(self):
         (self.d / 'talk.d').write_text('BEGIN NPC IF ~~ THEN BEGIN s SAY @1 '
                                        'IF ~~ THEN DO ~DisplayStringHead(Player2,@2) AddJournalEntry(@3,QUEST)~ EXIT END')

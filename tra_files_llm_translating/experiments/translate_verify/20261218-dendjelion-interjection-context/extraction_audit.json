@@ -1,0 +1,23 @@
+{
+  "game_interjections": {
+    "attached": 29,
+    "read_only_lines": 214,
+    "missing_states": [],
+    "missing_text": []
+  },
+  "inventory": 1192,
+  "exported_distinct_entries": 1191,
+  "excluded_entries": 1,
+  "samples": [
+    {
+      "file": "L#DENDJJ_dialogue_42.csv",
+      "editable_rows": 7,
+      "reference_rows": 9
+    },
+    {
+      "file": "L#DENDJJ_dialogue_50.csv",
+      "editable_rows": 1,
+      "reference_rows": 5
+    }
+  ]
+}

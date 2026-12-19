@@ -7,7 +7,7 @@ import chardet
 import json
 from pathlib import Path
 from collections import defaultdict
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from typing import List, Dict, Optional, Set
 
 from antlr4 import *
@@ -22,6 +22,16 @@ from antlr4.error.ErrorListener import ErrorListener
 class RaisingErrorListener(ErrorListener):
     def syntaxError(self, recognizer, offendingSymbol, line, column, msg, e):
         raise ValueError(f"D syntax error at {line}:{column}: {msg}")
+
+
+def parse_d_tree(content):
+    lexer = DLexer(InputStream(content))
+    lexer.removeErrorListeners()
+    lexer.addErrorListener(RaisingErrorListener())
+    parser = DParser(CommonTokenStream(lexer))
+    parser.removeErrorListeners()
+    parser.addErrorListener(RaisingErrorListener())
+    return parser.dFileRule()
 
 
 def detect_encoding(filepath):
@@ -45,6 +55,10 @@ class DialogueLine:
     original_ref: Optional[str] = None  # Original @NUMBER reference if any
     source_info: str = ""  # Source file and location info for translation
     condition: str = ""  # A local CHAIN element or REPLY condition
+    read_only: bool = False
+    existing_russian: tuple[str, str] = ('', '')
+    reference_female: Optional[str] = None
+    reference_context: str = ''
 
 
 @dataclass 
@@ -57,15 +71,25 @@ class DialogueState:
     transitions: List[str | StateLabel]
 
 
+@dataclass(frozen=True)
+class InterjectionAnchor:
+    actor: str
+    label: str
+    entry_state: str
+    exit_state: str
+    copies_transitions: bool
+
+
 class ImprovedDialogueListener(ParseTreeListener):
     """Enhanced ANTLR4 listener with proper state tracking and transition resolution."""
 
-    def __init__(self, d_filename, tra_folder, usage=None, source_path=None):
+    def __init__(self, d_filename, tra_folder, usage=None, source_path=None, native_entries=None):
         self.d_filename = d_filename
         self.tra_folder = tra_folder
         self.tra_cache = {}
         self.usage = usage
         self.source_path = Path(source_path or d_filename).resolve()
+        self.native_entries = native_entries
         self.resolved_ref_files = {}
         self.resolved_ref_numbers = {}
         self.tlk_refs = {}
@@ -89,6 +113,7 @@ class ImprovedDialogueListener(ParseTreeListener):
         self.automatic_transitions = defaultdict(list)
         self.created_dialogues = set()
         self.unknown_numeric_layout = set()
+        self.interjections = []
 
         # Error tracking
         self.missing_tra_refs = set()
@@ -103,7 +128,7 @@ class ImprovedDialogueListener(ParseTreeListener):
         base_name = os.path.splitext(d_filename)[0]
         tra_filename = base_name + '.tra'
         self.tra_filename = tra_filename
-        self.tra_dict = self.load_tra_file(tra_filename)
+        self.tra_dict = self.load_tra_file(tra_filename) if tra_folder is not None else {}
     
     def set_d_file_content(self, content):
         """Set D file content for line number tracking."""
@@ -130,6 +155,8 @@ class ImprovedDialogueListener(ParseTreeListener):
     
     def create_source_info(self, text_node, tra_ref=None):
         """Create source information for translation purposes."""
+        if self.native_entries is not None and text_node and text_node.getText().startswith('#'):
+            return 'TLK:' + text_node.getText()
         if text_node and text_node.getText().startswith('@'):
             number = int(text_node.getText()[1:])
             if number in self.tlk_refs:
@@ -171,9 +198,15 @@ class ImprovedDialogueListener(ParseTreeListener):
 
         text = text_node.getText()
 
+        if self.native_entries is not None and text.startswith('#') and text[1:].isdigit():
+            entry = self.native_entries.get(int(text[1:]))
+            return entry.variants[0].text if entry and entry.variants else ''
+
         # Handle TRA references (@123)
         if text.startswith('@') and text[1:].lstrip('-').isdigit():
             tra_number = int(text[1:])
+            if self.tra_folder is None:
+                raise ValueError(f'{self.d_filename}: game reference needs native TLK numbers (#number), found {text}')
             if self.usage is not None:
                 path, entry = self.usage.resolve(self.source_path, tra_number)
                 if not entry.variants:
@@ -249,18 +282,24 @@ class ImprovedDialogueListener(ParseTreeListener):
         print(f"DEBUG: Processing INTERJECT_COPY_TRANS {new_label}")
 
         if hasattr(ctx, 'blocks') and ctx.blocks:
+            first_state_id = None
             last_state_id = None
             
             for i, block in enumerate(ctx.blocks):
                 block_state_id = self.state_key(target_dlg, f"{new_label}_BLOCK_{i}")
                 
                 entry_state, exit_state = self.process_chain_block(block, block_state_id)
+                if entry_state and not first_state_id:
+                    first_state_id = entry_state
                 
                 if last_state_id and entry_state:
                     self.add_transition(last_state_id, entry_state)
                 
                 if exit_state:
                     last_state_id = exit_state
+            if first_state_id and last_state_id:
+                self.interjections.append(InterjectionAnchor(target_dlg, self.resolve_text(ctx.label),
+                                                            first_state_id, last_state_id, True))
 
     def enterInterjectDAction(self, ctx: DParser.InterjectDActionContext):
         """Handle INTERJECT."""
@@ -276,6 +315,7 @@ class ImprovedDialogueListener(ParseTreeListener):
 
         print(f"DEBUG: Processing INTERJECT {new_label}")
         
+        first_state_id = None
         last_state_id = None
         
         if hasattr(ctx, 'blocks') and ctx.blocks:
@@ -283,6 +323,8 @@ class ImprovedDialogueListener(ParseTreeListener):
                 block_state_id = self.state_key(target_dlg, f"{new_label}_BLOCK_{i}")
                 
                 entry_state, exit_state = self.process_chain_block(block, block_state_id)
+                if entry_state and not first_state_id:
+                    first_state_id = entry_state
                 
                 if last_state_id and entry_state:
                     self.add_transition(last_state_id, entry_state)
@@ -293,6 +335,9 @@ class ImprovedDialogueListener(ParseTreeListener):
         # Process epilog (transitions)
         if ctx.epilog and last_state_id:
             self.process_chain_epilog(ctx.epilog, last_state_id)
+        if first_state_id and last_state_id:
+            self.interjections.append(InterjectionAnchor(target_dlg, self.resolve_text(ctx.label),
+                                                        first_state_id, last_state_id, False))
 
     def enterBeginDAction(self, ctx: DParser.BeginDActionContext):
         """Handle BEGIN dialogueName action."""
@@ -790,10 +835,159 @@ class ImprovedDialogueListener(ParseTreeListener):
         return self._built_groups
 
 
+class GameDialogueContext:
+    """Load decompiled game dialogues on demand using the same D grammar and listener."""
+
+    def __init__(self, folder, english, russian):
+        folder = Path(folder)
+        if not folder.is_dir():
+            raise ValueError(f'Game D folder does not exist: {folder}')
+        self.files = {}
+        for path in sorted(folder.rglob('*')):
+            if path.suffix.casefold() == '.d':
+                key = path.stem.casefold()
+                if key in self.files:
+                    raise ValueError(f'Ambiguous game dialogue {path.stem}: {self.files[key]} and {path}')
+                self.files[key] = path
+        self.english = parse_tra(read_text(english), allow_references=True, duplicate_policy='last')
+        self.russian = parse_tra(read_text(russian), allow_references=True, duplicate_policy='last')
+        self.listeners = {}
+        self.missing_states = set()
+        self.missing_text = set()
+
+    def state(self, actor, label):
+        key = actor.casefold()
+        if key not in self.files:
+            self.missing_states.add(f'{actor}:{label}')
+            return None, None
+        if key not in self.listeners:
+            path = self.files[key]
+            content = read_text(path)
+            listener = ImprovedDialogueListener(path.name, None, source_path=path, native_entries=self.english)
+            listener.set_d_file_content(content)
+            ParseTreeWalker().walk(listener, parse_d_tree(content))
+            self.listeners[key] = listener
+        listener = self.listeners[key]
+        ids = listener.public_states.get((key, label), ())
+        if len(ids) > 1:
+            raise ValueError(f'Ambiguous game dialogue state {actor}:{label}')
+        if not ids:
+            self.missing_states.add(f'{actor}:{label}')
+            return None, None
+        return listener, listener.all_states_by_id[ids[0]]
+
+    @staticmethod
+    def connect(source, target):
+        if source.line_id not in target.predecessors:
+            target.predecessors.append(source.line_id)
+        if target.line_id not in source.targets:
+            source.targets.append(target.line_id)
+
+    @staticmethod
+    def destination(target, speaker):
+        if isinstance(target, StateLabel):
+            return (target.actor or speaker).upper(), target.label
+        return None
+
+    def reference_line(self, original, state, identity):
+        english_female = None
+        russian = ('', '')
+        context = f'Existing game dialogue {state.state_id}'
+        if state.condition:
+            context += f'; state condition: {state.condition}'
+        if original.condition:
+            context += f'; line condition: {original.condition}'
+        if original.source_info.startswith('TLK:#'):
+            number = int(original.source_info[5:])
+            english = self.english.get(number)
+            translated = self.russian.get(number)
+            if english and len(english.variants) == 2:
+                english_female = english.variants[1].text
+            if translated and translated.variants:
+                russian = (translated.variants[0].text, translated.variants[-1].text)
+            if not (english and english.variants and translated and translated.variants):
+                self.missing_text.add(f'{state.state_id} #{number}')
+                context += '; reference text unavailable in one or both localization tables'
+        return replace(original, line_id=identity + ':' + original.line_id, predecessors=[], targets=[],
+                       original_ref=None, read_only=True, existing_russian=russian,
+                       reference_female=english_female, reference_context=context)
+
+    def attach(self, group, anchor, entry_id, exit_id, explicit_successors=()):
+        """Attach the original state, its incoming paths and copied reply branches to an insertion."""
+        listener, state = self.state(anchor.actor, anchor.label)
+        if state is None:
+            return False
+        entry = [line for line in group if line.state_id == entry_id and line.line_type == 'SAY']
+        exit_lines = [line for line in group if line.state_id == exit_id and line.line_type == 'SAY']
+        if not entry or not exit_lines:
+            return False
+        prefix = 'GAME:' + entry_id
+        added = []
+
+        def add_line(original, source_state, stage, predecessors):
+            line = self.reference_line(original, source_state, prefix + ':' + stage)
+            for predecessor in predecessors:
+                self.connect(predecessor, line)
+            added.append(line)
+            return line
+
+        def add_says(source_state, stage, predecessors):
+            last = predecessors
+            for original in source_state.lines:
+                if original.line_type == 'SAY':
+                    last = [add_line(original, source_state, stage, last)]
+            return last
+
+        incoming = []
+        target = anchor.actor.upper(), anchor.label
+        for previous in listener.all_states:
+            if previous is state:
+                continue
+            replies = [line for line in previous.lines if line.line_type == 'REPLY'
+                       and any(self.destination(raw, previous.speaker) == target for raw in line.targets)]
+            automatic = any(self.destination(raw, previous.speaker) == target
+                            for raw in listener.automatic_transitions.get(previous.state_id, ()))
+            if not replies and not automatic:
+                continue
+            last = add_says(previous, 'before', [])
+            incoming.extend(add_line(reply, previous, 'before', last) for reply in replies)
+            if automatic:
+                incoming.extend(last)
+
+        preceding = add_says(state, 'anchor', incoming)
+        for first in entry:
+            first.reference_context = f'Interjection after game dialogue {anchor.actor}:{anchor.label}'
+            for original in preceding:
+                self.connect(original, first)
+
+        successors = defaultdict(list)
+        if anchor.copies_transitions:
+            for reply in (line for line in state.lines if line.line_type == 'REPLY'):
+                original = add_line(reply, state, 'anchor', exit_lines)
+                for raw in reply.targets:
+                    destination = self.destination(raw, state.speaker)
+                    if destination:
+                        successors[destination].append(original)
+            for raw in listener.automatic_transitions.get(state.state_id, ()):
+                destination = self.destination(raw, state.speaker)
+                if destination:
+                    successors[destination].extend(exit_lines)
+        else:
+            for actor, label, predecessor in explicit_successors:
+                successors[actor, label].append(predecessor)
+        for (actor, label), predecessors in successors.items():
+            _, next_state = self.state(actor, label)
+            if next_state:
+                add_says(next_state, 'after', predecessors)
+        group.extend(added)
+        return True
+
+
 class ImprovedGrammarDialogueParser:
     """Improved grammar-based D file parser with better state tracking."""
 
-    def __init__(self, d_folder, tra_folder, tp2_file=None, source_language=None):
+    def __init__(self, d_folder, tra_folder, tp2_file=None, source_language=None, *,
+                 game_d_folder=None, game_english_tra=None, game_russian_tra=None):
         self.d_folder = d_folder
         self.tra_folder = tra_folder
         self.all_dialogues = {}
@@ -807,6 +1001,10 @@ class ImprovedGrammarDialogueParser:
         self.listeners = {}
         self.dialogue_states = []
         self.graph_report = None
+        game_inputs = (game_d_folder, game_english_tra, game_russian_tra)
+        if any(game_inputs) and not all(game_inputs):
+            raise ValueError('Supply game D folder, English TRA and Russian TRA together')
+        self.game_context = GameDialogueContext(*game_inputs) if all(game_inputs) else None
 
     def parse_d_file(self, d_filepath, defer_graph=False):
         """Parse a D file using the improved ANTLR4 grammar."""
@@ -820,24 +1018,7 @@ class ImprovedGrammarDialogueParser:
         
         d_filename = os.path.basename(d_filepath)
         
-        # Create ANTLR4 input stream
-        input_stream = InputStream(content)
-        
-        # Create lexer
-        lexer = DLexer(input_stream)
-        lexer.removeErrorListeners()
-        lexer.addErrorListener(RaisingErrorListener())
-        
-        # Create token stream
-        stream = CommonTokenStream(lexer)
-        
-        # Create parser
-        parser = DParser(stream)
-        parser.removeErrorListeners()
-        parser.addErrorListener(RaisingErrorListener())
-        
-        # Parse the file
-        tree = parser.dFileRule()
+        tree = parse_d_tree(content)
         
         # Create improved listener
         listener = ImprovedDialogueListener(d_filename, self.tra_folder, self.usage, d_filepath)
@@ -951,10 +1132,12 @@ class ImprovedGrammarDialogueParser:
                 raise ValueError(f"Cannot safely extract {d_filepath}: {e}") from e
 
         from dialogue_graph import ModDialogueGraph
-        self.dialogue_states, _, all_dialogue_groups, self.graph_report = ModDialogueGraph(
-            self.listeners.values(), self.d_folder,
-            self.usage.compilation_units if self.usage else None).build()
+        graph = ModDialogueGraph(self.listeners.values(), self.d_folder,
+                                 self.usage.compilation_units if self.usage else None)
+        self.dialogue_states, _, all_dialogue_groups, self.graph_report = graph.build()
         print(f"Linked {self.graph_report['cross_file_line_edges']} cross-file dialogue edges")
+        if self.game_context:
+            self.attach_game_context(graph, all_dialogue_groups)
 
         # D parsing can discover uses outside static COMPILE paths. A dialogue
         # reference always overrides an installer-only exclusion.
@@ -968,6 +1151,43 @@ class ImprovedGrammarDialogueParser:
 
         self.all_dialogues['combined'] = all_dialogue_groups
         print(f"\nTotal: {len(all_dialogue_groups)} dialogue groups with {total_lines} lines")
+
+    def attach_game_context(self, graph, groups):
+        groups_by_state = {line.state_id: group for group in groups for line in group}
+        attached = 0
+        for path, listener in self.listeners.items():
+            for anchor in listener.interjections:
+                if graph.choose(path, anchor.actor, anchor.label):
+                    continue  # The target belongs to a supplied mod dialogue.
+                entry = graph.qualified((path, anchor.entry_state))
+                exit_id = graph.qualified((path, anchor.exit_state))
+                group = groups_by_state.get(entry)
+                if not group:
+                    continue
+                explicit = []
+                if not anchor.copies_transitions:
+                    state = listener.all_states_by_id[anchor.exit_state]
+                    originals = {graph.prefixes[path] + '::' + line.line_id: line for line in state.lines}
+                    for predecessor in group:
+                        raw_line = originals.get(predecessor.line_id)
+                        if raw_line is None:
+                            continue
+                        targets = (raw_line.targets if raw_line.line_type == 'REPLY'
+                                   else listener.automatic_transitions.get(state.state_id, ()))
+                        for raw in targets:
+                            destination = self.game_context.destination(raw, state.speaker)
+                            if destination and not graph.choose(path, *destination):
+                                explicit.append((*destination, predecessor))
+                attached += self.game_context.attach(group, anchor, entry, exit_id, explicit)
+        self.graph_report['game_interjections'] = {
+            'attached': attached,
+            'read_only_lines': sum(line.read_only for group in groups for line in group),
+            'missing_states': sorted(self.game_context.missing_states),
+            'missing_text': sorted(self.game_context.missing_text)}
+        print(f'Attached game dialogue context to {attached} interjections')
+        if self.game_context.missing_states or self.game_context.missing_text:
+            print(f'  Missing game context: {len(self.game_context.missing_states)} states, '
+                  f'{len(self.game_context.missing_text)} text references; see _dialogue_graph.json')
     
     def write_csv_files(self, output_folder):
         """Write separate CSV files for each dialogue."""
@@ -978,10 +1198,13 @@ class ImprovedGrammarDialogueParser:
         
         for d_filename, dialogues in self.all_dialogues.items():
             for dialogue_idx, dialogue_lines in enumerate(dialogues, 1):
-                visible = {line.line_id: line for line in dialogue_lines
-                           if line.original_ref and line.source_info.startswith('TRA:')}
-                if not visible:
+                editable = {line.line_id: line for line in dialogue_lines
+                            if line.original_ref and line.source_info.startswith('TRA:')}
+                if not editable:
                     continue
+                visible = dict(editable)
+                visible.update((line.line_id, line) for line in dialogue_lines if line.read_only)
+                mixed = any(line.read_only for line in dialogue_lines)
                 all_lines = {line.line_id: line for line in dialogue_lines}
                 def visible_predecessors(line):
                     result, visited = [], set()
@@ -1016,7 +1239,10 @@ class ImprovedGrammarDialogueParser:
                         writer = csv.writer(csvfile)
                         
                         # Write header
-                        writer.writerow(['Actor', 'Line_ID', 'Predecessors', 'Dialogue_Text', 'TRA_Reference', 'Additional_Info', 'Source_Female_Text', 'Source_Has_Female', 'Source_Context'])
+                        header = ['Actor', 'Line_ID', 'Predecessors', 'Dialogue_Text', 'TRA_Reference', 'Additional_Info', 'Source_Female_Text', 'Source_Has_Female', 'Source_Context']
+                        if mixed:
+                            header += ['Read_Only', 'Existing_Russian_Male', 'Existing_Russian_Female']
+                        writer.writerow(header)
                         
                         # Sort lines logically
                         sorted_lines = self.sort_lines_by_flow(dialogue_lines)
@@ -1027,17 +1253,20 @@ class ImprovedGrammarDialogueParser:
                                 continue
                             predecessors_str = ";".join(visible_predecessors(line))
                             tra_ref = line.original_ref or ""
-                            writer.writerow([
+                            row = [
                                 line.speaker,
                                 line.line_id, 
                                 predecessors_str,
                                 line.text,
                                 tra_ref,
                                 line.source_info,  # Source information for translation
-                                self.source_female_text(line.source_info),
-                                self.source_has_female(line.source_info),
-                                readonly_context
-                            ])
+                                (line.reference_female or '') if line.read_only else self.source_female_text(line.source_info),
+                                ('1' if line.reference_female is not None else '') if line.read_only else self.source_has_female(line.source_info),
+                                '; '.join(filter(None, (readonly_context, line.reference_context)))
+                            ]
+                            if mixed:
+                                row += ['1', *line.existing_russian] if line.read_only else ['', '', '']
+                            writer.writerow(row)
                     
                     total_csvs += 1
                     print(f"Created {csv_filename} with {len(dialogue_lines)} lines")
@@ -1131,6 +1360,9 @@ CSV format:
     parser.add_argument('--actors-file', help='Optional reviewed Actor,Gender CSV for categorized extraction')
     parser.add_argument('--cre-folder', action='append', default=[],
                         help='Additional game/mod CRE folder for BAF speakers (repeatable; mod resources win)')
+    parser.add_argument('--game-d-folder', help='Decompiled game D files with native #string references')
+    parser.add_argument('--game-english-tra', help='English base-game TLK export matching the D files')
+    parser.add_argument('--game-russian-tra', help='Russian base-game TLK export using the same string IDs')
     
     args = parser.parse_args()
     categorized = args.unused_layout == 'categorized' or (args.unused_layout == 'auto' and args.tp2_file)
@@ -1152,9 +1384,12 @@ CSV format:
         return 1
     
     # Create parser and process files
-    parser_obj = ImprovedGrammarDialogueParser(args.d_folder, args.tra_folder,
-                                             args.tp2_file, args.source_language)
     try:
+        parser_obj = ImprovedGrammarDialogueParser(args.d_folder, args.tra_folder,
+                                                   args.tp2_file, args.source_language,
+                                                   game_d_folder=args.game_d_folder,
+                                                   game_english_tra=args.game_english_tra,
+                                                   game_russian_tra=args.game_russian_tra)
         parser_obj.process_all_d_files()
         parser_obj.write_csv_files(args.output_folder)
         if categorized:

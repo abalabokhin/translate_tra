@@ -544,6 +544,19 @@ when the resource is outside the mod. These hints come from source CRE headers
 and reviewed actor data; arbitrary installer changes to CRE gender are not
 executed or inferred.
 
+BAF and embedded D actions `SetPlayerSound` and `SetName` supply the same
+actor context, using the script owner, literal targets, `CutSceneId` and
+`ActionOverride`. The existence slot 5 in `SetPlayerSound` is a biography.
+Installer and script assignments of the same TRA entry retain both contexts.
+Distinct actor sound entries share a `Translation_Reference` when all extracted
+uses identify the same creature and gender and both source text and audio
+variants match. Exact duplicate names and biographies of the same creature can
+also share this reference. The translator merges these entries in a request
+or reuses an earlier result. Each physical `Additional_Info` reference remains
+in the translated CSV for export; conflicting translations of equivalent
+entries are rejected. Older CSVs without `Translation_Reference` use their
+existing physical references. Regenerate source CSVs to obtain the new context.
+
 A display target is distinct from the speaker. Parenthesized display narration
 is exported with `NARRATOR` and `Text_Type=notification`, retaining its original
 target separately. Other display text retains the target/owner and available
@@ -596,6 +609,31 @@ sources remain external boundaries and do not merge separate scenes that happen
 to reference the same base-game state. `_dialogue_graph.json` records these targets
 and the number of cross-file line edges. Hardcoded nodes can connect TRA-backed
 lines and supply read-only context, but do not become editable CSV rows.
+
+For interjections into game dialogues, add the three reference arguments to
+the extraction command (example for IWDEE):
+
+```bash
+--game-d-folder tra_files_llm_translating/reference/iwdee_d \
+--game-english-tra ../IWDEE-russian/iwdeetra/tra/dialog-eng-sil.tra \
+--game-russian-tra ../IWDEE-russian/iwdeetra/tra/rec.tra
+```
+
+The D exports must retain their original state labels and native `#number`
+string references. The same ANTLR listener parses these files on demand.
+The extractor places the original state, relevant incoming states and replies,
+the interjected mod lines, and the copied reply branches and immediate
+continuations in one dialogue CSV. Ordinary `INTERJECT` actions use their
+explicit outgoing destinations where available. `Read_Only=1` identifies
+game rows, whose `Existing_Russian_Male` and `Existing_Russian_Female` fields
+hold the paired localization. Their `Additional_Info` identifies the native
+TLK string and their `TRA_Reference` stays empty. The model sees these rows
+in the same predecessor graph, with their English and Russian variants, but
+its output schema requires only the editable line IDs. The exporter checks
+that locked Russian text was preserved and writes only the mod TRA references.
+`_dialogue_graph.json` reports attached interjections, read-only line counts,
+and unavailable game states or localization text. Use matching game D/TLK
+exports; a modded override can contain strings absent from the base-game TRA.
 
 ### 5. Translate CSVs with Codex as the chosen workflow default
 

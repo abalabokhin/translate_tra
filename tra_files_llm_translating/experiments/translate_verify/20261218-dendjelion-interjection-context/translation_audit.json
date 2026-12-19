@@ -1,0 +1,46 @@
+{
+  "requests": [
+    {
+      "csv": "L#DENDJJ_dialogue_42.csv",
+      "requested_ids": 7,
+      "read_only_ids": 9,
+      "status": "completed",
+      "wall_seconds": 26.443,
+      "usage": {
+        "input_tokens": 18814,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1192,
+        "reasoning_output_tokens": 910
+      }
+    },
+    {
+      "csv": "L#DENDJJ_dialogue_50.csv",
+      "requested_ids": 1,
+      "read_only_ids": 5,
+      "status": "completed",
+      "wall_seconds": 23.409,
+      "usage": {
+        "input_tokens": 17368,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1045,
+        "reasoning_output_tokens": 904
+      }
+    }
+  ],
+  "locked_rows_unchanged": 14,
+  "translated_distinct_refs": 8,
+  "exported_tra_ids": 1192,
+  "changed_tra_refs": [
+    "L#DENDJJ.TRA:@712",
+    "L#DENDJJ.TRA:@713",
+    "L#DENDJJ.TRA:@714",
+    "L#DENDJJ.TRA:@715",
+    "L#DENDJJ.TRA:@716",
+    "L#DENDJJ.TRA:@717",
+    "L#DENDJJ.TRA:@718",
+    "L#DENDJJ.TRA:@727"
+  ],
+  "all_original_sound_references_preserved": true
+}

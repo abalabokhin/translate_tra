@@ -24,8 +24,8 @@ from find_closest_spell import SPELL_INSTRUCTION, SpellTemplateIndex, spell_head
 
 from translation_common import (DEFAULT_MECHANICS_DICTIONARY, DIALOGUE_COLUMNS, SPELL_NAME_SCOPE,
                                 TRANSLATION_COLUMNS, expand_player1_tokens, female_source,
-                                match_spell_names, merge_dialogue_rows, parse_reference, read_csv,
-                                strict_json, validate_translation, write_csv)
+                                existing_russian, is_read_only, match_spell_names, merge_dialogue_rows, parse_reference, read_csv,
+                                strict_json, translation_reference, validate_translation, write_csv)
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 MECHANICS_GLOSSARY_INSTRUCTION = (
@@ -114,6 +114,14 @@ UNSPECIFIED_GENDER_NOTE = ('Speaker gender is unspecified: use natural wording t
                            'self-reference; do not infer gender from a party slot or Player1 version.')
 JOURNAL_NOTE = ('Journal entry: Player1 is the first-person narrator. Apply the same gender agreement '
                 'rules as a Player1 dialogue REPLY, preserving first-person voice, tense and plural we.')
+READ_ONLY_INSTRUCTION = (
+    'Lines marked read_only are existing dialogue provided as context. Preserve their Russian text verbatim. '
+    'Translate only the editable lines whose IDs appear in output. When a new line echoes an existing line, '
+    'use the established Russian wording for names, forms of address, quoted words and jokes. '
+    'Use the existing dialogue to maintain conversational flow and character voice. '
+    'Apply the glossary to the remaining terminology. An empty existing Russian field means the reference '
+    'translation is unavailable; the English still supplies context.'
+)
 
 
 class DialogTranslator:
@@ -264,8 +272,7 @@ class DialogTranslator:
         return sorted({row[0].strip() for row in rows if row[0].strip()})
 
     def _established_translations(self, current: Path) -> dict:
-        """TRA key -> (male, female, file, source pair) from dialogue CSVs already exported to the target
-        folder, so a string shared by several dialogue files gets one translation."""
+        """Reuse translations of shared or equivalent TRA entries from earlier CSVs."""
         established = {}
         for path in sorted(self.target_folder.glob('*.csv'), key=lambda p: p.name.casefold()):
             if path.name.casefold() in (current.name.casefold(), '_unused_tra_lines.csv'):
@@ -275,8 +282,8 @@ class DialogTranslator:
             except (ValueError, csv.Error):
                 continue  # not a translated dialogue export
             for row in rows:
-                if row['TRA_Reference'] and row['Russian_Male']:
-                    established.setdefault(parse_reference(row['Additional_Info']),
+                if row['TRA_Reference'] and (row['Russian_Male'] or row.get('Translation_Reference')):
+                    established.setdefault(translation_reference(row),
                                            (row['Russian_Male'], row['Russian_Female'], path.name,
                                             (row['Dialogue_Text'], female_source(row, row['Dialogue_Text']))))
         return established
@@ -371,7 +378,7 @@ class DialogTranslator:
             # Plumbing only: copy source text; never claim a mock is a translation.
             data = json.loads(prompt)
             return json.dumps({'translations': {line['id']: line['english']
-                                               for line in data['dialogue']}}, ensure_ascii=False)
+                                               for line in data['dialogue'] if not line.get('read_only')}}, ensure_ascii=False)
 
         try:
             if self.num_ctx is None:
@@ -426,7 +433,7 @@ class DialogTranslator:
             data = json.loads(prompt)
             values = {line['id']: ({'male': line['english'], 'female': line['english_female']}
                                   if stage == 'both' else line['english'])
-                      for line in data['dialogue']}
+                      for line in data['dialogue'] if not line.get('read_only')}
             return json.dumps({'translations': values}, ensure_ascii=False)
         if self.backend == 'ollama':
             return self._call_ollama(prompt, schema)
@@ -503,6 +510,11 @@ class DialogTranslator:
             for column in ('Text_Type', 'Display_Target', 'Resource', 'Field', 'Source_Context', 'Usage_Context'):
                 if source.get(column):
                     line[column.lower()] = source[column]
+            if is_read_only(source):
+                line['read_only'] = True
+                line['existing_russian'] = existing_russian(source, female)
+                dialogue.append(line)
+                continue
             self._add_reference_template(line)
             self._add_mechanics_glossary(line)
             if journal:
@@ -523,6 +535,8 @@ class DialogTranslator:
                            'Use the English source to resolve who speaks, is addressed, or is being described. '
                            'If the female English differs in meaning, preserve that meaning too. '
                            'Rephrase the affected clause as needed for natural Russian.')
+        if any(line.get('read_only') for line in dialogue):
+            instruction += ' ' + READ_ONLY_INSTRUCTION
         graph_notes = 'Predecessors are alternative immediately preceding lines, not consecutive speech.'
         if shared:
             graph_notes += (' A line with several speakers is one game string spoken by each of them; '
@@ -531,7 +545,8 @@ class DialogTranslator:
                            'actors': actor_info, 'glossary': dict_context,
                            'graph_notes': graph_notes,
                            'dialogue': dialogue,
-                           'output': {'translations': {line['id']: 'Russian text for this line' for line in dialogue}}},
+                           'output': {'translations': {line['id']: 'Russian text for this line' for line in dialogue
+                                                       if not line.get('read_only')}}},
                           ensure_ascii=False)
 
     def _speaker_genders(self, actors, player1_gender, supplied=''):
@@ -575,7 +590,10 @@ class DialogTranslator:
         cannot agree with all of them, so a person must check the wording or split the string."""
         entries = []
         for i, row in enumerate(rows[1:], 1):
-            supplied = dict(zip(rows[0], row)).get('Speaker_Gender', '')
+            source = dict(zip(rows[0], row))
+            if is_read_only(source):
+                continue
+            supplied = source.get('Speaker_Gender', '')
             passes = [(gender, text, self._mixed_speakers(row[0], gender, supplied))
                       for gender, text in (('male', male[str(i)]), ('female', female[str(i)]))]
             if any(mixed for _, _, mixed in passes):
@@ -588,15 +606,20 @@ class DialogTranslator:
                   f"{self._shared_strings_review_path(csv_file)}", flush=True)
 
     @staticmethod
+    def _editable_ids(rows):
+        return [str(i) for i, row in enumerate(rows[1:], 1) if not is_read_only(dict(zip(rows[0], row)))]
+
+    @staticmethod
     def _empty_female_ids(rows):
         """Prompt IDs whose female text is empty: the female pass leaves them empty itself."""
         return {str(i) for i, row in enumerate(rows[1:], 1)
-                if not female_source(dict(zip(rows[0], row)), row[3]).strip()}
+                if not is_read_only(dict(zip(rows[0], row)))
+                and not female_source(dict(zip(rows[0], row)), row[3]).strip()}
 
     @staticmethod
     def _translation_schema(rows, female=False):
         skipped = DialogTranslator._empty_female_ids(rows) if female else set()
-        ids = [str(i) for i in range(1, len(rows)) if str(i) not in skipped]
+        ids = [i for i in DialogTranslator._editable_ids(rows) if i not in skipped]
         return {'type': 'object', 'additionalProperties': False, 'required': ['translations'],
                 'properties': {'translations': {'type': 'object', 'additionalProperties': False,
                     'required': ids, 'properties': {i: {'type': 'string'} for i in ids}}}}
@@ -609,12 +632,15 @@ class DialogTranslator:
             raise ValueError('Expected one JSON object containing only translations')
         values = result['translations']
         skipped = DialogTranslator._empty_female_ids(rows) if female else set()
-        expected = {str(i) for i in range(1, len(rows))} - skipped
+        expected = set(DialogTranslator._editable_ids(rows)) - skipped
         if not isinstance(values, dict) or set(values) != expected:
             raise ValueError('Translation IDs do not match source rows exactly')
         values = {str(i): values.get(str(i), '') for i in range(1, len(rows))}
         for i, row in enumerate(rows[1:], 1):
             source = dict(zip(rows[0], row))
+            if is_read_only(source):
+                values[str(i)] = existing_russian(source, female)
+                continue
             text = female_source(source, row[3]) if female else row[3]
             validate_translation(text, values[str(i)], f'line {i}', female=female,
                                  mechanics_dict_file=mechanics_dict_file)
@@ -639,11 +665,14 @@ class DialogTranslator:
             'Copy unaffected wording and punctuation exactly between versions; do not '
             'paraphrase one version independently. Do not use gender markup or fragments.'
         )
+        if any(line.get('read_only') for line in data['dialogue']):
+            data['instruction'] += ' ' + READ_ONLY_INSTRUCTION
         properties = {}
         for line, row in zip(data['dialogue'], rows[1:]):
+            source = dict(zip(rows[0], row))
             line['english_female'] = expand_player1_tokens(
-                female_source(dict(zip(rows[0], row)), row[3]), female=True)
-            if line['english_female'] != line['english']:
+                female_source(source, row[3]), female=True)
+            if not is_read_only(source) and line['english_female'] != line['english']:
                 self._add_reference_template(line, '_female')
                 self._add_mechanics_glossary(line, '_female')
             speakers = line['speaker'] if isinstance(line['speaker'], list) else [line['speaker']]
@@ -652,6 +681,9 @@ class DialogTranslator:
             genders = ['male in male, female in female' if name == 'Player1' else gender
                        for name, gender in zip(speakers, genders)]
             line['speaker_gender'] = genders if isinstance(line['speaker'], list) else genders[0]
+            if is_read_only(source):
+                line['existing_russian_female'] = existing_russian(source, True)
+                continue
             if line.get('text_type') != 'journal' and (
                     self._mixed_genders(genders) or len(speakers) > 1 and 'Player1' in speakers):
                 line['note'] = MIXED_SPEAKERS_NOTE
@@ -676,7 +708,7 @@ class DialogTranslator:
         if not isinstance(data, dict) or set(data) != {'translations'}:
             raise ValueError('Expected only translations')
         values = data['translations']
-        expected = {str(i) for i in range(1, len(rows))}
+        expected = set(DialogTranslator._editable_ids(rows))
         if not isinstance(values, dict) or set(values) != expected:
             raise ValueError('Translation IDs do not match source rows exactly')
         empty = DialogTranslator._empty_female_ids(rows)
@@ -715,8 +747,9 @@ class DialogTranslator:
     def _translate_female(self, csv_content, rows, actor_info, dict_context, male, rejected_name,
                           standalone=False):
         """Edit the validated male pass for female Player1; no request if every female text is empty."""
-        if len(self._empty_female_ids(rows)) == len(rows) - 1:
-            return {str(i): '' for i in range(1, len(rows))}
+        if set(self._editable_ids(rows)) <= self._empty_female_ids(rows):
+            return {str(i): existing_russian(dict(zip(rows[0], row)), True)
+                    if is_read_only(dict(zip(rows[0], row))) else '' for i, row in enumerate(rows[1:], 1)}
         prompt = self._create_translation_prompt(csv_content, 'female', actor_info, dict_context,
                                                  json.dumps({'translations': male}, ensure_ascii=False),
                                                  standalone=standalone)
@@ -763,14 +796,24 @@ class DialogTranslator:
             raise ValueError(f"{csv_file}: empty or duplicate Line_ID")
         sources = {}
         for row in rows[1:]:
+            original = dict(zip(rows[0], row))
+            if is_read_only(original):
+                if row[4] or original.get('Translation_Reference'):
+                    raise ValueError(f'{csv_file}: read-only line has an editable TRA reference')
+                if not {'Existing_Russian_Male', 'Existing_Russian_Female'} <= set(rows[0]):
+                    raise ValueError(f'{csv_file}: read-only line is missing its existing Russian columns')
+                continue
             if row[4]:
                 key = parse_reference(row[5])
                 _, number = key
-                original = dict(zip(rows[0], row))
                 source = (row[3], female_source(original, row[3]))
-                if key in sources and sources[key] != source:
-                    raise ValueError(f"{csv_file}: conflicting source text for {row[5]}")
-                sources[key] = source
+                reuse_key = translation_reference(original)
+                if key in sources:
+                    if sources[key][0] != source:
+                        raise ValueError(f"{csv_file}: conflicting source text for {row[5]}")
+                    if sources[key][1] != reuse_key:
+                        raise ValueError(f"{csv_file}: conflicting translation references for {row[5]}")
+                sources[key] = source, reuse_key
                 if row[4] != f'@{number}':
                     raise ValueError(f"{csv_file}: conflicting TRA reference columns")
         if len(rows) == 1:
@@ -779,11 +822,15 @@ class DialogTranslator:
             return
         self._forget_rejected(csv_file)
         established = self._established_translations(csv_file)
-        if all(row[4] and parse_reference(row[5]) in established for row in rows[1:]):
+        if all(is_read_only(dict(zip(rows[0], row))) or
+               row[4] and sources[parse_reference(row[5])][1] in established for row in rows[1:]):
             male, female = {}, {}
             for i, row in enumerate(rows[1:], 1):
-                old_male, old_female, origin, original = established[parse_reference(row[5])]
                 current = dict(zip(rows[0], row))
+                if is_read_only(current):
+                    male[str(i)], female[str(i)] = existing_russian(current), existing_russian(current, True)
+                    continue
+                old_male, old_female, origin, original = established[sources[parse_reference(row[5])][1]]
                 pair = row[3], female_source(current, row[3])
                 if pair != original:
                     raise ValueError(f'{csv_file}: source text differs from existing translation in {origin}')
@@ -805,7 +852,8 @@ class DialogTranslator:
         csv_content = buffer.getvalue()
         actor_info = self._build_actor_info(self._get_actors_in_dialog(rows[1:]))
         dict_context = self._build_dictionary_context('\n'.join(
-            row[3] + '\n' + female_source(dict(zip(rows[0], row)), row[3]) for row in prompt_rows[1:]))
+            row[3] + '\n' + female_source(dict(zip(rows[0], row)), row[3]) for row in prompt_rows[1:]
+            if not is_read_only(dict(zip(rows[0], row)))))
         reused = len(rows) - len(prompt_rows)
         if reused:
             print(f'  Merged {reused} reused TRA strings; retaining the full dialogue.', flush=True)
@@ -816,12 +864,11 @@ class DialogTranslator:
         index = {str(i): str(slot[row[1]]) for i, row in enumerate(rows[1:], 1)}
         male = {i: male[p] for i, p in index.items()}
         female = {i: female[p] for i, p in index.items()}
-        # A string already exported for another dialogue file keeps that translation, so
-        # the TRA export gets one translation per string across files.
+        # Reuse earlier translations of the same physical or equivalent string.
         established = self._established_translations(csv_file)
         sources = set()
         for i, row in enumerate(rows[1:], 1):
-            key = parse_reference(row[5]) if row[4] else None
+            key = translation_reference(dict(zip(rows[0], row))) if row[4] else None
             if key in established:
                 old_male, old_female, source, old_sources = established[key]
                 current_sources = (row[3], female_source(dict(zip(rows[0], row)), row[3]))
@@ -843,7 +890,10 @@ class DialogTranslator:
         """Rebuild CSV from original metadata after BOTH responses are validated."""
         output = [rows[0] + TRANSLATION_COLUMNS]
         for i, row in enumerate(rows[1:], 1):
-            output.append(row + [male[str(i)], female[str(i)]])
+            source = dict(zip(rows[0], row))
+            translations = ([existing_russian(source), existing_russian(source, True)] if is_read_only(source)
+                            else [male[str(i)], female[str(i)]])
+            output.append(row + translations)
         self._write_csv_content(output_file, output)
 
     def translate_unused_lines_file(self, csv_file: Path):

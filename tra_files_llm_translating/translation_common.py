@@ -133,6 +133,22 @@ def parse_reference(value):
     return match[1].casefold(), int(match[2])
 
 
+def translation_reference(row):
+    """Return the extractor's equivalent-text reference, or the physical TRA reference."""
+    return parse_reference(row.get('Translation_Reference') or row['Additional_Info'])
+
+
+def is_read_only(row):
+    return row.get('Read_Only') == '1'
+
+
+def existing_russian(row, female=False):
+    column = 'Existing_Russian_Female' if female else 'Existing_Russian_Male'
+    if column not in row:
+        raise ValueError(f'Read-only dialogue row lacks {column}')
+    return row[column]
+
+
 def female_source(row, male):
     """Distinguish an explicitly empty original female string from no variant."""
     if row.get('Source_Has_Female') == '1' or row.get('Source_Female_Text'):
@@ -193,10 +209,10 @@ def strict_json(text):
 
 
 def merge_dialogue_rows(rows):
-    """Return prompt rows and Line_ID -> 1-based slot, merging shared TRA strings."""
+    """Return prompt rows and Line_ID -> 1-based slot, merging shared translations."""
     slot, first, uses = {}, {}, []  # Line_ID -> prompt index; merge key -> index; index-1 -> rows
     for row in rows[1:]:
-        key = parse_reference(row[5]) if row[4] else row[1]
+        key = translation_reference(dict(zip(rows[0], row))) if row[4] else row[1]
         if key not in first:
             first[key] = len(first) + 1
             uses.append([])

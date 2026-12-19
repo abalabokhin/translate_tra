@@ -13,7 +13,7 @@ from collections import defaultdict
 from functools import partial
 from tra_format import TraEntry, parse_tra, read_text, replace_entry
 from translation_common import (DEFAULT_MECHANICS_DICTIONARY, DIALOGUE_COLUMNS, TRANSLATION_COLUMNS,
-                                atomic_write, female_source, parse_reference, read_csv,
+                                atomic_write, existing_russian, female_source, is_read_only, parse_reference, read_csv,
                                 validate_translation)
 
 
@@ -33,6 +33,7 @@ class TraUpdater:
         self.translations = defaultdict(lambda: defaultdict(dict))
 
         self.origins = {}  # Track conflicts instead of silently letting the last CSV win.
+        self.shared_translations = {}
 
     def load_translations_from_csvs(self):
         """Load combined CSVs and original male/female or neutral CSVs."""
@@ -90,7 +91,8 @@ class TraUpdater:
         lines = self._read_dialogue_csv(csv_file)
         for data in lines.values():
             if data['tra_ref']:
-                self._register(data['reference'], data['text'], data['female_text'], csv_file)
+                self._register(data['reference'], data['text'], data['female_text'], csv_file,
+                               shared_reference=data['translation_reference'])
 
     def _read_dialogue_csv(self, csv_file: Path) -> Dict:
         """Read CSV strictly; models never supply metadata for new translations."""
@@ -109,13 +111,19 @@ class TraUpdater:
                     raise ValueError(f"{csv_file}: reference columns disagree for {line_id}")
             male = row['Russian_Male'] if combined else row['Dialogue_Text']
             female = row['Russian_Female'] if combined else male
-            if combined:
+            if is_read_only(row):
+                if tra_ref or row.get('Translation_Reference'):
+                    raise ValueError(f'{csv_file}:{line_id}: read-only line has an editable TRA reference')
+                if combined and (male, female) != (existing_russian(row), existing_russian(row, True)):
+                    raise ValueError(f'{csv_file}:{line_id}: read-only reference translation changed')
+            elif combined:
                 self._validate_translation(row['Dialogue_Text'], male, f'{csv_file}:{line_id}/male')
                 self._validate_translation(female_source(row, row['Dialogue_Text']), female,
                                            f'{csv_file}:{line_id}/female', female=True)
             lines[line_id] = {'text': male, 'female_text': female, 'tra_ref': tra_ref,
                              'tra_file': tra_file, 'tra_number': tra_number,
                              'reference': row['Additional_Info'],
+                             'translation_reference': row.get('Translation_Reference', '') if combined else '',
                              'metadata': tuple(row[name] for name in DIALOGUE_COLUMNS if name != 'Dialogue_Text')}
         return lines
 
@@ -167,12 +175,18 @@ class TraUpdater:
             atomic_write(self.output_folder / tra_file.name, lambda handle: handle.write(updated_content))
         return updated_content
 
-    def _register(self, reference, male, female, origin):
+    def _register(self, reference, male, female, origin, *, shared_reference=''):
         filename, number = parse_reference(reference)
         key = filename, number
         existing = self.translations[filename].get(number)
         if existing is not None and (existing['male'], existing['female']) != (male, female):
             raise ValueError(f"Conflicting translations for {filename}:@{number}: {self.origins[key]} and {origin}")
+        if shared_reference:
+            shared_key = parse_reference(shared_reference)
+            prior = self.shared_translations.get(shared_key)
+            if prior is not None and prior[:2] != (male, female):
+                raise ValueError(f'Conflicting translations for equivalent TRA entries {prior[2]} and {reference}')
+            self.shared_translations.setdefault(shared_key, (male, female, reference))
         self.translations[filename][number] = {'male': male, 'female': female}
         self.origins[key] = origin
 

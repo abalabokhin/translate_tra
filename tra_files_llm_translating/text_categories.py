@@ -20,7 +20,7 @@ from scene_context import SceneContext, script_actions
 
 EXTRA_COLUMNS = ['Source_Female_Text', 'Source_Has_Female', 'Text_Type',
                  'Speaker_Gender', 'Display_Target', 'Resource', 'Field',
-                 'Source_Context', 'Usage_Context']
+                 'Source_Context', 'Usage_Context', 'Translation_Reference']
 COLUMNS = DIALOGUE_COLUMNS + EXTRA_COLUMNS
 
 
@@ -151,6 +151,7 @@ class CategorizedTextBuilder:
         self.actors = ActorIndex(self.usage.tp2.parent, cre_folders, actors_file)
         self.groups = defaultdict(list)
         self.claimed = set()
+        self.script_assignments = set()
         self.native_tlk_uses = []
         self.hardcoded_context = []
         self.scene = SceneContext(self.usage, self.inventory, self.actors, self.source_label)
@@ -191,31 +192,57 @@ class CategorizedTextBuilder:
         path, entry = self.usage.resolve(source, int(token.value[1:]))
         return (path, entry.number) if entry.variants else None
 
-    def displays(self, source, actions, executor):
+    def script_text(self, source, actions, executor):
         for call, executor in script_actions(actions, executor, self.actors):
             name = call.name.upper()
             if name in {'DISPLAYSTRING', 'DISPLAYSTRINGHEAD', 'ADDMAPNOTE'} and len(call.args) >= 2:
                 values = call.args[-1] if name == 'ADDMAPNOTE' else call.args[1]
-                if len(values) == 1 and values[0].kind == 'ref':
-                    key = self.resolve(source, values[0])
-                    if key:
-                        target = (Actor('NARRATOR') if name == 'ADDMAPNOTE'
-                                  else self.actors.target(call.args[0], executor))
-                        yield call, target, key
-                elif len(values) == 1 and values[0].kind == 'string':
+                target = (Actor('NARRATOR') if name == 'ADDMAPNOTE'
+                          else self.actors.target(call.args[0], executor))
+            elif name == 'SETPLAYERSOUND' and len(call.args) == 3:
+                values = call.args[1]
+                target = self.actors.target(call.args[0], executor)
+            elif name == 'SETNAME' and len(call.args) == 1:
+                values = call.args[0]
+                target = executor
+            else:
+                continue
+            if len(values) == 1 and values[0].kind == 'ref':
+                key = self.resolve(source, values[0])
+                if key:
+                    yield call, target, key
+            elif len(values) == 1 and values[0].kind == 'string':
+                # Empty string assignments clear slots rather than supplying text.
+                if values[0].value or name in {'DISPLAYSTRING', 'DISPLAYSTRINGHEAD', 'ADDMAPNOTE'}:
                     self.hardcoded_context.append(f'{self.source_label(source)}:{call.line}: {call.name}: {render(values)}')
-                else:
-                    self.native_tlk_uses.append(f'{self.source_label(source)}:{call.line}: {call.name}({render(values)})')
+            else:
+                self.native_tlk_uses.append(f'{self.source_label(source)}:{call.line}: {call.name}({render(values)})')
 
     def response_rows(self, source, group, owner, actions, context):
         previous = ''
-        displays = list(self.displays(source, actions, owner))
+        text_actions = list(self.script_text(source, actions, owner))
         readonly = '; '.join(f'{call.name}: {render(call.args[1])}' for call in calls(actions)
                              if call.name.upper() in {'DISPLAYSTRING', 'DISPLAYSTRINGHEAD'}
                              and len(call.args) > 1 and len(call.args[1]) == 1 and call.args[1][0].kind == 'string')
-        for call, target, key in displays:
+        for call, target, key in text_actions:
             location = f'{self.source_label(source)}:{call.line}; {context}'
-            if call.name.upper() == 'ADDMAPNOTE':
+            name = call.name.upper()
+            if name in {'SETNAME', 'SETPLAYERSOUND'}:
+                field = 'NAME' if name == 'SETNAME' else render(call.args[2]).upper()
+                # SNDSLOT's existence slot 5 (74) stores the NPC biography.
+                if name == 'SETNAME':
+                    category = 'creature_name'
+                elif field in {'EXISTANCE5', 'EXISTENCE5', '74', '0X4A'}:
+                    category = 'biography'
+                else:
+                    category = 'character_sound'
+                resources = sorted(self.actors.death_resources.get(target.name.casefold(), ()))
+                row = self.row(key, target, category, f'{location}; action: {call.name}',
+                               Resource='; '.join(resource + '.cre' for resource in resources), Field=field)
+                self.groups[self.resource_group(category, target, key)].append(row)
+                self.script_assignments.add(key)
+                continue
+            if name == 'ADDMAPNOTE':
                 row = self.row(key, Actor('NARRATOR'), 'map_label', location)
                 self.groups['map_labels__' + self.safe(key[0].stem)].append(row)
                 continue
@@ -286,6 +313,10 @@ class CategorizedTextBuilder:
             return 'game_text'
         return 'name' if names else 'description' if descriptions else 'unclassified'
 
+    def resource_group(self, category, actor, key):
+        identity = actor.name if category in {'character_sound', 'biography'} else key[0].stem
+        return category + '__' + self.safe(identity) + '__' + self.safe(actor.gender)
+
     def other_entries(self):
         used_d = self.parser.used_tra_entries
         excluded = self.parser.excluded_tra_entries
@@ -303,10 +334,10 @@ class CategorizedTextBuilder:
                     group += '__' + self.safe(title[1])
                 self.groups[group].append(row)
                 continue
-            if key in self.claimed or short in used_d:
-                continue
             contexts = self.usage.consumers.get(key, [])
             actionable = [context for context in contexts if context.get('command')]
+            if (key in self.claimed or short in used_d) and not (key in self.script_assignments and actionable):
+                continue
             categories = {self.resource_category(context) for context in actionable}
             category = next(iter(categories)) if len(categories) == 1 else 'shared_text' if categories else 'unclassified'
             resources = sorted({r for context in actionable for r in context.get('resources', [])})
@@ -324,11 +355,36 @@ class CategorizedTextBuilder:
                     group = resource_group + '__' + self.safe(Path(resource).stem)
                     self.groups[group].append(dict(row, Resource=resource))
                 continue
-            elif category in {'character_sound', 'biography'}:
-                group = category + '__' + self.safe(actor.name) + '__' + self.safe(actor.gender)
-            else:
-                group = category + '__' + self.safe(key[0].stem) + '__' + self.safe(actor.gender)
-            self.groups[group].append(row)
+            self.groups[self.resource_group(category, actor, key)].append(row)
+
+    def link_equivalent_actor_text(self, uses):
+        """Link distinct TRA entries only when every extracted use agrees on the actor and role."""
+        entries = {(path.name.casefold(), number): entry for (path, number), entry in self.inventory.items()}
+        equivalent = defaultdict(list)
+        for key, rows in uses.items():
+            roles = {(row['Text_Type'], row['Actor'].casefold(), row['Speaker_Gender'].casefold())
+                     for row in rows}
+            if len(roles) != 1:
+                continue
+            category, actor, gender = next(iter(roles))
+            owners = self.actors.by_name.get(actor, ())
+            if (category not in {'character_sound', 'creature_name', 'biography'}
+                    or actor == 'none' or len(owners) != 1):
+                continue
+            owner, = owners
+            if owner.kind != 'creature' or owner.name.casefold() != actor or owner.gender.casefold() != gender:
+                continue
+            variants = tuple((variant.text, (variant.sound or '').casefold()) for variant in entries[key].variants)
+            if category == 'character_sound' and not any(sound for _, sound in variants):
+                continue
+            equivalent[category, actor, gender, variants].append(key)
+        for keys in equivalent.values():
+            if len(keys) < 2:
+                continue
+            reference = uses[min(keys)][0]['Additional_Info']
+            for key in keys:
+                for row in uses[key]:
+                    row['Translation_Reference'] = reference
 
     def write(self, output_folder):
         output_folder = Path(output_folder)
@@ -362,6 +418,7 @@ class CategorizedTextBuilder:
         for rows in self.groups.values():
             for row in rows:
                 uses[parse_reference(row['Additional_Info'])].append(row)
+        self.link_equivalent_actor_text(uses)
         for rows in uses.values():
             descriptions = sorted({f"{r['Actor']} [{r.get('Speaker_Gender') or 'see actors.csv'}]; "
                                    f"{r.get('Text_Type') or 'dialogue'}; {r.get('Source_Context', '')}" for r in rows})
