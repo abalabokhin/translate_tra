@@ -481,6 +481,7 @@ Bashshar,Башшар,,iwd2_rus
 Basilisk,василиск,,BG1RUS-EET
 Bassano,Бассано,,BG1RUS-EET
 Bassilus,Бассилус,,BG1RUS-EET
+Bastard Sword of Shifter's Bane,Полуторный меч «Погибель оборотней»,Name of Noon’s enchanted bastard sword modeled after Kondar,Dendjelion
 Batalista,Баталиста,,BG1RUS-EET
 Battledale,Баттлдейл,,BG1RUS-EET
 Battleguard,Страж Битвы,,iwd2_rus
@@ -581,6 +582,8 @@ Beverus,Беверус,,BG2EE-russian
 Beyn,Беин,,BG1RUS-EET
 Bezantur,Безантур,,SandrahEET
 Bhaal,Баал,,BG1RUS-EET
+Bhaal's Butchery,Бойня Баала,Name of Dendjelion’s enchanted bastard sword,Dendjelion
+Bhaal's Favor,Благоволение Баала,Named equipped ability of the Symbol of Bhaal,Dendjelion
 Bhaalist,баалист,Follower of Bhaal; noun or attributive religious identity,BG2EE-russian
 Bhaalists,баалисты,,SandrahToT
 Bhaerynden,Баэринден,,BG2EE-russian
@@ -1074,6 +1077,7 @@ Dareth,Дерет,,iwd2_rus
 Dargab,Даргаб,,iwd2_rus
 Dargon,Даргон,,sod_rus
 Darig,Дариг,,iwd2_rus
+Dark Dirks Waiting,Тёмные кинжалы ждут,Book title mentioned by Dendjelion,Dendjelion
 Darkenstone,Дакенстоун,,BG2EE-russian
 Darkfellow,Даркфеллоу,,BG2EE-russian
 Darkfire,Тёмное пламя,,BG2EE-russian
@@ -1172,8 +1176,11 @@ Demonweb Pits,Ямы Демонической Паутины,"Abyssal realm of L
 Denaini,Денаини,,iwd2_rus
 Denak,Денак,,BG1RUS-EET
 Denal,Денал,,BG2EE-russian
+Dendjelion,Денджелион,Male halfling blackguard and companion of the protagonist,Dendjelion
+Dendjelon,Денджелион,"Misspelling of Dendjelion, the male halfling companion",Dendjelion
 Deneir,Денейр,,BG1RUS-EET
 Deneld,Денелд,,sod_rus
+Denjelion,Денджелион,"Misspelling of Dendjelion, the male halfling companion",Dendjelion
 Denkod,Денкод,,BG1RUS-EET
 Dennaton,Деннатон,,BG2EE-russian
 Denthelm,Мятый Шлем,,iwd2_rus
@@ -1546,6 +1553,7 @@ Evayne,Эвайна,,iwd2_rus
 Evening Shade,Вечерний приют,Inn in Kuldahar,IWDEE-russian
 Eveningstar,Вечерняя Звезда,,iwd2_rus
 Everard,Эверард,,BG2EE-russian
+Everchanging Goddess,Вечно меняющаяся богиня,Epithet of Lliira,Dendjelion
 Evereska,Эвереска,,BG1RUS-EET
 Evereskan,эвересканский,,BG1NPC
 Everlight,Вечная Лампа,,BG1RUS-EET
@@ -1805,6 +1813,7 @@ Garst,Гарст,,BG1RUS-EET
 Garuk,Гарук,,BG2EE-russian
 Gatchounkemin,Гатчункемин,,BG2EE-russian
 Gatewarden,Смотритель Врат,,BG1RUS-EET
+Gateway to the West,Врата на Запад,Epithet of the city of Westgate,Dendjelion
 Gath,Гат,,sod_rus
 Gathlenk,Гатленк,,SandrahRtF
 Gauth,гаут,,sod_rus
@@ -2525,6 +2534,8 @@ Jossain,Джоссайн,,sod_rus
 Joster,Джостер,,BG2EE-russian
 Joular,Джоулар,,BG1RUS-EET
 Jowen,Джоуэн,,BG2EE-russian
+Joybringer,Дарующая радость,"Epithet of Lliira, goddess of joy",Dendjelion
+Joydancers,Танцоры Радости,Members of the clergy of Lliira; use singular when referring to one member,Dendjelion
 Joye,Джой,,BG2EE-russian
 Jozzi,Джоззи,,BG1NPC
 Jula,Джула,,NWNForBG
@@ -2574,6 +2585,8 @@ Kapow,Капу,,sod_rus
 Kara-Tur,Кара-Тур,,BG1RUS-EET
 Kara-Turian,Кара-Турский,,BG1NPC
 Karajah,Караджа,,BG1RUS-EET
+Karakus,Каракус,Male servant of Bhaal petrified by Malfus,Dendjelion
+Karakus the Deathbringer,Каракус Несущий Смерть,"Full name of Karakus, petrified servant of Bhaal",Dendjelion
 Karathis,Каратис,,NWNForBG
 Karell,Крелл,,BG2EE-russian
 Karenina,Каренина,,BG2EE-russian
@@ -3051,6 +3064,8 @@ Maldo,Малдо,,NWNForBG
 Malenti,Маленти,,BG1NPC
 Malficus,Малфикус,,SandrahEET
 Malford,Малфорд,,BG2EE-russian
+Malfus,Малфус,"Male necromancer and servant of Myrkul, enemy of Karakus",Dendjelion
+Malfus the Unliving,Малфус Неживой,Creature name of Malfus after his death,Dendjelion
 Malicia,Малиция,,BG1RUS-EET
 Malika,Малика,,BG2EE-russian
 Malkax,Малкакс,,BG1RUS-EET
@@ -3200,6 +3215,7 @@ Mirtco,Миртко,,SandrahEET
 Mirtul,Миртул,,BG1RUS-EET
 Mistie,Мисти,,BG1NPC
 Mistmyr,Мистмир,,BG1RUS-EET
+Mistress of Revels,Госпожа Празднеств,Epithet of Lliira,Dendjelion
 Mistshadow,Туманная Тень,,BG1RUS-EET
 Mithas,Митас,,BG2EE-russian
 Mithral,мифриловый,,BG1RUS-EET
@@ -3283,6 +3299,7 @@ Muraan,Мураан,,BG2EE-russian
 Murann,Муранн,,BG2EE-russian
 Murantku,Мурантку,,SandrahEET
 Murdaugh,Мердох,,iwd2_rus
+Murderous Carve,Смертоносный удар,Named offensive ability granted by the Symbol of Bhaal; same title on its icon and description,Dendjelion
 Murl,Марл,,iwd2_rus
 Murtlen,Муртлен,,BG2EE-russian
 Murundhi,Мурунди,,BG2EE-russian
@@ -3452,6 +3469,7 @@ Nomartyrinakor,Номартинакор,,SandrahEET
 Nomis,Номис,,BG2EE-russian
 Nonin,Нонин,,iwd2_rus
 Noober,Нубер,,BG1RUS-EET
+Noon Silverfeel,Нун Сильверфил,Full name of the male aasimar knight of Lliira,Dendjelion
 Noralee,Норали,,BG1RUS-EET
 Norheim,Норхейм,,BG1RUS-EET
 Norl,Норл,,iwd2_rus
@@ -3527,6 +3545,7 @@ Ommlur,Оммлур,,BG2EE-russian
 Ompis,Омпис,,BG2EE-russian
 Onaris,Онарис,,NWNForBG
 Ondabo,Ондабо,,iwd2_rus
+Ondar,Ондар,Male husband of Noon and a follower of Lliira,Dendjelion
 Ondiasi,Ондиаси,,sod_rus
 Onoroth,Онорот,,sod_rus
 Onvo,Онво,,BG2EE-russian
@@ -3542,6 +3561,7 @@ Orannias,Оранниас,,sod_rus
 Orbbz,Орббз,,BG2EE-russian
 Orcslicer,Оркорез,,BG2EE-russian
 Orcus,Оркус,,SandrahToT
+Order of the Leaping Stag,Орден Скачущего Оленя,Religious order of Lliira whose members practice dance and animal-like performance,Dendjelion
 Ordolath,Ордолат,,SandrahEET
 Ordulin,Ордулин,,BG1RUS-EET
 Ordulinian,Ордулиниан,,BG1RUS-EET
@@ -4188,6 +4208,7 @@ Silke,Силке,,BG1RUS-EET
 Sillara,Силлара,,SandrahEET
 Siltrin,Силтрин,,BG2EE-russian
 Silvanus,Сильванус,,BG2EE-russian
+Silver Chains,Серебряные цепи,Unidentified name of Noon’s armor,Dendjelion
 Silverback,Серебряная спина,,NWNForBG
 Silverbeard,Сребробородый,,BG1NPC
 Silverblade,Сильверблейд,,BG2EE-russian
@@ -5059,6 +5080,8 @@ Wessel,Вессел,,sod_rus
 Wesselan,Вессален,,BG1NPC
 Westchar,Вестшар,,SandrahEET
 Westgate,Западные Врата,Port city on the Sea of Fallen Stars,BG1RUS-EET
+Westhavian,житель Западных Врат,Resident of Westgate; use the city name where the source accidentally uses the demonym as a place,Dendjelion
+Westhavians,жители Западных Врат,Residents of Westgate,Dendjelion
 Wetler,Ветлер,,SandrahEET
 Whattya,Шотебенада,,iwd2_rus
 Wheber,Вебер,,BG1RUS-EET

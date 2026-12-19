@@ -207,12 +207,25 @@ The collector accepts paired literals too; their rarity in English does not
 require a special restriction during name collection.
 
 The collector also proposes complete capitalized phrases that appear in at
-least two distinct TRA entries. It allows connectors such as `of the` and
+least two distinct TRA entries, and one-off complete names supported by an
+existing dictionary entry or an independently collected name. It allows connectors such as `of the` and
 `&`, so titles such as `The Birth of the Fury` stay whole. Repetitions within
-one entry, including its two variants, count once. The phrase pass skips
-blacklisted expressions, common fragments such as `But I`, and terms already
-in the mechanics glossary. Review spelling variants and give verified aliases
-the same translation when they name the same thing.
+one entry, including its two variants, count once. The phrase pass treats the
+first-person pronoun and its contractions as phrase boundaries, preserving
+standalone titles ending in the Roman numeral I. Pronoun-separated fragments
+can supply extra occurrences of an independently observed phrase. Common
+phrases (Zipf frequency at least 5.0) and two-capitalized-word phrases starting
+with a very common word (Zipf frequency at least 6.0) require capitalization
+inside a sentence or a standalone title. Title-cased phrases beginning with
+the definite article retain their title evidence from the following capitalized
+word. Anchored phrases may also qualify from a single standalone or quoted
+title, or a name-shaped expression in prose. The collector counts actual
+occurrences of each rare single word. A component used exclusively inside
+accepted complete names with title or anchor evidence is omitted, while
+independently used names remain candidates and existing dictionary entries
+are preserved. Existing blacklist and mechanics-glossary exclusions still apply. Review
+spelling variants and give verified aliases the same translation when they
+name the same thing.
 
 **Current dictionary policy (user decision): if an English entry already exists,
 skip it.** Matching is case-insensitive and ignores surrounding key whitespace.
