@@ -581,6 +581,7 @@ Beverus,Беверус,,BG2EE-russian
 Beyn,Беин,,BG1RUS-EET
 Bezantur,Безантур,,SandrahEET
 Bhaal,Баал,,BG1RUS-EET
+Bhaalist,баалист,Follower of Bhaal; noun or attributive religious identity,BG2EE-russian
 Bhaalists,баалисты,,SandrahToT
 Bhaerynden,Баэринден,,BG2EE-russian
 Bheren,Берен,,BG1RUS-EET
@@ -1542,6 +1543,7 @@ Evald,Эвальд,,sod_rus
 Evalt,Эвальт,,BG1RUS-EET
 Evath,Эват,,iwd2_rus
 Evayne,Эвайна,,iwd2_rus
+Evening Shade,Вечерний приют,Inn in Kuldahar,IWDEE-russian
 Eveningstar,Вечерняя Звезда,,iwd2_rus
 Everard,Эверард,,BG2EE-russian
 Evereska,Эвереска,,BG1RUS-EET
@@ -1714,6 +1716,7 @@ Frostmaiden,Ледяная Дева,,iwd2_rus
 Frostreaver,Снежный разбойник,,BG2EE-russian
 Frostrose,Морозная роза,,iwd2_rus
 Frosttouch,касание мороза,,iwd2_rus
+Frozenfar,Морозный Север,Northern region of the Forgotten Realms; geographical name,GroveOfChaos_rus
 Fucknut,Ипанат,,BG2EE-russian
 Fuerlag,Фурлаг,,BG1RUS-EET
 Fuernebol,Фурнебол,,BG1RUS-EET
@@ -1914,6 +1917,8 @@ Glort,Глорт,,SandrahRtF
 Gnarg,Гнарг,,sod_rus
 Gnarl,Гнарл,,BG1RUS-EET
 Gnoll,гнолл,,BG1RUS-EET
+God of Murder,бог убийств,Title of Bhaal as deity of murder; capitalize when used as a title,BG1RUS-EET
+Goddess of Joy,богиня радости,Title of Lliira; capitalize if used as a proper epithet,BG2EE-russian
 Godsbane,Погибель Богов,,sod_rus
 Godswar,Война Богов,,BG2EE-russian
 Gofus,Гофус,,BG2EE-russian
@@ -2228,6 +2233,7 @@ Horvok,Хорвок,,SandrahEET
 Hosttower,Великая Башня,,iwd2_rus
 Houndstooth,Гончеклык,,iwd2_rus
 Hourvault,Аурвоут,,Vito
+House of the Bleeding Rose,Дом Кровоточащей Розы,Temple of Ilmater in Kuldahar,IWDEE-russian
 Hrothgar,Хротгар,,BG2EE-russian
 Hrump,Хрумп,,BG1NPC
 Hrusk,Храск,,NWNForBG
@@ -2801,6 +2807,7 @@ Lachluger,Лахлюгер,,BG1RUS-EET
 Lachom,Лахом,,BG1RUS-EET
 Ladow Street,улица Ладоу,,iwd2_rus
 Laduguer,Ладугвер,,BG1RUS-EET
+Lady of Joy,Богиня Счастья,Title of Lliira used by her followers,BG2EE-russian
 Laen,Лаэн,,BG2EE-russian
 Laeral,Лаэрали,,BG1RUS-EET
 Laerta,Лаэрта,,BG1RUS-EET
@@ -2906,6 +2913,7 @@ Lief,Лифа,,SandrahEET
 Lightstone,Камень света,,BG2EE-russian
 Lihp,Лихп,,BG1RUS-EET
 Liia,Лийя,,BG1RUS-EET
+Liira,Ллиира,"Misspelling of Lliira, goddess of joy",BG2EE-russian
 Lilarcor,Лиларкор,,BG2EE-russian
 Lilianna,Лилианна,,SandrahToT
 Limha,Лима,,iwd2_rus
@@ -2950,6 +2958,8 @@ Longtooth,Зубоскал,,BG1RUS-EET
 Lonk,Лонк,,BG2EE-russian
 Lorant,Лорант,,SandrahEET
 Lorcos,Лоркос,,SandrahRtF
+Lord of Bones,Владыка Костей,"Title of Myrkul, god of the dead",BG1RUS-EET
+Lord of Murder,Владыка Убийств,Title of Bhaal; also the title claimed by Sarevok,BG1RUS-EET
 Lordly,владык,,BG2EE-russian
 Lorekeeper,Хранитель Знаний,,iwd2_rus
 Lormsor,Лормсор,,iwd2_rus
@@ -3284,6 +3294,7 @@ Myolin,Миолинь,,NWNForBG
 Myr'Cutio,Мир'Кутио,,BG1NPC
 Myratma,Миратма,,BG2EE-russian
 Myrkul,Миркул,,BG1RUS-EET
+Myrkulite,жрец Миркула,Follower of Myrkul,IWDEE-russian
 Myrleena,Мирлена,,sod_rus
 Myrloch,Мирлок,,iwd2_rus
 Myrlochar,Мирлочар,,sod_rus
@@ -3402,6 +3413,7 @@ Neurik,Ньюрик,,NWNForBG
 Nevaziah,Невазия,,BG2EE-russian
 Neverwinter,Невервинтер,,BG1RUS-EET
 Nevron,Неврон,,BG1RUS-EET
+New Dorn's Deep,Новые пещеры Дорна,Mining settlement in Lower Dorn’s Deep,IWDEE-russian
 New Olamn,Новый Оламн,,BG1RUS-EET
 Newf,Ньюф,,BG1RUS-EET
 Nexlit,Некслит,,BG1RUS-EET
@@ -3426,6 +3438,7 @@ Nind,Нинд,язык дроу,BG2EE-russian
 Ninde,Нинде,,SandrahEET
 Nindol,Ниндол,язык дроу,BG2EE-russian
 Nindolen,Ниндолен,,BG1NPC
+Nine Hells,Девять Кругов Ада,"Infernal plane, also used in curses and oaths; inflect naturally",BG1RUS-EET
 Ninjato,ниндзя-то,,BG1RUS-EET
 Nirkhas,Ниркхас,,BG2EE-russian
 Nishrek,Нишрек,,BG2EE-russian
@@ -4031,6 +4044,7 @@ Scrimshander,Косторез,,iwd2_rus
 Scrooloose,Бумажкинс,,BG2EE-russian
 Scurrd,Скуррда,,NWNForBG
 Scylandara,Скиландара,,NWNForBG
+Sea of Fallen Stars,Море Упавших Звёзд,Sea on whose shore Westgate lies,BG1RUS-EET
 Sea of Moving Ice,Море Движущихся Льдов,BG1NPC,
 Sea of Swords,Море Мечей,BG1RUS-EET,
 Seasamin,Сеасамин,,Kivan_and_Deheriana
@@ -4398,6 +4412,7 @@ Syldritch Trea,Силдрич Триа,,BG1NPC
 Sylerim,Силерим,,SandrahEET
 Sylla'cerra,Силла'серра,,SandrahEET
 Sylvar,Сильвар,,BG1NPC
+Symbol of Bhaal,Символ Баала,Holy symbol of Bhaal; use lowercase in descriptive references,BG2EE-russian
 Symiaz,Симьяз,,SandrahEET
 Symm,Симм,,BG2EE-russian
 Syndar,Синдар,,IWDEE-russian
@@ -4524,6 +4539,7 @@ Telmen,Тельман,,iwd2_rus
 Telwyn,Тельвин,,BG2EE-russian
 Tempos,Темпос,,iwd2_rus
 Tempus,Темпус,,BG1RUS-EET
+Ten Towns,Десять Городов,Settlement alliance in Icewind Dale,BG1RUS-EET
 Ten'rashwe,тен'рашвэ,язык эльфов,BG1NPC
 Tenhammer,Размолотивший,,BG1RUS-EET
 Tenhevich,Тенхович,,BG1RUS-EET
@@ -5042,6 +5058,7 @@ Wessalen,Вессален,,BG2EE-russian
 Wessel,Вессел,,sod_rus
 Wesselan,Вессален,,BG1NPC
 Westchar,Вестшар,,SandrahEET
+Westgate,Западные Врата,Port city on the Sea of Fallen Stars,BG1RUS-EET
 Wetler,Ветлер,,SandrahEET
 Whattya,Шотебенада,,iwd2_rus
 Wheber,Вебер,,BG1RUS-EET

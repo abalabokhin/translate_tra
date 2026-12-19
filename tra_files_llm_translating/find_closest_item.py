@@ -14,7 +14,7 @@ from tra_format import parse_tra, read_text
 
 REFERENCE = Path(__file__).resolve().parent / 'reference'
 DEFAULT_ENGLISH = REFERENCE / 'bg1-english.tra'
-DEFAULT_RUSSIAN = REFERENCE / 'bgee.tra'
+DEFAULT_RUSSIAN = REFERENCE.parents[2] / 'BG1RUS-EET' / 'bgeetextpackeetnames' / 'tra' / 'bgee.tra'
 ENGLISH_HEADING = re.compile(r'^[ \t]*STATISTICS[ \t]*:[ \t]*\r?$', re.I | re.M)
 RUSSIAN_HEADING = re.compile(r'^[ \t]*ПАРАМЕТРЫ[ \t]*:[ \t]*\r?$', re.I | re.M)
 # Labels can contain digits (THAC0), parentheses and nested indentation.

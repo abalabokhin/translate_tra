@@ -664,7 +664,8 @@ messages identified as spell text. In that scope, the mechanics glossary takes
 precedence over the general glossary and the example. Pass
 `--mechanics-dictionary PATH` to use a different file.
 
-To collect candidates for review from the bundled BG1EE TRA pair and a local
+To collect candidates for review from the BG1EE English reference, the current
+Russian BGEE localization checkout, and a local
 `sod_rus` checkout, run from the repository root:
 
 ```bash
@@ -673,7 +674,7 @@ python3 tra_files_llm_translating/collect_mechanics_glossary.py --sod-dir ../sod
 
 The collector reads item statistics, spell headers, and spell effects. It
 uses the SoD installer's `sod-russian.tra` with `sod-english.tra`, aligned by
-TRA number. Use `--bg1-only` to scan just the bundled references. The
+TRA number. Use `--bg1-only` to scan just the BGEE references. The
 [review CSV](reference/mechanics_glossary_review.csv) lists the longest
 expressions first and retains shorter terms as separate rows. It records
 observed Russian forms, source counts, TRA references, and example snippets.
@@ -768,8 +769,11 @@ This applies to categorized CSVs and the legacy unused-lines CSV, with either
 translation backend and either gender method. The ordinary glossary still applies.
 
 `find_closest_item.py` selects a paired BG1EE English/Russian **statistics section**.
-The references are `reference/bg1-english.tra` and `reference/bgee.tra`, relative
-to this README. Statistics labels supply a vocabulary of short matching concepts,
+The English reference is `reference/bg1-english.tra`, relative to this README.
+The Russian default is `BG1RUS-EET/bgeetextpackeetnames/tra/bgee.tra` in the
+sibling localization checkout. Pass `--reference-russian` to the template
+script or `--item-reference-russian` and `--spell-reference-russian` to the
+translator to use a different checkout. Statistics labels supply a vocabulary of short matching concepts,
 including `THAC0`, `Damage`, `Speed Factor`, requirements and ability fields.
 These concepts are then recognized throughout the statistics section, including
 ability sentences without colon-labelled fields. Rare concepts carry more weight
