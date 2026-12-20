@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a291ad-9e9e-7321-be8e-f228e3d2eb4c"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"v2.0\",\"female\":\"v2.0\"},\"2\":{\"male\":\"Аргх...!\",\"female\":\"Аргх...!\"},\"3\":{\"male\":\"аасимар\",\"female\":\"аасимар\"},\"4\":{\"male\":\"Аасимар\",\"female\":\"Аасимар\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16787,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":169,"reasoning_output_tokens":85}}

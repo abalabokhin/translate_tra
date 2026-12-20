@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a291a8-f280-7d81-b624-aacd921d55a1"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"5\":{\"male\":\"Похоже, в Новых пещерах Дорна всё держится на страхе.\",\"female\":\"Похоже, в Новых пещерах Дорна всё держится на страхе.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":18463,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":182,"reasoning_output_tokens":119}}

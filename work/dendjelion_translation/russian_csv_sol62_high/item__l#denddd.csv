@@ -1,0 +1,77 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,"Many devoted servants carry symbols of the deities and entities they serve as a token of their faith. It's not uncommon for them to have some magic properities.
+  
+Weight: 1",@4,TRA:DENDJELION.TRA:@4,,,item_description,unknown,,Dendjelion/items/l#denddd.itm,UNIDENTIFIED_DESC,Dendjelion.tp2:125 SAY UNIDENTIFIED_DESC; Dendjelion.tp2:161 SAY UNIDENTIFIED_DESC,Same physical TRA string; one translation must suit all these uses: NARRATOR [unknown]; item_description; Dendjelion.tp2:125 SAY UNIDENTIFIED_DESC; Dendjelion.tp2:161 SAY UNIDENTIFIED_DESC,,"В знак своей веры многие преданные служители носят при себе символы божеств и сущностей, которым служат. Нередко такие символы обладают некоторыми магическими свойствами.
+  
+Вес: 1","В знак своей веры многие преданные служители носят при себе символы божеств и сущностей, которым служат. Нередко такие символы обладают некоторыми магическими свойствами.
+  
+Вес: 1"
+NARRATOR,2,,Bastard Sword,@8,TRA:DENDJELION.TRA:@8,,,item_name,unknown,,Dendjelion/items/l#denddd.itm,NAME1,Dendjelion.tp2:159 SAY NAME1; Dendjelion.tp2:247 SAY NAME1,Same physical TRA string; one translation must suit all these uses: NARRATOR [unknown]; item_name; Dendjelion.tp2:159 SAY NAME1; Dendjelion.tp2:247 SAY NAME1,,Полуторный меч,Полуторный меч
+NARRATOR,3,,Bastard Sword +4: Bhaal's Butchery,@9,TRA:DENDJELION.TRA:@9,,,item_name,unknown,,Dendjelion/items/l#denddd.itm,NAME2,Dendjelion.tp2:160 SAY NAME2,,,Полуторный меч +4: Бойня Баала,Полуторный меч +4: Бойня Баала
+NARRATOR,4,,"This deadly bastard sword is an artifact of Bhaal, God of Murder. Ancient legends claim that its dull grey sheen comes from the ashes of the dead mixed within the steel used to forge the blade, and then anointed with dark magicks to unleash the tormented souls of the unjustly slain against the Lord of Murder's enemies. When drawn, the blade burns with vicious, malignant flames that can destroy the strongest of armor—truly, it is a weapon that could make the Realms themselves shiver.
+
+STATISTICS:
+
+Equipped abilities:
+– Strength: +1
+– Save vs. Death: +2
+– Strikes as a +5 weapon
+
+Combat abilities:
+– Each hit has a 5% chance to deal an additional 2 acid damage
+– Each hit has a 2% chance to cast Animate Dead
+
+THAC0: +4
+Damage: 2d4+4
+Damage Type: Slashing
+Speed Factor: 7
+Proficiency Type: Bastard Sword
+Type: One-handed
+Requires:
+ 10 Strength
+
+Weight: 8",@10,TRA:DENDJELION.TRA:@10,,,item_description,unknown,,Dendjelion/items/l#denddd.itm,DESC,Dendjelion.tp2:164 SAY DESC,,,"Этот смертоносный полуторный меч — артефакт Баала, Бога убийств. Древние легенды гласят, что своим тусклым серым блеском клинок обязан праху мёртвых, подмешанному в сталь, из которой его выковали, а затем клинок напитали тёмной магией, чтобы обрушить на врагов Владыки Убийств измученные души безвинно убиенных. Вынутый из ножен клинок пылает яростным, зловещим пламенем, способным уничтожить даже самые прочные доспехи — воистину, это оружие, от которого могли бы содрогнуться сами Королевства.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- Сила: +1
+- Спасбросок против смерти: +2
+- Наносит удары как оружие +5.
+
+Боевые возможности:
+- при каждом попадании с вероятностью 5% наносит дополнительно 2 единицы урона от кислоты;
+- при каждом попадании с вероятностью 2% срабатывает заклинание «Создание нежити».
+
+THAC0: +4
+Урон: 2d4+4
+Тип урона: рубящий
+Фактор скорости: 7
+Навык: полуторный меч
+Тип: одноручное
+Требования:
+ Сила 10
+
+Вес: 8","Этот смертоносный полуторный меч — артефакт Баала, Бога убийств. Древние легенды гласят, что своим тусклым серым блеском клинок обязан праху мёртвых, подмешанному в сталь, из которой его выковали, а затем клинок напитали тёмной магией, чтобы обрушить на врагов Владыки Убийств измученные души безвинно убиенных. Вынутый из ножен клинок пылает яростным, зловещим пламенем, способным уничтожить даже самые прочные доспехи — воистину, это оружие, от которого могли бы содрогнуться сами Королевства.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- Сила: +1
+- Спасбросок против смерти: +2
+- Наносит удары как оружие +5.
+
+Боевые возможности:
+- при каждом попадании с вероятностью 5% наносит дополнительно 2 единицы урона от кислоты;
+- при каждом попадании с вероятностью 2% срабатывает заклинание «Создание нежити».
+
+THAC0: +4
+Урон: 2d4+4
+Тип урона: рубящий
+Фактор скорости: 7
+Навык: полуторный меч
+Тип: одноручное
+Требования:
+ Сила 10
+
+Вес: 8"

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a29199-8e1e-7b91-a855-ccddd989d753"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"2\":{\"male\":\"Кажется, меня сейчас стошнит от такого обилия праведности...\",\"female\":\"Кажется, меня сейчас стошнит от такого обилия праведности...\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":17131,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":184,"reasoning_output_tokens":128}}

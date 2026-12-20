@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2909c-6b00-72e3-8699-c3dd1e7bcbab"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ну, похоже, Миркул закинул сюда весёленькую компанию... Ха. Старый хрыч. Интересно, что ещё прячется в этих гробницах.\",\"female\":\"Ну, похоже, Миркул закинул сюда весёленькую компанию... Ха. Старый хрыч. Интересно, что ещё прячется в этих гробницах.\"},\"2\":{\"male\":\"Нам обязательно надо это проверить, хе-хе.\",\"female\":\"Нам обязательно надо это проверить, хе-хе.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16696,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":502,"reasoning_output_tokens":362}}

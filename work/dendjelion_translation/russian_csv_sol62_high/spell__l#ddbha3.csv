@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Murderous Carve,@2,TRA:DENDJELION.TRA:@2,,,spell_name,unknown,,Dendjelion/items/l#ddbha3.spl,NAME1,Dendjelion.tp2:91  ; Dendjelion.tp2:121 SAY NAME1,,,Смертоносный удар,Смертоносный удар

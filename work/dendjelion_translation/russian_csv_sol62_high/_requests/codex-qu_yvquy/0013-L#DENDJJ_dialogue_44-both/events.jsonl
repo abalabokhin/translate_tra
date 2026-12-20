@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a29198-aedc-7893-a91c-89da907ee502"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"2\":{\"male\":\"Фу... Выносит... Тьфу. Свою задницу выноси, вот что я тебе скажу. Терпеть не могу, когда ильматари начинают нести эту хрень.\",\"female\":\"Фу... Выносит... Тьфу. Свою задницу выноси, вот что я тебе скажу. Терпеть не могу, когда ильматари начинают нести эту хрень.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":18179,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":490,"reasoning_output_tokens":373}}

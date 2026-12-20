@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a291a7-5c69-7ea2-84c8-efc1398ab670"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"2\":{\"male\":\"Не может быть, чтобы уже было слишком поздно.\",\"female\":\"Не может быть, чтобы уже было слишком поздно.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":17404,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":204,"reasoning_output_tokens":159}}

@@ -1,0 +1,21 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Helmet,@11,TRA:DENDJELION.TRA:@11,,,item_name,unknown,,Dendjelion/items/l#dnds.itm,NAME1,Dendjelion.tp2:189 SAY NAME1,,
+NARRATOR,2,,Skull of Murder,@12,TRA:DENDJELION.TRA:@12,,,item_name,unknown,,Dendjelion/items/l#dnds.itm,NAME2,Dendjelion.tp2:190 SAY NAME2,,
+NARRATOR,3,,"The Skull of Murder's name is more than figurative, as the macabre helm is indeed shaped from the skull of a powerful being, and sanctified with a macabre symbol of a red droplet... a drop of blood, perhaps, surrounded by an equally blood-red circle.
+  
+This helm is a powerful artifact worn by servants of Bhaal, and, perhaps through feeding off the emotions of the wearer, will only awaken its dark powers when worn by one of evil intent. Those especially devoted to serving evil gain even greater power, granting them the powers of Murder.
+
+STATISTICS:
+
+Charged abilities:
+– May cast Circle of Bones three times per day
+
+Equipped abilities:
+– Save vs. Death: +2
+– Armor Class: +1, +2 for Blackguards
+– Magic Resistance: 5%, +15% for Blackguards
+– Constitution: +1 (Blackguards)
+– Protects against critical hits
+– May only be removed with a Remove Curse spell
+
+Weight: 2",@13,TRA:DENDJELION.TRA:@13,,,item_description,unknown,,Dendjelion/items/l#dnds.itm,DESC,Dendjelion.tp2:191 SAY DESC,,

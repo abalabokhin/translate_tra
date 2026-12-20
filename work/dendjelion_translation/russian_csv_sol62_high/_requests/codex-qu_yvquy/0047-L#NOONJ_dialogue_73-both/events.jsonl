@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a291a8-d23e-71c3-9a84-201da6d1a7af"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"2\":{\"male\":\"Он это заслужил. Неважно, согласна ты с этим или нет. Хотя мне бы хотелось, чтобы ты согласилась.\",\"female\":\"Он это заслужил. Неважно, согласна ты с этим или нет. Хотя мне бы хотелось, чтобы ты согласилась.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":17260,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":276,"reasoning_output_tokens":199}}

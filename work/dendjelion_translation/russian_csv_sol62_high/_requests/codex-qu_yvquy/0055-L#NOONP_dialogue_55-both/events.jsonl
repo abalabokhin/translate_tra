@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a291ab-e452-75c1-afe0-171fb8e0a25a"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Так ты хочешь, чтобы я ушёл?\",\"female\":\"Так ты хочешь, чтобы я ушёл?\"},\"2\":{\"male\":\"Да. Жди здесь.\",\"female\":\"Да. Жди здесь.\"},\"3\":{\"male\":\"Нет, думаю, это какое-то недоразумение. Оставайся.\",\"female\":\"Нет, думаю, это какое-то недоразумение. Оставайся.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16576,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":206,"reasoning_output_tokens":102}}

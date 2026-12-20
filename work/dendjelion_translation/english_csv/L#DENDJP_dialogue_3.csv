@@ -1,0 +1,4 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+L#DENDJP,L#DENDJ_8b2294ff::L#DENDJP:REJOIN000_INITIAL_0_SAY_37,,"You want me back, eh? I know you do.",@36,TRA:L#DENDJ.TRA:@36,,,"D entry conditions: Global ( ""L#DendjelionJoined"" , ""GLOBAL"" , 0 )",dialogue,MALE,
+PLAYER,L#DENDJ_8b2294ff::L#DENDJP:REJOIN000_INITIAL_0_REPLY_38,L#DENDJ_8b2294ff::L#DENDJP:REJOIN000_INITIAL_0_SAY_37,Right. I could use some help.,@37,TRA:L#DENDJ.TRA:@37,,,"D entry conditions: Global ( ""L#DendjelionJoined"" , ""GLOBAL"" , 0 )",dialogue,player,
+PLAYER,L#DENDJ_8b2294ff::L#DENDJP:REJOIN000_INITIAL_0_REPLY_39,L#DENDJ_8b2294ff::L#DENDJP:REJOIN000_INITIAL_0_SAY_37,"No, not really. I should be going.",@38,TRA:L#DENDJ.TRA:@38,,,"D entry conditions: Global ( ""L#DendjelionJoined"" , ""GLOBAL"" , 0 )",dialogue,player,

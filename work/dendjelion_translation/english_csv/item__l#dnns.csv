@@ -1,0 +1,12 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Whispers-of-Bones,@6,TRA:DENDJELION.TRA:@6,,,item_name,unknown,,Dendjelion/items/l#dnns.itm,NAME2,Dendjelion.tp2:146 SAY NAME2,,
+NARRATOR,2,,"This skull pendant once belonged to a powerful Myrkulite necromancer. His transition into undeath bestowed upon it greater powers.
+  
+STATISTICS:
+
+Equipped abilities:
+– Save vs. Death: +5
+– Cold Resistance: +20%
+– Casting Speed: +2 (Necromancers and Undead)
+
+Weight: 1",@7,TRA:DENDJELION.TRA:@7,,,item_description,unknown,,Dendjelion/items/l#dnns.itm,DESC,Dendjelion.tp2:147 SAY DESC,,

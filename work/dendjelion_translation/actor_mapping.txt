@@ -1,0 +1,30 @@
+# Enhanced Actor Mapping (D Files + CRE Files + TP2 Death Variables)
+# Generated from D file grammar parsing, CRE file scanning with death variables, and TP2 table modifications
+# D files source: work/dendjelion/dialogues
+# CRE files source: ['work/dendjelion', 'tra_files_llm_translating/reference/iwdee_cre']
+# TP2 file source: work/dendjelion/Dendjelion.tp2
+# Total D file actors: 13
+# Total TP2 dynamic actors: 4
+# Total combined actors: 13
+# Actors with CRE files: 11
+# Actors with TP2 dynamic mapping: 4
+
+# Format: ACTOR_NAME -> CRE_FILES (D:dialog_mapping DV:death_var_mapping) [DYNAMIC_TYPE:CHARACTER] (SOURCE)
+#         where D: shows CRE files found by dialog reference
+#               DV: shows CRE files found by death variable from TP2
+#               DYNAMIC_TYPE is PDIALOG or INTERDIA
+#               SOURCE is D_FILE or TP2_ONLY
+
+DEDION -> EDION.CRE(D:EDION.CRE ) (D_FILE)
+DICASA -> (no CRE file found) (D_FILE)
+DKIERAN2 -> KIERAN.CRE(D:KIERAN.CRE ) (D_FILE)
+DMIREK -> (no CRE file found) (D_FILE)
+DWEENOG -> WEENOG.CRE(D:WEENOG.CRE ) (D_FILE)
+L#DENDJ -> l#dendj.cre(D:l#dendj.cre ) (D_FILE)
+L#DENDJJ -> l#dendj.cre( DV:l#dendj.cre) [PDIALOG:L#DENDJELION] (D_FILE)
+L#DENDJP -> l#dendj.cre( DV:l#dendj.cre) [PDIALOG:L#DENDJELION] (D_FILE)
+L#DNBG -> l#dnbg.cre(D:l#dnbg.cre ) (D_FILE)
+L#DNNC -> l#dnnc.CRE(D:l#dnnc.CRE ) (D_FILE)
+L#NOON -> l#noon.cre(D:l#noon.cre ) (D_FILE)
+L#NOONJ -> l#noon.cre( DV:l#noon.cre) [PDIALOG:L#NOON] (D_FILE)
+L#NOONP -> l#noon.cre( DV:l#noon.cre) [PDIALOG:L#NOON] (D_FILE)

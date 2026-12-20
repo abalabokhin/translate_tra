@@ -1,0 +1,4 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+L#NOONP,L#NOON_1ba19aff::L#NOONP:LEAVE_INITIAL_0#2_SAY_22,,Do you want me to come with you? I believe we can bring much joy together.,@22,TRA:l#noon.tra:@22,,,"D entry conditions: Global ( ""L#NoonJoined"" , ""GLOBAL"" , 0 )",dialogue,MALE,
+PLAYER,L#NOON_1ba19aff::L#NOONP:LEAVE_INITIAL_0#2_REPLY_23,L#NOON_1ba19aff::L#NOONP:LEAVE_INITIAL_0#2_SAY_22,Yes. Come with me.,@23,TRA:l#noon.tra:@23,,,"D entry conditions: Global ( ""L#NoonJoined"" , ""GLOBAL"" , 0 )",dialogue,player,
+PLAYER,L#NOON_1ba19aff::L#NOONP:LEAVE_INITIAL_0#2_REPLY_24,L#NOON_1ba19aff::L#NOONP:LEAVE_INITIAL_0#2_SAY_22,No. I don't need you right now.,@24,TRA:l#noon.tra:@24,,,"D entry conditions: Global ( ""L#NoonJoined"" , ""GLOBAL"" , 0 )",dialogue,player,

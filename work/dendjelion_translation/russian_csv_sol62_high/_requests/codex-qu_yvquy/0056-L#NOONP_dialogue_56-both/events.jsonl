@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a291ab-fed1-7702-aef8-6e4ebe417890"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Хочешь, чтобы я пошёл с тобой? Думаю, вместе мы сможем принести много радости.\",\"female\":\"Хочешь, чтобы я пошёл с тобой? Думаю, вместе мы сможем принести много радости.\"},\"2\":{\"male\":\"Да. Идём со мной.\",\"female\":\"Да. Идём со мной.\"},\"3\":{\"male\":\"Нет. Сейчас ты мне не нужен.\",\"female\":\"Нет. Сейчас ты мне не нужен.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16598,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":407,"reasoning_output_tokens":286}}

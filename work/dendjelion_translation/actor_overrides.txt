@@ -1,0 +1,2 @@
+DICASA: Icasaracht, identified by IWDEE DICASA.D state 0 / #24947; ICASA.CRE gender FEMALE.
+DMIREK: Mirek uses masculine agreement in the current IWDEE Russian TRA @6260 and @6262. KUMIREK.CRE gender MALE, dialogue field DTOWNGEN.

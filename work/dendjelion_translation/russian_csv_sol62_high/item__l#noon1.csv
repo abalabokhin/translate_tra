@@ -1,0 +1,42 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Silver Chains,@14,TRA:DENDJELION.TRA:@14,,,item_name,unknown,,Dendjelion/items/l#noon1.itm,NAME1,Dendjelion.tp2:211 SAY NAME1,,,Серебряные цепи,Серебряные цепи
+NARRATOR,2,,Silver Chains of Joy,@15,TRA:DENDJELION.TRA:@15,,,item_name,unknown,,Dendjelion/items/l#noon1.itm,NAME2,Dendjelion.tp2:212 SAY NAME2,,,Серебряные цепи радости,Серебряные цепи радости
+NARRATOR,3,,"This armor was created for Noon Silverfeel - an aasimar and a servant of Lliira. It doesn't only protect those who wear it from powerful cuts, but can wake the divine powers of those who wear it. It's quire beautiful and of very good quality.
+
+STATISTICS:
+
+Equipped abilities:
+– Divine spellcasting level bonus: +4
+– Wearer receives +2 Save vs. Spells bonus
+
+Armor Class: 2 (0 vs. slashing, 4 vs. crushing)
+Requires:
+ 8 Strength
+
+Weight: 40",@16,TRA:DENDJELION.TRA:@16,,,item_description,unknown,,Dendjelion/items/l#noon1.itm,DESC,Dendjelion.tp2:213 SAY DESC,,,"Эти доспехи были созданы для Нуна Сильверфила - аасимара и служителя Ллииры. Они не только защищают тех, кто их носит, от мощных рубящих ударов, но и способны пробудить в них божественные силы. Они весьма красивы и отличаются очень высоким качеством.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- бонус к уровню заклинателя при сотворении божественных заклинаний: +4.
+- при ношении даётся бонус +2 к спасброску против заклинаний.
+
+Класс защиты: 2 (0 против рубящего, 4 против дробящего урона)
+
+Требования:
+ Сила 8
+
+Вес: 40","Эти доспехи были созданы для Нуна Сильверфила - аасимара и служителя Ллииры. Они не только защищают тех, кто их носит, от мощных рубящих ударов, но и способны пробудить в них божественные силы. Они весьма красивы и отличаются очень высоким качеством.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- бонус к уровню заклинателя при сотворении божественных заклинаний: +4.
+- при ношении даётся бонус +2 к спасброску против заклинаний.
+
+Класс защиты: 2 (0 против рубящего, 4 против дробящего урона)
+
+Требования:
+ Сила 8
+
+Вес: 40"

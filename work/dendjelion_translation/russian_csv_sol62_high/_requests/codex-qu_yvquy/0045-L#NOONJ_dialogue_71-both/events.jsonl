@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a291a8-a667-73a3-9919-31f892e1d350"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"4\":{\"male\":\"Похоже, она его пленница.\",\"female\":\"Похоже, она его пленница.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":17920,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":86,"reasoning_output_tokens":45}}

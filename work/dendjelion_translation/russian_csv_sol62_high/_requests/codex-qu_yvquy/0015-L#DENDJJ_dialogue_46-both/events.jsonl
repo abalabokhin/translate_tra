@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a29199-0e7b-7941-a8b9-b8c375b0ef36"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"2\":{\"male\":\"Что, сварим повара? Ха! Вот было бы весело!\",\"female\":\"Что, сварим повара? Ха! Вот было бы весело!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":17709,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":342,"reasoning_output_tokens":286}}

@@ -1,0 +1,55 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Symbol of Bhaal,@3,TRA:DENDJELION.TRA:@3,,,item_name,unknown,,Dendjelion/items/l#ddbha.itm,NAME1; NAME2,Dendjelion.tp2:123 SAY NAME1; Dendjelion.tp2:124 SAY NAME2,,,Символ Баала,Символ Баала
+NARRATOR,2,,"Many devoted servants carry symbols of the deities and entities they serve as a token of their faith. It's not uncommon for them to have some magic properities.
+  
+Weight: 1",@4,TRA:DENDJELION.TRA:@4,,,item_description,unknown,,Dendjelion/items/l#ddbha.itm,UNIDENTIFIED_DESC,Dendjelion.tp2:125 SAY UNIDENTIFIED_DESC; Dendjelion.tp2:161 SAY UNIDENTIFIED_DESC,Same physical TRA string; one translation must suit all these uses: NARRATOR [unknown]; item_description; Dendjelion.tp2:125 SAY UNIDENTIFIED_DESC; Dendjelion.tp2:161 SAY UNIDENTIFIED_DESC,,"В знак своей веры многие преданные служители носят при себе символы божеств и сущностей, которым служат. Нередко такие символы обладают некоторыми магическими свойствами.
+  
+Вес: 1","В знак своей веры многие преданные служители носят при себе символы божеств и сущностей, которым служат. Нередко такие символы обладают некоторыми магическими свойствами.
+  
+Вес: 1"
+NARRATOR,3,,"This symbol of Bhaal is Dendjelion's personal token of dark loyalty. It shows a grinning skull surrounded by drops of blood. It is very well made, carved in solid wood, and reinforced with some metal elements. The eyes of the skull shine like a pair of embers.
+  
+Dendjelion always keep this symbol close to him and he doesn't let anyone else touch it, except for himself. It looks like he is quite proud of his little treasure.
+
+STATISTICS:
+
+Charged abilities:
+– Murderous Carve once per day
+  Special: Dendjelion's next melee attack within 1 round inflicts 1d6 bonus slashing damage per 3 levels and stuns the target for 2 rounds on a failed Saving Throw vs. Death at -2
+
+Equipped abilities:
+– Bhaal's Favor: When Dendjelion kills a target, he is healed for 2% of his maximum hit points and gains a cumulative +1 bonus to THAC0 vs. living creatures for 2 rounds
+– Save vs. Death: +3
+– Armor Class vs. piercing weapons bonus: +1
+
+Weight: 1",@5,TRA:DENDJELION.TRA:@5,,,item_description,unknown,,Dendjelion/items/l#ddbha.itm,DESC,Dendjelion.tp2:128 SAY DESC,,,"Этот символ Баала — личный знак мрачной преданности Денджелиона. На нём изображён оскаленный череп, окружённый каплями крови. Символ очень искусно сделан, вырезан из цельного куска дерева и укреплён металлическими деталями. Глаза черепа светятся, словно два тлеющих уголька.
+  
+Денджелион всегда держит этот символ при себе и никому, кроме себя самого, не позволяет к нему прикасаться. Похоже, он весьма гордится своим маленьким сокровищем.
+
+ПАРАМЕТРЫ:
+
+Свойства зарядов:
+- Смертоносный удар (один раз в день)
+  Особенность: следующая атака Денджелиона в ближнем бою, совершённая в течение 1 раунда, наносит дополнительно 1d6 единиц рубящего урона за каждые 3 уровня и вызывает у цели оглушение на 2 раунда при провале спасброска против смерти с модификатором -2.
+
+Свойства экипировки:
+- Благоволение Баала: убив цель, Денджелион восстанавливает 2% своего максимального запаса здоровья и получает суммирующийся бонус +1 к THAC0 против живых существ на 2 раунда.
+- Спасбросок против смерти: +3
+- Бонус к классу защиты против колющего оружия: +1
+
+Вес: 1","Этот символ Баала — личный знак мрачной преданности Денджелиона. На нём изображён оскаленный череп, окружённый каплями крови. Символ очень искусно сделан, вырезан из цельного куска дерева и укреплён металлическими деталями. Глаза черепа светятся, словно два тлеющих уголька.
+  
+Денджелион всегда держит этот символ при себе и никому, кроме себя самого, не позволяет к нему прикасаться. Похоже, он весьма гордится своим маленьким сокровищем.
+
+ПАРАМЕТРЫ:
+
+Свойства зарядов:
+- Смертоносный удар (один раз в день)
+  Особенность: следующая атака Денджелиона в ближнем бою, совершённая в течение 1 раунда, наносит дополнительно 1d6 единиц рубящего урона за каждые 3 уровня и вызывает у цели оглушение на 2 раунда при провале спасброска против смерти с модификатором -2.
+
+Свойства экипировки:
+- Благоволение Баала: убив цель, Денджелион восстанавливает 2% своего максимального запаса здоровья и получает суммирующийся бонус +1 к THAC0 против живых существ на 2 раунда.
+- Спасбросок против смерти: +3
+- Бонус к классу защиты против колющего оружия: +1
+
+Вес: 1"

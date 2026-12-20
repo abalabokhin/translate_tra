@@ -1,0 +1,39 @@
+{
+  "tp2": "/home/paladin/source/translate_tra/work/dendjelion/Dendjelion.tp2",
+  "language": "english",
+  "language_declarations": [
+    [
+      "English",
+      "english",
+      "Dendjelion/translations/english/Dendjelion.tra"
+    ],
+    [
+      "Polish by norQ",
+      "Polish",
+      "Dendjelion/translations/polish/Dendjelion.tra"
+    ]
+  ],
+  "skip_reason": null,
+  "source_data_issues": [],
+  "opaque_external_hook": false,
+  "notes": [],
+  "fallbacks": [
+    "/home/paladin/source/translate_tra/work/dendjelion/translations/english/DENDJELION.TRA"
+  ],
+  "weidu_files": 1,
+  "compiled_sources": 15,
+  "complete": true,
+  "warnings": [],
+  "unresolved": [],
+  "unresolved_reference_occurrences": 0,
+  "journal_entries": [],
+  "excluded": [
+    {
+      "file": "/home/paladin/source/translate_tra/work/dendjelion/translations/english/DENDJELION.TRA",
+      "id": 1,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/dendjelion/Dendjelion.tp2:40 (installer)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "started_utc": "2026-12-20T04:26:24.303972+00:00",
+  "backend": "codex",
+  "model": "gpt-6.2-sol",
+  "method": "both",
+  "reasoning_effort": "high",
+  "source_folder": "/tmp/dendjelion-charged-retranslate.fggxcoo_/source",
+  "target_folder": "/tmp/dendjelion-charged-retranslate.fggxcoo_/target"
+}

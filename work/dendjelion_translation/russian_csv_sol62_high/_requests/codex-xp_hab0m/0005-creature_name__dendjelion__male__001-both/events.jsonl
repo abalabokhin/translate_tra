@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a29084-4e2b-7d53-85b8-c7729d025b05"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Нун\",\"female\":\"Нун\"},\"2\":{\"male\":\"Статуя\",\"female\":\"Статуя\"},\"3\":{\"male\":\"Малфус Неживой\",\"female\":\"Малфус Неживой\"},\"4\":{\"male\":\"Денджелион\",\"female\":\"Денджелион\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":17058,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":182,"reasoning_output_tokens":95}}

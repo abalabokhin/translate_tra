@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a291a8-56de-7812-8702-084185f7e073"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"2\":{\"male\":\"Позволь сказать, что мы не желаем тебе зла. <CHARNAME>?\",\"female\":\"Позволь сказать, что мы не желаем тебе зла. <CHARNAME>?\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":17470,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":431,"reasoning_output_tokens":370}}

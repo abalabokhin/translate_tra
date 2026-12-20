@@ -1,0 +1,17 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Shield,@17,TRA:DENDJELION.TRA:@17,,,item_name,unknown,,Dendjelion/items/l#noon2.itm,NAME1,Dendjelion.tp2:228 SAY NAME1,,
+NARRATOR,2,,Shield of Quicksilver,@18,TRA:DENDJELION.TRA:@18,,,item_name,unknown,,Dendjelion/items/l#noon2.itm,NAME2,Dendjelion.tp2:229 SAY NAME2,,
+NARRATOR,3,,"While this sword has nothing to do with actual quicksilver, it was named because of its unusual characteristics for shield abilities. It is believed that the knights that hold this shield move a tiny bit faster than others, creating a big enough difference to save them or to let them reach and protect those in need. 
+  
+This shield must have protected Noon in many battles. It's been scratched here and there.
+
+STATISTICS:
+
+Equipped abilities:
+– Armor Class: +4
+– Movement Speed bonus: +2
+
+Requires:
+ 12 Strength
+
+Weight: 4",@19,TRA:DENDJELION.TRA:@19,,,item_description,unknown,,Dendjelion/items/l#noon2.itm,DESC,Dendjelion.tp2:230 SAY DESC,,

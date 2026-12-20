@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+l#dnbg,1,,Karakus the Deathbringer,@0,TRA:L#DNBG.TRA:@0,,,creature_name,MALE,,l#dnbg.cre,NAME,"scripts/l#dnbg.baf:19; block 2, RESPONSE #100; conditions: ! StateCheck ( Myself , STATE_STONE_DEATH ) ! Global ( ""L#DendjelionStatue"" , ""GLOBAL"" , 2 ); action: SetName",,,Каракус Несущий Смерть,Каракус Несущий Смерть

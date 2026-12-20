@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a29198-936a-7ee2-a054-9ef150e1e508"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"2\":{\"male\":\"Похоже, сейчас повеселимся, ха-ха!\",\"female\":\"Похоже, сейчас повеселимся, ха-ха!\"},\"3\":{\"male\":\"На помощь...! Кто-нибудь...?!\",\"female\":\"На помощь...! Кто-нибудь...?!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16783,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":187,"reasoning_output_tokens":111}}

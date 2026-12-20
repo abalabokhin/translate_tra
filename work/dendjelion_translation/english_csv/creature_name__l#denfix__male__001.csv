@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+L#DENDJELION,1,,Dendjelion,@0,TRA:L#DENFIX.TRA:@0,,,creature_name,MALE,,l#dendj.cre,NAME,"scripts/l#denfix.baf:6; block 1, RESPONSE #100; conditions: True ( ); action: SetName",,TRA:DENDJELION.TRA:@25

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a291a9-3ccc-7242-8500-3512b8e52153"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"2\":{\"male\":\"Аргх. Прятаться за... за рабами...\",\"female\":\"Аргх. Прятаться за... за рабами...\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":19712,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":437,"reasoning_output_tokens":387}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2919e-fa72-73d2-a480-ee3cdfc03410"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Хочешь, чтобы я вернулся, а? Знаю, что хочешь.\",\"female\":\"Хочешь, чтобы я вернулся, а? Знаю, что хочешь.\"},\"2\":{\"male\":\"Да. Мне бы не помешала помощь.\",\"female\":\"Да. Мне бы не помешала помощь.\"},\"3\":{\"male\":\"Нет, не особенно. Мне пора идти.\",\"female\":\"Нет, не особенно. Мне пора идти.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16596,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":303,"reasoning_output_tokens":190}}

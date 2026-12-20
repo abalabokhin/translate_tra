@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2919a-2869-7822-a250-b144ed10f7cd"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"2\":{\"male\":\"Фу... Мне это уже не нравится.\",\"female\":\"Фу... Мне это уже не нравится.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":17829,"cached_input_tokens":13824,"cache_write_input_tokens":0,"output_tokens":167,"reasoning_output_tokens":126}}

@@ -1,0 +1,58 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Bastard Sword,@8,TRA:DENDJELION.TRA:@8,,,item_name,unknown,,Dendjelion/items/l#noon3.itm,NAME1,Dendjelion.tp2:159 SAY NAME1; Dendjelion.tp2:247 SAY NAME1,Same physical TRA string; one translation must suit all these uses: NARRATOR [unknown]; item_name; Dendjelion.tp2:159 SAY NAME1; Dendjelion.tp2:247 SAY NAME1,,Полуторный меч,Полуторный меч
+NARRATOR,2,,Bastard Sword of Shifter's Bane,@20,TRA:DENDJELION.TRA:@20,,,item_name,unknown,,Dendjelion/items/l#noon3.itm,NAME2,Dendjelion.tp2:248 SAY NAME2,,,Полуторный меч — Погибель оборотней,Полуторный меч — Погибель оборотней
+NARRATOR,3,,"This unusual flaming bastard sword is believed to be an bizarre copy of Kondar, a blade created in order to slay shapeshifters like werewolves or doppelgangers. This sword isn't much different in its nature, just much more powerful. The blade should cut flesh of such creatures easily, making this weapon perfect for all those who hunt them.
+  
+This blade was used by Noon in many battles, that is quite certain.
+
+STATISTICS:
+
+Equipped abilities:
+– Charisma bonus: +2
+
+THAC0: +1
+Damage: 2d4+4, +7 vs. shapeshifters
+Damage Type: Slashing
+Speed Factor: 7
+Proficiency Type: Bastard Sword
+Type: One-handed
+Requires:
+ 10 Strength
+
+Weight: 8",@21,TRA:DENDJELION.TRA:@21,,,item_description,unknown,,Dendjelion/items/l#noon3.itm,DESC,Dendjelion.tp2:249 SAY DESC,,,"Считается, что этот необычный пылающий полуторный меч — причудливая копия Кондара, клинка, созданного для истребления оборотней, таких как вервольфы или доппельгангеры. По своей природе этот меч мало чем отличается от оригинала, только гораздо могущественнее. Клинок должен легко рассекать плоть таких существ, что делает его идеальным оружием для всех, кто на них охотится.
+  
+Нун и этот клинок вместе прошли множество битв — это совершенно точно.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+– Бонус к харизме: +2
+
+THAC0: +1
+Урон: 2d4+4, +7 против оборотней
+Тип урона: рубящий
+Фактор скорости: 7
+Навык: полуторный меч
+Тип: одноручное
+Требования:
+ Сила 10
+
+Вес: 8","Считается, что этот необычный пылающий полуторный меч — причудливая копия Кондара, клинка, созданного для истребления оборотней, таких как вервольфы или доппельгангеры. По своей природе этот меч мало чем отличается от оригинала, только гораздо могущественнее. Клинок должен легко рассекать плоть таких существ, что делает его идеальным оружием для всех, кто на них охотится.
+  
+Нун и этот клинок вместе прошли множество битв — это совершенно точно.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+– Бонус к харизме: +2
+
+THAC0: +1
+Урон: 2d4+4, +7 против оборотней
+Тип урона: рубящий
+Фактор скорости: 7
+Навык: полуторный меч
+Тип: одноручное
+Требования:
+ Сила 10
+
+Вес: 8"

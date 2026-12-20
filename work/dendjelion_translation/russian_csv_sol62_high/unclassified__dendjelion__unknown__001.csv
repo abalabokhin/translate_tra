@@ -1,0 +1,5 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,v2.0,@0,TRA:DENDJELION.TRA:@0,,,unclassified,unknown,,,,,,,v2.0,v2.0
+NARRATOR,2,,Argh...!,@110,TRA:DENDJELION.TRA:@110,,,unclassified,unknown,,,,,,,Аргх...!,Аргх...!
+NARRATOR,3,,aasimar,@111,TRA:DENDJELION.TRA:@111,,,unclassified,unknown,,,,Dendjelion.tp2:66  ,,,аасимар,аасимар
+NARRATOR,4,,Aasimar,@112,TRA:DENDJELION.TRA:@112,,,unclassified,unknown,,,,Dendjelion.tp2:67  ,,,Аасимар,Аасимар
