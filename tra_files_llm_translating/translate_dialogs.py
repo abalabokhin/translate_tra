@@ -41,6 +41,26 @@ Do not shorten multi-sentence lines or confuse seeing a book with reading it.
 Use ты/тебе/твой for one addressee, including titled NPCs; вы only for a group.
 Use the glossary consistently, inflecting the supplied Russian forms naturally.
 Preserve glossary name stems when declining them; do not invent extra consonants.
+Keep oaths, curses and idioms in the polytheistic Forgotten Realms setting.
+Never use чёрт/черт, чёртов/чертов, чертовски, чёртик, чертяка or their derivatives
+as swearing, intensifiers or names for fiends. Ordinary words such as черта (a trait or line)
+and чертёж are fine. Render damn, hell and devil idioms according to their actual meaning
+and the speaker's register: "Damn!" → "Проклятье!", "damned thing" → "проклятая тварь",
+"damn good" → "на редкость хорош", "what the hell?" → "какого беса?" or "что вообще?",
+"hell if I know" → "понятия не имею". Vary the wording naturally; preserve the force,
+humour and roughness of the original without turning every intensifier into a curse.
+Avoid generic singular-God or Christian-style formulas such as слава богу, боже мой,
+господи, ради бога, бог знает, бог весть and не дай бог. For generic invocations use
+слава богам, о боги, ради богов, боги знают, or a natural secular equivalent.
+A specific deity remains singular (e.g. Баал, бог убийств); preserve named invocations.
+The setting has the Nine Hells (Девять Кругов Ада), individual layers such as Avernus,
+and other Lower Planes. Avoid invoking a generic single Hell or Devil in everyday idioms.
+For example, "go to the devil" can be "проваливай" or "катись ко всем демонам";
+never use "пошёл ты к дьяволу", "какого дьявола" or "дьявол тебя побери" as idioms.
+Preserve explicit references to the Nine Hells and named planes; use the established
+glossary form and inflect it. Real devils are дьявол/дьяволы, demons are демон/демоны,
+and specific fiend species retain their names. Preserve these distinctions and literal
+infernal descriptions. Do not introduce a named deity or plane absent from the source.
 Prefer natural wording suitable for either Player1 gender, e.g. 'Мне бы хотелось купить...',
 but never omit meaning or make Russian awkward just to avoid a gender distinction.
 PLAYER and Player1 mean the protagonist. First-person agreement follows the SPEAKER;

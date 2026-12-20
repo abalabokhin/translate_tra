@@ -1,0 +1,9 @@
+{
+  "started_utc": "2026-12-20T14:54:59.874772+00:00",
+  "backend": "codex",
+  "model": "gpt-6.2-sol",
+  "method": "both",
+  "reasoning_effort": "high",
+  "source_folder": "/home/paladin/source/translate_tra/work/dendjelion_translation/english_csv",
+  "target_folder": "/home/paladin/source/translate_tra/tra_files_llm_translating/experiments/translate_verify/20261220-fr-idioms/pilot"
+}

@@ -1,0 +1,9 @@
+{
+  "started_utc": "2026-12-20T15:11:58.896375+00:00",
+  "backend": "codex",
+  "model": "gpt-6.2-sol",
+  "method": "both",
+  "reasoning_effort": "high",
+  "source_folder": "/home/paladin/source/translate_tra/work/dendjelion_translation/english_csv",
+  "target_folder": "/tmp/fr-idioms-dendjelion-tail"
+}

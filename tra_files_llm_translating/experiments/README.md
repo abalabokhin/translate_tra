@@ -1,3 +1,10 @@
+**2026-12-20 — Forgotten Realms idiom audit.** The
+[localization audit and Sol high rerun](translate_verify/20261220-fr-idioms/REPORT.md)
+review the five base games and both recent mod translations. The production
+prompt now follows the Forgotten Realms conventions for curses, intensifiers,
+polytheistic oaths and infernal terminology. The report includes historical
+localization fixes, the original affected entries and real translation checks.
+
 Current (2026-10-31): local inference is stopped during the
 [GPU/ROCm investigation](gpu_thermal/20261031/README.md). The
 [full Codex CLI comparison](codex_translation/20261031-full-comparison/SUMMARY.md)

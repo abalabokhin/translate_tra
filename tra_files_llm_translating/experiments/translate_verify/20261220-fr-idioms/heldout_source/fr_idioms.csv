@@ -1,0 +1,7 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender
+UNKNOWN,BGEE_5030,,"Go to Hell, you old bum.",@5030,TRA:BGEE.tra:@5030,,,dialogue,UNKNOWN
+UNKNOWN,BGEE_22922,,Oh my god! What sort of hellish place is this? Francis was roasted like a stuck pig over the fire!,@22922,TRA:BGEE.tra:@22922,,,dialogue,UNKNOWN
+UNKNOWN,SoD_54398,,"I don't want you to be sorry. I want you to be happy. Lighten up, for gods' sake.",@54398,TRA:SoD.tra:@54398,,,dialogue,UNKNOWN
+UNKNOWN,SoD_38358,,Then I discovered the truth! I tell you that the Dragonspear dead are NOT lost! I shall lead an army into Avernus and retrieve them if you will but LET me. Do not toss this opportunity aside. Do not let the devils take so much more than their due!,@38358,TRA:SoD.tra:@38358,,,dialogue,UNKNOWN
+UNKNOWN,BGEE_756,,Password? Why would I need a password? What in the Nine Hells are you talking about?,@756,TRA:BGEE.tra:@756,,,dialogue,UNKNOWN
+UNKNOWN,BG2EE_35728,,"And I know that I have not done anything untoward. Helm has not been offended... he accepts my worship still. The Order has turned me aside, but my god knows better.",@35728,TRA:BG2EE.tra:@35728,,,dialogue,UNKNOWN
