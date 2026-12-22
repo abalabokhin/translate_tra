@@ -150,10 +150,10 @@ class SpellTemplateTests(unittest.TestCase):
             'Reference effect.', 'It cures the touched target.')
         translated = TOUCH_RU.replace('Чужое прикосновение', 'Целительное прикосновение').replace(
             '2 раунда', '4 раунда').replace('Чужой эффект.', 'Заклинание исцеляет цель при прикосновении.')
-        (self.source / 'spell.csv').write_text(self.csv_text(self.csv_rows(source)), encoding='utf-8')
+        (self.source / 'spell.csv').write_text(self.csv_text(self.csv_rows(source)), encoding='utf-8', newline='')
         tra = self.root / 'tra'
         tra.mkdir()
-        (tra / 'spells.tra').write_text(f'@1=~{source}~ [voice]', encoding='utf-8')
+        (tra / 'spells.tra').write_text(f'@1=~{source}~ [voice]', encoding='utf-8', newline='')
         translator = self.translator(backend='codex')
 
         def reply(prompt, *args):

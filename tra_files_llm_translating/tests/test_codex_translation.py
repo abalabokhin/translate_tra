@@ -11,6 +11,7 @@ from unittest.mock import patch
 SCRIPTS = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SCRIPTS / 'experiments'))
 import run_codex_translation as runner
+from fake_cli import make_fake_cli
 from translation_common import merge_dialogue_rows, read_csv
 
 
@@ -76,10 +77,9 @@ class CodexTranslationTests(unittest.TestCase):
             runner.parse_both(e, json.dumps({'translations': pairs}))
 
     def test_cli_exit_zero_with_failed_turn_is_not_success(self):
-        binary = self.out / 'fake-codex'
-        binary.write_text('#!/usr/bin/env python3\nimport sys\nsys.stdin.read()\n'
-                          'print(\'{"type":"turn.failed","error":{"message":"quota"}}\')\n')
-        binary.chmod(0o755)
+        binary, _ = make_fake_cli(
+            self.out / 'fake-codex', '#!/usr/bin/env python3\nimport sys\nsys.stdin.read()\n'
+            'print(\'{"type":"turn.failed","error":{"message":"quota"}}\')\n')
         call, content = runner.run_cli(str(binary), 'test', 'rules', '{}', {'type': 'object'},
                                        self.out / 'call', effort='low')
         self.assertEqual(call['reasoning_effort'], 'low')

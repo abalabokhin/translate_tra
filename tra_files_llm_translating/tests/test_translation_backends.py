@@ -17,6 +17,7 @@ from translation_common import DIALOGUE_COLUMNS, TRANSLATION_COLUMNS, read_csv, 
 from update_tra_from_csv import TraUpdater
 from codex_backend import failure_kind
 import run_codex_translation as runner
+from fake_cli import make_fake_cli
 
 FAKE_CLI = '''#!/usr/bin/env python3
 import json,sys
@@ -54,9 +55,7 @@ class BackendTests(unittest.TestCase):
         self.actors.write_text('NPC,female\n')
         self.dictionary = self.root / 'dict.csv'
         self.dictionary.write_text('Silver key,Серебряный ключ\n')
-        self.binary = self.root / 'fake-codex'
-        self.binary.write_text(FAKE_CLI)
-        self.binary.chmod(0o755)
+        self.binary, self.binary_script = make_fake_cli(self.root / 'fake-codex', FAKE_CLI)
         quiet = contextlib.redirect_stdout(io.StringIO())
         quiet.__enter__()
         self.addCleanup(quiet.__exit__, None, None, None)
@@ -78,13 +77,18 @@ class BackendTests(unittest.TestCase):
         old=self.translator()
         self.assertEqual((old.model,old.method,old.effort),('qwen3.5:9b','two-pass',None))
         codex=self.translator(backend='codex')
-        self.assertEqual((codex.model,codex.method,codex.effort),('gpt-6.1-sol','both','low'))
-        custom=self.translator(backend='codex',model='other',method='two-pass',effort='high')
-        self.assertEqual((custom.model,custom.method,custom.effort),('other','two-pass','high'))
+        self.assertEqual((codex.model,codex.method,codex.effort),('gpt-6.2-sol','both','high'))
+        custom=self.translator(backend='codex',model='other',method='two-pass',effort='low')
+        self.assertEqual((custom.model,custom.method,custom.effort),('other','two-pass','low'))
         for kwargs in ({'backend':'codex','think':False},{'backend':'codex','num_ctx':4096},
                        {'backend':'codex','ollama_url':'http://localhost'}, {'effort':'low'},
                        {'backend':'other'},{'method':'other'}):
             with self.subTest(kwargs=kwargs),self.assertRaises(ValueError):self.translator(**kwargs)
+
+    def test_bare_cli_uses_codex_sol_high(self):
+        with patch('translate_dialogs.DialogTranslator') as translator:
+            self.assertEqual(main([str(self.source)]), 0)
+        self.assertEqual(translator.call_args.kwargs['backend'], 'codex')
 
     def test_codex_both_and_two_pass_translate_dialogue_unused_and_export_tra(self):
         self.inputs()
@@ -185,7 +189,7 @@ class BackendTests(unittest.TestCase):
                 else:
                     body = ('import sys,json\nsys.stdin.read()\nprint(json.dumps('
                             + repr({'type': 'turn.failed', 'error': {'code': message}}) + '))\n')
-                self.binary.write_text('#!/usr/bin/env python3\n' + body)
+                self.binary_script.write_text('#!/usr/bin/env python3\n' + body)
                 with contextlib.redirect_stderr(io.StringIO()) as errors:
                     self.assertFalse(translator.translate_all_dialogs())
                 self.assertIn('Stopping batch', errors.getvalue())
@@ -197,7 +201,7 @@ class BackendTests(unittest.TestCase):
 
     def test_cli_timeout_exit_code_stops_even_without_error_text(self):
         self.inputs()
-        self.binary.write_text('#!/usr/bin/env python3\nimport sys\nsys.stdin.read()\nsys.exit(124)\n')
+        self.binary_script.write_text('#!/usr/bin/env python3\nimport sys\nsys.stdin.read()\nsys.exit(124)\n')
         translator = self.translator(backend='codex', codex_bin=str(self.binary))
         with contextlib.redirect_stderr(io.StringIO()):
             self.assertFalse(translator.translate_all_dialogs())
@@ -255,9 +259,9 @@ class BackendTests(unittest.TestCase):
             translator=self.translator(backend='codex',codex_bin=str(self.binary))
             previous=self.target/'dialogue.csv';previous.write_text('old export\n')
             if mode=='failure':
-                self.binary.write_text('#!/usr/bin/env python3\nimport sys\nsys.stdin.read()\nprint(\'{"type":"turn.failed","error":{"message":"quota"}}\')\n')
+                self.binary_script.write_text('#!/usr/bin/env python3\nimport sys\nsys.stdin.read()\nprint(\'{"type":"turn.failed","error":{"message":"quota"}}\')\n')
             else:
-                self.binary.write_text(FAKE_CLI.replace("reply=json.dumps({'translations':values},ensure_ascii=False)",
+                self.binary_script.write_text(FAKE_CLI.replace("reply=json.dumps({'translations':values},ensure_ascii=False)",
                                                        "reply='{\"translations\":{}}'"))
             with contextlib.redirect_stderr(io.StringIO()):
                 self.assertFalse(translator.translate_all_dialogs())

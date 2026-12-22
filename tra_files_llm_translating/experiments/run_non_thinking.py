@@ -224,8 +224,8 @@ def main():
             if not name.endswith('.md') and hashes.get(name) != digest:
                 raise ValueError(f'Frozen runtime/input changed since baseline: {name}')
         manifest['baseline_manifest'] = str(BASELINE.relative_to(REPO))
-    manifest['git_head'] = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=REPO, text=True).strip()
-    manifest['working_tree_diff'] = subprocess.check_output(['git', 'diff'], cwd=REPO, text=True)
+    manifest['git_head'] = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=REPO, encoding='utf-8').strip()
+    manifest['working_tree_diff'] = subprocess.check_output(['git', 'diff'], cwd=REPO, encoding='utf-8')
     client = Ollama(args.url)
     manifest['ollama_version'] = client.get('/api/version')
     manifest['initial_inventory'] = client.get('/api/tags')

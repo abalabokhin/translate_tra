@@ -29,6 +29,16 @@ open. [Latest export](../work/InkGallery/russian_tra_sol62_high_reviewed) ·
 [Revision report](reviews/InkGallery/20261213_GLOSSARY_REVISION.md) ·
 [Revision audit](../work/InkGallery/russian_csv_sol62_high_reviewed/_completion_audit.json)
 
+### Dendjelion translation status
+
+The Dendjelion (IWDEE) draft used the same Sol high workflow, with base-game
+dialogue as context for interjections. On 2026-12-20, 20 of its 96 CSVs were
+retranslated to follow the Forgotten Realms idiom rules now in the prompt.
+Seven TRA files are exported. Editorial review and in-game checks remain open;
+the reviewer adds Russian to `Dendjelion.tp2` by hand when testing.
+[Export](../work/dendjelion/translations/russian) ·
+[Idiom report](experiments/translate_verify/20261220-fr-idioms/REPORT.md)
+
 ### Earlier workflow choice — 2026-11-07
 
 The first full-mod trial used **Codex CLI, `gpt-6.1-sol`, explicit `low` effort,
@@ -47,7 +57,7 @@ InkGallery's translation draft completed on 2026-11-11: 227 CSVs covering 595
 eligible entries, exported to 26 draft TRA files, with no reported quota/time
 exhaustion. Editorial review, Russian language registration and in-game checks
 remain. See the [run and formatting diagnosis](reviews/InkGallery/20261111_TRANSLATION_RUN.md)
-and the short [TODO](TODO.md). CHAIN-final EXTERN
+and the [open items](SESSION_HANDOFF.md#open-items). CHAIN-final EXTERN
 continuations are linked by the current parser; broader graph boundaries are
 listed below.
 
@@ -65,6 +75,22 @@ python -m pip install --upgrade pip
 python -m pip install chardet antlr4-python3-runtime==4.9.2 wordfreq
 python -m pip check
 ```
+
+On Windows, use PowerShell from the repository root:
+
+```powershell
+python -m venv venv
+venv\Scripts\Activate.ps1
+$env:PYTHONUTF8 = '1'
+python -m pip install chardet antlr4-python3-runtime==4.9.2 wordfreq
+python -m pip check
+```
+
+`PYTHONUTF8=1` is required on Windows in every new shell. Without it, Python
+uses the system code page for some output and test fixtures, and Cyrillic text
+fails with `UnicodeEncodeError` or `UnicodeDecodeError`. In Git Bash, use
+`source venv/Scripts/activate` and `export PYTHONUTF8=1`. A Windows `venv` has no
+`python3` executable, so type `python` wherever the commands below say `python3`.
 
 If `venv` is already healthy, start with activation. `ensurepip` repairs an
 environment missing pip; it is harmless when pip is already available. Use this
@@ -92,6 +118,10 @@ Ollama helpers use standard-library HTTP calls. The dependencies above cover the
 name collector, dictionary finder, actor extractor, CSV extraction/translation,
 TRA export and their offline tests; older unrelated utilities have separate
 optional dependencies listed in the root README.
+
+Verified on Windows 11 with Python 3.13.7 on 2026-12-22: the same package
+versions, a clean `pip check`, and all offline tests. Codex CLI 0.179.0
+starts and is logged in; no live translation was run during this check.
 
 Verify the environment before modifying the dictionary or translating:
 
@@ -126,7 +156,7 @@ modified during this audit. Tests write only to temporary directories.
 | 2. Review/translate dictionary | Manual editing; `find_translations_with_llm.py` | Manual route available. Automatic finder is legacy Ollama-only, requires existing parallel Russian TRA files and still uses a narrow line parser. |
 | 3. Associate CRE genders | `extract_actors_using_grammar.py` | With mod CREs and the BG2EE reference CREs/dialogue tables: all 42 speaking actors resolve (28 MALE, 10 FEMALE, 4 NEITHER). Empty declarations are excluded; NEITHER still needs translation context. |
 | 4. Build source CSVs | `parse_d_grammar.py` | With TP2 analysis: 417 unique references across 56 dialogue CSVs; the other 178 entries are split into contextual BAF, journal and resource CSVs. Three installer-only entries deliberately stay English. Cross-file D targets are linked after parsing all sources; arbitrary runtime-generated resource transformations remain a boundary. |
-| 5. Translate CSVs | `translate_dialogs.py` | Codex backend works in offline tests and shares the live-tested transport. Use explicit Codex options below; bare CLI still defaults to Ollama, so changing the global default is outstanding. |
+| 5. Translate CSVs | `translate_dialogs.py` | Codex backend works in offline tests and shares the live-tested transport. Codex, `gpt-6.2-sol`, `high` effort and one pass for both variants are the CLI defaults. |
 | 6. Rebuild Russian TRA | `update_tra_from_csv.py` | Synthetic tests and an InkGallery mock round trip pass: all 598 entries/original variants preserved in 26 output TRA files. Does not register a new WeiDU language. |
 | 7. Install/review | Game/WeiDU plus human review | Not performed; Russian language registration, unresolved strings, terminology and in-game review remain. |
 
@@ -660,8 +690,8 @@ python3 tra_files_llm_translating/translate_dialogs.py "$work_dir/english_csv" \
   --actors "$work_dir/actors.csv" --dictionary "$glossary" --resume
 ```
 
-Use the explicit flags above to select the Sol-high workflow. The CLI defaults
-are listed under [Backend parameters](#backend-parameters). Use a fresh target
+The backend, model, effort and method flags above match the CLI defaults, so they
+can be omitted. All defaults are listed under [Backend parameters](#backend-parameters). Use a fresh target
 directory for the first Sol-high run and use `--resume` within that run.
 The installed Codex CLI must already be logged in. `--backend ollama` selects the
 local alternative; its `--url`, `--num-ctx` and `--think` options apply only there.
@@ -919,8 +949,7 @@ entries and both protagonist genders. No existing script performs the entire
 registration/install/review step. InkGallery currently declares English, Spanish,
 Chinese and Polish; writing `languages/russian` does not make it selectable.
 Do not label the result complete while source strings, unresolved actors or
-untranslated entries remain. General CLAUDE.md routing is still deferred until
-this complete translation cycle has actually been exercised.
+untranslated entries remain.
 
 ### Earlier local-model evaluation (historical)
 
@@ -1003,10 +1032,10 @@ python3 -m unittest discover -s tra_files_llm_translating/tests -v
 
 | Parameter | Behavior |
 | --- | --- |
-| `--backend ollama\|codex` | Default `ollama` preserves existing invocations. The Sol-high workflow selects `codex` explicitly. |
-| `--model ID` | Provider-specific default: `qwen3.5:9b` / `gpt-6.1-sol`. |
+| `--backend codex\|ollama` | Default `codex`. Pass `ollama` explicitly for a local model. Python callers of `DialogTranslator` still default to `ollama`, so older experiments stay reproducible. |
+| `--model ID` | Provider-specific default: `gpt-6.2-sol` for Codex, `qwen3.5:9b` for Ollama. |
 | `--method both\|two-pass` | Available for either backend; default `two-pass` for Ollama, `both` for Codex. |
-| `--effort LEVEL` | Codex only; defaults to explicit `low`. Accepts low, medium, high, xhigh, max, ultra; model/client must support the selection. |
+| `--effort LEVEL` | Codex only; defaults to explicit `high`. Accepts low, medium, high, xhigh, max, ultra; model/client must support the selection. |
 | `--codex-bin PATH` | Codex executable; default `codex` on PATH. |
 | `--requests-dir PATH` | Codex evidence root; default `TARGET/_requests`. Each invocation creates a fresh run folder. |
 | `--url`, `--num-ctx`, `--think` / `--no-think` | Ollama only; rejected with Codex rather than ignored. |

@@ -72,10 +72,11 @@ def run_cli(binary, model, system, user, schema, out, dry_run=False, effort=None
             with (out / 'events.jsonl').open('w', encoding='utf-8') as events, \
                     (out / 'stderr.txt').open('w', encoding='utf-8') as stderr:
                 process = subprocess.Popen(command, cwd=work, stdin=subprocess.PIPE,
-                                           stdout=events, stderr=stderr, text=True,
+                                           stdout=events, stderr=stderr,
                                            start_new_session=os.name == 'posix')
                 try:
-                    process.communicate(prompt)
+                    # Bytes keep the prompt UTF-8 with LF on every platform (Windows defaults to cp1252/CRLF).
+                    process.communicate(prompt.encode('utf-8'))
                 except KeyboardInterrupt:
                     if os.name == 'posix':
                         os.killpg(process.pid, signal.SIGTERM)

@@ -167,7 +167,7 @@ class DialogTranslator:
             raise ValueError('--effort, --codex-bin and --requests-dir apply only to Codex')
         if effort is not None and effort not in ('low', 'medium', 'high', 'xhigh', 'max', 'ultra'):
             raise ValueError('Unsupported reasoning effort')
-        self.effort = (effort or 'low') if backend == 'codex' else None
+        self.effort = (effort or 'high') if backend == 'codex' else None
         self.codex_bin = codex_bin
         self.source_folder = Path(source_folder)
         self.target_folder = Path(target_folder)
@@ -176,7 +176,7 @@ class DialogTranslator:
             raise ValueError("Source and target folders must be different")
         self.actors_file = Path(actors_file) if actors_file else SCRIPT_DIR / "actors.csv"
         self.dict_file = Path(dict_file) if dict_file else SCRIPT_DIR / "dict.csv"
-        self.model = model or ('gpt-6.1-sol' if backend == 'codex' else 'qwen3.5:9b')
+        self.model = model or ('gpt-6.2-sol' if backend == 'codex' else 'qwen3.5:9b')
         self.requests_dir = Path(requests_dir) if requests_dir else self.target_folder / '_requests'
         self.request_run = None
         self.request_count = 0
@@ -997,15 +997,16 @@ class DialogTranslator:
 def main(argv=None):
     """Main function."""
     import argparse
-    parser = argparse.ArgumentParser(description='Translate dialogue CSVs using Ollama or Codex CLI')
+    parser = argparse.ArgumentParser(description='Translate dialogue CSVs using Codex CLI (default) or Ollama')
     parser.add_argument('source_folder', nargs='?', default='english')
     parser.add_argument('--test', action='store_true', help='Mock plumbing only; no model requests')
-    parser.add_argument('--backend', choices=['ollama', 'codex'], default='ollama')
-    parser.add_argument('--model', help='Model ID; default: qwen3.5:9b for Ollama, gpt-6.1-sol for Codex')
+    parser.add_argument('--backend', choices=['codex', 'ollama'], default='codex',
+                        help='Default: codex')
+    parser.add_argument('--model', help='Model ID; default: gpt-6.2-sol for Codex, qwen3.5:9b for Ollama')
     parser.add_argument('--method', choices=['both', 'two-pass'],
                         help='Gender method; default: both for Codex, two-pass for Ollama')
     parser.add_argument('--effort', choices=['low', 'medium', 'high', 'xhigh', 'max', 'ultra'],
-                        help='Codex reasoning effort; default: explicitly low')
+                        help='Codex reasoning effort; default: explicitly high')
     parser.add_argument('--codex-bin', default='codex', help='Codex CLI executable; default: codex')
     parser.add_argument('--requests-dir', help='Codex request evidence root; default: TARGET/_requests')
     parser.add_argument('--url', help='Ollama base URL or full /api/chat or /api/generate endpoint')

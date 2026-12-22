@@ -183,7 +183,7 @@ class PipelineTests(unittest.TestCase):
         self.dialogue()
         result = subprocess.run([sys.executable, str(SCRIPTS / 'translate_dialogs.py'),
                                  str(self.source), '--target', str(self.target), '--test',
-                                 '--url', 'http://localhost:11434'],
+                                 '--backend', 'ollama', '--url', 'http://localhost:11434'],
                                 cwd=self.root, capture_output=True, text=True)
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertTrue((self.target / 'dialogue.csv').exists())

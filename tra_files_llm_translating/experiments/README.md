@@ -21,7 +21,7 @@ datasets are complete. Commit `6b42b6e` preserves the interrupted artifacts.
 All 59 offline tests pass. The remaining three translate+verify datasets, all 54
 planted-control requests and ten Sewers A/B calls are continuing sequentially via
 `translate_verify/POWER_LOSS_CONTINUATION_2026-10-30.py`, output `tra_files_llm_translating/experiments/translate_verify/20261031-021108-continuation`.
-See `../SESSION_HANDOFF.md` and the queue for current state. Review is pending.
+This queue is historical; local-model work stopped when the workflow moved to Codex.
 
 The user subsequently authorized committing all current work after reviewing
 the Codex comparison. [Subscription capacity notes](CODEX_SUBSCRIPTION_CAPACITY.md)
@@ -53,7 +53,7 @@ smaller limit for now, and have the verifier return complete corrected lines wit
 categories/explanations. Python validates and applies whole lines. The runners
 now use native context and uncapped generation. The user authorized running and
 saving results, **without committing until their review and explicit request**.
-See the [handoff](../SESSION_HANDOFF.md) for the decisions and current status.
+See the [handoff](../SESSION_HANDOFF.md) for the current workflow and standing decisions.
 
 Current results: [v3 rescoring](RESCORED_V3_RESULTS_2026-10-29.md) is complete.
 [Five-dataset prompt A/B](PROMPT_AB_RESULTS_2026-10-29.md) is complete (703/717 vs

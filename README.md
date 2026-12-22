@@ -54,6 +54,9 @@ python -m pip install chardet antlr4-python3-runtime==4.9.2 wordfreq
 python -m pip check
 ```
 
+On Windows, activate with `venv\Scripts\Activate.ps1`, set `$env:PYTHONUTF8 = '1'`
+in each new shell, and use `python` instead of `python3`.
+
 Additional optional packages for older translation/text-processing utilities
 outside that workflow:
 ```bash

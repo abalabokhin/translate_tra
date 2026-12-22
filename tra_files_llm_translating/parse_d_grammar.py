@@ -1277,7 +1277,7 @@ class ImprovedGrammarDialogueParser:
         print(f"\nTotal CSV files created: {total_csvs}")
         if self.graph_report is not None:
             (Path(output_folder) / '_dialogue_graph.json').write_text(
-                json.dumps(self.graph_report, ensure_ascii=False, indent=2) + '\n')
+                json.dumps(self.graph_report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
     def write_unused_lines_csv(self, output_folder):
         """Write CSV file containing all TRA lines not used in dialogues."""
@@ -1400,7 +1400,7 @@ CSV format:
             parser_obj.write_unused_lines_csv(args.output_folder)
         if args.usage_report and parser_obj.usage:
             Path(args.usage_report).write_text(json.dumps(parser_obj.usage.report(),
-                                                        ensure_ascii=False, indent=2) + '\n')
+                                                        ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     except (ValueError, OSError) as exc:
         parser.exit(1, f"Error: {exc}\n")
 

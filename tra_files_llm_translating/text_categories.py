@@ -460,7 +460,8 @@ class CategorizedTextBuilder:
                     'hardcoded_context': self.hardcoded_context,
                     'unclassified': [r['Additional_Info'] for rows in self.groups.values() for r in rows
                                      if r['Text_Type'] == 'unclassified']}
-        (output_folder / '_extraction_manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
+        (output_folder / '_extraction_manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n',
+                                                             encoding='utf-8')
         print(f'Created {len(files)} categorized CSVs covering {len(self.claimed)} distinct TRA entries')
         return manifest
 

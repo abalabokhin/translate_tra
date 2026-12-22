@@ -110,7 +110,7 @@ def main(argv=None):
              HERE.parent / 'codex_backend.py', HERE.parent / 'dict.csv']
     try:
         if not args.dry_run:
-            manifest['codex_version'] = subprocess.check_output([args.codex_bin, '--version'], text=True).strip()
+            manifest['codex_version'] = subprocess.check_output([args.codex_bin, '--version'], encoding='utf-8').strip()
         with (out / 'outputs.csv').open('w', encoding='utf-8-sig', newline='') as handle:
             writer = csv.writer(handle)
             writer.writerow(['dataset', 'model', 'mode', 'repeat', 'Line_ID', 'English_Male',

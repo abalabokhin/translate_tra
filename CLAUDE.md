@@ -37,13 +37,14 @@ This is a collection of Python scripts for working with TRA files (localization 
   - Generates `_unused_tra_lines.csv` containing lines not used in dialogues (setup, journal entries, etc.)
   - Uses `DParser.g4` and `DLexer.g4` grammar files
 
-- `translate_dialogs.py` - Translates dialogue CSV files using local LLM (Ollama)
+- `translate_dialogs.py` - Translates dialogue CSV files using Codex (default) or a local LLM (Ollama)
   ```bash
-  python3 translate_dialogs.py [source_folder] [--target target_folder] [--model model_name]
+  python3 translate_dialogs.py [source_folder] [--target target_folder] [--actors actors.csv] [--resume]
   ```
-  - Translates CSV dialog files from English to Russian using Ollama
+  - Translates CSV dialog files from English to Russian. Defaults: `--backend codex --model gpt-6.2-sol
+    --effort high --method both`; use `--backend ollama` for a local model
   - Supports gender-specific translations for Player1
-  - Handles `_unused_tra_lines.csv` with batch translation (10 lines per request)
+  - Also translates categorized text CSVs and the legacy `_unused_tra_lines.csv`
   - Uses `actors.csv` for character information
   - Uses `dict.csv` for translation dictionary with context
   - Dictionary features: word boundaries, prioritizes longer phrases, supports multiple translations with context
@@ -99,9 +100,28 @@ Scripts automatically detect delimiters (~~ or "") and preserve formatting.
 
 ## Virtual Environment
 
-A virtual environment exists in `venv/` directory. Activate with:
+The virtual environment is in `venv/` (ignored by git, so create it on each machine).
+
 ```bash
-source venv/bin/activate
+source venv/bin/activate          # Linux/macOS
+```
+```powershell
+venv\Scripts\Activate.ps1         # Windows PowerShell
+$env:PYTHONUTF8 = '1'             # required on Windows: Cyrillic text fails without it
+```
+
+On Windows, use `python` instead of `python3`. Setup and package list:
+`tra_files_llm_translating/README.md`, "Preparation".
+
+## Mod Translation Workflow and Tests
+
+The dialogue scripts are in `tra_files_llm_translating/`. Before translating a mod, read
+`SESSION_HANDOFF.md` (current state) and `README.md` (seven-step workflow) there.
+Keep the handoff current by replacing outdated text, not by appending a log.
+
+Run the offline tests from the repository root:
+```bash
+python -m unittest discover -s tra_files_llm_translating/tests -q
 ```
 
 ## File Encoding

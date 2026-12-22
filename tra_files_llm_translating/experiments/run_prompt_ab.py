@@ -106,8 +106,8 @@ def main():
     manifest = dict(status='running', started_utc=now(), settings=dict(vars(args), think=think), model=model,
                     prompts=PROMPTS, female_noun_rule=FEMALE_NOUN_RULE, completed=[],
                     ollama_version=client.get('/api/version'),
-                    git_head=subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=REPO, text=True).strip(),
-                    working_tree_diff=subprocess.check_output(['git', 'diff'], cwd=REPO, text=True),
+                    git_head=subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=REPO, encoding='utf-8').strip(),
+                    working_tree_diff=subprocess.check_output(['git', 'diff'], cwd=REPO, encoding='utf-8'),
                     sha256={str(p.relative_to(REPO)): hashlib.sha256(p.read_bytes()).hexdigest() for p in files})
     print(f'RESULTS: {out}', flush=True)
     save(out, manifest)

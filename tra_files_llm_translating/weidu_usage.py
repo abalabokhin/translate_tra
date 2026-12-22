@@ -126,6 +126,18 @@ def strings_after(tokens, index):
     return values, index
 
 
+def resolve_path(path):
+    """Path.resolve(), keeping WeiDU's virtual '...' folder, which Windows drops."""
+    path = Path(path)
+    if '...' not in path.parts:
+        return path.resolve()
+    index = path.parts.index('...')
+    resolved = Path(*path.parts[:index]).resolve() / '...'
+    for part in path.parts[index + 1:]:
+        resolved = resolved.parent if part == '..' else resolved / part
+    return resolved
+
+
 def case_path(path):
     """Resolve existing paths without depending on filesystem case sensitivity."""
     path = Path(path).absolute()
@@ -137,7 +149,8 @@ def case_path(path):
         if part == '.':
             continue
         exact = current / part
-        if exact.exists():
+        # Windows strips trailing dots, so WeiDU's virtual '...' folder appears to exist there.
+        if part.strip('. ') and exact.exists():
             current = exact
             continue
         if not current.is_dir():
@@ -148,7 +161,7 @@ def case_path(path):
         if not matches:
             return None
         current = matches[0]
-    return current.resolve()
+    return resolve_path(current)
 
 
 def case_glob(base, pattern):
@@ -287,7 +300,7 @@ class WeiduUsage:
         return list(reversed(dict.fromkeys(reversed(paths))))
 
     def put_virtual(self, path, text):
-        path = Path(path).resolve()
+        path = resolve_path(path)
         self.virtual_files[path] = text
         self._virtual_index[str(path).casefold()] = path
         self._tokens.pop(path, None)
@@ -644,7 +657,7 @@ class WeiduUsage:
         """
         source = Path(source)
         if source not in self._source_paths:
-            self._source_paths[source] = source.resolve()
+            self._source_paths[source] = resolve_path(source)
         source = self._source_paths[source]
         corresponding = self.matching_table(source) if source.suffix.lower() in {'.d', '.baf'} else None
         if corresponding and number in self.table(corresponding):
@@ -839,7 +852,7 @@ class WeiduUsage:
             for path in files:
                 if path.suffix.casefold() not in {'.d', '.baf'}:
                     continue
-                path = path.resolve()
+                path = resolve_path(path)
                 self.compilation_units[path].add(unit)
                 if path.suffix.casefold() == '.baf':
                     # Later EXTEND_* can read a script compiled earlier in the
@@ -942,7 +955,7 @@ class WeiduUsage:
         return decision
 
     def scan_script(self, path, fallbacks, stack=(), conditional=False, fragment=None, resource_context=()):
-        path = path.resolve()
+        path = resolve_path(path)
         fallbacks = self.fallback_stack(fallbacks)
         if fragment is None and path.suffix.casefold() in {'.d', '.baf'}:
             self.compile_sources([str(path)], path, fallbacks)
@@ -1376,7 +1389,7 @@ class WeiduUsage:
                             self._paths.clear()
                 elif command == 'MKDIR' and i + 1 < len(tokens):
                     name = self.expand(tokens[i + 1].value)
-                    self.virtual_directories.add((self.tp2.parent / name).resolve())
+                    self.virtual_directories.add(resolve_path(self.tp2.parent / name))
                 elif command == 'COPY':
                     start = i + 1
                     while start < len(tokens) and tokens[start].value in {'-', '+'}:
@@ -1388,7 +1401,7 @@ class WeiduUsage:
                         originals = self.paths(values[pair], path)
                         for original in originals:
                             target = self.expand(values[pair + 1])
-                            logical = (self.tp2.parent / target).resolve()
+                            logical = resolve_path(self.tp2.parent / target)
                             if not original.is_dir() and (logical in self.virtual_directories or target.casefold() == 'override'):
                                 target = target.rstrip('/') + '/' + original.name
                             self.add_copy_alias(target, original)
@@ -1559,10 +1572,10 @@ def audit(root, output, source_language='english'):
         except (OSError, ValueError, UnicodeError) as exc:
             reports.append({'tp2': str(path), 'complete': False, 'error': str(exc)})
         # Keep completed cases inspectable during long source-tree audits.
-        Path(output).write_text(json.dumps(reports, ensure_ascii=False, indent=2) + '\n')
+        Path(output).write_text(json.dumps(reports, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         if len(reports) % 25 == 0:
             print(f'Audited {len(reports)} TP2 files...', flush=True)
-    Path(output).write_text(json.dumps(reports, ensure_ascii=False, indent=2) + '\n')
+    Path(output).write_text(json.dumps(reports, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     complete = sum(r['complete'] for r in reports)
     helpers = sum(r.get('skip_reason') == 'not_a_localized_installer' for r in reports)
     unavailable = sum(r.get('skip_reason') in {'no_selected_language', 'selected_language_files_absent'}
