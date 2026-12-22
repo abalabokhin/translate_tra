@@ -735,6 +735,22 @@ class WeiduUsage:
                 if tokens[i + 2].kind == 'ref':
                     contexts[i + 2] = {'command': command, 'slot': tokens[i + 1].value,
                                        'resources': list(resources)}
+            elif command == 'ADD_KIT':
+                # Table rows, then SAY lowercase name, SAY mixed-case name, SAY description.
+                slots = iter(('LOWER', 'MIXED', 'HELP'))
+                j = i + 2
+                while j < len(tokens):
+                    if tokens[j].kind == 'string':
+                        j += 1
+                    elif tokens[j].value.upper() == 'SAY' and j + 1 < len(tokens):
+                        slot = next(slots, None)
+                        if slot is None:
+                            break
+                        if tokens[j + 1].kind == 'ref':
+                            contexts[j + 1] = {'command': command, 'slot': slot, 'resources': []}
+                        j += 2
+                    else:
+                        break
             elif command in {'STRING_SET', 'STRING_SET_EVALUATE'}:
                 for j in range(i + 1, min(i + 5, len(tokens))):
                     if tokens[j].kind == 'ref':

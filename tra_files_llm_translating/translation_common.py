@@ -14,7 +14,9 @@ DIALOGUE_COLUMNS = ['Actor', 'Line_ID', 'Predecessors', 'Dialogue_Text',
                     'TRA_Reference', 'Additional_Info']
 TRANSLATION_COLUMNS = ['Russian_Male', 'Russian_Female']
 DEFAULT_MECHANICS_DICTIONARY = Path(__file__).resolve().with_name('mechanics_dict.csv')
+ENGINE_TAGS_FILE = Path(__file__).resolve().with_name('engine_tags.csv')
 SPELL_NAME_SCOPE = 'spell_name'
+QUOTE_CHARACTERS = '\"«»“”„'
 RUSSIAN_TITLE_QUOTES = re.compile(r'«([^«»\r\n]+)»')
 TITLE_QUOTE_PAIRS = {'"': '"', '«': '»', '“': '”', '„': '”'}
 # Engine substitutions, printf substitutions, literal escapes and colour controls.
@@ -38,6 +40,7 @@ PLAYER1_TOKENS = {
     '<PRO_HIMHER>': ('him', 'her'),
     '<PRO_MANWOMAN>': ('man', 'woman'),
     '<PRO_SONDAUGHTER>': ('son', 'daughter'),
+    '<PRO_MASTERMISTRESS>': ('master', 'mistress'),
 }
 PLAYER1_TOKEN_PATTERN = re.compile('|'.join(map(re.escape, PLAYER1_TOKENS)), re.IGNORECASE | re.ASCII)
 
@@ -45,6 +48,37 @@ PLAYER1_TOKEN_PATTERN = re.compile('|'.join(map(re.escape, PLAYER1_TOKENS)), re.
 def expand_player1_tokens(text, *, female=False):
     """Expand only known Player1 tags in an English source variant."""
     return PLAYER1_TOKEN_PATTERN.sub(lambda match: PLAYER1_TOKENS[match[0].upper()][female], text)
+
+
+@lru_cache(maxsize=1)
+def engine_tags():
+    """Known runtime substitutions by upper-case tag, except the expanded Player1 gender tags."""
+    return {f"<{row['Tag']}>": row for row in read_csv(ENGINE_TAGS_FILE, ['Tag', 'Droppable'])[1]}
+
+
+def describe_engine_tags(*texts):
+    """Explain each known tag present in the texts, for the translation request."""
+    notes = {}
+    for tag in TOKEN_PATTERN.findall('\n'.join(texts)):
+        row = engine_tags().get(tag.upper())
+        if row:
+            values = f"; значения: {row['Russian_Values']}" if row['Russian_Values'] else ''
+            advice = f"; {row['Advice']}" if row['Advice'] else ''
+            notes[tag] = f"{row['Meaning']}{values}{advice}; " + (
+                f"не оставляй: перефразируй без тега или замени на <{row['Replacement']}>" if row['Replacement']
+                else 'можно опустить' if row['Droppable'] else 'обязательно сохранить')
+    return notes
+
+
+def _changed_tokens(source, translated):
+    """Lost and added tokens; an allowed replacement of a tag counts only as a loss."""
+    source, translated = Counter(TOKEN_PATTERN.findall(source)), Counter(TOKEN_PATTERN.findall(translated))
+    lost, added = source - translated, translated - source
+    for tag, count in lost.items():
+        replacement = engine_tags().get(tag.upper(), {}).get('Replacement')
+        if replacement:
+            added[f'<{replacement}>'] -= count
+    return lost, +added
 
 
 @lru_cache(maxsize=8)
@@ -68,6 +102,30 @@ def match_spell_names(text, mechanics_dict_file=DEFAULT_MECHANICS_DICTIONARY):
     return [(m[0], names[m[0]]) for m in pattern.finditer(text)] if pattern else []
 
 
+def _quote_layouts(source, translated):
+    """Leave out item statistics, which may adopt the reference's quotation style."""
+    if statistics_section(source) is not None:
+        translated_parts = statistics_parts(translated)
+        if translated_parts is not None:
+            return statistics_parts(source)[0], translated_parts[0]
+    return source, translated
+
+
+def _extra_quotes(source, translated):
+    return sum(translated.count(c) - source.count(c) for c in QUOTE_CHARACTERS)
+
+
+def review_reasons(source, translated, *, female=False, mechanics_dict_file=DEFAULT_MECHANICS_DICTIONARY):
+    """Accepted changes in a valid translation that a person should check."""
+    source = expand_player1_tokens(source, female=female)
+    reasons = [f'dropped or replaced {tag}' for tag in _changed_tokens(source, translated)[0]]
+    source, translated = _quote_layouts(source, translated)
+    extra = _extra_quotes(source, translated)
+    if extra > 0 and extra // 2 > _added_spell_title_quotes(source, translated, mechanics_dict_file):
+        reasons.append('added quotation marks')
+    return reasons
+
+
 def _added_spell_title_quotes(source, translated, mechanics_dict_file):
     names, pattern = _spell_name_index(Path(mechanics_dict_file))
     if pattern is None:
@@ -86,41 +144,47 @@ def _added_spell_title_quotes(source, translated, mechanics_dict_file):
     return min(unquoted, sum(((matched & quoted) - existing).values()))
 
 
-def validate_translation(source, translated, label='translation', *, female=False, allow_legacy=False,
-                         mechanics_dict_file=DEFAULT_MECHANICS_DICTIONARY):
+def validate_translation(source, translated, label='translation', *, female=False, allow_legacy=False):
     """Validate new text against its expanded source, or old exports against the original."""
     if not (allow_legacy and isinstance(translated, str) and PLAYER1_TOKEN_PATTERN.search(translated)):
         source = expand_player1_tokens(source, female=female)
-    validate_text(source, translated, label, mechanics_dict_file=mechanics_dict_file)
+    validate_text(source, translated, label)
+    if not allow_legacy:
+        for tag in TOKEN_PATTERN.findall(translated):
+            if engine_tags().get(tag.upper(), {}).get('Replacement'):
+                raise ValueError(f'{label}: {tag} has different Russian values across games and must not be kept')
 
 
-def validate_text(source, translated, label='translation', *, mechanics_dict_file=DEFAULT_MECHANICS_DICTIONARY):
+def validate_text(source, translated, label='translation'):
     if not isinstance(translated, str):
         raise ValueError(f'{label}: expected a string')
     if bool(source.strip()) != bool(translated.strip()):
         raise ValueError(f'{label}: empty/nonempty text does not match the source')
-    if Counter(TOKEN_PATTERN.findall(source)) != Counter(TOKEN_PATTERN.findall(translated)):
+    # Russian often cannot fit an uninflected name, race, gender or time of day.
+    lost, added = _changed_tokens(source, translated)
+    if added or any(not engine_tags().get(tag.upper(), {}).get('Droppable') for tag in lost):
         raise ValueError(f'{label}: engine placeholders or formatting tokens changed')
-    source_layout, translated_layout = source, translated
     if statistics_section(source) is not None:
         original_parts, translated_parts = statistics_parts(source), statistics_parts(translated)
         if translated_parts is None:
             raise ValueError(f'{label}: item statistics heading is missing')
         if statistics_numbers(original_parts[1]) != statistics_numbers(translated_parts[1]):
             raise ValueError(f'{label}: item statistics numbers, signs, percentages or dice changed')
-        # Statistics can adopt reference spacing/quotes. Narrative keeps the
-        # existing formatting checks; engine tokens are still checked globally.
-        source_layout, translated_layout = original_parts[0], translated_parts[0]
+    # Statistics can adopt reference spacing/quotes. Narrative keeps the
+    # existing formatting checks; engine tokens are still checked globally.
+    source_layout, translated_layout = _quote_layouts(source, translated)
     for marker in ('\n', '*', '[', ']'):
         a, b = (source_layout, translated_layout) if marker == '\n' else (source, translated)
         if a.count(marker) != b.count(marker):
             raise ValueError(f'{label}: changed number of {marker!r} markers')
-    quote_chars = '\"«»“”„'
-    extra = sum(translated_layout.count(c) - source_layout.count(c) for c in quote_chars)
+    extra = _extra_quotes(source_layout, translated_layout)
     if not extra:
         return
+    # Russian puts names and words in «guillemets» where English has no quotes.
+    # Accept added complete pairs; lost or unpaired quotation marks are errors.
     if extra > 0 and extra % 2 == 0:
-        if extra // 2 <= _added_spell_title_quotes(source_layout, translated_layout, mechanics_dict_file):
+        added = len(RUSSIAN_TITLE_QUOTES.findall(translated_layout)) - len(RUSSIAN_TITLE_QUOTES.findall(source_layout))
+        if extra // 2 <= added:
             return
     raise ValueError(f'{label}: changed number of quotation marks')
 

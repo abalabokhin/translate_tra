@@ -15,8 +15,8 @@ SCRIPTS = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SCRIPTS))
 
 from translate_dialogs import DialogTranslator, TRANSLATION_RULES
-from translation_common import (DIALOGUE_COLUMNS, TRANSLATION_COLUMNS, read_csv,
-                                validate_text, write_csv)
+from translation_common import (DIALOGUE_COLUMNS, TRANSLATION_COLUMNS, describe_engine_tags, read_csv,
+                                review_reasons, validate_text, validate_translation, write_csv)
 from tra_format import parse_tra, replace_entry
 from update_tra_from_csv import TraUpdater
 
@@ -106,7 +106,7 @@ class PipelineTests(unittest.TestCase):
                                  f'@1 = ~{male}~ [M] ~{female}~ [F]\n'
                                  '@2 = ~Да, господин. <PRO_CUSTOM>~ ~~\n')
                 rows = translator._read_csv_content(self.source / 'dialogue.csv')
-                for invalid in (male.replace('<MALEFEMALE>', 'мужчина'), male + ' <PRO_MALEFEMALE>'):
+                for invalid in (male.replace('<MALEFEMALE>', '<HESHE>'), male + ' <PRO_MALEFEMALE>'):
                     with self.assertRaisesRegex(ValueError, 'tokens'):
                         translator._parse_translation(json.dumps({'translations': {
                             '1': invalid, '2': 'Да, господин. <PRO_CUSTOM>'}}), rows)
@@ -373,7 +373,7 @@ class PipelineTests(unittest.TestCase):
     def test_invalid_ids_types_tokens_and_duplicate_json_keys_are_rejected(self):
         rows = [DIALOGUE_COLUMNS, ['NPC','x','','Hi <PLAYER1>','@1','TRA:test.tra:@1']]
         invalid = ['{"translations":{"2":"Привет <PLAYER1>"}}',
-                   '{"translations":{"1":"Привет"}}',
+                   '{"translations":{"1":"Привет <PLAYER2>"}}',
                    '{"translations":{"1":42}}',
                    '{"translations":{"1":""}}',
                    '{"translations":{"1":"<PLAYER1>","1":"<PLAYER1>"}}',
@@ -382,7 +382,7 @@ class PipelineTests(unittest.TestCase):
             with self.subTest(text=text), self.assertRaises(ValueError):
                 DialogTranslator._parse_translation(text, rows)
         with self.assertRaises(ValueError):
-            validate_text('<PLAYER1> <PLAYER1>', '<PLAYER1>')
+            validate_text('<AMOUNT> <AMOUNT>', '<AMOUNT>')
         with self.assertRaises(ValueError):
             validate_text('a\nb', 'a b')
 
@@ -400,15 +400,78 @@ class PipelineTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     validate_text('Value: ' + token, 'Значение')
 
-    def test_added_title_and_interjection_quotes_are_rejected(self):
-        for source, translated, extra_quotes in (
-                ('The Ink Gallery', 'Чернильная галерея', '«Чернильная галерея»'),
-                ('"The loudest of huzzahs!"', '"Громче всего звучали крики ура!"',
-                 '"Громче всего звучали крики «ура»!"')):
-            with self.subTest(source=source):
+    def test_added_guillemet_pairs_are_accepted_but_lost_or_unpaired_quotes_are_rejected(self):
+        for source, translated in (
+                ('The Ink Gallery', '«Чернильная галерея»'),
+                ('"The loudest of huzzahs!"', '"Громче всего звучали крики «ура»!"'),
+                ('"The loudest of huzzahs!"', '«Громче всего звучали крики «ура»!»'),
+                ('HANSHA: Works like Hansha.', '«Ханся»: действует как «Ханся».')):
+            with self.subTest(translated=translated):
                 validate_text(source, translated)
+        for source, translated in (
+                ('"Stop!" he said.', 'Он велел остановиться.'),
+                ('"Stop!" he said.', '«Стой! — сказал он.'),
+                ('Stop!', '«Стой!'),
+                ('Stop!', '»Стой!«'),
+                ('Stop!', '"Стой!"'),
+                ('"Stop!" he said.', '«Стой!» — «сказал он.')):
+            with self.subTest(translated=translated):
                 with self.assertRaisesRegex(ValueError, 'quotation marks'):
-                    validate_text(source, extra_quotes)
+                    validate_text(source, translated)
+
+    def test_engine_tags_may_be_dropped_or_replaced_only_as_the_tag_list_allows(self):
+        for source, translated, reasons in (
+                ('Good <DAYNIGHT> to you, <SIRMAAM>.', 'Всего доброго, <SIRMAAM>.', ['dropped or replaced <DAYNIGHT>']),
+                ('Be my <SONDAUGHTER>.', 'Ты мне как <SONDAUGHTER>.', []),
+                ('A scary <MANWOMAN>!', 'Какой ужас!', ['dropped or replaced <MANWOMAN>']),
+                ('I see a <MANWOMAN>.', 'Это <MALEFEMALE>.', ['dropped or replaced <MANWOMAN>']),
+                ('I am my own <PRO_MASTERMISTRESS>.', 'Я сам себе хозяин.', [])):
+            with self.subTest(translated=translated):
+                validate_translation(source, translated)
+                self.assertEqual(review_reasons(source, translated), reasons)
+        for source, translated in (
+                ('Takes <AMOUNT> damage.', 'Получает урон.'),
+                ('Hello, <CUSTOM>.', 'Привет.'),
+                ('Hello.', 'Привет, <CHARNAME>.'),
+                ('Hello, <RACE>.', 'Привет, <MALEFEMALE>.'),
+                ('A <MANWOMAN>.', '<MALEFEMALE> и <MALEFEMALE>.'),
+                ('A scary <MANWOMAN>!', 'Ужас, <MANWOMAN>!')):
+            with self.subTest(translated=translated):
+                with self.assertRaises(ValueError):
+                    validate_translation(source, translated)
+        validate_translation('A <MANWOMAN>!', '<MANWOMAN>!', allow_legacy=True)
+        self.assertEqual(describe_engine_tags('Hello.'), {})
+
+    def test_request_explains_the_tags_on_each_line(self):
+        rows = [DIALOGUE_COLUMNS,
+                ['NPC', '1', '', 'Good <DAYNIGHTALL>, <GABBER>.', '@1', 'TRA:test.tra:@1'],
+                ['NPC', '2', '', 'Hello, <PRO_SIRMAAM>.', '@2', 'TRA:test.tra:@2']]
+        content = io.StringIO()
+        csv.writer(content).writerows(rows)
+        prompt, _ = self.translator()._both_request(content.getvalue(), rows, '', '')
+        tagged, plain = json.loads(prompt)['dialogue']
+        self.assertEqual(set(tagged['engine_tags']), {'<DAYNIGHTALL>', '<GABBER>'})
+        self.assertIn('утро / полдень / вечер / ночь', tagged['engine_tags']['<DAYNIGHTALL>'])
+        self.assertNotIn('engine_tags', plain)
+
+    def test_added_quotes_are_listed_for_review_except_glossary_spell_titles(self):
+        source = self.dialogue([
+            ['NPC', '1', '', 'Visit the Ink Gallery.', '@1', 'TRA:test.tra:@1'],
+            ['NPC', '2', '', 'Cast Web.', '@2', 'TRA:test.tra:@2'],
+            ['NPC', '3', '', '"Stop!"', '@3', 'TRA:test.tra:@3']])
+        translator = self.translator(method='both')
+        texts = {'1': 'Загляни в «Чернильную галерею».', '2': 'Сотвори «Паутина».', '3': '«Стой!»'}
+        with patch.object(translator, '_call_model', return_value=json.dumps({'translations': {
+                line: {'male': text, 'female': text} for line, text in texts.items()}})):
+            translator.translate_dialog_file(source)
+        path = self.target / f'{source.stem}.wording_review.txt'
+        review = path.read_text(encoding='utf-8')
+        self.assertIn('TRA:test.tra:@1', review)
+        self.assertIn('female Player1 (added quotation marks): Загляни в «Чернильную галерею».', review)
+        self.assertNotIn('@2', review)
+        self.assertNotIn('@3', review)
+        translator._forget_rejected(source)
+        self.assertFalse(path.exists())
 
     def test_invalid_female_response_does_not_export_or_retry(self):
         self.dialogue()
@@ -494,7 +557,7 @@ class PipelineTests(unittest.TestCase):
         rows = [
             DIALOGUE_COLUMNS + ['Text_Type'],
             ['NPC', '1', '', 'She knows ancient Lore.', '', '', 'dialogue'],
-            ['NARRATOR', '2', '', 'Ancient Lore.\nSTATISTICS:\nWeight: 1', '', '', 'item_description'],
+            ['NARRATOR', '2', '', 'Ancient Lore.\nSTATISTICS:\nOrigin: unknown', '', '', 'item_description'],
             ['NARRATOR', '3', '', 'Ancient Lore.\nSTATISTICS:\nmissile damage resistance: +5%',
              '', '', 'item_description'],
         ]
@@ -508,6 +571,21 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(scoped['scope'], 'item STATISTICS block only')
         self.assertIn('Сопротивление метательному урону', scoped['terms'])
         self.assertNotIn('Знание легенд', scoped['terms'])
+
+    def test_mechanics_glossary_gives_class_terms_to_kits_but_not_dialogue(self):
+        translator = self.translator(item_templates=False)
+        text = 'Fighters are warriors, unlike a Cleric or a Ranger.'
+        rows = [DIALOGUE_COLUMNS + ['Text_Type']] + [
+            ['NARRATOR', str(i), '', text, '', '', text_type]
+            for i, text_type in enumerate(('dialogue', 'kit_name', 'kit_description'), 1)]
+        content = io.StringIO()
+        csv.writer(content).writerows(rows)
+        data = json.loads(translator._create_translation_prompt(content.getvalue(), 'male', '', ''))
+        dialogue, *kits = data['dialogue']
+        self.assertNotIn('mechanics_glossary', dialogue)
+        for kit in kits:
+            for russian in ('боец', 'воин', 'священник', 'следопыт'):
+                self.assertIn(f'translated as "{russian}"', kit['mechanics_glossary']['terms'])
 
     def test_spell_mechanics_glossary_follows_the_english_variant(self):
         glossary = self.root / 'mechanics.csv'
@@ -562,6 +640,7 @@ class PipelineTests(unittest.TestCase):
         updater.update_all_tra_files()
         self.assertIn(translated['1'], (self.output / 'test.tra').read_text(encoding='utf-8'))
 
+        self.assertEqual(review_reasons('Cast Web near the web.', translated['1']), [])
         for english, russian in (
             ('The web is dusty.', '«Паутина» покрыта пылью.'),
             ('Cast Web.', 'Сотвори «Чужое заклинание».'),
@@ -570,8 +649,8 @@ class PipelineTests(unittest.TestCase):
             ('Cast "Web".', 'Сотвори «Паутина» у «Паутина».'),
         ):
             with self.subTest(english=english, russian=russian):
-                with self.assertRaisesRegex(ValueError, 'changed number of quotation marks'):
-                    validate_text(english, russian)
+                validate_text(english, russian)
+                self.assertEqual(review_reasons(english, russian), ['added quotation marks'])
 
     def test_tra_import_after_two_json_passes(self):
         self.dialogue([['NPC','1','','You returned!','@1','TRA:test.tra:@1']])
@@ -755,8 +834,8 @@ class PipelineTests(unittest.TestCase):
         cases = [
             ('changed male source', {'Dialogue_Text': 'Hello!'}, 'source text differs'),
             ('changed female source', {'Source_Female_Text': 'Welcome!'}, 'source text differs'),
-            ('invalid male tokens', {'Russian_Male': 'Привет!'}, 'reused male'),
-            ('invalid female tokens', {'Russian_Female': 'Привет!'}, 'reused female'),
+            ('invalid male tokens', {'Russian_Male': 'Привет, <GABBER>!'}, 'reused male'),
+            ('invalid female tokens', {'Russian_Female': 'Привет, <GABBER>!'}, 'reused female'),
         ]
         for label, changes, error in cases:
             with self.subTest(label=label):

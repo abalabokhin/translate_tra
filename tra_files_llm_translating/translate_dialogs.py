@@ -23,8 +23,8 @@ from find_closest_item import (DEFAULT_ENGLISH, DEFAULT_RUSSIAN, ITEM_INSTRUCTIO
 from find_closest_spell import SPELL_INSTRUCTION, SpellTemplateIndex, spell_header
 
 from translation_common import (DEFAULT_MECHANICS_DICTIONARY, DIALOGUE_COLUMNS, SPELL_NAME_SCOPE,
-                                TRANSLATION_COLUMNS, expand_player1_tokens, female_source,
-                                existing_russian, is_read_only, match_spell_names, merge_dialogue_rows, parse_reference, read_csv,
+                                TRANSLATION_COLUMNS, describe_engine_tags, expand_player1_tokens, female_source,
+                                existing_russian, is_read_only, match_spell_names, merge_dialogue_rows, parse_reference, read_csv, review_reasons,
                                 strict_json, translation_reference, validate_translation, write_csv)
 
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -101,8 +101,8 @@ Do not neutralize journal first-person narration just because it is standalone t
 Preserve the source viewpoint; do not introduce "I" into a journal entry that has no first-person narration.
 Infer who each line addresses from the speakers and predecessor links; if it is genuinely unclear,
 prefer wording that does not mark the addressee's gender.
-Preserve every engine token, formatting code and literal escape exactly, including case and
-occurrence count: <PLAYER1>, <CHARNAME>, <MALEFEMALE>, %variables%, etc. Keep line breaks,
+Preserve every formatting code, literal escape, %variable% and engine tag exactly, including case
+and occurrence count, except as the engine tag rules below allow. Keep line breaks,
 quotation marks, asterisks and brackets; translate the words inside stage directions.
 The English input already expands known Player1 gender tokens for each variant. Translate
 their meaning as part of the sentence, using the Russian case and agreement that fit.
@@ -110,8 +110,18 @@ When man/woman or he/she only marks gender, express it through existing Russian 
 or rephrase naturally, e.g. "The woman who defeated him" after "You're the heroine" can
 become "Это ты его победила". Keep explicit distinctions when they convey meaning or voice,
 e.g. the contempt in "Worthless male/female!" or the kinship in "son/daughter".
-Any engine token still present in the English, including bare gender tags such as <MALEFEMALE>
-and <HESHE>, stays verbatim. Those tags can refer to an actor other than Player1.
+The game replaces any <TAG> still present in the English with a fixed word when the line is shown.
+engine_tags on the line says what each known tag stands for, its Russian values and whether it may
+be dropped. The inserted word is never inflected: it always appears in the nominative singular
+(именительный падеж). Keep a tag only where Russian grammar needs exactly that form and no
+adjective, participle, pronoun or verb in the sentence has to agree with its unknown gender:
+"I would like you to be my <SONDAUGHTER>." can become "Ты мне как <SONDAUGHTER>.".
+Otherwise, if the tag may be dropped, rephrase naturally without it and keep the meaning:
+"Хотелось бы мне, чтобы мои дети походили на тебя."; "Good <DAYNIGHT> to you" → "Всего доброго".
+Keep names such as <CHARNAME>, <GABBER> and <PLAYER1> whenever the nominative or an address fits;
+rephrase first, and drop a name only as a last resort. Never replace a tag with one of its possible
+values and never add a tag, except the replacement that a tag's explanation names. Tags that may not be dropped, and tags without an explanation, stay
+exactly as written; build the sentence so that the nominative fits.
 Outside item STATISTICS sections, preserve the source's quotation marks except for spell titles
 listed in spell_names for english, or spell_names_female when english_female differs. When a
 matched term names the spell, use its listed Russian title in «guillemets», even if the English
@@ -235,7 +245,10 @@ class DialogTranslator:
                 for english_title, (russian, context) in spell_names
             }
         statistics = statistics_section(english)
-        if line.get('text_type', '').strip().casefold().startswith('spell_') or spell_header(english):
+        text_type = line.get('text_type', '').strip().casefold()
+        if text_type.startswith('kit_'):
+            text, scope = english, 'class and kit terms used as game mechanics'
+        elif text_type.startswith('spell_') or spell_header(english):
             text, scope = english, 'spell terms used as game mechanics'
         elif statistics is not None:
             text, scope = statistics, 'item STATISTICS block only'
@@ -535,6 +548,9 @@ class DialogTranslator:
                 line['existing_russian'] = existing_russian(source, female)
                 dialogue.append(line)
                 continue
+            tags = describe_engine_tags(line['english'])
+            if tags:
+                line['engine_tags'] = tags
             self._add_reference_template(line)
             self._add_mechanics_glossary(line)
             if journal:
@@ -625,6 +641,31 @@ class DialogTranslator:
             print(f"  WARNING: strings shared by speakers of different genders; check "
                   f"{self._shared_strings_review_path(csv_file)}", flush=True)
 
+    def _wording_review_path(self, csv_file: Path) -> Path:
+        return self.target_folder / f"{csv_file.stem}.wording_review.txt"
+
+    def _write_wording_review(self, csv_file: Path, rows, male, female):
+        """List accepted translations that add quotation marks or drop an engine tag."""
+        entries = []
+        for i, row in enumerate(rows[1:], 1):
+            source = dict(zip(rows[0], row))
+            if is_read_only(source):
+                continue
+            flagged = []
+            for gender, english, text in (('male', row[3], male[str(i)]),
+                                          ('female', female_source(source, row[3]), female[str(i)])):
+                reasons = review_reasons(english, text, female=gender == 'female',
+                                         mechanics_dict_file=self.mechanics_dict_file)
+                if reasons:
+                    flagged.append((gender, '; '.join(reasons), text))
+            if flagged:
+                entries.append(f"{row[5]}\n  English: {row[3]}")
+                entries += [f"  {gender} Player1 ({reasons}): {text}" for gender, reasons, text in flagged]
+        if entries:
+            self._wording_review_path(csv_file).write_text('\n'.join(entries) + '\n', encoding='utf-8')
+            print(f"  WARNING: translation adds quotation marks or drops a tag; check "
+                  f"{self._wording_review_path(csv_file)}", flush=True)
+
     @staticmethod
     def _editable_ids(rows):
         return [str(i) for i, row in enumerate(rows[1:], 1) if not is_read_only(dict(zip(rows[0], row)))]
@@ -645,8 +686,7 @@ class DialogTranslator:
                     'required': ids, 'properties': {i: {'type': 'string'} for i in ids}}}}
 
     @staticmethod
-    def _parse_translation(translation_text, rows, female=False, *,
-                           mechanics_dict_file=DEFAULT_MECHANICS_DICTIONARY):
+    def _parse_translation(translation_text, rows, female=False):
         result = strict_json(translation_text)
         if not isinstance(result, dict) or set(result) != {'translations'}:
             raise ValueError('Expected one JSON object containing only translations')
@@ -662,8 +702,7 @@ class DialogTranslator:
                 values[str(i)] = existing_russian(source, female)
                 continue
             text = female_source(source, row[3]) if female else row[3]
-            validate_translation(text, values[str(i)], f'line {i}', female=female,
-                                 mechanics_dict_file=mechanics_dict_file)
+            validate_translation(text, values[str(i)], f'line {i}', female=female)
         return values
 
     def _both_request(self, csv_content, rows, actor_info, dict_context, standalone=False):
@@ -693,6 +732,9 @@ class DialogTranslator:
             line['english_female'] = expand_player1_tokens(
                 female_source(source, row[3]), female=True)
             if not is_read_only(source) and line['english_female'] != line['english']:
+                tags = describe_engine_tags(line['english'], line['english_female'])
+                if tags:
+                    line['engine_tags'] = tags
                 self._add_reference_template(line, '_female')
                 self._add_mechanics_glossary(line, '_female')
             speakers = line['speaker'] if isinstance(line['speaker'], list) else [line['speaker']]
@@ -723,7 +765,7 @@ class DialogTranslator:
         return json.dumps(data, ensure_ascii=False), schema
 
     @staticmethod
-    def _parse_both(translation_text, rows, *, mechanics_dict_file=DEFAULT_MECHANICS_DICTIONARY):
+    def _parse_both(translation_text, rows):
         data = strict_json(translation_text)
         if not isinstance(data, dict) or set(data) != {'translations'}:
             raise ValueError('Expected only translations')
@@ -742,7 +784,7 @@ class DialogTranslator:
             payload = {'translations': {key: pair[gender] for key, pair in values.items()
                                        if gender != 'female' or key not in empty}}
             result[gender] = DialogTranslator._parse_translation(
-                json.dumps(payload), rows, female=gender == 'female', mechanics_dict_file=mechanics_dict_file)
+                json.dumps(payload), rows, female=gender == 'female')
         return result['male'], result['female']
 
     def _translate_rows(self, csv_content, rows, actor_info, dict_context, csv_file, standalone=False):
@@ -751,7 +793,7 @@ class DialogTranslator:
             prompt, schema = self._both_request(csv_content, rows, actor_info, dict_context, standalone)
             reply = self._call_model(prompt, schema, csv_file, 'both')
             try:
-                return self._parse_both(reply, rows, mechanics_dict_file=self.mechanics_dict_file)
+                return self._parse_both(reply, rows)
             except ValueError as exc:
                 raw = self.target_folder / f'{csv_file.stem}.both.rejected.txt'
                 raw.write_text(reply, encoding='utf-8')
@@ -785,12 +827,12 @@ class DialogTranslator:
             self._rejected_path(csv_file, female).unlink(missing_ok=True)
         (self.target_folder / f'{csv_file.stem}.both.rejected.txt').unlink(missing_ok=True)
         self._shared_strings_review_path(csv_file).unlink(missing_ok=True)
+        self._wording_review_path(csv_file).unlink(missing_ok=True)
 
     def _parse_or_keep(self, translation_text, rows, csv_file: Path, female=False):
         """Validate a reply; on failure keep the raw reply for diagnosis (no retry)."""
         try:
-            return self._parse_translation(translation_text, rows, female=female,
-                                           mechanics_dict_file=self.mechanics_dict_file)
+            return self._parse_translation(translation_text, rows, female=female)
         except ValueError as exc:
             raw = self._rejected_path(csv_file, female)
             try:
@@ -855,12 +897,13 @@ class DialogTranslator:
                 if pair != original:
                     raise ValueError(f'{csv_file}: source text differs from existing translation in {origin}')
                 validate_translation(pair[0], old_male, f'{origin} reused male {row[5]}',
-                                     allow_legacy=True, mechanics_dict_file=self.mechanics_dict_file)
+                                     allow_legacy=True)
                 validate_translation(pair[1], old_female, f'{origin} reused female {row[5]}',
-                                     female=True, allow_legacy=True, mechanics_dict_file=self.mechanics_dict_file)
+                                     female=True, allow_legacy=True)
                 male[str(i)], female[str(i)] = old_male, old_female
             self._save_translation_result(male, self.target_folder / csv_file.name, rows, female)
             self._write_shared_strings_review(csv_file, rows, male, female)
+            self._write_wording_review(csv_file, rows, male, female)
             print('  Reused established TRA translations; no model request needed.', flush=True)
             return
         # A TRA string reused by several states is sent once, with the speakers and
@@ -895,15 +938,16 @@ class DialogTranslator:
                 if old_sources != current_sources:
                     raise ValueError(f"{csv_file}: source text differs from existing translation in {source} for {row[5]}")
                 validate_translation(current_sources[0], old_male, f'{source} reused male {row[5]}',
-                                     allow_legacy=True, mechanics_dict_file=self.mechanics_dict_file)
+                                     allow_legacy=True)
                 validate_translation(current_sources[1], old_female, f'{source} reused female {row[5]}',
-                                     female=True, allow_legacy=True, mechanics_dict_file=self.mechanics_dict_file)
+                                     female=True, allow_legacy=True)
                 male[str(i)], female[str(i)] = old_male, old_female
                 sources.add(source)
         if sources:
             print(f"  Kept existing translations of strings shared with {', '.join(sorted(sources))}", flush=True)
         self._save_translation_result(male, self.target_folder / csv_file.name, rows, female)
         self._write_shared_strings_review(csv_file, prompt_rows, prompt_male, prompt_female)
+        self._write_wording_review(csv_file, prompt_rows, prompt_male, prompt_female)
         print(f"  Saved {self.target_folder / csv_file.name} ({time.time()-start_time:.2f}s)", flush=True)
 
     def _save_translation_result(self, male, output_file: Path, rows, female):
@@ -949,6 +993,7 @@ class DialogTranslator:
             output.append([row['Reference'], row['Text'], row.get('Source_Female_Text', ''),
                            row.get('Source_Has_Female', ''), row.get('Text_Type', ''), male[str(i)], female[str(i)]])
         self._write_csv_content(self.target_folder / csv_file.name, output)
+        self._write_wording_review(Path('_unused_tra_lines'), prompt_rows, male, female)
 
     def _parse_unused_lines_result(self, translation_text, rows, female=False):
         return self._parse_or_keep(translation_text, rows, Path('_unused_tra_lines'), female=female)

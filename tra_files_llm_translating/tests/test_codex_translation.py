@@ -69,7 +69,7 @@ class CodexTranslationTests(unittest.TestCase):
             runner.parse_both(e, '{"translations":{},"translations":{}}')
         for pair in pairs.values():
             if '<CHARNAME>' in pair['female']:
-                pair['female'] = pair['female'].replace('<CHARNAME>', '')
+                pair['female'] = pair['female'].replace('<CHARNAME>', '<GABBER>')
                 break
         else:
             self.fail('fixture must contain an engine token')

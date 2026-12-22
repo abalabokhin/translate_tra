@@ -256,7 +256,8 @@ Qyzzorin~
 
     def test_directory_scan_accepts_mixed_case_extensions_and_ignores_nonfiles(self):
         with tempfile.TemporaryDirectory() as temporary:
-            root=Path(temporary)
+            root=Path(temporary)/'english'
+            root.mkdir()
             (root/'a.TrA').write_text('@1=~Zyxxara~')
             (root/'b.TRA').write_text('@1=~Qyzzorin~')
             (root/'not-tra.txt').write_text('@1=~Thyzzorin~')

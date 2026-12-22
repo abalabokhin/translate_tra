@@ -231,6 +231,19 @@ COPY ~mod/voice.cre~ ~override~ SAY NAME1 @5 SAY BATTLE_CRY1 @6 SAY 0xa4 @7
         self.assertEqual(by_ref['@7']['Text_Type'], 'character_sound')
         self.assertEqual(by_ref['@5']['Text_Type'], 'creature_name')
 
+    def test_add_kit_names_and_description_share_a_kit_file(self):
+        self.script('''ADD_KIT ~MYKIT~ ~MYKIT 1 1~ ~~ ~0x00000000 17~
+  SAY @1 /* lower */ SAY @2 SAY @3
+COPY ~mod/a.itm~ ~override~ SAY NAME1 @4
+ADD_KIT ~OTHER~ ~OTHER 1~ SAY ~literal~ SAY @5 SAY @6''',
+                    ' '.join(f'@{i}=~Text {i}~' for i in range(1, 8)))
+        self.build()
+        types = {r['TRA_Reference']: r['Text_Type'] for r in self.rows}
+        self.assertEqual(types, {'@1': 'kit_name', '@2': 'kit_name', '@3': 'kit_description',
+                                 '@4': 'item_name', '@5': 'kit_name', '@6': 'kit_description',
+                                 '@7': 'unclassified'})
+        self.assertEqual(len({r['csv'] for r in self.rows if r['Text_Type'].startswith('kit_')}), 1)
+
     def test_shared_item_names_are_in_each_items_description_file(self):
         self.script('''COPY ~mod/a.itm~ ~override~ SAY NAME1 @1 SAY DESC @2
 COPY ~mod/b.itm~ ~override~ SAY NAME1 @1 SAY DESC @3''')

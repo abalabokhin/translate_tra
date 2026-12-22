@@ -97,13 +97,13 @@ class TranslateVerifyTests(unittest.TestCase):
         self.assertEqual((new_male['5'], new_female['5']), ('Я подожду тут.', 'Я подожду здесь.'))
         self.assertEqual(new_male['4'], male['4'])
 
-    def test_complete_line_cannot_drop_engine_tokens_and_duplicate_cells_reject(self):
+    def test_complete_line_cannot_change_engine_tokens_and_duplicate_cells_reject(self):
         e, merged, slots = self.merged('multiple_npcs')
         refs = references('multiple_npcs')
         male = runner.by_slot(merged, slots, {k: v['Russian_Male'] for k, v in refs.items()})
         female = runner.by_slot(merged, slots, {k: v['Russian_Female'] for k, v in refs.items()})
         issue = dict(id='1', column='female', category='player_gender', problem='Gender',
-                     replacement='Ты вернулась. Орин ждал внизу.', reason='')
+                     replacement='Ты вернулась, <GABBER>. Орин ждал внизу.', reason='')
         _, corrected, decisions = runner.apply_issues(merged, male, female, [issue])
         self.assertEqual(corrected, female)
         self.assertTrue(decisions[0]['outcome']['female'].startswith('rejected:'))

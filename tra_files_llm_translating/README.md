@@ -569,6 +569,7 @@ and IDs as the authoritative write-back keys.
 | `baf__…` | One IF block's RESPONSE branch per file; all `DisplayString` / `DisplayStringHead` actions remain in order, including cutscenes. Alternative responses are separate files with no invented links. D `DO` action strings are also inspected for these actions. |
 | `journal__…` | Journal entries from BAF actions, D journal clauses/DO strings and installer `ADD_JOURNAL`; grouped by source TRA and explicit journal title when present. Player1 supplies the male/female narrator agreement. |
 | `item__…`, `spell__…` | Each resource's names and descriptions together. Shared names appear with each applicable resource and keep one physical TRA translation. |
+| `kit__…` | Class and kit names and descriptions from the installer's `ADD_KIT`, grouped by source TRA. |
 | `character_sound__…` | One actor's soundset together, with known gender and sound-slot metadata. |
 | Creature/name/store/biography groups | Split by type, source TRA and known gender/actor where applicable. |
 | Map/area labels | Native `AddMapNote` text and recognized area-structure string fields, kept separate from speech. |
@@ -721,7 +722,8 @@ whole terms case-insensitively and gives longer phrases priority. For items,
 the translator matches terms within the `STATISTICS:` block. For spells, it
 includes matching terms in the spell prompt and directs the model to use them
 when the English denotes a game mechanic. This also covers short bonus
-messages identified as spell text. In that scope, the mechanics glossary takes
+messages identified as spell text, and class and kit names and descriptions
+(`Text_Type` `kit_name` and `kit_description`). In that scope, the mechanics glossary takes
 precedence over the general glossary and the example. Pass
 `--mechanics-dictionary PATH` to use a different file.
 
@@ -754,9 +756,8 @@ Rows with `spell_name` in column four of `mechanics_dict.csv` are
 case-sensitive English spell names. Column three gives translation context,
 and column five records game and string reference. The prompt applies these
 names in dialogue and descriptions when they refer to a spell and encloses the
-Russian title in «guillemets». Existing quote checks allow these extra title
-pairs. If you used a custom `--mechanics-dictionary` to translate, give the
-same path to `update_tra_from_csv.py`.
+Russian title in «guillemets». These titles are not listed in the added-quotes
+review described under the reply checks.
 
 The glossary uses one rendering per spell across games. Priority follows
 BG1EE/BG2EE, SoD, IWDEE, and IWD2, with BG1EE breaking ties.
@@ -1110,9 +1111,17 @@ preserved in the final CSV.
 
 The translator expands known Player1 tags such as `<PRO_SONDAUGHTER>` into
 English separately for each protagonist variant when building the request. The
-model translates the full sentence and handles Russian case and agreement. Bare
-tags such as `<MALEFEMALE>`, unknown tags and dynamic names remain engine
-substitutions. CSVs retain the original English, and the exporter also accepts
+model translates the full sentence and handles Russian case and agreement.
+
+Other tags remain engine substitutions. Tags without `PRO_` describe the party member
+being spoken to, who is not always the protagonist. [engine_tags.csv](engine_tags.csv)
+lists every tag documented by [IESDP](https://iesdp.bgforge.net/appendices/token_lists/bg2tokens)
+or used in the five games, with its meaning, Russian values and advice. Each request line
+explains the tags it contains. The game inserts the values uninflected, so the model keeps
+a tag only where the nominative fits and nothing has to agree with its gender; otherwise
+it rephrases without the tag if `Droppable` allows. A tag with a `Replacement` has
+different Russian values across games and is never kept: `<MANWOMAN>` is only the ending
+«ник»/«ница» in BGEE and BG2EE. Unknown tags must stay unchanged. CSVs retain the original English, and the exporter also accepts
 older translations that preserved the original tags.
 
 `PLAYER` and `Player1` both mean the protagonist. The male/female setting is always
@@ -1236,7 +1245,12 @@ common wording, but not at the expense of meaning or character voice. This is an
 instruction to the model, not an automatic guarantee.
 
 Python requires exact ID coverage, string values, no duplicate JSON keys, preserved
-placeholders/counts, line breaks, quotation marks, asterisks and brackets. It then
+placeholders/counts, line breaks, asterisks and brackets. Lost or unpaired quotation
+marks are rejected, but added complete «…» pairs are accepted, because Russian often
+quotes names that English does not. Engine tags marked droppable in `engine_tags.csv` may
+be missing. Lines with dropped or replaced tags or added quotes, except glossary spell
+titles, are listed in `<name>.wording_review.txt` in the target folder for a person to check.
+It then
 writes one CSV per original file, retaining English/metadata and appending
 `Russian_Male,Russian_Female`. Both gender versions must validate before export. Commas,
 quotes, pipes and multiline strings are handled by Python's CSV writer.

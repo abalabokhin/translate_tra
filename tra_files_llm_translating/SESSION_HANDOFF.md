@@ -69,6 +69,11 @@ the matching glossary with each export.
 - Report progress during long work and explain failures. Do not silently restart
   or change an experiment.
 - Structural checks do not prove meaning, gender or language quality.
+- `<PRO_…>` gender tags are split into two English variants, so the LLM never sees them.
+  It gets the meaning of every other tag from `engine_tags.csv`, keeps it only where the
+  nominative fits and otherwise rephrases without it. `<MANWOMAN>` is never kept: its
+  Russian value differs between games. Dropped tags and added quotes are listed in
+  `<name>.wording_review.txt`.
 
 ## Terminology decisions
 

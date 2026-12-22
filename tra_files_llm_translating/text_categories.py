@@ -287,6 +287,8 @@ class CategorizedTextBuilder:
         slot = context.get('slot', '').upper()
         if slot in {'FJ_INFO_POINT_STRREF', 'FJ_NAME_STRREF', 'FJ_TOOLTIP'}:
             return 'area_text'
+        if context.get('command') == 'ADD_KIT':
+            return 'kit_description' if slot == 'HELP' else 'kit_name'
         resources = context.get('resources', [])
         suffixes = {Path(resource).suffix.casefold() for resource in resources}
         names = slot in {'NAME1', 'NAME2', '0X8', '0X08', '0XC', '0X0C'}
@@ -314,6 +316,9 @@ class CategorizedTextBuilder:
         return 'name' if names else 'description' if descriptions else 'unclassified'
 
     def resource_group(self, category, actor, key):
+        if category.startswith('kit_'):
+            # Names and descriptions of a mod's kits share a file.
+            return 'kit__' + self.safe(key[0].stem)
         identity = actor.name if category in {'character_sound', 'biography'} else key[0].stem
         return category + '__' + self.safe(identity) + '__' + self.safe(actor.gender)
 

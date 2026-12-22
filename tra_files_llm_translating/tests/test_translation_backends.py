@@ -290,7 +290,7 @@ class BackendTests(unittest.TestCase):
                 data.pop('instruction')
                 data.pop('glossary')
                 for line in data['dialogue']:
-                    for key in ('spell_names', 'spell_names_female',
+                    for key in ('engine_tags', 'spell_names', 'spell_names_female',
                                 'mechanics_glossary', 'mechanics_glossary_female'):
                         line.pop(key, None)
             self.assertEqual(current_data,saved_data)

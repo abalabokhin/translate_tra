@@ -12,7 +12,7 @@ from typing import Dict, Optional
 from collections import defaultdict
 from functools import partial
 from tra_format import TraEntry, parse_tra, read_text, replace_entry
-from translation_common import (DEFAULT_MECHANICS_DICTIONARY, DIALOGUE_COLUMNS, TRANSLATION_COLUMNS,
+from translation_common import (DIALOGUE_COLUMNS, TRANSLATION_COLUMNS,
                                 atomic_write, existing_russian, female_source, is_read_only, parse_reference, read_csv,
                                 validate_translation)
 
@@ -21,13 +21,11 @@ from translation_common import (DEFAULT_MECHANICS_DICTIONARY, DIALOGUE_COLUMNS, 
 class TraUpdater:
     """Updates TRA files with translations from CSV files."""
 
-    def __init__(self, tra_folder: str, csv_folder: str, output_folder: str = None, *,
-                 mechanics_dict_file=DEFAULT_MECHANICS_DICTIONARY):
+    def __init__(self, tra_folder: str, csv_folder: str, output_folder: str = None):
         self.tra_folder = Path(tra_folder)
         self.csv_folder = Path(csv_folder)
         self.output_folder = Path(output_folder) if output_folder else self.tra_folder
-        self._validate_translation = partial(validate_translation, allow_legacy=True,
-                                             mechanics_dict_file=mechanics_dict_file)
+        self._validate_translation = partial(validate_translation, allow_legacy=True)
 
         # Translations storage: tra_filename -> @number -> {'male': text, 'female': text, 'neutral': text}
         self.translations = defaultdict(lambda: defaultdict(dict))
@@ -216,8 +214,6 @@ def main():
     parser.add_argument('tra_folder', help='Folder containing original TRA files')
     parser.add_argument('csv_folder', help='Folder containing translated CSV files')
     parser.add_argument('--output', help='Output folder for updated TRA files (default: same as tra_folder)')
-    parser.add_argument('--mechanics-dictionary', type=Path, default=DEFAULT_MECHANICS_DICTIONARY,
-                        help='Mechanics dictionary used to translate the CSV files')
 
     args = parser.parse_args()
 
@@ -225,7 +221,6 @@ def main():
         tra_folder=args.tra_folder,
         csv_folder=args.csv_folder,
         output_folder=args.output,
-        mechanics_dict_file=args.mechanics_dictionary,
     )
 
     try:
