@@ -1,0 +1,102 @@
+
+@1    = ~Orra towarzysz do IWD:EE~
+@2    = ~Władca yeti~
+@3    = ~Orra~
+@4    = ~Zapytana o swoją przeszłość, ORRA, powiada, że pochodzi z dalekiej Kozakury. Dodaje, że jej rodzice stanowili dobraną parę awanturników: matka była elfią fechmistrzynią, ojciec zaś – kozakuriańskim mędrcem, mistrzem wszelkiej magii. Orra spędziła z nimi wiele lat, nim zdecydowała, że samotnie musi stawić czoła temu, co mają do zaoferowania Krainy. Do podróży na Grzbiet Świata skłoniły ją wydarzenia, o których nie chce mówić.~
+@5    = ~Mam tutaj małe szanse.~ [L#ORRA08]
+@6    = ~Dziękuję... Trudno wyobrazić sobie lepszego przyjaciela.~ [L#ORRA03]
+@7    = ~W ten sposób na pewno nic nie osiągniemy.~ [L#ORRA09]
+@8    = ~Nie sądzę...~ [L#ORRA11]
+@9    = ~Z drogi, uzdrowiciel idzie!~ [L#ORRA18]
+
+@11   = ~Zabiję cię, a potem wskrzeszę, żeby zabić cię ponownie!~ [L#ORRA20]
+@12   = ~Szykujcie broń! Ruszamy!~ [L#ORRA01]
+@13   = ~Zwycięstwo będzie nasze!~ [L#ORRA02]
+
+@15   = ~Jak leci?~ [L#ORRA13]
+@16   = ~Lepiej zaczekajmy chwilę.~ [L#ORRA06]
+@17   = ~Co to może być...~ [L#ORRA07]
+@18   = ~Chodźmy.~ [L#ORRA17]
+@19   = ~Tędy.~ [L#ORRA21]
+@20   = ~Chcę coś wypróbować, osłaniaj mnie.~ [L#ORRA23]
+@21   = ~Całkiem sensowne...~ [L#ORRA10]
+@22   = ~Skończyłam.~ [L#ORRA15]
+@23   = ~Zajmę się tym.~ [L#ORRA19]
+@24   = ~Hej, czy moglibyście tak nie hałasować...?~ [L#ORRA05]
+@25   = ~Ha, ha, ha.~ [L#ORRA22]
+@26   = ~Tak...~ [L#ORRA12]
+@27   = ~Z drogi, uzdrowiciel idzie.~ [L#ORRA04]
+@28   = ~To przemyślany plan.~ [L#ORRA14]
+@29   = ~Pierścień~
+@30   = ~Pierścień wielu sztuk~
+@31   = ~Ten pierścień jest potężnym narzędziem w ręku podróżników, którzy stawiają przede wszystkim na strategiczną dywersyfikację. Uczeni twierdzą, że w Krainach znajdują się tylko trzy takie pierścienie.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +3
+– Rzuty obronne: +3
+– Wiedza: +20
+– Dodatkowe 1/2 ataku na rundę (tylko w przypadku wieloklasowców wojownik/mag/kapłan i wojownik/mag/złodziej)
+
+Waga: 0~
+@32   = ~Jedwab~
+@33   = ~Nie trzeba czujnego oka, ażeby stwierdzić, iż ten materiał jest naprawdę wysokiej jakości. Możliwe, że ktoś o odpowiednich talentach krawieckich byłby w stanie uszyć zeń nadzwyczaj przyzwoite odzienie.
+
+Waga: 3~
+@34   = ~Ubranie~
+@35   = ~Kimono sześćdziesięciu hałaśników~
+@36   = ~To misternie utkane kimono stworzone zostało przez twoją towarzyszkę Orrę. Jest miękkie w dotyku i znać, że przepełnia je potężna magia.
+
+Chociaż kimona używać może każdy, wyłącznie Orra wie, w jaki sposób wykorzystać jego pełen potencjał.
+
+PARAMETRY:
+
+Specjalne:
+– Zręczność: +2
+– Zwiększona szybkość poruszania się o 1
+– Klasa Pancerza: +1
+– Klasa Pancerza: +3 przeciwko pociskom
+
+Powyższe parametry wzmocnione są podwójnie, jeżeli użytkowniczką Kimono jest Orra.
+
+Waga: 3~
+@37   = ~wojownik / mag / saishi~
+@38   = ~Wojownik / Mag / Saishi~
+@39   = ~SAISHI – Kapłan HANSHAKAMI: Saishi to ni mniej, ni więcej „kapłan” w języku Kozakur. Podobnie jak mnisi, shukenja oraz sohei oddani są określonym religiom, cnotom i dogmatom. Często spotkać ich można w świątyniach, kaplicach, jak również monastyrach. Hanshakami stanowi jedno z ośmiu milionów bóstw, którym cześć oddają mieszkańcy Kozakury, gdzie nazywa się go Mistrzem Odbić. Choć nie jest tak potężny jak reszta przedstawicieli kozakuriańskiego panteonu, wciąż może użyczyć swym wyznawcom wielkiej mocy.
+
+Zalety:
+– Może rzucić Hanshę, raz dziennie na pięć poziomów (zaczynając od jednego użycia na 1. poziomie).
+
+HANSHA: Zaklęcie to stanowi wzmocnioną wersję Odbitego obrazu. Tworzy dwie kopie rzucającego, które pojawiają się wokół saishi, robiąc to samo co on. Co więcej rzucający uzyskuje +5% odporności na magię, która utrzymuje się przez czas trwania czaru.
+
+– Może rzucić Souseiji, raz dziennie na dziesięć poziomów (zaczynając od jednego użycia na 1. poziomie).
+
+SOUSEIJI: Czar ten tworzy iluzoryczną kopię rzucającego, która wychodzi wprost z jego ciała. Dopóki obraz istnieje, czarujący jest unieruchomiony, a poruszać się może jedynie jego kopia. Jeśli obraz zostanie zniszczony, czar się kończy i czarujący znów może się poruszać. Ponadto, jeśli podczas trwania zaklęcia czarujący zostanie zraniony, obraz natychmiast znika i czarodziej ponownie może się poruszać. Dodatkowo czarujący odzyskuje 1 punkt życia na rundę przez 16 rund.
+
+Wady:
+– Musi mieć charakter dobry lub neutralny.~
+@40   = ~Hansha~
+@41   = ~Hansha
+(Iluzje/Urojenia)
+
+Poziom: 1
+Zasięg: 0
+Czas działania: 3 rundy + 1 runda/poziom
+Czas rzucania: 1
+Obszar działania: rzucający czar
+Rzut obronny: brak
+
+Czar ten umożliwia Orrze stworzenie dwóch kopii swojej osoby, które pojawiają się wokół niej i robią to samo, co ona. Ponieważ zaklęcie to zamazuje obraz kapłanki i powoduje jej niewielkie zniekształcenie, przeciwnicy nigdy nie są pewni, które z nich to iluzje, a która to prawdziwa Orra. Przeciwnicy mają 50% szans, że zaatakują iluzoryczną kopię, jak również 50% szans na zaatakowanie Orry. Ponadto tak długo jak utrzymują się kopie, Orra zyskuje 5% odporności na magię. Odbicia znikną, gdy zostaną zniszczone, gdy zakończy się działanie czaru lub gdy poddane zostaną udanemu Rozproszeniu magii.~
+@42   = ~Souseiji~
+@43   = ~Souseiji
+(Iluzje/Urojenia)
+
+Poziom: 7
+Zasięg: 0
+Czas działania: 1 tura
+Czas rzucania: 1
+Obszar działania: rzucający czar
+Rzut obronny: brak
+
+Czar ten tworzy iluzoryczną kopię Orry, która wychodzi wprost z jej ciała. Dopóki obraz istnieje, czarująca jest unieruchomiona, a poruszać się może jedynie jej kopia. Jeśli obraz zostanie zniszczony, czar się kończy i czarująca znów może się poruszać. Ponadto, jeśli podczas trwania zaklęcia czarująca zostanie zraniona, obraz natychmiast znika i kapłanka ponownie może się poruszać. Dodatkowo czarująca odzyskuje 1 punkt życia na rundę przez 16 rund. Kopia posiada taką samą liczbę Punktów życia jak Orra i posługuje się takim samym arsenałem zaklęć; nie może jednak wyprowadzać ataków fizycznych. Czar może zostać poddany Prawdziwemu widzeniu lub Rozproszeniu magii.~

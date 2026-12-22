@@ -1,0 +1,86 @@
+English,Collection,Russian,Decision,Context,Provenance,Source references,Evidence / review note
+Aete,script,,replace with Aete ureshi yo,,,L#ORRA.TRA:@0,Fragment of a Japanese phrase.
+Aete ureshi yo,script,Аэтэ урэши ё,approved: new translation,"Japanese phrase in Orra’s speech, meaning “Nice to meet you”; keep it as a transliterated phrase, do not translate",Orra,L#ORRA.TRA:@0,"Phrase transcribed with sh = ш, as in the base games (Йошимо, вакизаши). Replaces the fragment Aete."
+arigatou,script,,discard,,,L#ORRAJ.TRA@143,Fragment of a proposed Japanese phrase or dish name.
+birdhouses,script,,discard,,,L#ORRAJ.TRA@532,Ordinary vocabulary; no glossary guidance needed.
+Crinifers,script,,replace with Kimono of the Ten Dozen Crinifers,,,ORRA.TRA:@35,Occurs only in the item name.
+Crystal Ram,script,Хрустальный Овен,approved: new translation,Meaning of the village name Kesshouhitsuji,Orra,L#ORRAJ.TRA:@420,Only in L#ORRAJ.TRA @420; the legend is about a white ram statue.
+dashimaki,script,,discard,,,L#ORRAJ.TRA@550,Fragment of a proposed Japanese phrase or dish name.
+dashimaki tamago,script,дашимаки тамаго,approved: new translation,"Japanese-style rolled omelette, Orra’s signature dish; indeclinable",Orra,L#ORRAJ.TRA:@550,"Transcription. Transcribed with sh = ш, as in the base games."
+dexterous,script,,discard,,,L#ORRAJ.TRA@468,Ordinary vocabulary; no glossary guidance needed.
+Dragonwall,script,Драконья Стена,approved: new translation,Giant magical wall on the border of the Quoya Desert and Shou Lung,Orra,L#ORRAJ.TRA:@367,No Russian form found in local references.
+egoic,script,,discard,,,L#ORRAJ.TRA@271,Ordinary vocabulary; no glossary guidance needed.
+Eight Million Gods,script,Восемь Миллионов Богов,approved: new translation,Name of the Kozakuran pantheon; one of the Eight Million Gods = один из Восьми Миллионов Богов,Orra,L#ORRAJ.TRA:@150; L#ORRAJ.TRA:@425; ORRA.TRA:@39,Three uses; capitalized as a pantheon name.
+Enought,script,,discard,,,L#ORRAJ.TRA:@192,Source typo for Enough.
+externalizing,script,,discard,,,L#ORRAJ.TRA@221,Ordinary vocabulary; no glossary guidance needed.
+Fighter / Mage / Saishi,script,,discard,,,ORRA.TRA@38,Class line; Saishi has its own row.
+Hanami,script,Ханами,approved: new translation,Female friend of Orra in Kozakura; indeclinable personal name,Orra,L#ORRAJ.TRA:@151; L#ORRAJ.TRA:@153; L#ORRAJ.TRA:@176,Gender: L#ORRAJ.TRA @158 “I really miss her”.
+Hansha,script,Ханся,approved: new translation,"Priest spell of the saishi kit creating two images of the caster; spell name, use «guillemets» in running text",Orra,ORRA.TRA:@39; ORRA.TRA:@40; ORRA.TRA:@41,Transcription; means “reflection”. Keeps «ся»: «Ханша» would read as the Russian word for a khan’s wife.
+Hanshakami,script,Хансяками,approved: new translation,"Male Kozakuran god of reflections, served by Orra; indeclinable",Orra,L#ORRAJ.TRA:@150; L#ORRAJ.TRA:@163; L#ORRAJ.TRA:@169; L#ORRAJ.TRA:@176; L#ORRAJ.TRA:@231; ORRA.TRA:@39,Transcription (hansha “reflection” + kami “god”). Keeps «ся»: «Ханша» would read as the Russian word for a khan’s wife.
+Hantai,script,,replace with Hantai to toi,,,L#ORRAJ.TRA:@390,Fragment of a Japanese phrase.
+Hantai to toi,script,Хантай то тои,approved: new translation,"Japanese phrase in Orra’s speech, meaning “Opposites and pairs”; keep it as a transliterated phrase, do not translate",Orra,L#ORRAJ.TRA:@390,Phrase transcribed with the Polivanov system. Replaces the fragment Hantai; the exact Japanese reading is uncertain.
+hiseiai,script,хисэйай,approved: new translation,"Kozakuran word for a person who feels no sexual or romantic need; keep it as a foreign word, indeclinable",Orra,L#ORRAJ.TRA:@213; L#ORRAJ.TRA:@503,Transcription of 非性愛. The source uses it as an unfamiliar word.
+Icewind Dale's,script,,discard,,,L#ORRAJ.TRA:@495,Possessive form; Icewind Dale is already in dict.csv.
+iki,script,,discard,,,L#ORRAJ.TRA@143,Fragment of a proposed Japanese phrase or dish name.
+illusionary,script,,discard,,,ORRA.TRA@43,Ordinary vocabulary; no glossary guidance needed.
+imasu,script,,discard,,,L#ORRAJ.TRA@100; L#ORRAJ.TRA@240,Fragment of a proposed Japanese phrase or dish name.
+Kagami,script,Кагами,approved: new translation,Family name of Orra’s Kozakuran father; indeclinable,Orra,L#ORRA.TRA:@0; L#ORRA.TRA:@1; L#ORRA.TRA:@6,Transcription; the name means “mirror”.
+kangaete,script,,discard,,,L#ORRAJ.TRA@202,Fragment of a proposed Japanese phrase or dish name.
+kansha,script,,discard,,,L#ORRAJ.TRA@240,Fragment of a proposed Japanese phrase or dish name.
+kantan'na,script,,discard,,,L#ORRAJ.TRA@48,Fragment of a proposed Japanese phrase or dish name.
+kappa,script,каппа,approved: new translation,"Water creature of Kara-Tur folklore; feminine, declines (это не каппа, каппы)",Orra,L#ORRAJ.TRA:@335; L#ORRAJ.TRA:@338,Common Russian borrowing.
+Karasu,script,Карасу,approved: new translation,Young man in Orra’s story; indeclinable personal name,Orra,L#ORRAJ.TRA:@304; L#ORRAJ.TRA:@307; L#ORRAJ.TRA:@310; L#ORRAJ.TRA:@311; L#ORRAJ.TRA:@313,Transcription; the name means “crow”.
+kawaite,script,,discard,,,L#ORRAJ.TRA@100,Fragment of a proposed Japanese phrase or dish name.
+keshiki,script,,discard,,,L#ORRAJ.TRA@303,Fragment of a proposed Japanese phrase or dish name.
+Kesshouhitsuji,script,Кэшшохицудзи,approved: new translation,Orra’s home village; the name means “Crystal Ram” and is explained in the same line; indeclinable,Orra,L#ORRAJ.TRA:@420,"Transcription. Transcribed with sh = ш, as in the base games."
+kimono,script,,discard,,,L#ORRAJ.TRA@464; L#ORRAJ.TRA@468; L#ORRAJ.TRA@510; ORRA.TRA@35; ORRA.TRA@36,Ordinary vocabulary; no glossary guidance needed.
+Kimono of the Ten Dozen Crinifers,script,Кимоно десяти дюжин турако,approved: new translation,Magic kimono sewn by Orra; Crinifer is a genus of turaco birds,Orra,ORRA.TRA:@35,Uncertain. Crinifer is a turaco genus; the Polish version also uses the bird name.
+Kimyona,script,Кимёна,approved: new translation,"Japanese phrase in Orra’s speech, meaning “Strange”; keep it as a transliterated phrase, do not translate",Orra,L#ORRAJ.TRA:@329,Phrase transcribed with the Polivanov system.
+Kirei,script,,replace with Kirei na keshiki,,,L#ORRAJ.TRA:@303,Fragment of a Japanese phrase.
+Kirei na keshiki,script,Кирэй на кэшики,approved: new translation,"Japanese phrase in Orra’s speech, meaning “A beautiful view”; keep it as a transliterated phrase, do not translate",Orra,L#ORRAJ.TRA:@303,"Phrase transcribed with sh = ш, as in the base games (Йошимо, вакизаши). Replaces the fragment Kirei."
+koto,script,,discard,,,L#ORRAJ.TRA@48,Fragment of a proposed Japanese phrase or dish name.
+Kowakatta,script,Ковакатта,approved: new translation,"Japanese phrase in Orra’s speech, meaning “That was frightening”; keep it as a transliterated phrase, do not translate",Orra,L#ORRAJ.TRA:@16,Phrase transcribed with the Polivanov system.
+Kozakura,script,Козакура,approved: base game confirmed,"Island country in Kara-Tur, Orra’s homeland; feminine, declines (из Козакуры, в Козакуре)",iwd2_rus,L#ORRA.TRA:@6; L#ORRAJ.TRA:@234; L#ORRAJ.TRA:@280; L#ORRAJ.TRA:@393; L#ORRAJ.TRA:@494; L#ORRAJ.TRA:@523; L#ORRAJ.TRA:@524; L#ORRAJ.TRA:@526; L#ORRFIX.TRA:@25; ORRA.TRA:@4; ORRA.TRA:@39,IWD2 @30710: «из Козакуры в Кара-Туре». BG1NPCSoA also has «Козакуры».
+leader-underling,script,,discard,,,L#ORRAJ.TRA@257,Ordinary vocabulary; no glossary guidance needed.
+Marmelade,script,,discard,,,L#ORRAJ.TRA:@52,Source spelling of marmalade; ordinary word.
+Mhm,script,,discard,,,L#ORRA.TRA@6; L#ORRAJ.TRA@30; L#ORRAJ.TRA@88; L#ORRAJ.TRA@130; L#ORRAJ.TRA@137; L#ORRAJ.TRA@207; L#ORRAJ.TRA@236; L#ORRAJ.TRA@270; L#ORRAJ.TRA@333; L#ORRAJ.TRA@363; L#ORRAJ.TRA@371; L#ORRAJ.TRA@441; L#ORRAJ.TRA@444; L#ORRAJ.TRA@453,Ordinary vocabulary; no glossary guidance needed.
+mizu,script,,discard,,,L#ORRAJ.TRA@143,Fragment of a proposed Japanese phrase or dish name.
+mizu to iki o arigatou,script,мидзу то ики о аригато,approved: new translation,"Japanese phrase in Orra’s speech, meaning “Thank you for water and breath”; keep it as a transliterated phrase, do not translate",Orra,L#ORRAJ.TRA:@143,Phrase transcribed with the Polivanov system.
+monstrosities,script,,discard,,,L#ORRAJ.TRA@447,Ordinary vocabulary; no glossary guidance needed.
+Ninjin,script,,replace with Ninjin-sama,,,L#ORRAJ.TRA:@510,Name occurs only with the honorific.
+Ninjin-sama,script,Ниндзин-сама,approved: new translation,"Man who ordered a kimono from Orra’s father; the honorific -sama stays, indeclinable",Orra,L#ORRAJ.TRA:@510,Replaces the fragment Ninjin.
+nodo,script,,discard,,,L#ORRAJ.TRA@100,Fragment of a proposed Japanese phrase or dish name.
+onigiri,script,онигири,approved: new translation,Rice ball with a filling; indeclinable,Orra,L#ORRAJ.TRA:@58; L#ORRAJ.TRA:@59,Common Russian borrowing.
+oozy,script,,discard,,,L#ORRAJ.TRA@536,Ordinary vocabulary; no glossary guidance needed.
+Orra,script,Орра,approved: new translation,"Female half-elf fighter/mage/cleric and companion; decline as a feminine name (Орры, Орре, Орру)",Orra,L#ORRA.TRA:@0; L#ORRA.TRA:@1; L#ORRA.TRA:@28; L#ORRA.TRA:@32; L#ORRAJ.TRA:@19; L#ORRAJ.TRA:@34; L#ORRAJ.TRA:@35; L#ORRAJ.TRA:@43; L#ORRAJ.TRA:@56; L#ORRAJ.TRA:@107; L#ORRAJ.TRA:@114; L#ORRAJ.TRA:@122; L#ORRAJ.TRA:@145; L#ORRAJ.TRA:@188; L#ORRAJ.TRA:@224; L#ORRAJ.TRA:@225; L#ORRAJ.TRA:@243; L#ORRAJ.TRA:@283; L#ORRAJ.TRA:@313; L#ORRAJ.TRA:@314; L#ORRAJ.TRA:@353; L#ORRAJ.TRA:@362; L#ORRAJ.TRA:@366; L#ORRAJ.TRA:@375; L#ORRAJ.TRA:@382; L#ORRAJ.TRA:@392; L#ORRAJ.TRA:@410; L#ORRAJ.TRA:@419; L#ORRAJ.TRA:@456; L#ORRAJ.TRA:@463; L#ORRAJ.TRA:@467; L#ORRAJ.TRA:@492; L#ORRAJ.TRA:@501; L#ORRAJ.TRA:@502; L#ORRAJ.TRA:@504; L#ORRFIX.TRA:@0; L#ORRFIX.TRA:@25; ORRA.TRA:@1; ORRA.TRA:@3; ORRA.TRA:@4; ORRA.TRA:@36; ORRA.TRA:@41; ORRA.TRA:@43,Transliteration.
+Orra Kagami,script,Орра Кагами,approved: new translation,Full name of the female companion; decline only the first name,Orra,L#ORRA.TRA:@0; L#ORRA.TRA:@1,L#ORRA.TRA @6 explains the first name and the family name.
+Osoroshi,script,Осороши,approved: new translation,"Japanese phrase in Orra’s speech, meaning “Terrible”; keep it as a transliterated phrase, do not translate",Orra,L#ORRAJ.TRA:@346,"Phrase transcribed with sh = ш, as in the base games (Йошимо, вакизаши)."
+Pao Hu Jen,script,Пао Ху Жэнь,approved: new translation,Male sea dragon whose spirit was bound into the Dragonwall; indeclinable,Orra,L#ORRAJ.TRA:@364; L#ORRAJ.TRA:@365; L#ORRAJ.TRA:@368,"Chinese-style name, so Jen = Жэнь. Alternative: Пао Ху Джен."
+Phantasm,script,,discard,,,ORRA.TRA@41; ORRA.TRA@43,Ordinary vocabulary; no glossary guidance needed.
+pudgy,script,,discard,,,L#ORRAJ.TRA@339,Ordinary vocabulary; no glossary guidance needed.
+Quoya,script,Куойя,approved: new translation,Desert in Kara-Tur (Quoya Desert = пустыня Куойя); indeclinable,Orra,L#ORRAJ.TRA:@367,No Russian form found in local references.
+Quoya Desert,script,,discard,,,L#ORRAJ.TRA@367,Covered by the separate Quoya row.
+Rigth,script,,discard,,,L#ORRAJ.TRA:@343,Source typo for Right.
+Ring of Many Arts,script,Кольцо многих искусств,approved: new translation,Ring for multi-class characters,Orra,ORRA.TRA:@30,ORRA.TRA @30–31: “the path of many arts”.
+Saishi,script,сайши,approved: new translation,"Kozakuran priest, Orra’s cleric kit; indeclinable, lowercase except at the start of a name or heading; class line as in IWDEE: Воин/маг/сайши",Orra,ORRA.TRA:@37; ORRA.TRA:@38; ORRA.TRA:@39,"Kit name in ORRA.TRA @37–39. IWDEE @10190 has «Воин/маг/священник»; BGEE differs («Боец / Маг / Священник»). Transcribed with sh = ш, as in the base games."
+Shadow Thieves,script,Теневые Воры,approved: base game confirmed,Thieves’ guild of Amn,BG1RUS-EET,L#ORRAJ.TRA:@156,BGEE @1757; SoD and IWD2 agree.
+Shi no me,script,Ши но мэ,approved: new translation,"Japanese phrase in Orra’s speech, meaning “The eye of death”; keep it as a transliterated phrase, do not translate",Orra,L#ORRAJ.TRA:@372,"Phrase transcribed with sh = ш, as in the base games (Йошимо, вакизаши)."
+shukenja,script,шукенья,approved: base game confirmed,Wandering priest of Kara-Tur; indeclinable,iwd2_rus,ORRA.TRA:@39,IWD2 @3325: «Два целомудренных шукенья». IWDEE @3325 agrees.
+sohei,script,сохэй,approved: new translation,Warrior monk of Kara-Tur,Orra,ORRA.TRA:@39,Transcription.
+Son'na,script,,replace with Son'na kantan'na koto,,,L#ORRAJ.TRA:@48,Fragment of a Japanese phrase.
+Son'na kantan'na koto,script,Сонна кантанна кото,approved: new translation,"Japanese phrase in Orra’s speech, meaning “Such a simple thing”; keep it as a transliterated phrase, do not translate",Orra,L#ORRAJ.TRA:@48,Phrase transcribed with the Polivanov system. Replaces the fragment Son’na.
+Souseiji,script,Сосэйдзи,approved: new translation,"Priest spell of the saishi kit creating a copy of the caster; spell name, use «guillemets» in running text",Orra,ORRA.TRA:@39; ORRA.TRA:@42; ORRA.TRA:@43,Transcription; means “twins”.
+surmisals,script,,discard,,,L#ORRA.TRA@0,Ordinary vocabulary; no glossary guidance needed.
+tamago,script,,discard,,,L#ORRAJ.TRA@550,Fragment of a proposed Japanese phrase or dish name.
+Torii,script,тории,approved: new translation,"Gate to a sacred place; lowercase common noun, indeclinable, plural in Russian (эти тории) or used with «врата»",Orra,L#ORRAJ.TRA:@306; L#ORRAJ.TRA:@308; L#ORRAJ.TRA:@313,Common Russian borrowing.
+totemo,script,,discard,,,L#ORRAJ.TRA@100,Fragment of a proposed Japanese phrase or dish name.
+umeboshi,script,умэбоши,approved: new translation,Pickled plum; indeclinable,Orra,L#ORRAJ.TRA:@58,"Fixes one of several spellings in use. Transcribed with sh = ш, as in the base games."
+ureshi,script,,discard,,,L#ORRA.TRA@0,Fragment of a proposed Japanese phrase or dish name.
+Wa,script,Ва,approved: base game confirmed,"Island country in Kara-Tur, neighbour of Kozakura; indeclinable; may be rendered as «земли Ва» or «страна Ва» for clarity",iwd2_rus,L#ORRAJ.TRA:@526,IWD2 @34660: «до дальних земель Ва». IWDEE @4378 agrees.
+Watashi,script,,replace with three full phrases,,,L#ORRAJ.TRA:@100; L#ORRAJ.TRA:@202; L#ORRAJ.TRA:@240,Fragment of Japanese phrases.
+Watashi wa kangaete ita,script,Ваташи ва кангаэтэ ита,approved: new translation,"Japanese phrase in Orra’s speech, meaning “I have been thinking”; keep it as a transliterated phrase, do not translate",Orra,L#ORRAJ.TRA:@202,"Phrase transcribed with sh = ш, as in the base games (Йошимо, вакизаши). Replaces the fragment Watashi."
+Watashi wa kansha shite imasu,script,Ваташи ва канша шитэ имасу,approved: new translation,"Japanese phrase in Orra’s speech, meaning “I am grateful”; keep it as a transliterated phrase, do not translate",Orra,L#ORRAJ.TRA:@240,"Phrase transcribed with sh = ш, as in the base games (Йошимо, вакизаши). Replaces the fragment Watashi."
+Watashi wa totemo nodo ga kawaite imasu,script,Ваташи ва тотэмо нодо га каваитэ имасу,approved: new translation,"Japanese phrase in Orra’s speech, meaning “I am very thirsty”; keep it as a transliterated phrase, do not translate",Orra,L#ORRAJ.TRA:@100,"Phrase transcribed with sh = ш, as in the base games (Йошимо, вакизаши). Replaces the fragment Watashi."
+waterskin,script,,discard,,,L#ORRAJ.TRA@100,Ordinary vocabulary; no glossary guidance needed.
+Yamayaki,script,Ямаяки,approved: new translation,Kozakuran ritual of burning a mountain every year; indeclinable,Orra,L#ORRAJ.TRA:@541,Transcription.
+Yeti Overlord,script,Повелитель йети,approved: new translation,Creature name,Orra,ORRA.TRA:@2,ORRA.TRA @2.

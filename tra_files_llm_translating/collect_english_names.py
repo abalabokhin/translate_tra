@@ -5,6 +5,7 @@ import os
 import sys
 from collections import Counter, defaultdict
 from wordfreq import zipf_frequency
+from name_candidates import candidates, combines_known_names, load_translations, normalize, similar_names
 from tra_format import parse_tra, read_text
 from translation_common import DEFAULT_MECHANICS_DICTIONARY, atomic_write
 
@@ -195,15 +196,6 @@ def load_dictionary(csv_file):
                 existing.add(row[0])
     return existing
 
-def load_blacklist(file_path):
-    bl = set()
-    with open(file_path, encoding="utf-8") as f:
-        for line in f:
-            line = line.strip()
-            if line:
-                bl.add(line.upper())
-    return bl
-
 def get_singular_forms(word):
     """Try to get possible singular forms of a word if it appears to be plural.
     Returns a list of possible singular forms to check."""
@@ -324,10 +316,30 @@ def known_subphrases(phrase, names):
             start += 1
 
 
-def collect_fantasy_names_from_tra_files(tra_path, dictionary_csv=None, blacklist_file=None, comment=""):
-    blacklist = load_blacklist(blacklist_file) if blacklist_file else set()
+def write_report(path, names, details):
+    """Explain every new candidate to the reviewer; the dictionary format stays unchanged."""
+    def write(handle):
+        writer = csv.writer(handle, lineterminator='\n')
+        writer.writerow(['English', 'Reasons', 'Note', 'Source references', 'Example'])
+        for name in sorted(names, key=str.casefold):
+            writer.writerow([name, *details[normalize(name)]])
+    atomic_write(path, write)
+
+
+def example_text(texts, word, width=80):
+    """Return the text around the first use of a candidate."""
+    for text in texts:
+        text = " ".join(text.split())
+        match = re.search(re.escape(word).replace("'", "['’]"), text, re.I)
+        if match:
+            start, end = max(0, match.start() - width), match.end() + width
+            return ('…' if start else '') + text[start:end] + ('…' if end < len(text) else '')
+    return " ".join(texts[0].split())[:2 * width]
+
+
+def collect_fantasy_names_from_tra_files(tra_path, dictionary_csv=None, comment="",
+                                         translation_folders=None, report=None):
     mechanics_terms = {term.strip().upper() for term in load_dictionary(DEFAULT_MECHANICS_DICTIONARY)}
-    excluded_phrases = blacklist | mechanics_terms
     known_names = set()
     if dictionary_csv and os.path.isfile(dictionary_csv):
         known_names = {term.strip().upper() for term in load_dictionary(dictionary_csv)}
@@ -359,8 +371,7 @@ def collect_fantasy_names_from_tra_files(tra_path, dictionary_csv=None, blacklis
         for tra_number, entry in entries.items():
             location = f"{abs_path}@{tra_number}"
             for variant in entry.variants:
-                words = [word for word in collect_fantasy_names_from_text(variant.text)
-                         if word.upper() not in blacklist]
+                words = collect_fantasy_names_from_text(variant.text)
                 all_word_locations.extend((word, location, False, True, False) for word in words)
                 available = Counter(word.upper() for word in words)
                 single_occurrences.update(available)
@@ -369,7 +380,7 @@ def collect_fantasy_names_from_tra_files(tra_path, dictionary_csv=None, blacklis
                     phrase = " ".join(match[0].split())
                     key = phrase.upper()
                     standalone, name_context = phrase_capitalization_context(text, match)
-                    if key not in excluded_phrases:
+                    if key not in mechanics_terms:
                         all_word_locations.append((phrase, location, name_context and direct,
                                                    direct, standalone and direct))
                         if phrase not in component_cache:
@@ -480,20 +491,65 @@ def collect_fantasy_names_from_tra_files(tra_path, dictionary_csv=None, blacklis
             continue
         final_word_locations.append((word, "; ".join(locations)))
 
-    # Save new words to dictionary file
-    if dictionary_csv and final_word_locations:
-        return save_to_dictionary(dictionary_csv, final_word_locations, comment)
+    # The rules above are precise; the broad ones below favour recall.
+    texts = {(tra_file, number): [variant.text for variant in entry.variants if variant.text.strip()]
+             for tra_file, entries in sources for number, entry in entries.items()}
+    if translation_folders is None and not os.path.isdir(tra_path):
+        translation_folders = []  # siblings of a single file need not be language folders
+    used_folders, translations = load_translations(tra_files, translation_folders)
+    for folder in used_folders:
+        print(f"Comparing with translation: {folder}")
+    reference = {key: f"{os.path.abspath(key[0])}@{key[1]}" for key in texts}
+    reasons = {normalize(word): (['repeated or known name in a phrase'] if ' ' in word else ['rare name'])
+               for word, _ in final_word_locations}
+    for key, item in candidates(texts, translations).items():
+        listed = next((name for name in (key, 'THE ' + key) if name in reasons), None)
+        if listed:
+            reasons[listed].extend(item['reasons'])
+            continue
+        if key in known_names or key in mechanics_terms or any(
+                singular.upper() in known_names for singular in get_singular_forms(item['word'])):
+            continue
+        if combines_known_names(item['word'], known_names):
+            continue
+        reasons[key] = list(item['reasons'])
+        final_word_locations.append(
+            (item['word'], "; ".join(reference[location] for location in item['locations'])))
 
-    return [word for word, _ in final_word_locations]
+    names = [word for word, _ in final_word_locations]
+    if dictionary_csv:
+        names = save_to_dictionary(dictionary_csv, final_word_locations, comment)
+    if report:
+        by_reference = {value: texts[key] for key, value in reference.items()}
+        spellings = known_names | {key for key, item in reasons.items()
+                                   if {'rare name', 'capitalized word'} & set(item)}
+        uses = {normalize(word): len(locations.split('; ')) for word, locations in final_word_locations}
+        details = {}
+        for word, locations in final_word_locations:
+            key = normalize(word)
+            note = ''
+            if word[0].isupper() and zipf_frequency(word, 'en') < ZIPF_THRESH:
+                similar = [name for name in similar_names(word, spellings)
+                           if name in known_names or uses[name] > uses[key]]
+                if similar:
+                    note = 'Possible misspelling of ' + ', '.join(similar[:4])
+            details[key] = ("; ".join(reasons[key]), note, "; ".join(
+                os.path.basename(location) for location in locations.split('; ')),
+                example_text(by_reference[locations.split('; ')[0]], word))
+        write_report(report, names, details)
+    return names
 
 # ---------------- CLI ----------------
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
-        description="Extract rare names and repeated capitalized phrases from complete TRA strings"
+        description="Collect glossary candidates (names, titles, rare and foreign words) from complete TRA strings"
     )
     parser.add_argument("tra_path", help="Path to .tra file or folder containing .tra files")
     parser.add_argument("-d", "--dictionary", help="Optional CSV dictionary file (first column = names)")
-    parser.add_argument("-b", "--blacklist", help="Optional blacklist file (one word/expression per line)")
+    parser.add_argument("-t", "--translation", action="append",
+                        help="Folder with another Latin-script translation to compare (repeatable); "
+                             "default: detect sibling language folders")
+    parser.add_argument("-r", "--report", help="Optional CSV explaining each new candidate for review")
     parser.add_argument("-c", "--comment", default="", help="Optional comment to add to the 4th column of CSV")
 
     args = parser.parse_args()
@@ -502,8 +558,9 @@ if __name__ == "__main__":
         new_names = collect_fantasy_names_from_tra_files(
             args.tra_path,
             dictionary_csv=args.dictionary,
-            blacklist_file=args.blacklist,
-            comment=args.comment
+            comment=args.comment,
+            translation_folders=args.translation,
+            report=args.report
         )
 
         print("\nNew names found:")

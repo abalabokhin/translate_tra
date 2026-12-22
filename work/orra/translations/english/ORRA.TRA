@@ -1,0 +1,102 @@
+
+@1    = ~Orra NPC for IWD:EE~
+@2    = ~Yeti Overlord~
+@3    = ~Orra~
+@4    = ~When asked about her past, ORRA says she came from distant lands of Kozakura. Her parents were adventurers: an elven blade-mistress and a Kozakuran sage, master of magic. She lived with them for years but when she was older, she decided that she must discover the realms on her own. Some happenings encouraged her - something that made the decision much easier.~
+@5    = ~I rarely need to escape from anyone.~ [L#ORRA08]
+@6    = ~Better than I have expected...~ [L#ORRA03]
+@7    = ~You mix truth with lies.~ [L#ORRA09]
+@8    = ~I wish you luck...~ [L#ORRA11]
+@9    = ~I will lead the way.~ [L#ORRA18]
+
+@11   = ~I don't want to waste any more time!~ [L#ORRA20]
+@12   = ~You will pay for the crimes you have committed!~ [L#ORRA01]
+@13   = ~Don't waste your last breath on lies.~ [L#ORRA02]
+
+@15   = ~Yes?~ [L#ORRA13]
+@16   = ~The enemy of my enemy is not necessarily my friend.~ [L#ORRA06]
+@17   = ~I see truth in your eyes.~ [L#ORRA07]
+@18   = ~Is there something you need?~ [L#ORRA17]
+@19   = ~I am with you.~ [L#ORRA21]
+@20   = ~Honest opinion is rare.~ [L#ORRA23]
+@21   = ~Hmm...~ [L#ORRA10]
+@22   = ~Yes.~ [L#ORRA15]
+@23   = ~Good.~ [L#ORRA19]
+@24   = ~You show no fear...~ [L#ORRA05]
+@25   = ~Of course.~ [L#ORRA22]
+@26   = ~Oh...~ [L#ORRA12]
+@27   = ~You will need far more than that to survive.~ [L#ORRA04]
+@28   = ~Very impressive.~ [L#ORRA14]
+@29   = ~Ring~
+@30   = ~Ring of Many Arts~
+@31   = ~This ring is a powerful tool for those, that walk the path of many arts—adventurers that try to combine very different skills and strategies. It is believed that there are only three rings like that in the entire Realms.
+
+STATISTICS:
+
+Equipped abilities:
+– Armor Class: +3
+– Saving Throws: +3
+– Lore: +20
+– Attacks per Round: +1/2 (only fighter/mage/cleric and fighter/mage/thief)
+
+Weight: 0~
+@32   = ~Silk cloth~
+@33   = ~This fine silk cloth is of really high quality. Perhaps someone with a keen eye can turn it into some fine clothing.
+
+Weight: 3~
+@34   = ~Clothing~
+@35   = ~Kimono of the Ten Dozen Crinifers~
+@36   = ~This beautiful kimono has been created by Orra, one of <CHARNAME>'s trusted companions. It is soft, yet holds magics that can make anyone who wears it more powerful.
+
+Even though everyone can wear it, it is Orra who knows all its secrets and can put it to best use.
+
+STATISTICS:
+
+Equipped abilities:
+– Dexterity: +2
+– Moving Speed: +1
+– Armor Class: +1
+– Armor Class vs. Missile Weapons: +3
+
+All the above abilities are doubled when the kimono is worn by Orra.
+
+Weight: 3~
+@37   = ~fighter / mage / saishi~
+@38   = ~Fighter / Mage / Saishi~
+@39   = ~SAISHI – CLERIC OF HANSHAKAMI: Saishi is the Kozakuran word for priest, who—as monks, shukenja, sohei—are devoted to specific religions, virtues and dogma. They quite often serve in temples, shrines and monasteries. Hanshakami is one of the Eight Million Gods, and a spiritual deity from Kozakura. He is a master of reflections. While he isn't as powerful as gods of other pantheons, he can still grand his followers powers.
+
+Advantages:
+– May cast Hansha once per day. Gains one use at level 1 and an additional use every 5 levels thereafter.
+
+  HANSHA: The spell works as a stronger version of Reflected Image. It creates two images of the caster. Moreover, the spell provides +5% Magic Resistance for the whole duration.
+
+– May cast Souseiji once per day. Gains one use at level 1 and an additional use every 10 levels thereafter.
+
+SOUSEIJI: The spell creates a copy of the caster. The original caster is rooted to the ground as long as the copy exists. If caster takes damage, the image will be dispels. Also, the caster regenerates 1 HP per round (up to 16 HP).
+
+Disadvantages:
+– Alignment restricted to good and neutral alignments~
+@40   = ~Hansha~
+@41   = ~Hansha
+(Illusion/Phantasm)
+
+Level: 1
+Range: 0
+Duration: 3 rounds + 1 round/level
+Casting Time: 1
+Area of Effect: The caster
+Saving Throw: None
+
+Upon casting this spell, Orra creates 2 images of himself that will travel alongside him. The images will perform all of the actions that he does so that if any enemies are trying to attack the priest, they will not know which one is real. There is a 50% chance that the attacker will attack the images and a 50% chance that <PRO_HESHE> will attack the caster. Orra's Magic Resistance is increased by 5% while this spell's effect lasts. The images will disappear with a successful Dispel Magic, when attacked, or when the spell's duration expires.~
+@42   = ~Souseiji~
+@43   = ~Souseiji
+(Illusion/Phantasm)
+
+Level: 7
+Range: 0
+Duration: 1 turn
+Casting Time: 1
+Area of Effect: The caster
+Saving Throw: None
+
+When this spell is cast, an illusionary copy of Orra steps out of his body and his body starts to regenerate (1 HP per second up to 16 HP). This copy has the same Hit Points and can cast the same spells as Orra; however, it cannot make any physical attacks. As long as the image is in existence, Orra is rooted to the ground and only his projected image can move around; if the image is destroyed, the spell ends and the priest can move again. Also, if during this time Orra takes any damage, the image will disappear and the caster can move around again. Otherwise, the image will remain for the duration of the spell or until affected by Dispel Magic or anything that reveals illusions, such as True Sight.~

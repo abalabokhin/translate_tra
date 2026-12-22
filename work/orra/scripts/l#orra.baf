@@ -1,0 +1,997 @@
+IF
+InParty(Myself)
+Global("L#OrraFriendshipActive","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraFriendshipActive","GLOBAL",1)
+END
+
+//dialogue #1 - Hrothgar 
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("AR1004")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalkHrothgar","GLOBAL",0)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraTalkHrothgar","GLOBAL",1)
+END
+
+IF
+Global("L#OrraTalkHrothgar","GLOBAL",1)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//dialogue #2 - Kuldahar Pass
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("AR2000")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalkPass","GLOBAL",0)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+THEN
+RESPONSE #100
+RealSetGlobalTimer("L#OrraPassTime","GLOBAL",25)
+SetGlobal("L#OrraTalkPass","GLOBAL",2)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("AR2000")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalkPass","GLOBAL",2)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+RealGlobalTimerExpired("L#OrraPassTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#OrraTalkPass","GLOBAL",3)
+END
+
+IF
+Global("L#OrraTalkPass","GLOBAL",3)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//dialogue #3 
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalkPass","GLOBAL",4)
+Global("L#OrraTalks","GLOBAL",0)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+THEN
+RESPONSE #100
+RealSetGlobalTimer("L#OrraTalkTime","GLOBAL",900)
+SetGlobal("L#OrraTalks","GLOBAL",1)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("AR2000")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",1)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+RealGlobalTimerExpired("L#OrraTalkTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#OrraTalks","GLOBAL",2)
+END
+
+IF
+Global("L#OrraTalks","GLOBAL",2)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//dialogue #4
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",3)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+THEN
+RESPONSE #100
+RealSetGlobalTimer("L#OrraTalkTime","GLOBAL",1800)
+SetGlobal("L#OrraTalks","GLOBAL",4)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("AR2000")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",4)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+RealGlobalTimerExpired("L#OrraTalkTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#OrraTalks","GLOBAL",5)
+END
+
+IF
+Global("L#OrraTalks","GLOBAL",5)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//dialogue #5
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",6)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+THEN
+RESPONSE #100
+RealSetGlobalTimer("L#OrraTalkTime","GLOBAL",1800)
+SetGlobal("L#OrraTalks","GLOBAL",7)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("AR2000")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",7)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+RealGlobalTimerExpired("L#OrraTalkTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#OrraTalks","GLOBAL",8)
+END
+
+IF
+Global("L#OrraTalks","GLOBAL",8)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//dialogue #6
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",9)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+THEN
+RESPONSE #100
+RealSetGlobalTimer("L#OrraTalkTime","GLOBAL",2700)
+SetGlobal("L#OrraTalks","GLOBAL",10)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("AR2000")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",10)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+RealGlobalTimerExpired("L#OrraTalkTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#OrraTalks","GLOBAL",11)
+END
+
+IF
+Global("L#OrraTalks","GLOBAL",11)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//dialogue #7
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",12)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+THEN
+RESPONSE #100
+RealSetGlobalTimer("L#OrraTalkTime","GLOBAL",1800)
+SetGlobal("L#OrraTalks","GLOBAL",13)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("AR2000")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",13)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+RealGlobalTimerExpired("L#OrraTalkTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#OrraTalks","GLOBAL",14)
+END
+
+IF
+Global("L#OrraTalks","GLOBAL",14)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//dialogue #8
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",15)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+THEN
+RESPONSE #100
+RealSetGlobalTimer("L#OrraTalkTime","GLOBAL",1800)
+SetGlobal("L#OrraTalks","GLOBAL",16)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("AR2000")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",16)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+RealGlobalTimerExpired("L#OrraTalkTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#OrraTalks","GLOBAL",17)
+END
+
+IF
+Global("L#OrraTalks","GLOBAL",17)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//dialogue #9
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",18)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+THEN
+RESPONSE #100
+RealSetGlobalTimer("L#OrraTalkTime","GLOBAL",1800)
+SetGlobal("L#OrraTalks","GLOBAL",19)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("AR2000")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",19)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+RealGlobalTimerExpired("L#OrraTalkTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#OrraTalks","GLOBAL",20)
+END
+
+IF
+Global("L#OrraTalks","GLOBAL",20)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//dialogue #10
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",21)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+THEN
+RESPONSE #100
+RealSetGlobalTimer("L#OrraTalkTime","GLOBAL",1800)
+SetGlobal("L#OrraTalks","GLOBAL",22)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("AR2000")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",22)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+RealGlobalTimerExpired("L#OrraTalkTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#OrraTalks","GLOBAL",23)
+END
+
+IF
+Global("L#OrraTalks","GLOBAL",23)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//dialogue #11
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",24)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+THEN
+RESPONSE #100
+RealSetGlobalTimer("L#OrraTalkTime","GLOBAL",1800)
+SetGlobal("L#OrraTalks","GLOBAL",25)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("AR2000")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",25)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+RealGlobalTimerExpired("L#OrraTalkTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#OrraTalks","GLOBAL",26)
+END
+
+IF
+Global("L#OrraTalks","GLOBAL",26)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//dialogue #12
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",27)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+THEN
+RESPONSE #100
+RealSetGlobalTimer("L#OrraTalkTime","GLOBAL",1800)
+SetGlobal("L#OrraTalks","GLOBAL",28)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("AR2000")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",28)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+RealGlobalTimerExpired("L#OrraTalkTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#OrraTalks","GLOBAL",29)
+END
+
+IF
+Global("L#OrraTalks","GLOBAL",29)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//dialogue #13
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",30)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+THEN
+RESPONSE #100
+RealSetGlobalTimer("L#OrraTalkTime","GLOBAL",1800)
+SetGlobal("L#OrraTalks","GLOBAL",31)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("AR2000")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",31)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+RealGlobalTimerExpired("L#OrraTalkTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#OrraTalks","GLOBAL",32)
+END
+
+IF
+Global("L#OrraTalks","GLOBAL",32)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//dialogue #14
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",33)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+THEN
+RESPONSE #100
+RealSetGlobalTimer("L#OrraTalkTime","GLOBAL",1800)
+SetGlobal("L#OrraTalks","GLOBAL",34)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("AR2000")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraTalks","GLOBAL",34)
+Global("L#OrraFriendshipActive","GLOBAL",1)
+RealGlobalTimerExpired("L#OrraTalkTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#OrraTalks","GLOBAL",35)
+END
+
+IF
+Global("L#OrraTalks","GLOBAL",35)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//Pomab Talk
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+AreaCheck("AR1007")
+Global("L#OrraPomab","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraPomab","GLOBAL",1)
+END
+
+IF
+Global("L#OrraPomab","GLOBAL",1)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//Kul-Temple Talk
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+AreaCheck("AR2107")
+Global("L#OrraKulTemple","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraKulTemple","GLOBAL",1)
+END
+
+IF
+Global("L#OrraKulTemple","GLOBAL",1)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//Lysan Talk
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+AreaCheck("AR3001")
+Dead("LYSAN")
+Global("L#OrraLysan","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraLysan","GLOBAL",1)
+END
+
+IF
+Global("L#OrraLysan","GLOBAL",1)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//Transition Area Talk
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+AreaCheck("AR7002")
+Global("L#OrraTransitionArea","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraTransitionArea","GLOBAL",1)
+END
+
+IF
+Global("L#OrraTransitionArea","GLOBAL",1)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//KitchenTable Talk
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+AreaCheck("AR4005")
+See("KitchenTable")
+Global("L#OrraKitchen","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraKitchen","GLOBAL",1)
+END
+
+IF
+Global("L#OrraKitchen","GLOBAL",1)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//Return Talk
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+AreaCheck("AR1100")
+Global("L#OrraReturn","GLOBAL",0)
+THEN
+RESPONSE #100
+RealSetGlobalTimer("L#OrraReturnTime","GLOBAL",40)
+SetGlobal("L#OrraReturn","GLOBAL",1)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+AreaCheck("AR1100")
+Global("L#OrraReturn","GLOBAL",1)
+RealGlobalTimerExpired("L#OrraReturnTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#OrraReturn","GLOBAL",2)
+END
+
+IF
+Global("L#OrraReturn","GLOBAL",2)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraReturn","GLOBAL",3)
+Global("L#OrraFriendshipActive","GLOBAL",2)
+THEN
+RESPONSE #100
+RealSetGlobalTimer("L#OrraReturnTime","GLOBAL",180)
+SetGlobal("L#OrraReturn","GLOBAL",4)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+AreaCheck("AR1100")
+Global("L#OrraReturn","GLOBAL",4)
+Global("L#OrraFriendshipActive","GLOBAL",2)
+RealGlobalTimerExpired("L#OrraReturnTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#OrraReturn","GLOBAL",5)
+END
+
+IF
+Global("L#OrraReturn","GLOBAL",5)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//Lonelywood Talk
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+AreaCheck("AR9100")
+Global("L#OrraLonelywood","GLOBAL",0)
+THEN
+RESPONSE #100
+RealSetGlobalTimer("L#OrraLonelywoodTime","GLOBAL",40)
+SetGlobal("L#OrraLonelywood","GLOBAL",1)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+AreaCheck("AR9100")
+Global("L#OrraLonelywood","GLOBAL",1)
+RealGlobalTimerExpired("L#OrraLonelywoodTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#OrraLonelywood","GLOBAL",2)
+END
+
+IF
+Global("L#OrraLonelywood","GLOBAL",2)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//Ring Found
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+PartyHasItem("L#ORRAR")
+Global("L#OrraRing","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraRing","GLOBAL",1)
+END
+
+IF
+Global("L#OrraRing","GLOBAL",1)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//TotLM
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+AreaCheck("AR9713")
+Global("L#OrraAR9713","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraAR9713","GLOBAL",1)
+END
+
+IF
+Global("L#OrraAR9713","GLOBAL",1)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//skineater
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("L#TS11")
+PartyHasItem("L#TSLETT")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraSkineater","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraSkineater","GLOBAL",1)
+END
+
+IF
+Global("L#OrraSkineater","GLOBAL",1)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+Dead("L#TSSTAR")
+AreaCheck("AR2100")
+Global("L#TSStart","GLOBAL",5)
+Global("L#OrraSkinEnd","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraSkinEnd","GLOBAL",1)
+RealSetGlobalTimer("L#OrraSkinEndTime","GLOBAL",60)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+Dead("L#TSSTAR")
+Global("L#TSStart","GLOBAL",5)
+Global("L#OrraSkinEnd","GLOBAL",1)
+!RealGlobalTimerExpired("L#OrraSkinEndTime","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("L#OrraSkinEnd","GLOBAL",2)
+END
+
+IF
+Global("L#OrraSkinEnd","GLOBAL",2)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//Zombie Beh
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("L#ZB10")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraZombieBeh","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraZombieBeh","GLOBAL",1)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!AreaCheck("L#ZB10")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraZombieBeh","GLOBAL",1)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraZombieBeh","GLOBAL",2)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+AreaCheck("L#ZB10")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+Global("L#OrraZombieBeh","GLOBAL",2)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraZombieBeh","GLOBAL",3)
+END
+
+IF
+Global("L#OrraZombieBeh","GLOBAL",3)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//SILK
+
+IF
+InParty(Myself)
+CombatCounter(0)
+Global("L#OrraKimono","GLOBAL",1) 
+RealGlobalTimerExpired("L#OrraKimonoRT","GLOBAL") 
+GlobalTimerExpired("L#OrraKimonoGT","GLOBAL")
+!StateCheck(Myself,CD_STATE_NOTVALID)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraKimono","GLOBAL",2)
+END
+
+IF
+Global("L#OrraKimono","GLOBAL",2)  
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//BRIDGE AREA
+
+IF
+!See([ENEMY])
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+AreaCheck("AR5502")
+Global("L#OrraAR5502","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraAR5502","GLOBAL",1)
+END
+
+IF
+Global("L#OrraAR5502","GLOBAL",1)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//HEAT
+
+IF
+AreaCheck("AR6014")
+Global("L#OrraWasNearBando","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraWasNearBando","GLOBAL",1)
+END
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!Global("L#OrraWasNearBando","GLOBAL",1)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+AreaCheck("AR6001")
+Range("BuildingInfo",22)
+Global("L#OrraHeatTalk","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraHeatTalk","GLOBAL",1)
+END
+
+IF
+Global("L#OrraHeatTalk","GLOBAL",1)
+THEN
+RESPONSE #100
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//DEAD THINGS
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+AreaCheck("AR6005")
+Range("Statues5",14)
+Global("L#OrraDeadThingsTalk","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraDeadThingsTalk","GLOBAL",1)
+END
+
+IF
+Global("L#OrraDeadThingsTalk","GLOBAL",1)
+THEN
+RESPONSE #100
+MoveToObject(Player1)
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//DRAGON HEAD
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+AreaCheck("AR7004")
+Range("DragonSkull",14)
+Global("L#OrraDragonSkullTalk","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraDragonSkullTalk","GLOBAL",1)
+END
+
+IF
+Global("L#OrraDragonSkullTalk","GLOBAL",1)
+THEN
+RESPONSE #100
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//EVIL EYE HEAD
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+AreaCheck("AR8009")
+OR(2)
+ Range("EyeTrap2",12)
+ Range("EyeTrap1",12)
+Global("L#OrraEyeTrapTalk","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraEyeTrapTalk","GLOBAL",1)
+END
+
+IF
+Global("L#OrraEyeTrapTalk","GLOBAL",1)
+THEN
+RESPONSE #100
+StartDialogue("L#ORRAJ",Player1)
+END
+
+//Lanthorns
+
+IF
+InParty(Myself)
+CombatCounter(0)
+!StateCheck(Myself,CD_STATE_NOTVALID)
+AreaCheck("AR8004")
+OR(2)
+ Range("To8016",6)
+ Range("Well",12)
+Global("L#OrraLanthTalk","GLOBAL",0)
+THEN
+RESPONSE #100
+SetGlobal("L#OrraLanthTalk","GLOBAL",1)
+END
+
+IF
+Global("L#OrraLanthTalk","GLOBAL",1)
+THEN
+RESPONSE #100
+StartDialogue("L#ORRAJ",Player1)
+END

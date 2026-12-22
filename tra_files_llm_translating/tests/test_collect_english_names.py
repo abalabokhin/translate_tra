@@ -68,6 +68,7 @@ class CollectNamesTests(unittest.TestCase):
                 'The Birth of the Fury': ['', f'{first}@1; {second}@1', 'Fixture'],
                 'Of Seed & Fire': ['', f'{first}@2; {second}@2', 'Fixture'],
                 'Tale of the Eight-Legged Strider': ['', f'{first}@2; {second}@3', 'Fixture'],
+                'Witch of the Wood': ['', f'{first}@3', 'Fixture'],
             })
 
     def test_phrase_collection_filters_noise_and_keeps_distinct_candidate_spellings(self):
@@ -83,12 +84,10 @@ class CollectNamesTests(unittest.TestCase):
                 '@6=~Sacred\nTome~\n',
                 encoding='utf-8',
             )
-            blacklist = root / 'blacklist.txt'
-            blacklist.write_text('blue crown\n', encoding='utf-8')
             with contextlib.redirect_stdout(io.StringIO()):
-                words = collector.collect_fantasy_names_from_tra_files(str(source), blacklist_file=blacklist)
+                words = collector.collect_fantasy_names_from_tra_files(str(source))
             self.assertEqual([word for word in words if ' ' in word],
-                             ['Three Thirsty Rascals', 'The Three Thirsty Rascals'])
+                             ['Blue Crown', 'Three Thirsty Rascals', 'The Three Thirsty Rascals'])
 
     def test_repeated_phrases_use_frequency_and_capitalization_context(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -135,7 +134,7 @@ class CollectNamesTests(unittest.TestCase):
             with contextlib.redirect_stdout(io.StringIO()):
                 added = collector.collect_fantasy_names_from_tra_files(str(source), str(dictionary))
             self.assertEqual(set(added), {'Malfus', 'Malfus the Unliving',
-                                          'Karakus', 'Karakus the Deathbringer'})
+                                          'Karakus', 'Karakus the Deathbringer', 'unliving'})
             with dictionary.open(encoding='utf-8', newline='') as handle:
                 rows = {row[0]: row for row in csv.reader(handle)}
             self.assertEqual(rows['Deathbringer'], ['Deathbringer', 'Несущий Смерть', '', 'BGEE'])
@@ -196,7 +195,8 @@ Qyzzorin~
                  contextlib.redirect_stdout(io.StringIO()):
                 words=collector.collect_fantasy_names_from_tra_files(str(path))
             self.assertEqual(set(words),{'Zyxxara','Qyzzorin','Vraxxala','Xyzziria',
-                                         'Kryzzara','Thyzzorin','Vlyzzara'})
+                                         'Kryzzara','Thyzzorin','Vlyzzara',
+                                         'Kryzzara Thyzzorin'})
 
     def test_malformed_late_file_leaves_dictionary_unchanged(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -211,15 +211,15 @@ Qyzzorin~
                 collector.collect_fantasy_names_from_tra_files(str(source),str(dictionary))
             self.assertEqual(dictionary.read_bytes(),original)
 
-    def test_common_words_and_blacklisted_names_are_excluded_in_both_variants(self):
+    def test_common_words_are_excluded_in_both_variants(self):
         with tempfile.TemporaryDirectory() as temporary:
             root=Path(temporary)
             source=root/'english.tra'
             source.write_text('@1 = ~Hello Zyxxara~ ~Hello Qyzzorin~')
-            blacklist=root/'blacklist.txt';blacklist.write_text('zyxxara\n')
             with contextlib.redirect_stdout(io.StringIO()):
-                words=collector.collect_fantasy_names_from_tra_files(str(source),blacklist_file=str(blacklist))
-            self.assertEqual(words,['Qyzzorin'])
+                words=collector.collect_fantasy_names_from_tra_files(str(source))
+            self.assertEqual(words[:2],['Zyxxara','Qyzzorin'])
+            self.assertNotIn('Hello',words)
 
     def test_comments_and_sound_names_never_become_dictionary_candidates(self):
         with tempfile.TemporaryDirectory() as temporary:

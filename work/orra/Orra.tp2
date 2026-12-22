@@ -1,0 +1,367 @@
+BACKUP ~Orra/backup~
+AUTHOR ~Lava Del'Vortel~
+VERSION ~v2.7~
+README ~Orra/readme.txt~
+
+
+ALWAYS
+  INCLUDE ~%MOD_FOLDER%/lib/functions.tph~
+END
+
+AUTO_TRA ~Orra\translations\%s~
+
+
+// Translations
+
+LANGUAGE ~English~
+         ~English~
+         ~Orra/translations/English/orra.TRA~
+
+LANGUAGE ~Polish (by norQ)~
+         ~Polish~
+         ~Orra/translations/Polish/orra.TRA~
+
+BEGIN @1 /* Orra NPC for IWD:EE */
+LABEL L#-ORRA-IWD
+
+// CamDawg's code for State.ids
+APPEND ~STATE.IDS~ ~0x80101FEF CD_STATE_NOTVALID~
+UNLESS ~CD_STATE_NOTVALID~
+
+////////////////////////////////////////
+/////////ADD SPECIFIC///////////////////
+////////////////////////////////////////
+
+LAF ADD_IDS_ENTRY INT_VAR minValue = 1 maxValue = 255 preferredValue = 249 STR_VAR idsFile = "specific.ids" identifier = "ORRA" RET value END
+
+////////////////////////////////////////
+/////////PORTRAITS//////////////////////
+////////////////////////////////////////
+
+COPY ~Orra/bmps~ ~override~
+
+
+////////////////////////////////////////
+/////////BAMS///////////////////////////
+////////////////////////////////////////
+
+COPY ~Orra/bams~ ~override~
+
+
+////////////////////////////////////////
+/////////BAMS///////////////////////////
+////////////////////////////////////////
+
+COPY ~Orra/effects~ ~override~
+
+
+////////////////////////////////////////
+/////////OGGS///////////////////////////
+////////////////////////////////////////
+
+ACTION_IF ("%LANGUAGE%" STR_EQ "Polish") THEN BEGIN
+  COPY ~orra/audio-pl~ ~orra/audio~
+END
+
+ACTION_IF ("%LANGUAGE%" STR_EQ "English") THEN BEGIN
+  COPY ~orra/audio-en~ ~orra/audio~
+END
+
+LAF HANDLE_AUDIO END
+
+
+////////////////////////////////////////
+/////////DIALOGUES//////////////////////
+////////////////////////////////////////
+
+COMPILE ~Orra/dialogues/l#orra.d~
+COMPILE ~Orra/dialogues/l#orraj.d~
+
+
+////////////////////////////////////////
+/////////SCRIPTS////////////////////////
+////////////////////////////////////////
+
+COMPILE ~Orra/scripts/L#orra.baf~
+COMPILE ~Orra/scripts/L#oRRFIX.baf~
+
+EXTEND_BOTTOM ~AR1000.bcs~   ~Orra/scripts/AR1000.baf~
+EXTEND_BOTTOM ~AR9600.bcs~   ~Orra/scripts/AR9600.baf~
+
+
+////////////////////////////////////////
+/////////CREATURES//////////////////////
+////////////////////////////////////////
+
+COPY ~Orra/creatures/l#orrar.cre~ ~override~
+SAY NAME1 @2 /* Yeti Overlord */
+SAY NAME2 @2 /* Yeti Overlord */
+
+COPY ~Orra/creatures/l#orra.cre~ ~override~
+SAY NAME1 @3 /* Orra */
+SAY NAME2 @3 /* Orra */
+SAY BIO @4 /* When asked about her past, ORRA says she came from distant lands of Kozakura. Her parents were adventurers: an elven blade-mistress and a Kozakuran sage, master of magic. She lived with them for years but when she was older, she decided that she must discover the realms on her own. Some happenings encouraged her - something that made the decision much easier. */
+
+WRITE_BYTE 0x274 %value%
+
+  SAY MORALE @5 /* I rarely need to escape from anyone. */
+  SAY HAPPY @6 /* Better than I have expected... */
+  SAY UNHAPPY_ANNOYED @7 /* You mix truth with lies. */
+  SAY UNHAPPY_SERIOUS @7 /* You mix truth with lies. */
+  SAY UNHAPPY_BREAKING @8 /* I wish you luck... */
+  SAY LEADER @9 /* I will lead the way. */
+  SAY TIRED ~~ []
+  SAY BORED @11 /* I don't want to waste any more time! */
+  SAY BATTLE_CRY1 @12 /* You will pay for the crimes you have committed! */
+  SAY BATTLE_CRY2 @13 /* Don't waste your last breath on lies. */
+  SAY BATTLE_CRY3 @12 /* You will pay for the crimes you have committed! */
+  SAY BATTLE_CRY4 @13 /* Don't waste your last breath on lies. */
+  SAY BATTLE_CRY5 @12 /* You will pay for the crimes you have committed! */
+  SAY DAMAGE ~~ [L#ORRA16]
+  SAY DYING ~~ []
+  SAY HURT ~~ []
+  SAY AREA_FOREST ~~ []
+  SAY AREA_CITY ~~ []
+  SAY AREA_DUNGEON ~~ []
+  SAY AREA_DAY ~~ []
+  SAY AREA_NIGHT ~~ []
+  SAY SELECT_COMMON1 @15 /* Yes? */
+  SAY SELECT_COMMON2 @16 /* The enemy of my enemy is not necessarily my friend. */
+  SAY SELECT_COMMON3 @17 /* I see truth in your eyes. */
+  SAY SELECT_COMMON4 @18 /* Is there something you need? */
+  SAY SELECT_COMMON5 @19 /* I am with you. */
+  SAY SELECT_COMMON6 @20 /* Honest opinion is rare. */    
+  
+  SAY SELECT_ACTION1 @21 /* Hmm... */
+  SAY SELECT_ACTION2 @22 /* Yes. */
+  SAY SELECT_ACTION3 @23 /* Good. */
+  
+  SAY SELECT_ACTION4 @18 /* Is there something you need? */
+  SAY SELECT_ACTION5 @19 /* I am with you. */
+  SAY SELECT_ACTION6 @20 /* Honest opinion is rare. */    
+  SAY SELECT_ACTION7 @16 /* The enemy of my enemy is not necessarily my friend. */
+  
+  SAY 0x1e0 @24 /* You show no fear... */
+  SAY 0x1e4 @20 /* Honest opinion is rare. */
+  SAY 0x1e8 @25 /* Of course. */
+  SAY 0x1ec @22 /* Yes. */
+  
+  SAY SELECT_RARE1 @24 /* You show no fear... */
+  SAY SELECT_RARE2 @20 /* Honest opinion is rare. */
+  SAY CRITICAL_HIT ~~ []
+  SAY CRITICAL_MISS @26 /* Oh... */
+  SAY TARGET_IMMUNE @27 /* You will need far more than that to survive. */
+  SAY INVENTORY_FULL ~~ []
+  SAY SPELL_DISRUPTED @26 /* Oh... */
+  SAY SET_A_TRAP ~~ []
+  SAY HIDDEN_IN_SHADOWS ~~ []
+  SAY PICKED_POCKET @28 /* Very impressive. */
+
+APPEND ~pdialog.2da~ ~L#ORRA     L#ORRAP           L#ORRAJ          L#ORRAD       L#ORRAP           L#ORRAJ              L#ORRAD              L#ORRA~
+UNLESS ~L#ORRA~
+
+APPEND ~interdia.2da~ ~L#ORRA L#ORRAB L#ORRAB~
+  UNLESS ~L#ORRA~
+
+
+////////////////////////////////////////
+/////////ITEMS//////////////////////////
+////////////////////////////////////////
+
+COPY ~Orra/items/l#orrar.itm~ ~override~
+SAY NAME1 @29 /* Ring */
+SAY NAME2 @30 /* Ring of Many Arts */
+SAY DESC @31 /* This ring is a powerful tool for those, that walk the path of many arts - adventurers that try to combine very different skills and strategies. It is believed that there are only three rings like that in the entire Realms.
+
+STATISTICS:
+
+Equipped abilities:
+- Armor Class: +3
+- Saving Throws: +3
+- Lore: +20
+- Attacks per Round: +1/2 (only fighter/mage/cleric and fighter/mage/thief)
+
+Weight: 0 */
+
+COPY ~Orra/items/l#orclo.itm~ ~override~
+SAY NAME1 @32 /* Silk cloth */
+SAY NAME2 @32 /* Silk cloth */
+SAY DESC @33 /* This fine silk cloth is of really high quality. Perhaps someone with a keen eye can turn it into some fine clothing.
+
+Weight: 3 */
+
+COPY_EXISTING ~shlehlan.sto~ ~override~
+  ADD_STORE_ITEM ~L#ORCLO~ #1 #0 #0 ~IDENTIFIED~ #1
+
+COPY ~Orra/items/l#orkim.itm~ ~override~
+LPF CLONE_EFFECT INT_VAR match_opcode = 126 opcode = 177 parameter1 = %value% parameter2 = 6 STR_VAR resource = ~L#ORKIM1~ END
+LPF CLONE_EFFECT INT_VAR match_opcode = 126 opcode = 177 parameter1 = %value% parameter2 = 6 STR_VAR resource = ~L#ORKIM2~ END
+LPF CLONE_EFFECT INT_VAR match_opcode = 126 opcode = 177 parameter1 = %value% parameter2 = 6 STR_VAR resource = ~L#ORKIM3~ END
+LPF CLONE_EFFECT INT_VAR match_opcode = 126 opcode = 177 parameter1 = %value% parameter2 = 6 STR_VAR resource = ~L#ORKIM4~ END
+SAY NAME1 @34 /* Clothing */
+SAY NAME2 @35 /* Kimono of the Ten Dozen Crinifers */
+SAY DESC @36 /* This beautiful kimono has been created by Orra, one of <CHARNAME>'s trusted companions. It is soft, yet holds magics that can make anyone who wears it more powerful.
+
+Even though everyone can wear it, it is Orra who knows all its secrets and can put it to best use.
+
+STATISTICS:
+
+Equipped abilities:
+- Dexterity: +2
+- Moving Speed: +1
+- Armor Class: +1
+- Armor Class vs. Missile Weapons: +3
+
+All the above abilities are doubled when the kimono is worn by Orra.
+
+Weight: 3 */
+
+////////////////////////////////////////
+/////////KIT////////////////////////////
+////////////////////////////////////////
+
+COPY ~Orra/Kit~ ~override~
+
+INCLUDE ~Orra/Kit/fl#add_kit_ee.tpa~
+INCLUDE ~Orra/Kit/qd_multiclass.tpa~
+
+ADD_KIT ~RAORRA~
+    ~RAORRA 1 1 1 1 1 1 1 1~
+    ~RAORRA 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 0 0 2 2 2 0 0 0 0 2 2 2 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
+	~RAORRA 3 3 3 3 3 3~
+	~RAORRA 0 0 0 0 0 0~
+	~RAORRA 3 3 3 3 3 3~
+    ~RAORRA 3 3 3 3 3 3~
+	~RAORRA 1 1 0 1 1 0 1 1 0~
+	~RAORRA 0 0 0 0 0 0~
+	~Orra\Kit\RAORRA.2da~
+	~~
+	~0x00000000 17~
+	~FC0~
+	~* * * * * * * * * * * * * * * * * * * *~
+	SAY @37 /* figher / mage / saishi */
+	SAY @38 /* Figher / Mage / Saishi */
+	SAY @39 /* SAISHI - CLERIC OF HANSHAKAMI: Saishi is the Kozakuran word for priest, who - as monks, shukenja, sohei - are devoted to specific religions, virtues and dogma. They quite often serve in temples, shrines and monasteries. Hanshakami is one of the Eight Million Gods, and a spiritual deity from Kozakura. He is a master of reflections. While he isn't as powerful as gods of other pantheons, he can still grand his followers powers.
+
+Advantages:
+– May cast Hansha once per day. Gains one use at level 1 and an additional use every 5 levels thereafter.
+
+  HANSHA: The spell works as a stronger version of Reflected Image. It creates two images of the caster. Moreover, the spell provides +5% Magic Resistance for the whole duration.
+
+– May cast Souseiji once per day. Gains one use at level 1 and an additional use every 10 levels thereafter.
+
+SOUSEIJI: The spell creates a copy of the caster. The original caster is rooted to the ground as long as the copy exists. If caster takes damage, the image will be dispels. Also, the caster regenerates 1 HP per round (up to 16 HP).
+
+Disadvantages:
+– Alignment restricted to good and neutral alignments */
+
+ACTION_IF	FILE_CONTAINS_EVALUATED	(~SPELL.IDS~	~[ %TAB%]WIZARD_REFLECTED_IMAGE[ %TAB%%WNL%%LNL%%MNL%$]~)	BEGIN
+LAF 	RES_NUM_OF_SPELL_NAME STR_VAR	spell_name = ~WIZARD_REFLECTED_IMAGE~	RET	spell_res	END
+
+COPY_EXISTING ~%spell_res%.spl~ ~override/RAORRA1.spl~
+SAY NAME1 @40 /* Hansha */ 
+SAY UNIDENTIFIED_DESC @41 /* Hansha
+(Illusion/Phantasm)
+
+Level: 1
+Range: 0
+Duration: 3 rounds + 1 round/level
+Casting Time: 1
+Area of Effect: The caster
+Saving Throw: None
+
+Upon casting this spell, Orra creates 2 images of himself that will travel alongside him. The images will perform all of the actions that he does so that if any enemies are trying to attack the priest, they will not know which one is real. There is a 50% chance that the attacker will attack the images and a 50% chance that <PRO_HESHE> will attack the caster. Orra's Magic Resistance is increased by 5% while this spell's effect lasts. The images will disappear with a successful Dispel Magic, when attacked, or when the spell's duration expires. */
+WRITE_SHORT  0x1C 4
+LPF	ALTER_SPELL_HEADER	INT_VAR	location = 4 STR_VAR icon = ~L#ORRA1~ END
+LPF ALTER_EFFECT  		INT_VAR match_opcode = 159 parameter1 = 2     END
+LPF	CLONE_EFFECT	    INT_VAR match_opcode = 159 opcode = 166 parameter1 = 5 parameter2 = 0  END
+LPF	CLONE_EFFECT	    INT_VAR match_opcode = 159 opcode = 142 parameter1 = 0 parameter2 = 63 END
+
+END
+
+ACTION_IF	FILE_CONTAINS_EVALUATED	(~SPELL.IDS~	~[ %TAB%]WIZARD_PROJECT_IMAGE[ %TAB%%WNL%%LNL%%MNL%$]~)	BEGIN
+LAF 	RES_NUM_OF_SPELL_NAME STR_VAR	spell_name = ~WIZARD_PROJECT_IMAGE~	RET	spell_res	END
+
+COPY_EXISTING ~%spell_res%.spl~ ~override/RAORRA2.spl~
+SAY NAME1 @42 /* Souseiji */ 
+SAY UNIDENTIFIED_DESC @43 /* Souseiji
+(Illusion/Phantasm)
+
+Level: 7
+Range: 0
+Duration: 1 turn
+Casting Time: 1
+Area of Effect: The caster
+Saving Throw: None
+
+When this spell is cast, an illusionary copy of Orra steps out of his body and his body starts to regenerate (1 HP per second up to 16 HP). This copy has the same Hit Points and can cast the same spells as Orra; however, it cannot make any physical attacks. As long as the image is in existence, Orra is rooted to the ground and only his projected image can move around; if the image is destroyed, the spell ends and the priest can move again. Also, if during this time Orra takes any damage, the image will disappear and the caster can move around again. Otherwise, the image will remain for the duration of the spell or until affected by Dispel Magic or anything that reveals illusions, such as True Sight. */
+WRITE_SHORT  0x1C 4
+LPF	ALTER_SPELL_HEADER	INT_VAR	location = 4 STR_VAR icon = ~L#ORRA2~ END
+LPF ALTER_EFFECT  		INT_VAR match_opcode = 236 duration = 60      END
+LPF ALTER_EFFECT  		INT_VAR match_opcode = 233 duration = 60      END
+LPF ALTER_EFFECT  		INT_VAR match_opcode = 206 duration = 60      END
+LPF	CLONE_EFFECT	    INT_VAR match_opcode = 206 STR_VAR resource = ~RAORRA2~   END
+LPF	CLONE_EFFECT	    INT_VAR match_opcode = 236 opcode = 98  parameter1 = 16 parameter2 = 0   END
+LPF	CLONE_EFFECT	    INT_VAR match_opcode = 236 opcode = 142 parameter1 =  0 parameter2 = 87  END
+
+END
+
+LAF fl#add_kit_ee
+	STR_VAR
+		kit_name = ~RAORRA~		
+END
+
+LAF qd_multiclass
+  STR_VAR 
+      kit_name = ~RAORRA~
+      kit_clab = ~RAORRA~
+      base_class = ~P~
+END
+
+COPY_EXISTING ~kitlist.2da~ ~override~
+  COUNT_2DA_ROWS ~9~ "rows"
+  FOR ( index = 31 ; index < rows ; index = index + 1 ) BEGIN
+    READ_2DA_ENTRY "%index%" 5 9 "clab"
+    PATCH_IF ("%clab%" STRING_COMPARE_CASE "RAORRA" = 0) BEGIN
+      READ_2DA_ENTRY "%index%" 0 9 "RAORRA"
+      SET "rows" = 0
+    END
+  END
+  BUT_ONLY_IF_IT_CHANGES
+
+OUTER_SET kit = "%RAORRA%"
+
+COPY_EXISTING ~l#orra.cre~ ~override~
+	  WRITE_SHORT   0x244 0
+      WRITE_BYTE    0x246 "%kit%"
+      WRITE_BYTE    0x247 0x40
+BUT_ONLY
+
+ACTION_IF FILE_EXISTS_IN_GAME ~RASPHERE.marker~ BEGIN
+
+    INCLUDE ~Orra/Kit/RA_SPHERE_COMPAT.tpa~
+
+	LAF RA_SPHERE_COMPAT  STR_VAR kitname = ~RAORRA~ clabfile = ~RAORRA~ END
+	
+	LAF	UPDATE_NPC_SPHERE INT_VAR kitid = RAORRA STR_VAR npc_file = ~l#orra.cre~ kitname = ~RAORRA~	kitname2 = ~~ END
+
+COPY_EXISTING_REGEXP ~.*\.itm~ override
+	READ_BYTE 0x31 proficiency
+	PATCH_MATCH proficiency WITH 
+		89 90 91 92 93 94 95 96 98 99 103 104 105 106  BEGIN
+		  LPF ADD_ITEM_EQEFFECT
+			INT_VAR
+			  opcode = 319
+			  target = 1
+			  parameter1 = (RAORRA + 0x4000)
+			  parameter2 = 9
+			  timing = 2
+		  END
+		END
+		DEFAULT
+	END
+BUT_ONLY
+
+END
+
+//

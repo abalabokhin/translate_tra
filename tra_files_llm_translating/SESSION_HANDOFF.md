@@ -28,12 +28,12 @@ the matching glossary with each export.
 - **Human review of both drafts:** meaning, omissions, gender, shared strings and
   terminology, then an in-game check with both protagonist genders. The reviewer
   adds Russian to the mod's TP2 by hand when testing.
-- **Next mod:** not confirmed. Orra v2.7 (IWDEE, about 650 strings in four TRA
-  files) is a candidate in the user's Downloads folder. No work has started.
-- **Missing checkouts on the Windows PC:** `IWDEE-russian` and `BG2EE-russian` should
-  be next to this repository. An IWDEE mod needs the first one before step 4, so
-  interjections include the existing Russian base-game lines. The English side is in
-  `reference/iwdee_cre`, `reference/iwdee_d` and `reference/iwdee-english.tra`.
+- **Orra v2.7 (IWDEE), in progress:** unpacked to `work/orra`. Step 1 is done with the
+  recall-first collector, which finds all 43 terms without manual additions; the user
+  approved the 43 glossary rows in `dict.csv`. Decisions and evidence are in the
+  [review file](reviews/Orra/20261222_dictionary_review.csv). Next: step 3.
+  Japanese speech is written in Cyrillic with sh = «ш» (Йошимо, вакизаши), except
+  «Ханся» and «Хансяками». IWDEE calls the fighter class «Воин», not «Боец».
 - **Full spell descriptions:** not yet checked in a live translation. In the first mod
   that has them, check level, school, range, duration, casting time, area, saves and
   numbers.

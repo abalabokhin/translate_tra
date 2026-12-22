@@ -1,0 +1,9 @@
+IF
+CombatCounter(0)
+AreaCheck("AR1000")
+Global("L#OrraSpawns","GLOBAL",0)
+THEN
+RESPONSE #100
+CreateCreature("l#orra",[975.2545],S)
+SetGlobal("L#OrraSpawns","GLOBAL",1)
+END

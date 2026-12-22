@@ -190,16 +190,32 @@ Collect new entries and review the dictionary diff:
 python3 tra_files_llm_translating/collect_english_names.py \
   "$mod_dir/languages/english" \
   --dictionary "$glossary" \
-  --blacklist tra_files_llm_translating/blacklist.txt \
-  --comment InkGallery
+  --comment InkGallery \
+  --report "$work_dir/dictionary_candidates.csv"
 
 git diff -- "$glossary"
 ```
 
 `tra_path` accepts one TRA file or a flat directory. `--dictionary` selects the
-file to update; `--blacklist` excludes listed candidates; `--comment` puts the mod
-name in column four. The collector finds uncommon capitalized words/name parts,
-not every English word. It preserves all existing dictionary rows and translations;
+file to update; `--comment` puts the mod name in column four; `--report` writes a CSV
+with the reason, source references and an example line for each new candidate.
+
+The collector prefers false positives over missed terms; discard unsuitable candidates
+in step 2. Besides uncommon capitalized names, it proposes rare lowercase words
+(`onigiri`), whole foreign phrases, standalone titles, names capitalized inside a
+sentence even if used once, and hyphenated names. The rules are in `name_candidates.py`.
+
+If the mod has other Latin-script translations, text they leave unchanged is also
+proposed. When `tra_path` is a folder, its sibling language folders are detected
+automatically; use `--translation FOLDER` (repeatable) for other locations. Mods
+without extra languages work too, with this one criterion missing.
+
+The report notes names one letter away from a known or more frequent name, such as
+`Liira`/`Lliira`. If it is a real misspelling, keep the row, give it the correct name's
+translation and say in the context that it is a source typo. Typos in ordinary words do
+not belong in the dictionary; the translation model handles them.
+
+The collector preserves all existing dictionary rows and translations;
 new rows contain `English,empty translation,source locations,mod comment`.
 
 The collector reads complete literals with the shared TRA parser and encoding
@@ -253,7 +269,7 @@ title, or a name-shaped expression in prose. The collector counts actual
 occurrences of each rare single word. A component used exclusively inside
 accepted complete names with title or anchor evidence is omitted, while
 independently used names remain candidates and existing dictionary entries
-are preserved. Existing blacklist and mechanics-glossary exclusions still apply. Review
+are preserved. Mechanics-glossary exclusions still apply. Review
 spelling variants and give verified aliases the same translation when they
 name the same thing.
 
@@ -289,7 +305,7 @@ false positives. Replace collected source locations in the context column with
 these comments. Keep comments concise and useful to translators and LLMs:
 explain the meaning or identity, and mention an existing translation when relevant.
 Avoid file paths, string IDs and review history. Preserve
-existing meanings/translations. Use the blacklist for recurring false positives.
+existing meanings/translations.
 The dialogue translator ignores dictionary rows whose Russian column is empty,
 so leaving them unresolved does not supply terminology to the model.
 
@@ -299,6 +315,9 @@ glossary review, before the full mod translation starts.
 
 Assign gameplay terms to `mechanics_dict.csv`. Verify established names against
 paired base-game strings and record the localization source in `dict.csv`.
+Search all five English base-game exports in `reference/` for every new term first. If a
+base game has it, use its Russian form and credit that game, even if a mod also uses it.
+If only a game without a local Russian checkout has it, ask the user for the translation.
 Use the mod name as provenance for its original names and titles. Give
 verified spelling variants the same Russian form and keep descriptive
 phrases out of the glossary when their wording belongs to the surrounding
@@ -335,11 +354,10 @@ previous dictionary entries under the skip-existing policy.
    explained, old rows are unchanged and remaining translations are reviewed
    separately. The user verifies the edited dictionary before translation proceeds.
 
-The collector only knows the current dictionary and blacklist; rerunning it after
+The collector only knows the current dictionary; rerunning it after
 manual deletions can reintroduce those candidates. Treat this as a separate review
 stage. Store per-mod review results separately under `reviews/`; this README
-records the procedure. Do not globally blacklist a valid name component just because it is part
-of a fixed expression in one mod. Blacklist changes should be explicit.
+records the procedure.
 
 Translation-time case matching is conditional: it is case-sensitive only when
 every Russian translation for the key starts with an uppercase letter. Otherwise

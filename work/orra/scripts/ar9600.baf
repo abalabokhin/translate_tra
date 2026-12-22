@@ -1,0 +1,8 @@
+IF
+AreaCheck("AR9600")
+Global("L#OrraRSpawns","GLOBAL",0)
+THEN
+RESPONSE #100
+CreateCreature("l#orrar",[1940.940],S)
+SetGlobal("L#OrraRSpawns","GLOBAL",1)
+END
