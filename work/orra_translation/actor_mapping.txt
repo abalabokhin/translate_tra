@@ -1,0 +1,21 @@
+# Enhanced Actor Mapping (D Files + CRE Files + TP2 Death Variables)
+# Generated from D file grammar parsing, CRE file scanning with death variables, and TP2 table modifications
+# D files source: work/orra/dialogues
+# CRE files source: ['work/orra', 'tra_files_llm_translating/reference/iwdee_cre']
+# TP2 file source: work/orra/Orra.tp2
+# Total D file actors: 4
+# Total TP2 dynamic actors: 2
+# Total combined actors: 4
+# Actors with CRE files: 4
+# Actors with TP2 dynamic mapping: 2
+
+# Format: ACTOR_NAME -> CRE_FILES (D:dialog_mapping DV:death_var_mapping) [DYNAMIC_TYPE:CHARACTER] (SOURCE)
+#         where D: shows CRE files found by dialog reference
+#               DV: shows CRE files found by death variable from TP2
+#               DYNAMIC_TYPE is PDIALOG or INTERDIA
+#               SOURCE is D_FILE or TP2_ONLY
+
+DPOMAB -> POMAB.CRE(D:POMAB.CRE ) (D_FILE)
+L#ORRA -> l#orra.cre(D:l#orra.cre ) (D_FILE)
+L#ORRAJ -> l#orra.cre( DV:l#orra.cre) [PDIALOG:L#ORRA] (D_FILE)
+L#ORRAP -> l#orra.cre( DV:l#orra.cre) [PDIALOG:L#ORRA] (D_FILE)

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+L#ORRA,1,,Orra,@3,TRA:ORRA.TRA:@3,,,creature_name,FEMALE,,Orra/creatures/l#orra.cre,NAME1; NAME2,Orra.tp2:101 SAY NAME1; Orra.tp2:102 SAY NAME2,,TRA:L#ORRFIX.TRA:@0,Орра,Орра

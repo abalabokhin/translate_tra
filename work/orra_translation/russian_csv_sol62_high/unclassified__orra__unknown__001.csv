@@ -1,0 +1,41 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Orra NPC for IWD:EE,@1,TRA:ORRA.TRA:@1,,,unclassified,unknown,,,,Orra.tp2:24  ,,,Orra NPC for IWD:EE,Orra NPC for IWD:EE
+NARRATOR,2,,fighter / mage / saishi,@37,TRA:ORRA.TRA:@37,,,unclassified,unknown,,,,Orra.tp2:242  ,,,боец/маг/сайши,боец/маг/сайши
+NARRATOR,3,,Fighter / Mage / Saishi,@38,TRA:ORRA.TRA:@38,,,unclassified,unknown,,,,Orra.tp2:243  ,,,Боец/маг/сайши,Боец/маг/сайши
+NARRATOR,4,,"SAISHI – CLERIC OF HANSHAKAMI: Saishi is the Kozakuran word for priest, who—as monks, shukenja, sohei—are devoted to specific religions, virtues and dogma. They quite often serve in temples, shrines and monasteries. Hanshakami is one of the Eight Million Gods, and a spiritual deity from Kozakura. He is a master of reflections. While he isn't as powerful as gods of other pantheons, he can still grand his followers powers.
+
+Advantages:
+– May cast Hansha once per day. Gains one use at level 1 and an additional use every 5 levels thereafter.
+
+  HANSHA: The spell works as a stronger version of Reflected Image. It creates two images of the caster. Moreover, the spell provides +5% Magic Resistance for the whole duration.
+
+– May cast Souseiji once per day. Gains one use at level 1 and an additional use every 10 levels thereafter.
+
+SOUSEIJI: The spell creates a copy of the caster. The original caster is rooted to the ground as long as the copy exists. If caster takes damage, the image will be dispels. Also, the caster regenerates 1 HP per round (up to 16 HP).
+
+Disadvantages:
+– Alignment restricted to good and neutral alignments",@39,TRA:ORRA.TRA:@39,,,unclassified,unknown,,,,Orra.tp2:244  ,,,"САЙШИ – СВЯЩЕННИК ХАНСЯКАМИ: Сайши — козакуранское название жрецов, которые, подобно монахам, шукенья и сохэй, преданы определённым религиям, добродетелям и догматам. Они довольно часто служат в храмах, святилищах и монастырях. Хансяками — один из Восьми Миллионов Богов, духовное божество из Козакуры. Он повелевает отражениями. Хотя он не столь могуществен, как боги других пантеонов, он всё же может наделять своих последователей силой.
+
+Преимущества:
+– Может применять заклинание Ханся один раз в день. Получает одно применение на 1-м уровне и ещё по одному за каждые последующие 5 уровней.
+
+  ХАНСЯ: Это заклинание представляет собой усиленную версию заклинания «Отражённый образ». Оно создаёт два образа заклинателя. Кроме того, заклинание даёт +5% к сопротивлению магии на всё время своего действия.
+
+– Может применять заклинание Сосэйдзи один раз в день. Получает одно применение на 1-м уровне и ещё по одному за каждые последующие 10 уровней.
+
+СОСЭЙДЗИ: Заклинание создаёт копию заклинателя. Сам заклинатель остаётся прикованным к месту, пока существует его копия. Если заклинатель получает урон, образ рассеивается. Кроме того, заклинатель восстанавливает 1 пункт здоровья за раунд (до 16 пунктов здоровья).
+
+Недостатки:
+– Допустимы только добрые и нейтральные мировоззрения","САЙШИ – СВЯЩЕННИК ХАНСЯКАМИ: Сайши — козакуранское название жрецов, которые, подобно монахам, шукенья и сохэй, преданы определённым религиям, добродетелям и догматам. Они довольно часто служат в храмах, святилищах и монастырях. Хансяками — один из Восьми Миллионов Богов, духовное божество из Козакуры. Он повелевает отражениями. Хотя он не столь могуществен, как боги других пантеонов, он всё же может наделять своих последователей силой.
+
+Преимущества:
+– Может применять заклинание Ханся один раз в день. Получает одно применение на 1-м уровне и ещё по одному за каждые последующие 5 уровней.
+
+  ХАНСЯ: Это заклинание представляет собой усиленную версию заклинания «Отражённый образ». Оно создаёт два образа заклинателя. Кроме того, заклинание даёт +5% к сопротивлению магии на всё время своего действия.
+
+– Может применять заклинание Сосэйдзи один раз в день. Получает одно применение на 1-м уровне и ещё по одному за каждые последующие 10 уровней.
+
+СОСЭЙДЗИ: Заклинание создаёт копию заклинателя. Сам заклинатель остаётся прикованным к месту, пока существует его копия. Если заклинатель получает урон, образ рассеивается. Кроме того, заклинатель восстанавливает 1 пункт здоровья за раунд (до 16 пунктов здоровья).
+
+Недостатки:
+– Допустимы только добрые и нейтральные мировоззрения"

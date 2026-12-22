@@ -1,0 +1,14 @@
+{
+  "source_files": 2,
+  "states": 376,
+  "lines": 612,
+  "groups": 50,
+  "cross_file_line_edges": 0,
+  "external_targets": [],
+  "game_interjections": {
+    "attached": 12,
+    "read_only_lines": 112,
+    "missing_states": [],
+    "missing_text": []
+  }
+}

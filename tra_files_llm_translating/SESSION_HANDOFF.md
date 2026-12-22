@@ -31,9 +31,19 @@ the matching glossary with each export.
 - **Orra v2.7 (IWDEE), in progress:** unpacked to `work/orra`. Step 1 is done with the
   recall-first collector, which finds all 43 terms without manual additions; the user
   approved the 43 glossary rows in `dict.csv`. Decisions and evidence are in the
-  [review file](reviews/Orra/20261222_dictionary_review.csv). Next: step 3.
+  [review file](reviews/Orra/20261222_dictionary_review.csv). Step 3 is
+  done: all 4 speakers resolve in `work/orra_translation/actors.csv` (no base
+  PDIALOG/INTERDIA tables needed: IWDEE has no talking companions of its own, so the
+  mod's TP2 has the whole mapping).
+  Steps 4-6 are done: all 651 entries are translated in `work/orra/translations/russian`.
+  All 12 interjections had Russian IWDEE context. One rejected reply was repaired; see
+  `work/orra_translation/validation_repairs`. Manual edits to the CSVs: «Орра» instead of
+  «ОРРА» in the biography, «боец» and «священник» for the class names, and the
+  installer-only component name (`ORRA.TRA` @1) kept in English. Next: human review and
+  an in-game check (step 7). The mod's English disagrees with itself on Souseiji healing:
+  1 HP per second (@43) or per round (@39).
   Japanese speech is written in Cyrillic with sh = «ш» (Йошимо, вакизаши), except
-  «Ханся» and «Хансяками». IWDEE calls the fighter class «Воин», not «Боец».
+  «Ханся» and «Хансяками».
 - **Full spell descriptions:** not yet checked in a live translation. In the first mod
   that has them, check level, school, range, duration, casting time, area, saves and
   numbers.
@@ -42,6 +52,12 @@ the matching glossary with each export.
 
 ## Standing instructions from the user
 
+- Terminology is uniform across all games: `dict.csv` decides, even when the target game's
+  own localization differs (Icewind Dale = «Долина Ледяного Ветра»). The
+  `change_russian_eet_terms` mod aligns the games' own texts with it.
+- The Fighter class is «боец» in mechanical text only (items, kits, spells, class
+  names). In dialogue and stories, "fighter" and "warrior" can be «воин» or «боец»,
+  whichever fits the line.
 - Do not commit unless asked. Commit directly to `main`.
 - Agree on any new approach with the user first: limits, retries, splitting,
   fallbacks, model changes or extra review passes.

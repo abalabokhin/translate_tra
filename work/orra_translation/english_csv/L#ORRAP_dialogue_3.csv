@@ -1,0 +1,4 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+L#ORRAP,l#orra_6fb66a63::L#ORRAP:REJOIN.00_INITIAL_0_SAY_30,,"Hello, <PLAYER1>. Do you want me to join your group again?",@30,TRA:L#ORRA.TRA:@30,,,"D entry conditions: Global ( ""L#OrraJoined"" , ""GLOBAL"" , 0 )",dialogue,FEMALE,
+PLAYER,l#orra_6fb66a63::L#ORRAP:REJOIN.00_INITIAL_0_REPLY_31,l#orra_6fb66a63::L#ORRAP:REJOIN.00_INITIAL_0_SAY_30,"Sorry, but no.",@31,TRA:L#ORRA.TRA:@31,,,"D entry conditions: Global ( ""L#OrraJoined"" , ""GLOBAL"" , 0 )",dialogue,player,
+PLAYER,l#orra_6fb66a63::L#ORRAP:REJOIN.00_INITIAL_0_REPLY_32,l#orra_6fb66a63::L#ORRAP:REJOIN.00_INITIAL_0_SAY_30,"Yes, Orra. I need you back.",@32,TRA:L#ORRA.TRA:@32,,,"D entry conditions: Global ( ""L#OrraJoined"" , ""GLOBAL"" , 0 )",dialogue,player,

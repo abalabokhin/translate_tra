@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a29eab-dac3-7312-a897-c51c7462f85b"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"4\":{\"male\":\"Ты явно из тех, кто не боится рисковать жизнью.\",\"female\":\"Ты явно из тех, кто не боится рисковать жизнью.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":19203,"cached_input_tokens":13568,"cache_write_input_tokens":0,"output_tokens":136,"reasoning_output_tokens":83}}

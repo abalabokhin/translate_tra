@@ -1,0 +1,35 @@
+{
+  "tp2": "C:\\Users\\VIC\\source\\translate_tra\\work\\orra\\Orra.tp2",
+  "language": "English",
+  "language_declarations": [
+    [
+      "English",
+      "English",
+      "Orra/translations/English/orra.TRA"
+    ],
+    [
+      "Polish (by norQ)",
+      "Polish",
+      "Orra/translations/Polish/orra.TRA"
+    ]
+  ],
+  "skip_reason": null,
+  "source_data_issues": [],
+  "opaque_external_hook": false,
+  "notes": [
+    "C:\\Users\\VIC\\source\\translate_tra\\work\\orra\\kit\\qd_multiclass.tpa: expanded file domain '.../inlined/%qdmc_eff_resref%.EFF' to 3 source paths"
+  ],
+  "fallbacks": [
+    "C:\\Users\\VIC\\source\\translate_tra\\work\\orra\\translations\\english\\ORRA.TRA"
+  ],
+  "weidu_files": 5,
+  "compiled_sources": 6,
+  "complete": false,
+  "warnings": [
+    "C:\\Users\\VIC\\source\\translate_tra\\work\\orra\\kit\\RA_SPHERE_COMPAT.tpa: unresolved REINCLUDE path 'override\\\\RASPHERE.tpa'"
+  ],
+  "unresolved": [],
+  "unresolved_reference_occurrences": 0,
+  "journal_entries": [],
+  "excluded": []
+}

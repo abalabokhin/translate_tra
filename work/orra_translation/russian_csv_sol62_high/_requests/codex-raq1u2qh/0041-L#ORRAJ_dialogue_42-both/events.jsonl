@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a29eab-3b3b-7423-adae-81f7ce8758ea"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"2\":{\"male\":\"Значит, у тебя, должно быть, дел невпроворот.\",\"female\":\"Значит, у тебя, должно быть, дел невпроворот.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":19015,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":272,"reasoning_output_tokens":217}}

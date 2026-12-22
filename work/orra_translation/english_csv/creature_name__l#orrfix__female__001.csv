@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+L#ORRA,1,,Orra,@0,TRA:L#ORRFIX.TRA:@0,,,creature_name,FEMALE,,l#orra.cre,NAME,"scripts\L#ORRFIX.baf:7; block 1, RESPONSE #100; conditions: True ( ); action: SetName",,TRA:L#ORRFIX.TRA:@0

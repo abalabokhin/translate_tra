@@ -1,0 +1,9 @@
+{
+  "started_utc": "2026-12-22T16:28:45.113476+00:00",
+  "backend": "codex",
+  "model": "gpt-6.2-sol",
+  "method": "both",
+  "reasoning_effort": "high",
+  "source_folder": "C:\\Users\\VIC\\source\\translate_tra\\work\\orra_translation\\english_csv",
+  "target_folder": "C:\\Users\\VIC\\source\\translate_tra\\work\\orra_translation\\russian_csv_sol62_high"
+}

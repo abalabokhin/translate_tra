@@ -1,0 +1,5 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Silk cloth,@32,TRA:ORRA.TRA:@32,,,item_name,unknown,,Orra/items/l#orclo.itm,NAME1; NAME2,Orra.tp2:187 SAY NAME1; Orra.tp2:188 SAY NAME2,,
+NARRATOR,2,,"This fine silk cloth is of really high quality. Perhaps someone with a keen eye can turn it into some fine clothing.
+
+Weight: 3",@33,TRA:ORRA.TRA:@33,,,item_description,unknown,,Orra/items/l#orclo.itm,DESC,Orra.tp2:189 SAY DESC,,

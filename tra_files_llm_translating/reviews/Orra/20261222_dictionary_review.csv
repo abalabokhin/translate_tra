@@ -62,7 +62,7 @@ Quoya,script,Куойя,approved: new translation,Desert in Kara-Tur (Quoya Dese
 Quoya Desert,script,,discard,,,L#ORRAJ.TRA@367,Covered by the separate Quoya row.
 Rigth,script,,discard,,,L#ORRAJ.TRA:@343,Source typo for Right.
 Ring of Many Arts,script,Кольцо многих искусств,approved: new translation,Ring for multi-class characters,Orra,ORRA.TRA:@30,ORRA.TRA @30–31: “the path of many arts”.
-Saishi,script,сайши,approved: new translation,"Kozakuran priest, Orra’s cleric kit; indeclinable, lowercase except at the start of a name or heading; class line as in IWDEE: Воин/маг/сайши",Orra,ORRA.TRA:@37; ORRA.TRA:@38; ORRA.TRA:@39,"Kit name in ORRA.TRA @37–39. IWDEE @10190 has «Воин/маг/священник»; BGEE differs («Боец / Маг / Священник»). Transcribed with sh = ш, as in the base games."
+Saishi,script,сайши,approved: new translation,"Kozakuran priest, Orra’s cleric kit; indeclinable, lowercase except at the start of a name or heading; class line: Боец/маг/сайши",Orra,ORRA.TRA:@37; ORRA.TRA:@38; ORRA.TRA:@39,"Kit name in ORRA.TRA @37–39. BGEE, BG2EE and IWD2 @10190 have «Боец»; only IWDEE has «Воин». Transcribed with sh = ш, as in the base games."
 Shadow Thieves,script,Теневые Воры,approved: base game confirmed,Thieves’ guild of Amn,BG1RUS-EET,L#ORRAJ.TRA:@156,BGEE @1757; SoD and IWD2 agree.
 Shi no me,script,Ши но мэ,approved: new translation,"Japanese phrase in Orra’s speech, meaning “The eye of death”; keep it as a transliterated phrase, do not translate",Orra,L#ORRAJ.TRA:@372,"Phrase transcribed with sh = ш, as in the base games (Йошимо, вакизаши)."
 shukenja,script,шукенья,approved: base game confirmed,Wandering priest of Kara-Tur; indeclinable,iwd2_rus,ORRA.TRA:@39,IWD2 @3325: «Два целомудренных шукенья». IWDEE @3325 agrees.

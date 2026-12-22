@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a29eb2-aff3-7f41-a0e1-0ddc7bbbdc10"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Привет, <PLAYER1>. Хочешь, чтобы я снова присоединилась к твоему отряду?\",\"female\":\"Привет, <PLAYER1>. Хочешь, чтобы я снова присоединилась к твоему отряду?\"},\"2\":{\"male\":\"Извини, но нет.\",\"female\":\"Извини, но нет.\"},\"3\":{\"male\":\"Да, Орра. Мне нужно, чтобы ты вернулась.\",\"female\":\"Да, Орра. Мне нужно, чтобы ты вернулась.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16906,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":215,"reasoning_output_tokens":85}}

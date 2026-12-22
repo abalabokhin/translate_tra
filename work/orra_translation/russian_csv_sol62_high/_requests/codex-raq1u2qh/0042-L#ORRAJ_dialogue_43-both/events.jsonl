@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a29eab-6404-7a33-bee6-4f808e4b3f87"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"2\":{\"male\":\"Следи за тоном, пожалуйста.\",\"female\":\"Следи за тоном, пожалуйста.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":23460,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":163,"reasoning_output_tokens":124}}

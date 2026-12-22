@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+DLYeti,1,,Yeti Overlord,@2,TRA:ORRA.TRA:@2,,,creature_name,NEITHER,,Orra/creatures/l#orrar.cre,NAME1; NAME2,Orra.tp2:97 SAY NAME1; Orra.tp2:98 SAY NAME2,,

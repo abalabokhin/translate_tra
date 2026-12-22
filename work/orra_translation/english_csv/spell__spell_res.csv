@@ -1,0 +1,25 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Hansha,@40,TRA:ORRA.TRA:@40,,,spell_name,unknown,,%spell_res%.spl,NAME1,Orra.tp2:262 SAY NAME1,,
+NARRATOR,2,,"Hansha
+(Illusion/Phantasm)
+
+Level: 1
+Range: 0
+Duration: 3 rounds + 1 round/level
+Casting Time: 1
+Area of Effect: The caster
+Saving Throw: None
+
+Upon casting this spell, Orra creates 2 images of himself that will travel alongside him. The images will perform all of the actions that he does so that if any enemies are trying to attack the priest, they will not know which one is real. There is a 50% chance that the attacker will attack the images and a 50% chance that <PRO_HESHE> will attack the caster. Orra's Magic Resistance is increased by 5% while this spell's effect lasts. The images will disappear with a successful Dispel Magic, when attacked, or when the spell's duration expires.",@41,TRA:ORRA.TRA:@41,,,spell_description,unknown,,%spell_res%.spl,UNIDENTIFIED_DESC,Orra.tp2:263 SAY UNIDENTIFIED_DESC,,
+NARRATOR,3,,Souseiji,@42,TRA:ORRA.TRA:@42,,,spell_name,unknown,,%spell_res%.spl,NAME1,Orra.tp2:286 SAY NAME1,,
+NARRATOR,4,,"Souseiji
+(Illusion/Phantasm)
+
+Level: 7
+Range: 0
+Duration: 1 turn
+Casting Time: 1
+Area of Effect: The caster
+Saving Throw: None
+
+When this spell is cast, an illusionary copy of Orra steps out of his body and his body starts to regenerate (1 HP per second up to 16 HP). This copy has the same Hit Points and can cast the same spells as Orra; however, it cannot make any physical attacks. As long as the image is in existence, Orra is rooted to the ground and only his projected image can move around; if the image is destroyed, the spell ends and the priest can move again. Also, if during this time Orra takes any damage, the image will disappear and the caster can move around again. Otherwise, the image will remain for the duration of the spell or until affected by Dispel Magic or anything that reveals illusions, such as True Sight.",@43,TRA:ORRA.TRA:@43,,,spell_description,unknown,,%spell_res%.spl,UNIDENTIFIED_DESC,Orra.tp2:287 SAY UNIDENTIFIED_DESC,,

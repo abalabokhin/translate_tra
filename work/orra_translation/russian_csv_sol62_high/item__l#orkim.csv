@@ -1,0 +1,46 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Clothing,@34,TRA:ORRA.TRA:@34,,,item_name,unknown,,Orra/items/l#orkim.itm,NAME1,Orra.tp2:201 SAY NAME1,,,Одежда,Одежда
+NARRATOR,2,,Kimono of the Ten Dozen Crinifers,@35,TRA:ORRA.TRA:@35,,,item_name,unknown,,Orra/items/l#orkim.itm,NAME2,Orra.tp2:202 SAY NAME2,,,Кимоно десяти дюжин турако,Кимоно десяти дюжин турако
+NARRATOR,3,,"This beautiful kimono has been created by Orra, one of <CHARNAME>'s trusted companions. It is soft, yet holds magics that can make anyone who wears it more powerful.
+
+Even though everyone can wear it, it is Orra who knows all its secrets and can put it to best use.
+
+STATISTICS:
+
+Equipped abilities:
+– Dexterity: +2
+– Moving Speed: +1
+– Armor Class: +1
+– Armor Class vs. Missile Weapons: +3
+
+All the above abilities are doubled when the kimono is worn by Orra.
+
+Weight: 3",@36,TRA:ORRA.TRA:@36,,,item_description,unknown,,Orra/items/l#orkim.itm,DESC,Orra.tp2:203 SAY DESC,,,"Это прекрасное кимоно создала Орра, одна из верных спутников <CHARNAME>. Оно мягкое, но таит в себе магию, способную сделать сильнее любого, кто его носит.
+
+Хотя носить его может кто угодно, лишь Орра знает все его секреты и умеет в полной мере использовать его возможности.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- ловкость: +2;
+- скорость передвижения: +1;
+- класс защиты: +1;
+- класс защиты от метательного оружия: +3.
+
+Все перечисленные выше свойства удваиваются, когда кимоно носит Орра.
+
+Вес: 3","Это прекрасное кимоно создала Орра, одна из верных спутников <CHARNAME>. Оно мягкое, но таит в себе магию, способную сделать сильнее любого, кто его носит.
+
+Хотя носить его может кто угодно, лишь Орра знает все его секреты и умеет в полной мере использовать его возможности.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- ловкость: +2;
+- скорость передвижения: +1;
+- класс защиты: +1;
+- класс защиты от метательного оружия: +3.
+
+Все перечисленные выше свойства удваиваются, когда кимоно носит Орра.
+
+Вес: 3"

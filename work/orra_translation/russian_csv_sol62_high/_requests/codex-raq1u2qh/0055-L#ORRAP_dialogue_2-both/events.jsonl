@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a29eb2-8aff-7ce1-99eb-2271f0383b27"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Значит, ты хочешь, чтобы я ушла?\",\"female\":\"Значит, ты хочешь, чтобы я ушла?\"},\"2\":{\"male\":\"Прости, но да. Нам пора расстаться, Орра.\",\"female\":\"Прости, но да. Нам пора расстаться, Орра.\"},\"3\":{\"male\":\"Нет! Конечно же нет! Возвращайся в строй, и пойдём дальше.\",\"female\":\"Нет! Конечно же нет! Возвращайся в строй, и пойдём дальше.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16918,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":303,"reasoning_output_tokens":171}}

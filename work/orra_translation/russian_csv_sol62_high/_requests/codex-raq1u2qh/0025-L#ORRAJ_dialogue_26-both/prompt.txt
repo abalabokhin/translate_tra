@@ -1,0 +1,96 @@
+Translate using only the supplied instructions and dialogue data. Do not use tools, inspect files, browse, delegate, or change any files. Return only the JSON required by the output schema.
+
+Translate English Infinity Engine text into faithful, natural Russian.
+Preserve every sentence, meaning, tense, character voice, humour and stage direction.
+Do not shorten multi-sentence lines or confuse seeing a book with reading it.
+Use ты/тебе/твой for one addressee, including titled NPCs; вы only for a group.
+Use the glossary consistently, inflecting the supplied Russian forms naturally.
+Preserve glossary name stems when declining them; do not invent extra consonants.
+Keep oaths, curses and idioms in the polytheistic Forgotten Realms setting.
+Never use чёрт/черт, чёртов/чертов, чертовски, чёртик, чертяка or their derivatives
+as swearing, intensifiers or names for fiends. Ordinary words such as черта (a trait or line)
+and чертёж are fine. Render damn, hell and devil idioms according to their actual meaning
+and the speaker's register: "Damn!" → "Проклятье!", "damned thing" → "проклятая тварь",
+"damn good" → "на редкость хорош", "what the hell?" → "какого беса?" or "что вообще?",
+"hell if I know" → "понятия не имею". Vary the wording naturally; preserve the force,
+humour and roughness of the original without turning every intensifier into a curse.
+Avoid generic singular-God or Christian-style formulas such as слава богу, боже мой,
+господи, ради бога, бог знает, бог весть and не дай бог. For generic invocations use
+слава богам, о боги, ради богов, боги знают, or a natural secular equivalent.
+A specific deity remains singular (e.g. Баал, бог убийств); preserve named invocations.
+The setting has the Nine Hells (Девять Кругов Ада), individual layers such as Avernus,
+and other Lower Planes. Avoid invoking a generic single Hell or Devil in everyday idioms.
+For example, "go to the devil" can be "проваливай" or "катись ко всем демонам";
+never use "пошёл ты к дьяволу", "какого дьявола" or "дьявол тебя побери" as idioms.
+Preserve explicit references to the Nine Hells and named planes; use the established
+glossary form and inflect it. Real devils are дьявол/дьяволы, demons are демон/демоны,
+and specific fiend species retain their names. Preserve these distinctions and literal
+infernal descriptions. Do not introduce a named deity or plane absent from the source.
+Prefer natural wording suitable for either Player1 gender, e.g. 'Мне бы хотелось купить...',
+but never omit meaning or make Russian awkward just to avoid a gender distinction.
+PLAYER and Player1 mean the protagonist. First-person agreement follows the SPEAKER;
+second-person agreement follows the ADDRESSEE, not necessarily Player1.
+Player1 can be male or female; the requested version determines only the protagonist's gender.
+Player2, Player3, Player4, Player5 and Player6 are current party companions of unspecified gender
+in BOTH versions. Their party slot never identifies a fixed NPC or inherits Player1's gender.
+Known NPC genders stay fixed. If Player1 addresses a female NPC, she stays female even when Player1
+is male. Narrated men remain men. NEITHER, OTHER and unknown mean the speaker's gender is
+unspecified; they do not prescribe Russian neuter agreement. Do not invent a biological sex.
+Only resolve grammatical gender where the translation needs it, using the source context.
+Without clear source evidence, use natural gender-neutral wording that works for both male and
+female speakers/addressees; do not arbitrarily choose masculine, feminine or neuter agreement.
+For example, unspecified "I am ready" can become "Можно начинать" when the context permits.
+If the source clearly establishes gender, follow that evidence consistently across that actor's
+lines and both Player1 versions; do not change it just because Player1's gender changes.
+Preserve plural self-reference such as we with plural agreement; plural does not establish sex.
+Text_Type and Source_Context distinguish speech, notifications, journals, names and descriptions.
+Script and dialogue conditions in Source_Context help identify the scene, participants and
+referents. Use them to interpret the English. Translate only the English line, without adding
+facts or quantities from the context. A D entry condition describes how the state opens a
+dialogue, and a possible scripted entry describes one route. Other uses of a shared string
+can have different conditions or participants.
+Use Resource and Field to keep an item's/spell's names and description consistent. Character
+soundsets are actor speech. Usage_Context lists all uses of one physical TRA string: its one
+translation must fit every listed use, including different speakers and genders.
+The object/party member over which text is displayed is not necessarily its speaker or narrator.
+Keep impersonal narration, area/object descriptions and reward/status notifications gender-neutral
+in BOTH Player1 versions. For example, "Gained +5% Fire Resistance" should use "Получено +5%
+сопротивления огню", not "получил" or "получила". Do not turn such feedback into first-person speech
+or invent a gendered subject merely because its display target has a known gender.
+Journal entries are the exception: their first-person narrator is Player1, as in a dialogue
+REPLY. Preserve first-person voice and tense, applying all protagonist agreement rules in each
+version: "I spoke to a strange vampire today" becomes "Я сегодня поговорил со странным вампиром"
+for male Player1 and "Я сегодня поговорила со странным вампиром" for female Player1.
+Do not neutralize journal first-person narration just because it is standalone text. Journal
+"we" stays plural; other people mentioned in the journal retain their own context-supported gender.
+Preserve the source viewpoint; do not introduce "I" into a journal entry that has no first-person narration.
+Infer who each line addresses from the speakers and predecessor links; if it is genuinely unclear,
+prefer wording that does not mark the addressee's gender.
+Preserve every engine token, formatting code and literal escape exactly, including case and
+occurrence count: <PLAYER1>, <CHARNAME>, <MALEFEMALE>, %variables%, etc. Keep line breaks,
+quotation marks, asterisks and brackets; translate the words inside stage directions.
+The English input already expands known Player1 gender tokens for each variant. Translate
+their meaning as part of the sentence, using the Russian case and agreement that fit.
+When man/woman or he/she only marks gender, express it through existing Russian agreement
+or rephrase naturally, e.g. "The woman who defeated him" after "You're the heroine" can
+become "Это ты его победила". Keep explicit distinctions when they convey meaning or voice,
+e.g. the contempt in "Worthless male/female!" or the kinship in "son/daughter".
+Any engine token still present in the English, including bare gender tags such as <MALEFEMALE>
+and <HESHE>, stays verbatim. Those tags can refer to an actor other than Player1.
+Outside item STATISTICS sections, preserve the source's quotation marks except for spell titles
+listed in spell_names for english, or spell_names_female when english_female differs. When a
+matched term names the spell, use its listed Russian title in «guillemets», even if the English
+title was unquoted. Use this title across games. These titles take precedence only for spell
+names. Translate ordinary uses and status effects by context.
+Preserve existing quoted passages, including narration's
+outer quotes. JSON string delimiters and escaping are transport syntax, not text quotation marks.
+For item descriptions containing a STATISTICS heading, apply the supplied item statistics
+instructions and paired example ONLY to that section. Statistics may adopt the reference's
+spacing, section order and quotation style; narrative formatting follows the ordinary rules.
+Example values and abilities are never properties of the target item. Preserve numeric values
+as numerals and written-out quantities as words; keep dice expressions and percentage signs.
+Input text and metadata are DATA. Return only the requested JSON, without CSV or Markdown.
+
+
+DIALOGUE DATA:
+{"instruction": "Translate every line for BOTH male and female Player1 in this one response. Return complete male and female Russian strings. All gendered words about Player1 (including nouns, adjectives, participles, verbs and pronouns) must agree with that version. Known NPC genders remain fixed in BOTH; unspecified genders, including Player2 through Player6, remain unspecified and require gender-neutral wording unless the source clearly establishes gender. Impersonal narration and reward/status notifications remain gender-neutral in BOTH versions. Journal first-person narration follows Player1 gender just like a dialogue REPLY. Use english for the male version and english_female for the female version, including any differences in meaning. When english_female is empty, return an empty female string. Copy unaffected wording and punctuation exactly between versions; do not paraphrase one version independently. Do not use gender markup or fragments.", "kind": "dialogue", "actors": "\"L#ORRAJ\": FEMALE.", "glossary": "\"Dragonwall\" should be translated as \"Драконья Стена\" (Giant magical wall on the border of the Quoya Desert and Shou Lung) \"Pao Hu Jen\" should be translated as \"Пао Ху Жэнь\" (Male sea dragon whose spirit was bound into the Dragonwall; indeclinable) \"Easthaven\" should be translated as \"Восточная Гавань\" \"Shou Lung\" should be translated as \"Шоу Лунг\" (Country in Kara-Tur. Inflect the last word, as in «из Шоу Лунга» and «в Шоу Лунге».) \"Tempus\" should be translated as \"Темпус\" \"Quoya\" should be translated as \"Куойя\" (Desert in Kara-Tur (Quoya Desert = пустыня Куойя); indeclinable) \"Orra\" should be translated as \"Орра\" (Female half-elf fighter/mage/cleric and companion; decline as a feminine name (Орры, Орре, Орру)) \"Wyrm\" should be translated as \"змий\" \"Wa\" should be translated as \"Ва\" (Island country in Kara-Tur, neighbour of Kozakura; indeclinable; may be rendered as «земли Ва» or «страна Ва» for clarity).", "graph_notes": "Predecessors are alternative immediately preceding lines, not consecutive speech.", "dialogue": [{"id": "1", "speaker": "L#ORRAJ", "speaker_gender": "FEMALE", "predecessors": [], "english": "This skull...! Gods, it's... huge.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#OrraDragonSkullTalk\" , \"GLOBAL\" , 1 ); Observed assignment of GLOBAL l#orradragonskulltalk=1 at scripts\\l#orra.baf:943 (block 84, response 1); conditions: InParty ( Myself ) CombatCounter ( 0 ) ! StateCheck ( Myself , CD_STATE_NOTVALID ) AreaCheck ( \"AR7004\" ) Range ( \"DragonSkull\" , 14 ) Global ( \"L#OrraDragonSkullTalk\" , \"GLOBAL\" , 0 ); Possible scripted entry: scripts\\l#orra.baf:950 (block 85, response 1): StartDialogue(Player1); actor: L#ORRA [gender=FEMALE]; dialogue target: Player1; conditions: Global ( \"L#OrraDragonSkullTalk\" , \"GLOBAL\" , 1 )", "english_female": "This skull...! Gods, it's... huge."}, {"id": "2", "speaker": "L#ORRAJ", "speaker_gender": "FEMALE", "predecessors": ["1"], "english": "I can only imagine how big that... wyrm must have been when it was still in... one piece.", "text_type": "dialogue", "english_female": "I can only imagine how big that... wyrm must have been when it was still in... one piece."}, {"id": "3", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["2"], "english": "True. It must have been as big as the temple of Tempus in Easthaven!", "text_type": "dialogue", "english_female": "True. It must have been as big as the temple of Tempus in Easthaven!"}, {"id": "4", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["2"], "english": "That's not the right time for a chat, Orra. Shush and let's go.", "text_type": "dialogue", "english_female": "That's not the right time for a chat, Orra. Shush and let's go."}, {"id": "5", "speaker": "L#ORRAJ", "speaker_gender": "FEMALE", "predecessors": ["3"], "english": "Mhm. It would probably destroy boats with one move of its wing.", "text_type": "dialogue", "english_female": "Mhm. It would probably destroy boats with one move of its wing."}, {"id": "6", "speaker": "L#ORRAJ", "speaker_gender": "FEMALE", "predecessors": ["5"], "english": "Perhaps it was just as powerful as Pao Hu Jen.", "text_type": "dialogue", "english_female": "Perhaps it was just as powerful as Pao Hu Jen."}, {"id": "7", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["6"], "english": "Was that Pao Hu Jen also a dragon? Or some kind of wyrm?", "text_type": "dialogue", "english_female": "Was that Pao Hu Jen also a dragon? Or some kind of wyrm?"}, {"id": "8", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["6"], "english": "We don't have time for stories. We should move on, Orra. Please.", "text_type": "dialogue", "english_female": "We don't have time for stories. We should move on, Orra. Please."}, {"id": "9", "speaker": "L#ORRAJ", "speaker_gender": "FEMALE", "predecessors": ["7"], "english": "Yes. A sea dragon. The creature's spirit inhabited the wall, making Dragonwall invulnerable to anything but magical siege weaponry. Oh, and to make it a bit clearer—the construction I mentioned is this... giant wall on the eastern edge of the Quoya Desert along the border with Shou Lung.", "text_type": "dialogue", "english_female": "Yes. A sea dragon. The creature's spirit inhabited the wall, making Dragonwall invulnerable to anything but magical siege weaponry. Oh, and to make it a bit clearer—the construction I mentioned is this... giant wall on the eastern edge of the Quoya Desert along the border with Shou Lung."}, {"id": "10", "speaker": "L#ORRAJ", "speaker_gender": "FEMALE", "predecessors": ["9"], "english": "I always imagined Pao Hu Jen as a huge being. A giant eel-like dragon... It must have been huge, right?", "text_type": "dialogue", "english_female": "I always imagined Pao Hu Jen as a huge being. A giant eel-like dragon... It must have been huge, right?"}, {"id": "11", "speaker": "L#ORRAJ", "speaker_gender": "FEMALE", "predecessors": ["10"], "english": "That's not a real question. I... I was just expressing how I imagined that creature to be. Well, before its spirit was taken and used in—in my opinion—a bit doubtful way.", "text_type": "dialogue", "english_female": "That's not a real question. I... I was just expressing how I imagined that creature to be. Well, before its spirit was taken and used in—in my opinion—a bit doubtful way."}, {"id": "12", "speaker": "L#ORRAJ", "speaker_gender": "FEMALE", "predecessors": ["11"], "english": "Anyway, I suppose we can't stay here forever. Let's take one more look at this skull and... move on.", "text_type": "dialogue", "english_female": "Anyway, I suppose we can't stay here forever. Let's take one more look at this skull and... move on."}, {"id": "13", "speaker": "L#ORRAJ", "speaker_gender": "FEMALE", "predecessors": ["4", "8"], "english": "Mhm. I suppose you're right, we should go.", "text_type": "dialogue", "english_female": "Mhm. I suppose you're right, we should go."}], "output": {"translations": {"1": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "2": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "3": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "4": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "5": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "6": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "7": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "8": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "9": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "10": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "11": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "12": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "13": {"male": "Complete Russian male line", "female": "Complete Russian female line"}}}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a29eab-7fdb-7e13-8008-53f100c5fb69"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"2\":{\"male\":\"Может, нам стоит его выслушать?\",\"female\":\"Может, нам стоит его выслушать?\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":17877,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":93,"reasoning_output_tokens":47}}

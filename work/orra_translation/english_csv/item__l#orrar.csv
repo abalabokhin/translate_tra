@@ -1,0 +1,14 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Ring,@29,TRA:ORRA.TRA:@29,,,item_name,unknown,,Orra/items/l#orrar.itm,NAME1,Orra.tp2:172 SAY NAME1,,
+NARRATOR,2,,Ring of Many Arts,@30,TRA:ORRA.TRA:@30,,,item_name,unknown,,Orra/items/l#orrar.itm,NAME2,Orra.tp2:173 SAY NAME2,,
+NARRATOR,3,,"This ring is a powerful tool for those, that walk the path of many arts—adventurers that try to combine very different skills and strategies. It is believed that there are only three rings like that in the entire Realms.
+
+STATISTICS:
+
+Equipped abilities:
+– Armor Class: +3
+– Saving Throws: +3
+– Lore: +20
+– Attacks per Round: +1/2 (only fighter/mage/cleric and fighter/mage/thief)
+
+Weight: 0",@31,TRA:ORRA.TRA:@31,,,item_description,unknown,,Orra/items/l#orrar.itm,DESC,Orra.tp2:174 SAY DESC,,
