@@ -296,7 +296,7 @@ Argents,Аргенты,,sod_rus
 Arghain,Аргайн,,BG1RUS-EET
 Argonsan,Аргонсан,,SandrahRtF
 Argrim,Аргрим,,BG2EE-russian
-Arhsstaff,Аркстаффа,,BG1RUS-EET
+Arhsstaff,Аркстафф,,BG1RUS-EET
 Aribeth,Арибет,,NWNForBG
 Ariena,Ариена,,SandrahEET
 Arilistan,Арилистан,,SandrahEET
@@ -304,7 +304,7 @@ Ariziel,Аризиэль,,BG2EE-russian
 Arkamadis,Аркамадис,,iwd2_rus
 Arkanis,Арканис,,BG1RUS-EET
 Arkhenneld,Аркеннельд,,SandrahEET
-Arkhstaff,Аркstaфф,,BG1RUS-EET
+Arkhstaff,Аркстафф,,BG1RUS-EET
 Arkion,Аркион,,BG1RUS-EET
 Arklem,Арклем,,NWNForBG
 Arktash,Аркташ,,sod_rus
@@ -3650,7 +3650,7 @@ Partiglerios,Партиглериос,,SandrahEET
 Patoo,Пату,,BG2EE-russian
 Patrescus,Патреск,,sod_rus
 Pauden,Пауден,,BG2EE-russian
-Pazunian,,пазунианский,Vito
+Pazunian,пазунианский,,Vito
 Pazuzu,Пазузу,,Vito
 Pebblecrusher,Щебнедроб,,BG2EE-russian
 Pedr,Педр,,iwd2_rus
@@ -4089,8 +4089,8 @@ Scrooloose,Бумажкинс,,BG2EE-russian
 Scurrd,Скуррда,,NWNForBG
 Scylandara,Скиландара,,NWNForBG
 Sea of Fallen Stars,Море Упавших Звёзд,Sea on whose shore Westgate lies,BG1RUS-EET
-Sea of Moving Ice,Море Движущихся Льдов,BG1NPC,
-Sea of Swords,Море Мечей,BG1RUS-EET,
+Sea of Moving Ice,Море Движущихся Льдов,,BG1NPC
+Sea of Swords,Море Мечей,,BG1RUS-EET
 Seasamin,Сеасамин,,Kivan_and_Deheriana
 Seasnake,Морская Змея,,BG1NPC
 Seatower,Морская Башня,,BG1RUS-EET
@@ -4179,7 +4179,7 @@ Shareen,Шарин,,BG2EE-russian
 Sharess,Шаресс,,sod_rus
 Sharik,Шарик,,BG2EE-russian
 Sharindlar,Шариндлар,,BG2EE-russian
-Sharkanf,,Шарканф,Vito
+Sharkanf,Шарканф,,Vito
 Sharkta,Шаркта,,SandrahEET
 Sharlene,Шарлин,,SandrahEET
 Sharlenia,Шарления,,SandrahRtF
@@ -4218,7 +4218,7 @@ Shoon,Шун,,BG2EE-russian
 Shortbow,короткий лук,,BG1RUS-EET
 Shou Lung,Шоу Лунг,"Country in Kara-Tur. Inflect the last word, as in «из Шоу Лунга» and «в Шоу Лунге».",BG2EE-russian
 Shur,Шур,,BG2EE-russian
-Shuruppak,Шурупpak,,BG2EE-russian
+Shuruppak,Шуруппак,,BG2EE-russian
 Shvanana,Шванана,,BG2EE-russian
 Shvertszche,Швертзче,,BG1RUS-EET
 Shyntlara,Шинтлара,,SandrahRtF
@@ -4456,7 +4456,7 @@ Swashbuckler,головорез,,BG1RUS-EET
 Swiftclaw,Быстрый Коготь,,BG1NPC
 Swiftfootsdottir,Свифтфутсдоттир,,sod_rus
 Swizarnian Hammer of Lucerne,Швизцарский люцернский молот,,iwd2_rus
-Sword Coast,Побережье Меча,BG1RUS-EET,
+Sword Coast,Побережье Меча,,BG1RUS-EET
 Sybarr,Сибарра,,BG1RUS-EET
 Syldritch Trea,Силдрич Триа,,BG1NPC
 Sylerim,Силерим,,SandrahEET
