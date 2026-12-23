@@ -1,6 +1,6 @@
-A'mael,А'маэль,язык эльфов,Kivan_and_Deheriana
-A'mael'amin,А'маэль'амин,язык эльфов,Kivan_and_Deheriana
-A'maelamin,А'маэламин,язык эльфов,BG1NPC
+A'mael,А'маэль,Elvish language,Kivan_and_Deheriana
+A'mael'amin,А'маэль'амин,Elvish language,Kivan_and_Deheriana
+A'maelamin,А'маэламин,Elvish language,BG1NPC
 Aabir,Аабир,,BG2EE-russian
 Aameul,Аамеул,,SandrahEET
 Aarin,Аарин,,NWNForBG
@@ -182,7 +182,7 @@ Ambidexterity,амбидекстрия,,iwd2_rus
 Amelyssan,Амелиссан,,BG2EE-russian
 Ameniela,Амениэла,,BG1NPC
 Ameralis,Амералис,,BG2EE-russian
-Amin,амин,язык эльфов,BG1NPC
+Amin,амин,Elvish language,BG1NPC
 Aminah,Амина,,BG2EE-russian
 Amkethran,Амкетран,,BG2EE-russian
 Amlaruil,Амларуиль,,NWNForBG
@@ -192,9 +192,9 @@ Amn,Амн,,BG1RUS-EET
 Amnish,амнский,,SandrahEET
 Amuana,Амуана,,BG2EE-russian
 Amyrlin,Амирлин,,BG1NPC
-An'belein,Ан'белейн,язык эльфов,BG1NPC
+An'belein,Ан'белейн,Elvish language,BG1NPC
 Anadia,Анадия,,BG2EE-russian
-Ananta,ананта,язык эльфов,BG1NPC
+Ananta,ананта,Elvish language,BG1NPC
 Anarg,Анарг,,BG2EE-russian
 Anast,Анаст,,iwd2_rus
 Anath,Анат,,BG2EE-russian
@@ -233,10 +233,10 @@ Annalynn,Анналинн,,BG2EE-russian
 Anomen,Аномен,,BG1RUS-EET
 Ansalon,Ансалон,,BG2EE-russian
 Anstinus,Анстинус,,SandrahEET
-Anta,анта,язык эльфов,BG1NPC
+Anta,анта,Elvish language,BG1NPC
 Antenos,Антенос,,BG2EE-russian
 Antichickenator,Антицыплятор,,BG1RUS-EET
-Antolle,Антоллэ,язык эльфов,Kivan_and_Deheriana
+Antolle,Антоллэ,Elvish language,Kivan_and_Deheriana
 Aocha,Аоча,,iwd2_rus
 Aoln,Аолн,,BG1RUS-EET
 Apati,Апати,,iwd2_rus
@@ -245,13 +245,13 @@ Aphril,Эфрил,,BG2EE-russian
 Aphrunn,Афранн,,BG2EE-russian
 Applebane,Погибель яблок,,iwd2_rus
 Apsel,Апсель,,iwd2_rus
-Ar',ар',язык эльфов,BG1NPC
+Ar',ар',Elvish language,BG1NPC
 Ar'Tel'Quessir,Ар'Тель'Квессир,,IWDEE-russian
-Ar'soora,ар'соора,язык эльфов,BG1NPC
+Ar'soora,ар'соора,Elvish language,BG1NPC
 Arabane,Арабейна,,iwd2_rus
 Arabani,Арабани,,iwd2_rus
 Arabel,Арабел,,BG1RUS-EET
-Arabellan,арабелское,,BG1RUS-EET
+Arabellan,арабельский,,BG1RUS-EET
 Arabelle,Арабелль,,BG1RUS-EET
 Arach-Tinilith,Арах-Тинилит,,SandrahToT
 Arakon,Аракон,,iwd2_rus
@@ -296,7 +296,7 @@ Argents,Аргенты,,sod_rus
 Arghain,Аргайн,,BG1RUS-EET
 Argonsan,Аргонсан,,SandrahRtF
 Argrim,Аргрим,,BG2EE-russian
-Arhsstaff,Аркстафф,,BG1RUS-EET
+Arhsstaff,Аркстафф,Misspelling of Arkhstaff in a drunk character’s speech; same surname and translation as Arkhstaff,BG1RUS-EET
 Aribeth,Арибет,,NWNForBG
 Ariena,Ариена,,SandrahEET
 Arilistan,Арилистан,,SandrahEET
@@ -304,7 +304,7 @@ Ariziel,Аризиэль,,BG2EE-russian
 Arkamadis,Аркамадис,,iwd2_rus
 Arkanis,Арканис,,BG1RUS-EET
 Arkhenneld,Аркеннельд,,SandrahEET
-Arkhstaff,Аркстафф,,BG1RUS-EET
+Arkhstaff,Аркстафф,Surname of Krammach Arkhstaff; declines (дом Краммача Аркстаффа); also misspelled as Arhsstaff,BG1RUS-EET
 Arkion,Аркион,,BG1RUS-EET
 Arklem,Арклем,,NWNForBG
 Arktash,Аркташ,,sod_rus
@@ -404,7 +404,7 @@ Azgoloth,Азголот,,BG2EE-russian
 Azlaer,Азлаэр,,BG2EE-russian
 Azmadi,Азмади,,BG2EE-russian
 Aznar,Азнар,,BG2EE-russian
-Azothet,Азотет,,BG1RUS-EET
+Azothet,Азофет,,BG1RUS-EET
 Azoun,Азун,,BG1RUS-EET
 Azuredge,Азуредж,,BG2EE-russian
 Azuth,Азут,,BG1NPC
@@ -446,7 +446,7 @@ Balthis,Балтис,,BG2EE-russian
 Balvin,Балвин,,sod_rus
 Bandon,Бандон,,BG2EE-russian
 Bandoth,Бэндот,,iwd2_rus
-Bane,Бейн,имя бога,BG1RUS-EET
+Bane,Бейн,Name of a god,BG1RUS-EET
 Banites,бейниты,,SandrahToT
 Bankao,Банкао,,iwd2_rus
 Bannor,Баннор,,BG2EE-russian
@@ -486,7 +486,7 @@ Bastard Sword of Shifter's Bane,Полуторный меч «Погибель �
 Batalista,Баталиста,,BG1RUS-EET
 Battledale,Баттлдейл,,BG1RUS-EET
 Battleguard,Страж Битвы,,iwd2_rus
-Battlehammer,Боевой Молот,клан дварфов,IWDEE-russian
+Battlehammer,Боевой Молот,Dwarven clan,IWDEE-russian
 Battlelord,Владыка Битв,,IWDEE-russian
 Battuks,Баттукс,,sod_rus
 Bautha,Баутха,,iwd2_rus
@@ -503,7 +503,7 @@ Beeloo,Билу,,BG2EE-russian
 Beelthot,Билтхот,,iwd2_rus
 Beherant,Бехерант,,BG2EE-russian
 Beholder,созерцатель,,BG1RUS-EET
-Bel'la,бель'ла,язык дроу,BG1NPC
+Bel'la,бель'ла,Drow language,BG1NPC
 Bela,Бела,,NWNForBG
 Belaem,Белаэм,,iwd2_rus
 Belaessar,Белессар,,iwd2_rus
@@ -522,9 +522,9 @@ Belhifet,Белхифет,,sod_rus
 Belial,Белиал,,NWNForBG
 Belib,Белиб,,iwd2_rus
 Beljuril,Белджурил,,BG1RUS-EET
-Bellowglym,Беллоуглим,,sod_rus
+Bellowglym,Беллоуглин,,sod_rus
 Bellowglyn,Беллоуглин,,BG1RUS-EET
-Bellowgulp,Ревоглот,,BG1RUS-EET
+Bellowgulp,Пылеглот,,BG1RUS-EET
 Belm,Бельм,,BG2EE-russian
 Belman,Белман,,NWNForBG
 Belmin,Белмин,,BG2EE-russian
@@ -625,7 +625,7 @@ Blahg'mah,Благ'ма,,iwd2_rus
 Blane,Блейн,,BG1RUS-EET
 Blaskar,Бласкар,,NWNForBG
 Blethyn,Блетин,,BG2EE-russian
-Blibdoolpoolp,Блибдулпулп,Богиня Куо-тоа,Kivan_and_Deheriana
+Blibdoolpoolp,Блибдулпулп,Goddess of the kuo-toa,Kivan_and_Deheriana
 Blingdenstone,Блингденстоун,,sod_rus
 Blinky,Бинки,,BG2EE-russian
 Bloodaxe,Кровавый Топор,,BG2EE-russian
@@ -637,7 +637,7 @@ Bloodstone,кровавик,,BG1RUS-EET
 Bloody Pages of Bhaal,Кровавые страницы Баала,"Dialogue variant of The Blood Pages of Bhaal, the book Paginae Sanguinariae Bhaalensis.",InkGallery
 Bloomwhiffler,Блумвайфлер,,SandrahEET
 Bluebeard,Синяя Борода,,sod_rus
-Bluefingers,Синеперстый,,BG1RUS-EET
+Bluefingers,Синепалый,,BG1RUS-EET
 Blugglugl,Благглагл,,sod_rus
 Blushing Mermaid,Стыдливая Русалка,,BG1RUS-EET
 Blynnyk,Блинник,,BG2EE-russian
@@ -771,7 +771,7 @@ Calhouh,Калхух,,SandrahRtF
 Calim,Калим,,sod_rus
 Calimport,Калимпорт,,BG1RUS-EET
 Calimshan,Калимшан,,BG1RUS-EET
-Calimshite,калимшанский,прилагательное,sod_rus
+Calimshite,калимшанский,Adjective,sod_rus
 Calimshites,калимшанцы,,BG2EE-russian
 Calishite,калимшанец,,BG1RUS-EET
 Callard,Каллард,,iwd2_rus
@@ -783,7 +783,7 @@ Callik,Каллик,,NWNForBG
 Calliostroni,Калльострони,,BG1NPC
 Callisto,Каллисто,,SandrahEET
 Calos,Калос,,SandrahEET
-Cam'wethrin,Кам'ветрин,язык эльфов,Kivan_and_Deheriana
+Cam'wethrin,Кам'ветрин,Elvish language,Kivan_and_Deheriana
 Camaris,Камарис,,BG2EE-russian
 Cambion,камбион,,BG1RUS-EET
 Camitis,Камитис,,BG2EE-russian
@@ -912,7 +912,7 @@ Cletus,Клетус,,BG2EE-russian
 Cloakshadow,Плащ Теней,,sod_rus
 Cloaktower,Башня Плаща,,NWNForBG
 Cloakwood,Клоаквуд,,BG1RUS-EET
-Cloudkill,смертоносное облако,,BG1RUS-EET
+Cloudkill,облако-убийца,,BG1RUS-EET
 Cloudkiss,Облачный поцелуй,,iwd2_rus
 Cloudpeaks,Облачные Вершины,,BG1RUS-EET
 Cloudwulfe,Клаудвульф,,BG1RUS-EET
@@ -931,9 +931,9 @@ Collus,Коллус,,BG2EE-russian
 Colquetle,Колкветл,,BG1RUS-EET
 Cominda,Коминда,,BG2EE-russian
 Conal,Конал,,sod_rus
-Concocter,Зельевар,,BG1RUS-EET
-Conia,Кания,,iwd2_rus
-Conjuration,Вызывание,,BG1RUS-EET
+Concocter,Стряпун,,BG1RUS-EET
+Conia,Кония,,iwd2_rus
+Conjuration,Призывание,School of magic; Summoning alone = Вызывание; Conjuration/Summoning = Призывание/вызывание,change_russian_eet_terms
 Conjurer,Призыватель,,BG1RUS-EET
 Conlan,Конлан,,iwd2_rus
 Connoly,Конноли,,BG1RUS-EET
@@ -963,7 +963,7 @@ Corneil,Корнейл,,BG2EE-russian
 Cornugon,Корнугон,,sod_rus
 Coroniir,Корониир,,sod_rus
 Corsone,Корсон,,BG1RUS-EET
-Corthala,Кортала,Кортала склоняемая фамилия,BG2EE-russian
+Corthala,Кортала,Surname; declines,BG2EE-russian
 Corvyr,Корвир,,BG1RUS-EET
 Corw,Корв,,sod_rus
 Costak,Костак,,BG1RUS-EET
@@ -1000,7 +1000,7 @@ Culak,Калак,,BG2EE-russian
 Cullin,Кулин,,BG1RUS-EET
 Curell,Курелл,,BG2EE-russian
 Curst,Керст,,BG2EE-russian
-Custhantos,Кастантос,,iwd2_rus
+Custhantos,Кустантос,,iwd2_rus
 Cuvieronius,Куверониус,,sod_rus
 Cyclocone,Циклоконус,,iwd2_rus
 Cyclope,Циклоп,,Vito
@@ -1011,7 +1011,7 @@ Cyrdemac,Сирдемак,,BG1RUS-EET
 Cyre,Сайре,,BG2EE-russian
 Cyric,Цирик,,BG1RUS-EET
 Cyricists,цирикисты,,sod_rus
-Cyrrollalee,Сирроллали,,BG1RUS-EET
+Cyrrollalee,Цирроллали,,BG1RUS-EET
 Cyrvisnea,Сирвиснея,,BG2EE-russian
 Cythandria,Ситандрия,,BG1RUS-EET
 Czo,Кзо,Name of a kobold vampire nicknamed the Licker.,InkGallery
@@ -1035,7 +1035,7 @@ Daeworn,Даеорн,,SandrahEET
 Daggerford,Даггерфорд,,sod_rus
 Daggerfordians,даггерфордцы,,sod_rus
 Daglefodd,Даглфодд,,BG2EE-russian
-Dagor,дагор,язык эльфов,BG1NPC
+Dagor,дагор,Elvish language,BG1NPC
 Dahaunarch,Дахаунарх,,BG2EE-russian
 Dahaundar,Дахондар,,BG2EE-russian
 Dahk,Дахк,,sod_rus
@@ -1088,7 +1088,7 @@ Darkmail,Тёмный доспех,,BG2EE-russian
 Darkoozing,Даркузинг,,sod_rus
 Darktongue,Чернослов,,NWNForBG
 Darkvision,инфравидение,,iwd2_rus
-Darkwalk,Тенепроходец,,BG1RUS-EET
+Darkwalk,Дарквок,,BG1RUS-EET
 Darkwell,Тёмный Колодец,,BG1RUS-EET
 Darkwood,Дарквуд,,BG2EE-russian
 Darnas,Дарнас,,sod_rus
@@ -1096,8 +1096,8 @@ Darromar,Дарромар,,BG2EE-russian
 Darronal,Дарронал,,BG2EE-russian
 Darsidian,Дарсидиан,,BG2EE-russian
 Darskhelin,Дарскхелин,,sod_rus
-Darthiir,Дартиир,язык дроу,BG1NPC
-Darthiiri,Дартииири,язык дроу,BG1NPC
+Darthiir,Дартиир,Drow language,BG1NPC
+Darthiiri,Дартииири,Drow language,BG1NPC
 Darvin,Дарвин,,BG2EE-russian
 Dason,Дасон,,BG1RUS-EET
 Dath,Датх,,BG1RUS-EET
@@ -1119,7 +1119,7 @@ Dazzo,Даззо,,sod_rus
 De'Arnise,Де'Арнис,,BG2EE-russian
 De'Mallonblades,Де'Меллонблейды,,BG1RUS-EET
 De'Tranion,Де'Транион,,BG1RUS-EET
-De'lain,Де'лейн,,IWDEE-russian
+De'lain,Де'Лайн,,IWDEE-russian
 DeVir,ДеВир,,sod_rus
 Dead Levitating Eye,Мёртвый парящий глаз,Name of a unique ioun stone.,InkGallery
 Deadeye,Меткий стрелок,,IWDEE-russian
@@ -1154,7 +1154,7 @@ Delenda,Деленда,,sod_rus
 Delga,Делга,,BG2EE-russian
 Delgar,Делгар,,sod_rus
 Delgod,Делгод,,BG1RUS-EET
-Delimbiyr,Делимбийр,,sod_rus
+Delimbiyr,Делимбир,,sod_rus
 Dellan,Дилан,,BG2EE-russian
 Delnar,Делнар,,iwd2_rus
 Delon,Делон,,BG2EE-russian
@@ -1201,7 +1201,7 @@ Desreta,Дезрета,,BG1RUS-EET
 Dessarin,Дессарин,,BG1NPC
 Desther,Дестер,,NWNForBG
 Destus,Дестус,,BG1RUS-EET
-Detholalle,Детолаллэ,язык эльфов,Kivan_and_Deheriana
+Detholalle,Детолаллэ,Elvish language,Kivan_and_Deheriana
 Dettseh,Деттсе,,BG2EE-russian
 Devan,Деван,,Kivan_and_Deheriana
 Devern,Деверн,,SandrahEET
@@ -1221,16 +1221,16 @@ Dilav,Дилав,,BG2EE-russian
 Dilben,Дилбен,,BG1RUS-EET
 Dilby,Дилби,,BG1RUS-EET
 Dili,Дили,,BG2EE-russian
-Dillar,Дилларом,,BG1RUS-EET
+Dillar,Диллар,,BG1RUS-EET
 Dillsandra,Диллсандра,,iwd2_rus
-DillzMasher,Измельчитель укропа,,iwd2_rus
+DillzMasher,ДиллзМашер,,iwd2_rus
 Dilos,Дилос,,BG1RUS-EET
 Dina,Дина,,BG1NPC
 Dinguer,Дингуэр,,BG1RUS-EET
 Dinklemus,Динклемус,,BG1RUS-EET
 Dinneshere,Диннешер,,iwd2_rus
 Dinnsmore,Диннсмор,,iwd2_rus
-Diola,Диола,язык эльфов,BG1NPC
+Diola,Диола,Elvish language,BG1NPC
 Diopside,диопсид,,BG1RUS-EET
 Dirbert,Дирберт,,BG2EE-russian
 Dirbish,Дирбиш,,BG2EE-russian
@@ -1290,7 +1290,7 @@ Drafeel,Драфил,,BG2EE-russian
 Draglon,Драглон,,SandrahEET
 Dragolich,драколич,,SandrahEET
 Dragomir,Драгомир,,BG2EE-russian
-Dragonbane,Драконья Погибель,,BG1RUS-EET
+Dragonbane,Драконобойка,Sling: Arla’s Dragonbane; do not confuse with the separate weapon Dragon’s Bane = Драконья погибель in BG2EE,BG1RUS-EET
 Dragonclaw,Драконий Коготь,,iwd2_rus
 Dragonkin,Драконорожденный,,iwd2_rus
 Dragonmere,Драгонмир,,BG1NPC
@@ -1366,7 +1366,7 @@ Dwarven,дварфский,,BG1RUS-EET
 Dwarvish,дварфском,,BG2EE-russian
 Dwelnar,Двелнар,,iwd2_rus
 Dweomer,Двеомер,,BG1RUS-EET
-Dwin'anea,Двин'анэа,язык эльфов,BG1NPC
+Dwin'anea,Двин'анэа,Elvish language,BG1NPC
 Dydd,Дидд,,NWNForBG
 Dykhast,дикаст,,iwd2_rus
 Dynaheir,Динахейр,,BG1RUS-EET
@@ -1380,7 +1380,7 @@ Echtah,Эктах,,BG1RUS-EET
 Echtellion,Эктеллион,,BG1NPC
 Eckel,Экель,,NWNForBG
 Ecktarr,Эктарр,,iwd2_rus
-Ed',Эд',язык эльфов,BG1NPC
+Ed',Эд',Elvish language,BG1NPC
 Eddard,Эддард,,BG1RUS-EET
 Edegar,Эдегар,,NWNForBG
 Edgeel,Эдгиль,,iwd2_rus
@@ -1415,11 +1415,11 @@ Elander,Эландер,,BG1RUS-EET
 Elandro,Эландро,,sod_rus
 Elban,Эльбан,,BG1RUS-EET
 Elbereth,Эльберет,,BG1NPC
-Eldalie,Элдалиэ,язык эльфов,BG1NPC
+Eldalie,Элдалиэ,Elvish language,BG1NPC
 Eldan,Элдан,,NWNForBG
 Eldarin,Элдарин,,BG2EE-russian
 Eldath,Эльдат,,iwd2_rus
-Eldercity,Подземный Город,,iwd2_rus
+Eldercity,Древний Город,,iwd2_rus
 Eldgull,Эльдгалл,,iwd2_rus
 Eldorin,Элдорин,,BG2EE-russian
 Eldoth,Элдот,,BG1RUS-EET
@@ -1429,15 +1429,15 @@ Eleasias,Элизис,,BG1RUS-EET
 Electrum,электрум,,iwd2_rus
 Eleint,Элейнт,,BG1RUS-EET
 Elemental,элементаль,,sod_rus
-Elen,Элен,язык эльфов,BG1NPC
+Elen,Элен,Elvish language,BG1NPC
 Elence,Иленс,,BG2EE-russian
 Elendar,Элендар,,iwd2_rus
 Elendara,Элендара,,BG1RUS-EET
-Elenea,Эленеа,язык эльфов,BG1NPC
+Elenea,Эленеа,Elvish language,BG1NPC
 Eler,Элер,,BG2EE-russian
 Elfsong,Эльфийская Песня,,BG1RUS-EET
 Elgea,Элджея,,BG2EE-russian
-Elgg,елгг,язык дроу,SandrahEET
+Elgg,елгг,Drow language,SandrahEET
 Elghinn,Элгхинн,,iwd2_rus
 Elgiad,Элгиад,,BG2EE-russian
 Elhan,Эльхан,,BG2EE-russian
@@ -1479,8 +1479,8 @@ Embarl,Эмбарл,,BG2EE-russian
 Emcyric,Эмцирик,,SandrahEET
 Emesi,Эмеси,,sod_rus
 Emmerich,Эммерик,,iwd2_rus
-En,эн,язык эльфов,Kivan_and_Deheriana
-En'coiamin,эн'коиамин,язык эльфов,BG1NPC
+En,эн,Elvish language,Kivan_and_Deheriana
+En'coiamin,эн'коиамин,Elvish language,BG1NPC
 Enaril,Энарил,,IWDEE-russian
 Enchanter,чародей,,BG1RUS-EET
 Endar,Эндар,,NWNForBG
@@ -1506,7 +1506,7 @@ Envelop,Окутывание,,BG2EE-russian
 Envin,Энвин,,BG1NPC
 Ephrik,Эфрик,,sod_rus
 Equus,Экус,,sod_rus
-Er,эр,язык эльфов,Kivan_and_Deheriana
+Er,эр,Elvish language,Kivan_and_Deheriana
 Er'sseae,Эр'ссэа,,BG2EE-russian
 Eradru,Эрадру,,iwd2_rus
 Erard,Ирард,,NWNForBG
@@ -1543,7 +1543,7 @@ Esserin,Эссерин,,sod_rus
 Estagund,Эстагунд,,BG1RUS-EET
 Estebarre,Эстебарр,,sod_rus
 Estel,Эстель,,BG1NPC
-Estel'amin,Эстель'амин,язык эльфов,BG1NPC
+Estel'amin,Эстель'амин,Elvish language,BG1NPC
 Ethran,Этран,,BG1NPC
 Ettercap,эттеркап,,BG1RUS-EET
 Ettin,эттин,,sod_rus
@@ -1561,10 +1561,10 @@ Everchanging Goddess,Вечно меняющаяся богиня,Epithet of Lli
 Evereska,Эвереска,,BG1RUS-EET
 Evereskan,эвересканский,,BG1NPC
 Everlight,Вечная Лампа,,BG1RUS-EET
-Evermead,эвермитский мёд,,BG1RUS-EET
+Evermead,эвер-мёд,,BG1RUS-EET
 Evermeet,Эвермит,,BG1RUS-EET
 Evermoors,Вечные Топи,,BG1RUS-EET
-Everquist,Эверквист,Вино,Kivan_and_Deheriana
+Everquist,Эверквист,Wine,Kivan_and_Deheriana
 Eversuit,Эверсуит,,SandrahRtF
 Everwatch,Вечный Дозор,,sod_rus
 Ewenn,Ивенн,,BG2EE-russian
@@ -1596,7 +1596,7 @@ Fallorain,Фаллорайн,,BG1RUS-EET
 Faltis,Фалтис,,BG1RUS-EET
 Famari,Фамари,,sod_rus
 Familiar,приживала,,BG1RUS-EET
-Fanegonorom,Фэйнгонором,,sod_rus
+Fanegonorom,Фанегонором,,sod_rus
 Fanged Seasons,Закалённые Клыки,,iwd2_rus
 Fangor,Фангор,,SandrahEET
 Faragrim,Фарагрим,,sod_rus
@@ -1658,7 +1658,7 @@ Festiliard,Фестильярд,,NWNForBG
 Festule,Фестул,,BG2EE-russian
 Feveran,Феверон,,iwd2_rus
 Feveron,Феверон,,BG2EE-russian
-Feyr,фейр,,sod_rus
+Feyr,фэйр,,sod_rus
 Fezhak,Фежак,,BG2EE-russian
 Fflar,Флар,,BG2EE-russian
 Fhutma,Футма,,iwd2_rus
@@ -1700,10 +1700,11 @@ Flintborn,Флинтборн,,sod_rus
 Flippy,Флиппи,,BG2EE-russian
 Fll'Yissetat,Флл'Йиссетат,,BG2EE-russian
 Floogar,Флугар,,sod_rus
+Floss,Нитка,Male sahuagin; paired with Gurgle (Бульк); use masculine agreement (глупый Нитка),sod_rus
 Flozem,Флозем,,iwd2_rus
 Flydian,Флидиан,,BG2EE-russian
 Foebane,Истребитель Врагов,,BG2EE-russian
-Foehammer,Сокрушитель Врагов,,BG1RUS-EET
+Foehammer,Сокрушитель Врагов,Title of the god Tempus; BG2EE uses the variant Крушитель Врагов; both are acceptable but prefer Сокрушитель; both words decline,BG1RUS-EET
 Foekiller,Убийца Врагов,,BG2EE-russian
 Folt,Фолт,,BG2EE-russian
 Fomorian,Фоморский,,iwd2_rus
@@ -1712,7 +1713,7 @@ Foolio,Фулио,,BG1RUS-EET
 Foolios,Фулио,,BG1RUS-EET
 Forthel,Фортель,,BG1RUS-EET
 Foulair,Фоулайр,,iwd2_rus
-Fouleye,Фаулай,,sod_rus
+Fouleye,Дурной Глаз,,sod_rus
 Fovem,Фовем,,BG2EE-russian
 Foxleigh,Фоксли,,sod_rus
 Frair,Фрейр,,sod_rus
@@ -1768,7 +1769,7 @@ Galken,Галкен,,BG1RUS-EET
 Galkin,Галкен,,iwd2_rus
 Galladel,Галладэль,,Kivan_and_Deheriana
 Gallaway,Галлавей,,iwd2_rus
-Gallchobhair,Галлчобхейр,,BG1RUS-EET
+Gallchobhair,Галчобхейр,,BG1RUS-EET
 Gallor,Галлор,,BG1RUS-EET
 Gallus,Галлус,,BG1RUS-EET
 Galoombethshe,Галумбетше,,iwd2_rus
@@ -1832,7 +1833,7 @@ Geddarm,Геддарм,,BG1RUS-EET
 Geddian,Геддиан,,iwd2_rus
 Geddrin,Геддрин,,BG2EE-russian
 Gedlee,Гедли,,iwd2_rus
-Geelo,Джило,,iwd2_rus
+Geelo,Гило,,iwd2_rus
 Geithman,Гейтман,,iwd2_rus
 Gelarith,Геларит,,iwd2_rus
 Geld,Гельд,,BG2EE-russian
@@ -1937,9 +1938,9 @@ Godswar,Война Богов,,BG2EE-russian
 Gofus,Гофус,,BG2EE-russian
 Gohar,Гохар,,iwd2_rus
 Gohji,Гохджи,,iwd2_rus
-Gohoin,Гохойн,,iwd2_rus
+Gohoin,Гохоин,,iwd2_rus
 Goldander,Голдандер,,BG2EE-russian
-Goldbuckler,Златощит,,sod_rus
+Goldbuckler,Голдбаклер,,sod_rus
 Goldenhand,Златорукий,,BG2EE-russian
 Goldenspires,Золотые Шпили,,IWDEE-russian
 Goldstone,Голдстоун,,BG1NPC
@@ -1968,7 +1969,7 @@ Gorm,Горм,,BG1RUS-EET
 Gorpel,Горпел,,BG1RUS-EET
 Gorris,Горрис,,IWDEE-russian
 Gorvin,Горвин,,BG2EE-russian
-Gos'l,гос'л,язык дроу,BG2EE-russian
+Gos'l,гос'л,Drow language,BG2EE-russian
 Goshan,Гошан,,BG2EE-russian
 Gothog,Готог,,iwd2_rus
 Gothoz,Ур-Готоз,,BG1RUS-EET
@@ -2050,7 +2051,7 @@ Guntharr,Гунтарр,,SandrahToT
 Gurak,Гурак,,NWNForBG
 Gurgen,Гурген,,BG2EE-russian
 Gurgh,Гург,,BG2EE-russian
-Gurgle,Гургл,,sod_rus
+Gurgle,Бульк,Male sahuagin; paired with Floss (Нитка),sod_rus
 Guril,гурил,,BG2EE-russian
 Gurke,Гурке,,BG1RUS-EET
 Gurn,Гурн,,BG1RUS-EET
@@ -2212,10 +2213,10 @@ Hidesman,Шкуродел,,BG2EE-russian
 Hiekt,Хиект,,BG1RUS-EET
 Hiepherus,Хиферус,,iwd2_rus
 Higgold,Хигголд,,BG2EE-russian
-Higharvestide,Праздник Урожая,,BG1RUS-EET
+Higharvestide,Высокая Жатва,,BG1RUS-EET
 Highcastle,Хайкастл,,BG2EE-russian
 Highdale,Верхняя долина,,BG2EE-russian
-Highhammer,Хайхаммер,,sod_rus
+Highhammer,Вышний Молот,,sod_rus
 Highmoon,Высокая Луна,,iwd2_rus
 Highwing,Высокое Крыло,,BG1NPC
 Hildreth,Хилдрет,,iwd2_rus
@@ -2265,14 +2266,14 @@ Husam,Хусам,,BG1RUS-EET
 Husher,Хашер,,NWNForBG
 Hydcont,Хидконт,,BG2EE-russian
 Hyreth,Хирет,,sod_rus
-I'anor,И'анор,язык эльфов,BG1NPC
-I'ear,и'эар,язык эльфов,BG1NPC
-I'lambe,И'ламбэ,язык эльфов,Kivan_and_Deheriana
-I'narr,И'нарр,язык эльфов,BG1NPC
-I'quelin,И'квелин,язык эльфов,BG1NPC
+I'anor,И'анор,Elvish language,BG1NPC
+I'ear,и'эар,Elvish language,BG1NPC
+I'lambe,И'ламбэ,Elvish language,Kivan_and_Deheriana
+I'narr,И'нарр,Elvish language,BG1NPC
+I'quelin,И'квелин,Elvish language,BG1NPC
 Ianulin,Янулин,,BG2EE-russian
 Ibarum,Ибарум,,NWNForBG
-Iblith,иблит,язык дроу,BG1RUS-EET
+Iblith,иблит,Drow language,BG1RUS-EET
 Ibrandul,Ибрандул,,SandrahToT
 Icasaracht,Иказарахт,Female dragon in Icewind Dale: Heart of Winter,iwd2_rus
 Icebear,Ледяной Медведь,,SandrahEET
@@ -2289,7 +2290,7 @@ Idianeelix,Идианиликс,,sod_rus
 Idianori,Идианори,,sod_rus
 Idras,Идрас,,BG2EE-russian
 Idyletia,Идилетия,,sod_rus
-Ieriyn,Иерин,название звезды,BG1NPC
+Ieriyn,Иерин,Name of a star,BG1NPC
 Igarol,Игарол,,BG2EE-russian
 Igen,Айген,,BG2EE-russian
 Igland,Игланд,,NWNForBG
@@ -2299,11 +2300,11 @@ Ihtafeer,Ихтафир,,BG2EE-russian
 Ikert,Икерт,,BG2EE-russian
 Iko,Ико,,BG2EE-russian
 Ikros,Икрос,,sod_rus
-Il',ил',язык эльфов,Kivan_and_Deheriana
+Il',ил',Elvish language,Kivan_and_Deheriana
 Ilair,Илейр,,iwd2_rus
 Ilauna,Илауна,,IWDEE-russian
 Ilbratha,Илбрата,,BG2EE-russian
-Ilharess,ильхаресс,язык дроу,iwd2_rus
+Ilharess,ильхаресс,Drow language,iwd2_rus
 Iliryztara,Илиризтара,,BG1NPC
 Ilkard,Илкард,,NWNForBG
 Illaruel,Илларуэль,,sod_rus
@@ -2329,7 +2330,7 @@ Ilsensine,Илсенсина,,iwd2_rus
 Iltha,Ильта,,BG2EE-russian
 Iltheia,Илтейя,,BG2EE-russian
 Ilvastarr,Ильвастарр,,BG1RUS-EET
-Ilyamenie,Илуамениэ,язык эльфов,BG1NPC
+Ilyamenie,Илуамениэ,Elvish language,BG1NPC
 Ilyich,Илич,,BG2EE-russian
 Ilythiiri,Илитиири,,BG2EE-russian
 Imadain,Имадаин,,BG1NPC
@@ -2573,7 +2574,7 @@ Kail,Кайл,,BG2EE-russian
 Kairne,Кайрн,,iwd2_rus
 Kaishas,Кайшас,,BG1RUS-EET
 Kaison,Кайсон,,iwd2_rus
-Kaitlin,Кейтлин,,BG1RUS-EET
+Kaitlin,Кайтлин,,BG1RUS-EET
 Kaivon,Кайвон,,iwd2_rus
 Kalabac,Калабак,,iwd2_rus
 Kalah,Калах,,BG2EE-russian
@@ -2655,7 +2656,7 @@ Kendak,Кендак,,iwd2_rus
 Kender,Кендер,,SandrahEET
 Kendin,Кендин,,NWNForBG
 Kendrack,Кендрак,,NWNForBG
-Kenku,кенку,раса,Vito
+Kenku,кенку,Race,Vito
 Kennair,Кеннайр,,BG1RUS-EET
 Keno,Кено,,BG2EE-russian
 Kensai,кенсай,,BG1RUS-EET
@@ -2714,7 +2715,7 @@ Kieres,Киерес,,BG1RUS-EET
 Kif,Киф,,BG1RUS-EET
 Killen,Киллен,,BG2EE-russian
 Killis,Киллис,,BG2EE-russian
-Kilm,килм,раса,NWNForBG
+Kilm,килм,Race,NWNForBG
 Kilrag,Крилаг,,iwd2_rus
 Kimble,Кимбл,,sod_rus
 Kimmuriel,Киммуриэль,,SandrahEET
@@ -2738,7 +2739,7 @@ Kiser,Кизер,,BG2EE-russian
 Kissiq,Киссик,,BG1RUS-EET
 Kitanya,Китания,,SandrahEET
 Kitej,Китеж-град,,BG1NPC
-Kith,кит,язык дроу,BG2EE-russian
+Kith,кит,Drow language,BG2EE-russian
 Kitthix,Киттикс,,BG1RUS-EET
 Kivan,Киван,,BG1RUS-EET
 Kiyone,Кийона,,SandrahEET
@@ -2770,7 +2771,7 @@ Kove,Кове,,BG1RUS-EET
 Koveras,Коверас,,BG1RUS-EET
 Kowakatta,Ковакатта,"Japanese phrase in Orra’s speech, meaning “That was frightening”; keep it as a transliterated phrase, do not translate",Orra
 Kozah,Козах,,BG1RUS-EET
-Kozahyn,Козахин,,iwd2_rus
+Kozahyn,Козах,,iwd2_rus
 Kozakura,Козакура,"Island country in Kara-Tur, Orra’s homeland; feminine, declines (из Козакуры, в Козакуре)",iwd2_rus
 Kozakuran,козакуранский,,BG1NPC
 Kracer,Крейсер,,BG2EE-russian
@@ -2804,7 +2805,7 @@ Kryll,Крилл,,BG1RUS-EET
 Kryn,Крин,,sod_rus
 Kryptgarden,Криптгарден,,BG1NPC
 Krystin,Кристин,,BG1RUS-EET
-Kul'gobussen,кул'гобуссен,язык дроу,BG2EE-russian
+Kul'gobussen,кул'гобуссен,Drow language,BG2EE-russian
 Kuldahar,Кулдахар,,BG2EE-russian
 Kuleera,Кулира,,SandrahEET
 Kulg,Калг,,BG2EE-russian
@@ -2960,7 +2961,7 @@ Lium,Лиум,,BG2EE-russian
 Lizardman,человекоящер,,iwd2_rus
 Lizardmen,человекоящеры,,iwd2_rus
 Llarsh,Лларш,,BG2EE-russian
-Lle,ллэ,язык эльфов,BG1NPC
+Lle,ллэ,Elvish language,BG1NPC
 Llew,Лью,,iwd2_rus
 Lliira,Ллиира,,BG2EE-russian
 Lliiran,ллииранский,,SandrahEET
@@ -3007,7 +3008,7 @@ Lucus,Лукас,,SandrahEET
 Ludrug,Лудруг,,BG1RUS-EET
 Lugg,Лаг,,sod_rus
 Luiren,Луирен,,BG1RUS-EET
-Lumenn,луменн,язык эльфов,BG1NPC
+Lumenn,луменн,Elvish language,BG1NPC
 Lunia,Луния,,BG2EE-russian
 Lunisia,Лунисия,,BG2EE-russian
 Luremaster,Повелитель Соблазнов,,iwd2_rus
@@ -3086,7 +3087,7 @@ Malicia,Малиция,,BG1RUS-EET
 Malika,Малика,,BG2EE-russian
 Malkax,Малкакс,,BG1RUS-EET
 Malla,Малла,,BG2EE-russian
-Mallan,маллан,язык дроу,IWDEE-russian
+Mallan,маллан,Drow language,IWDEE-russian
 Maltz,Мальц,,BG1RUS-EET
 Maluradek,Малурадек,,iwd2_rus
 Malvolio,Мальволио,,BG2EE-russian
@@ -3155,10 +3156,10 @@ Meilum,Мейлум,,BG1RUS-EET
 Meisarch,Мейсарх,,BG2EE-russian
 Meklin,Меклин,,BG1RUS-EET
 Mekrath,Мекрат,,BG2EE-russian
-Mela,мела,язык эльфов,BG1NPC
+Mela,мела,Elvish language,BG1NPC
 Melad,Мелад,,NWNForBG
 Melalor,Мелалор,,SandrahEET
-Melamin,Меламин,язык эльфов,BG1NPC
+Melamin,Меламин,Elvish language,BG1NPC
 Melandor,Меландор,,SandrahEET
 Melanthium,Мелантиум,,SandrahEET
 Melarn,Меларн,,SandrahEET
@@ -3168,7 +3169,7 @@ Melf,Мелф,,BG1RUS-EET
 Melicamp,Меликамп,,BG1RUS-EET
 Melissan,Мелиссан,,BG2EE-russian
 Melli,Мелли,,SandrahRtF
-Mellonamin,Меллонамин,язык эльфов,BG1NPC
+Mellonamin,Меллонамин,Elvish language,BG1NPC
 Melvaunt,Мелваунт,,BG2EE-russian
 Mencar,Менкар,,BG2EE-russian
 Mendas,Мендас,,BG1RUS-EET
@@ -3188,13 +3189,13 @@ Merinandra,Меринандра,,SandrahEET
 Merinid,Меринид,,BG2EE-russian
 Meriwether,Меривейзер,,iwd2_rus
 Merlinious,Мерлиниус,,BG2EE-russian
-Merna,мерна,язык эльфов,BG1NPC
+Merna,мерна,Elvish language,BG1NPC
 Merodfin,Меродфин,,Kivan_and_Deheriana
 Merome,Мером,,sod_rus
 Meronia,Мерония,,BG2EE-russian
 Merrshaulk,Мерршаулк,,NWNForBG
 Meryll,Мерилл,,BG1RUS-EET
-Methild,Метилда,,sod_rus
+Methild,Метильд,Male bard; declines (Арфа Метильда),sod_rus
 Methlid,Метильда,,BG1NPC
 Metigo,Метиго,,BG2EE-russian
 Metrich,Метрич,,BG2EE-russian
@@ -3369,7 +3370,7 @@ Namara,Намара,,BG1RUS-EET
 Namarch,Намарх,,BG2EE-russian
 Namarie,Намариэ,,Kivan_and_Deheriana
 Namarra,Намарра,,BG2EE-russian
-Namji,Намдзи,,iwd2_rus
+Namji,Намджи,,iwd2_rus
 Nanoc,Нанок,,BG2EE-russian
 Nantrin,Нантрин,,BG1RUS-EET
 Narbucchad,Нарбукчад,,BG1RUS-EET
@@ -3467,9 +3468,9 @@ Nildjek,Нилджек,,SandrahRtF
 Nilthiri,Нилтири,,BG2EE-russian
 Nimblefinger,Нимблфингер,,sod_rus
 Nimbul,Нимбул,,BG1RUS-EET
-Nind,Нинд,язык дроу,BG2EE-russian
+Nind,Нинд,Drow language,BG2EE-russian
 Ninde,Нинде,,SandrahEET
-Nindol,Ниндол,язык дроу,BG2EE-russian
+Nindol,Ниндол,Drow language,BG2EE-russian
 Nindolen,Ниндолен,,BG1NPC
 Nine Hells,Девять Кругов Ада,"Infernal plane, also used in curses and oaths; inflect naturally",BG1RUS-EET
 Ninjato,ниндзя-то,,BG1RUS-EET
@@ -3513,14 +3514,14 @@ Oakfather,Дуб-Отец,,BG2EE-russian
 Oammanf,Оамманф,Name of a xvart necromancer.,InkGallery
 Obbak,Оббак,,iwd2_rus
 Oberan,Оберан,,BG1RUS-EET
-Obould,Обольд,,NWNForBG
+Obould,Оболд,,NWNForBG
 Ocellis,Оцеллис,,BG1RUS-EET
 Odamaron,Одамарон,,BG2EE-russian
 Odea,Одея,,iwd2_rus
 Odendal,Одендал,,BG2EE-russian
 Odesseiron,Одессейрон,,sod_rus
 Odestone,Одестон,,iwd2_rus
-Odg,одг,язык дроу,BG2EE-russian
+Odg,одг,Drow language,BG2EE-russian
 Odie,Одие,,sod_rus
 Odren,Одрен,,BG2EE-russian
 Of Seed & Fire,О семени и огне,Fixed book title.,InkGallery
@@ -3557,7 +3558,7 @@ Oloneiros,Олонейрос,,sod_rus
 Olonrae,Олонрай,,iwd2_rus
 Oloth,Олот,,BG1RUS-EET
 Olvenaun,Олвенан,,sod_rus
-Omentilmo,оментильмо,язык эльфов,BG1NPC
+Omentilmo,оментильмо,Elvish language,BG1NPC
 Ommlur,Оммлур,,BG2EE-russian
 Ompis,Омпис,,BG2EE-russian
 Onaris,Онарис,,NWNForBG
@@ -3650,7 +3651,7 @@ Partiglerios,Партиглериос,,SandrahEET
 Patoo,Пату,,BG2EE-russian
 Patrescus,Патреск,,sod_rus
 Pauden,Пауден,,BG2EE-russian
-Pazunian,пазунианский,,Vito
+Pazunian,пазунианский,Adjective from Pazunia; a layer of the Abyss,Vito
 Pazuzu,Пазузу,,Vito
 Pebblecrusher,Щебнедроб,,BG2EE-russian
 Pedr,Педр,,iwd2_rus
@@ -3674,7 +3675,7 @@ Permidion,Пермидион,,BG1RUS-EET
 Perorate,Перорейт,,BG1RUS-EET
 Perren,Перрен,,sod_rus
 Perter,Пертер,,BG2EE-russian
-Peta,пета,язык эльфов,BG1NPC
+Peta,пета,Elvish language,BG1NPC
 Petana,Петана,,SandrahEET
 Petrarca,Петрарка,,SandrahEET
 Petrine,Петрин,,BG1RUS-EET
@@ -3709,7 +3710,7 @@ Pimlico,Пимлико,,BG2EE-russian
 Pish,Пиш,,BG1NPC
 Pitre,Питр,,BG2EE-russian
 Pitter,Питтер,,BG1RUS-EET
-Piwafwi,пивавфи,,sod_rus
+Piwafwi,пивафви,,sod_rus
 Planetar,планетар,,BG1RUS-EET
 Plet,Плет,,BG1RUS-EET
 Plooty,Плути,,BG2EE-russian
@@ -3764,7 +3765,7 @@ Qar,Квар,,BG2EE-russian
 Qarth,Кварт,,NWNForBG
 Qelbelther,Келбельфер,,sod_rus
 Qilandrha,Киландра,,SandrahEET
-Qilue,Квилу,,BG2EE-russian
+Qilue,Килуи,Two different characters: Килуи (default) is Er’sseae Qilue Veladorn of the Seven Sisters; use Квилу only for the evil drow priestess whose brain the aboleth wants in BG2EE; both forms are indeclinable,BG2EE-russian
 Qoral,Корале,,BG2EE-russian
 Qu'ellar,Кв'эллар,,SandrahEET
 Quallo,Квалло,,BG2EE-russian
@@ -3774,7 +3775,7 @@ Quataris,Кватарис,,BG2EE-russian
 Quedlima,Кведлима,,SandrahEET
 Quel,Квел,,BG1NPC
 Quenash,Квенаш,,BG1RUS-EET
-Quenya,Квенья,разновидность эльфийского языка,Kivan_and_Deheriana
+Quenya,Квенья,Variety of the Elvish language,Kivan_and_Deheriana
 Quessir,Квессир,,BG1NPC
 Quice,Квис,,iwd2_rus
 Quickblade,Быстрый Клинок,,BG2EE-russian
@@ -3830,11 +3831,11 @@ Raskilov,Раскилов,,BG2EE-russian
 Rassmusen,Рассмусен,,BG2EE-russian
 Rastuckz,Растукз,,SandrahEET
 Rasz,Раш,,SandrahEET
-Ratchild,Крысеныш,,BG1RUS-EET
+Ratchild,Крысёныш,,BG1RUS-EET
 Rattell,Раттель,,BG2EE-russian
 Raumathar,Рауматар,,BG1NPC
-Raumatharai,рауматараи,народ,BG1NPC
-Raumvira,Раумвира,народ,BG1NPC
+Raumatharai,рауматараи,People (ethnic group),BG1NPC
+Raumvira,Раумвира,People (ethnic group),BG1NPC
 Rautham,Раутам,,BG1NPC
 Rauthok,Рауток,,BG1NPC
 Rauthymar,Раутимар,,BG1NPC
@@ -3977,7 +3978,7 @@ Rowell,Роуэлл,,SandrahRtF
 Rowyn,Роуин,,BG2EE-russian
 Royo,Ройо,,sod_rus
 Rozar,Розар,,BG2EE-russian
-Rrostarr,Простарр,,iwd2_rus
+Rrostarr,Рростарр,,iwd2_rus
 Ruathym,Руатим,,iwd2_rus
 Ruffie,Руффи,,BG1RUS-EET
 Rufie,Руфи,,BG1RUS-EET
@@ -4013,7 +4014,7 @@ Saerileth,Сейрилет,,SandrahEET
 Saerk,Саэрк,,BG2EE-russian
 Saerloon,Саэрлун,,BG1RUS-EET
 Saerloonian,саэрлунский,,BG2EE-russian
-Saesa,Саэса,язык дроу,BG1NPC
+Saesa,Саэса,Drow language,BG1NPC
 Safana,Сафана,,BG1RUS-EET
 Safima,Сафима,Female name; one of the Moon Sisters. Surname: Moonrift.,InkGallery
 Sahaladar,Сахаладар,,NWNForBG
@@ -4089,8 +4090,8 @@ Scrooloose,Бумажкинс,,BG2EE-russian
 Scurrd,Скуррда,,NWNForBG
 Scylandara,Скиландара,,NWNForBG
 Sea of Fallen Stars,Море Упавших Звёзд,Sea on whose shore Westgate lies,BG1RUS-EET
-Sea of Moving Ice,Море Движущихся Льдов,,BG1NPC
-Sea of Swords,Море Мечей,,BG1RUS-EET
+Sea of Moving Ice,Море Движущихся Льдов,Place name; only the first word declines,BG1NPC
+Sea of Swords,Море Мечей,Place name; only the first word declines,BG1RUS-EET
 Seasamin,Сеасамин,,Kivan_and_Deheriana
 Seasnake,Морская Змея,,BG1NPC
 Seatower,Морская Башня,,BG1RUS-EET
@@ -4134,7 +4135,7 @@ Serak,Серак,,iwd2_rus
 Serella,Серелла,,BG1NPC
 Serqual,Серкваль,,NWNForBG
 Sersa,Серса,,iwd2_rus
-Sesa'min,Сеса'мин,язык эльфов,BG1NPC
+Sesa'min,Сеса'мин,Elvish language,BG1NPC
 Setara,Сетара,,NWNForBG
 Sethle,Сетл,,BG2EE-russian
 Sethyl,Сетил,,sod_rus
@@ -4142,13 +4143,13 @@ Setta,Сетта,,BG1NPC
 Shaalee,Шаали,,SandrahRtF
 Shaar,Шаар,,BG1RUS-EET
 Shabella the Pale,Шабелла Бледная,,SandrahRtF
-Shade King,Король Теней,Король Эйлмандер,BG1NPC
+Shade King,Король Теней,Nickname of King Alemander (Эйлмандер),BG1NPC
 Shadel,Шадель,,BG2EE-russian
 Shadow Thieves,Теневые Воры,Thieves’ guild of Amn,BG1RUS-EET
 Shadowclave,Теневое Посвящение,,BG1NPC
 Shadowdale,Шэдоудейл,,BG1RUS-EET
 Shadowdancer,Теневой танцор,,BG1RUS-EET
-Shadowdark Ale,Шедоударкский эль,,BG2EE-russian
+Shadowdark Ale,эль «Густая тень»,,BG2EE-russian
 Shadowlord,Владыка Теней,,BG1RUS-EET
 Shadowmantle,Шэдоумантл,,NWNForBG
 Shadowmaster,Мастер теней,,BG2EE-russian
@@ -4179,7 +4180,7 @@ Shareen,Шарин,,BG2EE-russian
 Sharess,Шаресс,,sod_rus
 Sharik,Шарик,,BG2EE-russian
 Sharindlar,Шариндлар,,BG2EE-russian
-Sharkanf,Шарканф,,Vito
+Sharkanf,Шарканф,Surname of the novelist Mintao Sharkanf; declines (Минтао Шарканфа),Vito
 Sharkta,Шаркта,,SandrahEET
 Sharlene,Шарлин,,SandrahEET
 Sharlenia,Шарления,,SandrahRtF
@@ -4218,7 +4219,7 @@ Shoon,Шун,,BG2EE-russian
 Shortbow,короткий лук,,BG1RUS-EET
 Shou Lung,Шоу Лунг,"Country in Kara-Tur. Inflect the last word, as in «из Шоу Лунга» and «в Шоу Лунге».",BG2EE-russian
 Shur,Шур,,BG2EE-russian
-Shuruppak,Шуруппак,,BG2EE-russian
+Shuruppak,Шуруппак,Male name; servant of the dead god Gilgeam; declines (Панцирь Шуруппака),BG2EE-russian
 Shvanana,Шванана,,BG2EE-russian
 Shvertszche,Швертзче,,BG1RUS-EET
 Shyntlara,Шинтлара,,SandrahRtF
@@ -4229,7 +4230,7 @@ Sidge,Сидж,,BG2EE-russian
 Siene,Сиэне,,BG1NPC
 Sigandulba,Сигандулба,,BG2EE-russian
 Sigil,Сигил,,sod_rus
-Sila,сила,язык эльфов,BG1NPC
+Sila,сила,Elvish language,BG1NPC
 Silentkiller,Тихий убийца,,iwd2_rus
 Silke,Силке,,BG1RUS-EET
 Sillara,Силлара,,SandrahEET
@@ -4254,11 +4255,11 @@ Simmeon,Симмеон,,BG1RUS-EET
 Simonetta,Симонетта,,sod_rus
 Simulacrum,Подобие,,BG1RUS-EET
 Simyaz,Симьяз,,BG2EE-russian
-Sina,сина,язык эльфов,BG1NPC
+Sina,сина,Elvish language,BG1NPC
 Sindret,Синдрет,,sod_rus
 Sinna,Синна,,BG1NPC
-Sinome,Синомэ,язык эльфов,BG1NPC
-Sinta,синта,язык эльфов,BG1NPC
+Sinome,Синомэ,Elvish language,BG1NPC
+Sinta,синта,Elvish language,BG1NPC
 Sirine,сирена,,BG1RUS-EET
 Sixfingers,Шестипалый,,BG2EE-russian
 Sixscar,Сикскар,,BG2EE-russian
@@ -4285,7 +4286,7 @@ Smaeluv,Вониаг,,BG2EE-russian
 Smithson,Смитсон,,IWDEE-russian
 Smoothhands,Гладкие Руки,,IWDEE-russian
 Smurtlepuss,Хитропопье,,BG2EE-russian
-Snakebite,Укус змеи,заклинание,iwd2_rus
+Snakebite,Укус змеи,Spell,iwd2_rus
 Snikt,Сникт,,BG1RUS-EET
 Snilloc,Сниллок,,iwd2_rus
 Snorgash,Сноргаш,,sod_rus
@@ -4339,9 +4340,9 @@ Spiritcaller,Герольд мёртвых,,iwd2_rus
 Spithdrider,Тенетодрайдер,,iwd2_rus
 Spitwrack,Спитрек,,BG1RUS-EET
 Splendon,Сплендон,,iwd2_rus
-Splitsteel,Расколотая Сталь,клан дварфов,iwd2_rus
+Splitsteel,Расколотая Сталь,Dwarven clan,iwd2_rus
 Splurging Sturgeon,Игривый Осётр,,BG1RUS-EET
-Sprat,Спрэт,,BG1RUS-EET
+Sprat,Спрат,,BG1RUS-EET
 Sprawg,Спрог,,iwd2_rus
 Springsong,Веснопевец,,iwd2_rus
 Squip,Сквип,,BG2EE-russian
@@ -4382,6 +4383,7 @@ Stoneshape Scroll,Свиток камнетворения,,BG2EE-russian
 Stoneskin,Каменная кожа,,BG1RUS-EET
 Stonewalker,камнеходец,,iwd2_rus
 Stoone,Стун,,BG2EE-russian
+Storm Silverhand,Шторм Сильверхэнд,Female; one of the Seven Sisters and daughter of Dornal Silverhand; both words are indeclinable,BG1RUS-EET
 Stormbringer,Громовержец,,BG2EE-russian
 Stormbrother,Буревестник,,iwd2_rus
 Stormcaller,Певец бури,,iwd2_rus
@@ -4390,7 +4392,7 @@ Stormhammer,Молот бури,,NWNForBG
 Stormherald,Буревестник,,BG2EE-russian
 Stormhorm Smitty,Кузница Штормовых Пиков,,SandrahRtF
 Stormhorn,Штормовые пики,,BG2EE-russian
-Stormlord,Буревладыка,ранг священника Талоса,sod_rus
+Stormlord,Буревладыка,Rank of a priest of Talos; the god himself (the Stormlord) is Владыка Бурь,sod_rus
 Stormshifter,Грозобой,,iwd2_rus
 Stormstar,Звезда Штормов,,iwd2_rus
 Stoutshield,Крепкий Щит,,BG1NPC
@@ -4410,11 +4412,11 @@ Sukayna,Сакайна,,BG2EE-russian
 Sukia,Сакия,,SandrahEET
 Sularus,Суларус,,BG2EE-russian
 Suldanessellar,Сулданесселлар,,BG1RUS-EET
-Sulie,сулиэ,язык эльфов,BG1NPC
+Sulie,сулиэ,Elvish language,BG1NPC
 Suljack,Сулжак,,NWNForBG
 Sullussaer,Суллуссаэр,,BG1NPC
 Sulo,Суло,,iwd2_rus
-Sulrim,сулрим,язык эльфов,Kivan_and_Deheriana
+Sulrim,сулрим,Elvish language,Kivan_and_Deheriana
 Sumat,Сумат,,iwd2_rus
 Summerheigh,Саммерхай,,BG2EE-russian
 Suna,Суна,,BG2EE-russian
@@ -4426,7 +4428,7 @@ Sune,Суна,,BG1RUS-EET
 Suneer,Сунир,,BG2EE-russian
 Sunfire,Солнечный огонь,,BG2EE-russian
 Sunin,Сунин,,BG1RUS-EET
-Sunite,сунит,служитель Суны,SandrahEET
+Sunite,сунит,Worshipper of Sune,SandrahEET
 Sunites,суниты,,SandrahEET
 Sunlord,Солнечный лорд,,BG2EE-russian
 Sunray,Луч солнца,,BG2EE-russian
@@ -4456,7 +4458,7 @@ Swashbuckler,головорез,,BG1RUS-EET
 Swiftclaw,Быстрый Коготь,,BG1NPC
 Swiftfootsdottir,Свифтфутсдоттир,,sod_rus
 Swizarnian Hammer of Lucerne,Швизцарский люцернский молот,,iwd2_rus
-Sword Coast,Побережье Меча,,BG1RUS-EET
+Sword Coast,Побережье Меча,Place name; only the first word declines (на Побережье Меча),BG1RUS-EET
 Sybarr,Сибарра,,BG1RUS-EET
 Syldritch Trea,Силдрич Триа,,BG1NPC
 Sylerim,Силерим,,SandrahEET
@@ -4473,7 +4475,7 @@ Szass,Шазз,,BG2EE-russian
 Sziltar,Сцильтар,,BG2EE-russian
 Szithla,Сцитла,,BG2EE-russian
 Szordrin,Зордрин,,BG2EE-russian
-T'rahcie,Т'раши,,IWDEE-russian
+T'rahcie,Т'рагси,,IWDEE-russian
 Taar,Таар,,BG2EE-russian
 Tabard,Табард,,iwd2_rus
 Taddaus,Таддаус,,BG2EE-russian
@@ -4564,7 +4566,7 @@ Taxek,Таксек,,BG1RUS-EET
 Tazit,Тазит,,BG2EE-russian
 Tazok,Тазок,,BG1RUS-EET
 Tchazar,Чазар,,BG1RUS-EET
-Te,тэ,язык эльфов,BG1NPC
+Te,тэ,Elvish language,BG1NPC
 Teel,Тил,,BG1RUS-EET
 Teera,Тира,,sod_rus
 Tejarn,тежарнский,,BG2EE-russian
@@ -4574,7 +4576,7 @@ Tel'gothrim,Тель'готрим,,BG1NPC
 Telana,Телана,,BG2EE-russian
 Telanis,Теланис,,iwd2_rus
 Telantiwar,Телантивар,,BG2EE-russian
-Telbar,Тельбар,,BG1RUS-EET
+Telbar,Телбар,,BG1RUS-EET
 Telben,Телбен,,SandrahEET
 Telekinesis,телекинез,,sod_rus
 Teleria,Телерия,,sod_rus
@@ -4585,17 +4587,17 @@ Tellan,Теллан,,BG1RUS-EET
 Telliax,Теллиакс,,BG1NPC
 Telma,Тельма,,NWNForBG
 Telman,Тельман,,BG1RUS-EET
-Telmen,Тельман,,iwd2_rus
+Telmen,Телмен,,iwd2_rus
 Telwyn,Тельвин,,BG2EE-russian
 Tempos,Темпос,,iwd2_rus
 Tempus,Темпус,,BG1RUS-EET
 Ten Towns,Десять Городов,Settlement alliance in Icewind Dale,BG1RUS-EET
-Ten'rashwe,тен'рашвэ,язык эльфов,BG1NPC
+Ten'rashwe,тен'рашвэ,Elvish language,BG1NPC
 Tenhammer,Размолотивший,,BG1RUS-EET
 Tenhevich,Тенхович,,BG1RUS-EET
 Tenna,Тенна,,Kivan_and_Deheriana
 Tennek,Теннек,,BG2EE-russian
-Tenser,Тенсер,,BG1RUS-EET
+Tenser,Тензер,,BG1RUS-EET
 Tenya,Тения,,BG1RUS-EET
 Teodgren,Теодгрен,,BG2EE-russian
 Teos,Теос,,BG2EE-russian
@@ -4628,7 +4630,7 @@ Thaird,Фаирд,,sod_rus
 Thalackz'hind,Талакз'хинд,,SandrahRtF
 Thalantyr,Талантир,,BG1RUS-EET
 Thaldorn,Талдорн,,BG1RUS-EET
-Thaliolle,талиоллэ,язык эльфов,BG1NPC
+Thaliolle,талиоллэ,Elvish language,BG1NPC
 Thallis,Таллис,,BG2EE-russian
 Thann,Танн,,BG1RUS-EET
 Tharantis,Тарантис,,sod_rus
@@ -4723,7 +4725,7 @@ Tinbasher,Тинбашер,,sod_rus
 Tindul,Тиндул,,BG2EE-russian
 Tinuvil,Тинувиль,,BG1NPC
 Tipian,Типиан,,BG1RUS-EET
-Tira,тира,язык эльфов,BG1NPC
+Tira,тира,Elvish language,BG1NPC
 Tirdir,Тирдир,,BG2EE-russian
 Tiris,Тирис,,BG2EE-russian
 Tirthold,Тиртхолд,,BG2EE-russian
@@ -4800,7 +4802,8 @@ Triadore,Триадор,,BG1RUS-EET
 Trissa,Трисса,,BG2EE-russian
 Tristian,Тристиан,,sod_rus
 Trixy,Трикси,,BG2EE-russian
-Trollbark Forest,Троллбаркский лес,,sod_rus
+Troll Hills,Холмы Троллей,,BG2EE-russian
+Trollbark Forest,Троллий Лес,,sod_rus
 Trollkiller,Убийца Троллей,,BG1RUS-EET
 Trollslayer,Истребитель Троллей,,iwd2_rus
 Trollwall,Стена Троллей,,BG1NPC
@@ -4815,8 +4818,8 @@ Tsujatha,Тсуджата,,SandrahEET
 Tsuraya,Цурайя,,BG2EE-russian
 Tu'narath,Ту'нарат,,SandrahEET
 Tuigan,Туиган,,BG2EE-russian
-Tula,тула,язык эльфов,BG1NPC
-Tulien,тулиэн,язык эльфов,Kivan_and_Deheriana
+Tula,тула,Elvish language,BG1NPC
+Tulien,тулиэн,Elvish language,Kivan_and_Deheriana
 Tunigian,Тунигиан,,BG1NPC
 Tunnelfist,Туннельщик,,iwd2_rus
 Tuqak,Тукак,,iwd2_rus
@@ -4874,7 +4877,7 @@ Ultarg,Ултарк,,NWNForBG
 Ultrablast,Сверх-взрыв,,iwd2_rus
 Ultrinnan,Ултриннан,,BG2EE-russian
 Ulu,Улу,,BG1NPC
-Ulua,улуа,язык эльфов,Kivan_and_Deheriana
+Ulua,улуа,Elvish language,Kivan_and_Deheriana
 Ulutiun,Улутиун,,NWNForBG
 Ulvana,Ульвана,,sod_rus
 Ulvar,Ульвар,,BG1NPC
@@ -4893,7 +4896,7 @@ Understone,Андерстоун,,BG2EE-russian
 Unshey,Уншей,,BG1RUS-EET
 Unsleeping Eye,Недремлющее Око,,BG1RUS-EET
 Unstoppability,Неудержимость,,NWNForBG
-Unstrung,Расстроенная,,iwd2_rus
+Unstrung,Бесструнная,,iwd2_rus
 Untbril,Унтбрил,,sod_rus
 Untherian,Антериан,,BG2EE-russian
 Urbane,Урбейн,,iwd2_rus
@@ -4908,16 +4911,16 @@ Urnst,Урнст,,BG1RUS-EET
 Urold,Уролд,,sod_rus
 Urth,Урт,,NWNForBG
 Uskar,Ускар,,NWNForBG
-Usstan,усстан,язык дроу,BG2EE-russian
-Usstar,усстар,язык дроу,iwd2_rus
+Usstan,усстан,Drow language,BG2EE-russian
+Usstar,усстар,Drow language,iwd2_rus
 Usstha,Усстха,,iwd2_rus
-Ustlat,Устлат,язык дроу,BG2EE-russian
+Ustlat,Устлат,Drow language,BG2EE-russian
 Usuno,Усуно,,BG2EE-russian
 Uthgar,Утгар,,iwd2_rus
 Uthgardt,Утгардт,,BG1RUS-EET
 Utinu,Утину,,BG1NPC
 Utor,Утор,,BG1RUS-EET
-Uuma,уума,язык эльфов,BG1NPC
+Uuma,уума,Elvish language,BG1NPC
 Uxley,Уксли,,sod_rus
 Uzef,Юзеф,,BG1NPC
 Vaarglan,Ваарглан,,iwd2_rus
@@ -4949,7 +4952,7 @@ Vandree,Вандри,,SandrahToT
 Vanimaer,Ванимаэр,,Kivan_and_Deheriana
 Vanimle,Ванимлэ,,BG1NPC
 Vanstraaten,Ванстраатен,,BG2EE-russian
-Vanya,ванья,язык эльфов,BG1NPC
+Vanya,ванья,Elvish language,BG1NPC
 Vaprak,Вапрак,,sod_rus
 Vara,Вара,,BG2EE-russian
 Varahl,Варал,,sod_rus
@@ -4967,7 +4970,7 @@ Vay-ya,Вай-йя,,BG1RUS-EET
 Ve'xelt,Ве`кселт,,SandrahEET
 Vecna,Векна,,BG2EE-russian
 Veddion,Веддион,,iwd2_rus
-Vedui,Ведуи,язык эльфов,Kivan_and_Deheriana
+Vedui,Ведуи,Elvish language,Kivan_and_Deheriana
 Veira,Вейра,,iwd2_rus
 Veiros,Вейрос,,iwd2_rus
 Veladorn,Веладорн,,BG1NPC
@@ -5028,8 +5031,8 @@ Virah,Вира,,BG2EE-russian
 Virga,Вирга,,Kivan_and_Deheriana
 Visaj,Висадж,,BG2EE-russian
 Vissilithysmee,Виссилитисми,,BG1RUS-EET
-Vith'ir,вит'ир,язык дроу,BG2EE-russian
-Vith'os,вит'ос,язык дроу,BG2EE-russian
+Vith'ir,вит'ир,Drow language,BG2EE-russian
+Vith'os,вит'ос,Drow language,BG2EE-russian
 Vithal,Витал,,BG2EE-russian
 Vitiare,Витиар,,BG1RUS-EET
 Vlaakith,Влаакит,,SandrahEET
@@ -5063,8 +5066,8 @@ Vylu,Вайлу,,iwd2_rus
 Vynd,Винд,,SandrahEET
 Vyxein,Виксейн,,iwd2_rus
 Wa,Ва,"Island country in Kara-Tur, neighbour of Kozakura; indeclinable; may be rendered as «земли Ва» or «страна Ва» for clarity",iwd2_rus
-Wael,ваэл,язык дроу,iwd2_rus
-Waela,ваэла,язык дроу,BG2EE-russian
+Wael,ваэл,Drow language,iwd2_rus
+Waela,ваэла,Drow language,BG2EE-russian
 Waizahb,Вайзаб,,sod_rus
 Wakishashi,Вакизаши,,iwd2_rus
 Wakizashi,вакизаши,,BG1RUS-EET
@@ -5076,7 +5079,7 @@ Walson,Уолсон,,IWDEE-russian
 Wanev,Ванев,,BG2EE-russian
 Wanmok,Ванмок,,iwd2_rus
 Warblade,Боевой клинок,,BG2EE-russian
-Wardstone,охранный камень,,BG1RUS-EET
+Wardstone,охранный камень,Magic stone used as a key or protection; охранный камень in BG1EE and SoD; BG2EE uses рунный камень for keys and оберег for the protective Shadow Dragon stone,BG1RUS-EET
 Watashi wa kangaete ita,Ваташи ва кангаэтэ ита,"Japanese phrase in Orra’s speech, meaning “I have been thinking”; keep it as a transliterated phrase, do not translate",Orra
 Watashi wa kansha shite imasu,Ваташи ва канша шитэ имасу,"Japanese phrase in Orra’s speech, meaning “I am grateful”; keep it as a transliterated phrase, do not translate",Orra
 Watashi wa totemo nodo ga kawaite imasu,Ваташи ва тотэмо нодо га каваитэ имасу,"Japanese phrase in Orra’s speech, meaning “I am very thirsty”; keep it as a transliterated phrase, do not translate",Orra
@@ -5105,7 +5108,7 @@ Wellyn,Веллин,,BG2EE-russian
 Welther,Вельтер,,BG2EE-russian
 Wendal,Вендал,,BG1NPC
 Wenric,Венрик,,BG1RUS-EET
-Werebadger,Оборотень-барсук,,iwd2_rus
+Werebadger,барсук-оборотень,,iwd2_rus
 Werebane,Погибель Оборотней,,BG1RUS-EET
 Wererat,крыса-оборотень,,sod_rus
 Wern'nt,Верн'нт,,BG2EE-russian
@@ -5130,7 +5133,7 @@ Wilch,Вилч,,sod_rus
 Wildwanderer,Дикий Странник,,BG2EE-russian
 Wilf,Вильф,,BG1RUS-EET
 Willet,Уиллет,,BG2EE-russian
-Wilwarinamin,вилваринамин,язык эльфов,BG1NPC
+Wilwarinamin,вилваринамин,Elvish language,BG1NPC
 Windspear,Виндспир,,BG1RUS-EET
 Wingding,Вингдинга,,BG2EE-russian
 Winski,Вински,,BG1RUS-EET
@@ -5163,7 +5166,7 @@ Wudei,Вудей,,BG1RUS-EET
 Wulfgar,Вульфгар,,BG2EE-russian
 Wulfhunter,Истребитель Волков,,BG1RUS-EET
 Wurn,Вурн,,BG2EE-russian
-Wychlaran,Вичларан,,BG1RUS-EET
+Wychlaran,Вичларан,Title of the witches of Rashemen; ведьма is also acceptable in ordinary speech,BG1RUS-EET
 Wylfdene,Вильфдин,,iwd2_rus
 Wylliam,Вильям,,BG1RUS-EET
 Wynan,Уинан,,sod_rus
@@ -5191,15 +5194,15 @@ Xulaye,Ксулайа,,SandrahEET
 Xun,Ксун,,sod_rus
 Xunder,Ксундер,,BG2EE-russian
 Xundus,Ксандас,,SandrahEET
-Xuntlarmerphyn,Ксунтлармерфин,имя дракона,BG1NPC
+Xuntlarmerphyn,Ксунтлармерфин,Name of a dragon,BG1NPC
 Xvart,ксварт,,BG1RUS-EET
 Xvim,Ксвим,,BG2EE-russian
 Xylophone,Ксилофон,,sod_rus
 Xyltin,Ксилтин,,iwd2_rus
 Xzar,Кзар,,BG1RUS-EET
-Xzynathernolaquella,Ксинатернолаквелла,имя дракона,BG1NPC
-Y'gor,Й'гор,Лорд,BG1NPC
-Y'landrothiel,Й'ландротиэль,название звезды,BG1NPC
+Xzynathernolaquella,Ксинатернолаквелла,Name of a dragon,BG1NPC
+Y'gor,Й'гор,Lord,BG1NPC
+Y'landrothiel,Й'ландротиэль,Name of a star,BG1NPC
 Yachiko,Йачико,,BG2EE-russian
 Yaga,Яга,,BG2EE-russian
 Yago,Яго,,BG1RUS-EET
@@ -5302,7 +5305,7 @@ Zeris,Зерис,,BG2EE-russian
 Zernan,Зернан,,SandrahEET
 Zerran,Зерран,,iwd2_rus
 Zerth,Зерта,,BG2EE-russian
-Zha,за,язык дроу,BG1RUS-EET
+Zha,за,Drow language,BG1RUS-EET
 Zhadroth,Жадрот,,sod_rus
 Zhah,Зах,,SandrahEET
 Zhakrat,Закрат,,iwd2_rus
