@@ -3,6 +3,7 @@ import contextlib
 import csv
 import io
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -296,6 +297,25 @@ class BackendTests(unittest.TestCase):
             self.assertEqual(current_data,saved_data)
             self.assertEqual(schema,json.loads((saved/'schema.json').read_text()))
             self.assertEqual(system,TRANSLATION_RULES)
+
+    def test_people_rule_reaches_every_codex_request(self):
+        self.inputs()
+        translator = self.translator(backend='codex', codex_bin=str(self.binary))
+        self.assertTrue(translator.translate_all_dialogs())
+        prompts = [p.read_text(encoding='utf-8') for p in (self.target/'_requests').rglob('prompt.txt')]
+        self.assertEqual(len(prompts), 2)  # the dialogue and the standalone lines
+        for prompt in prompts:
+            rules = prompt.split('DIALOGUE DATA:', 1)[0]
+            self.assertIn('люди, человек, людской and человеческий mean the human race', rules)
+
+    def test_people_rule_keeps_humans_and_its_examples_avoid_the_words(self):
+        rule = TRANSLATION_RULES.split('The setting has many races', 1)[1].split('Prefer natural wording', 1)[0]
+        for exception in ('human, humanity, mankind', 'elves, dwarves, animals or monsters'):
+            self.assertIn(exception, ' '.join(rule.split()))
+        examples = re.findall(r'→\s+"([^"]+)"', rule)
+        self.assertGreaterEqual(len(examples), 5)
+        for example in examples:
+            self.assertNotRegex(example.casefold(), r'\b(?:люд|человек|человеч)')
 
     def test_codex_mock_does_not_launch_a_process(self):
         self.inputs()

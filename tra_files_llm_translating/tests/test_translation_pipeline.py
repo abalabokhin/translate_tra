@@ -321,6 +321,25 @@ class PipelineTests(unittest.TestCase):
         return json.dumps({'translations': {r['id']: values[r['id']] if values else r['english']
                                            for r in data['dialogue']}}, ensure_ascii=False)
 
+    def test_actor_information_names_speakers_nobody_mentions(self):
+        self.dictionary.write_text('''Noon Silverfeel,Нун Сильверфил,Full name of the male aasimar knight
+Ondar,Ондар,Male husband of Noon
+Afternoon,День,Not a person; see Noon
+Aerie,Аэри
+''', encoding='utf-8')
+        self.actors.write_text('NOONJ,MALE,Noon\nNOONP,MALE,Noon\nAERIEJ,FEMALE,Aerie\nOLD,FEMALE\nLLEW,,"""Llew"""\n',
+                               encoding='utf-8')
+        info = self.translator()._build_actor_info(['NOONJ', 'NOONP', 'AERIEJ', 'OLD', 'LLEW', 'Player1'])
+        self.assertIn('"NOONJ": MALE, named "Noon". "Noon Silverfeel" should be translated as "Нун Сильверфил" '
+                      '(Full name of the male aasimar knight). "Ondar" should be translated as "Ондар"', info)
+        self.assertIn('"NOONP": MALE, named "Noon".', info)
+        self.assertEqual(info.count('Сильверфил'), 1)
+        self.assertNotIn('Afternoon', info)
+        self.assertIn('"AERIEJ": FEMALE, named "Aerie". "Aerie" should be translated as "Аэри"', info)
+        self.assertIn('"OLD": FEMALE.', info)  # two-column files still work
+        self.assertIn('"LLEW": unknown, named "Llew"', info)
+        self.assertNotIn('Player1', info)
+
     def test_two_passes_keep_full_graph_and_original_metadata(self):
         source = self.dialogue()
         translator = self.translator()
@@ -355,6 +374,19 @@ class PipelineTests(unittest.TestCase):
                 self.assertNotIn('addressee_gender', line)
         self.assertIn('every sentence', TRANSLATION_RULES)
         self.assertIn('Infer who each line addresses', TRANSLATION_RULES)
+
+    def test_latin_letters_inside_russian_words(self):
+        rows = [DIALOGUE_COLUMNS, ['NPC', '1', '', 'Text\\nmore <CHARNAME>', '@1', 'TRA:test.tra:@1']]
+        both = lambda text: json.dumps({'translations': {'1': {'male': text, 'female': text}}}, ensure_ascii=False)
+        for latin, fixed in (('Кормир\u0061', 'Кормира'), ('Оп\u00e1ивал', 'Опаивал'), ('Кормира', 'Кормира')):
+            text = latin + '\\nДа, <CHARNAME>, THAC0 и 1d8'
+            expected = text.replace(latin, fixed)
+            self.assertEqual(DialogTranslator._parse_both(both(text), rows), ({'1': expected}, {'1': expected}))
+            single = json.dumps({'translations': {'1': text}}, ensure_ascii=False)
+            self.assertEqual(DialogTranslator._parse_translation(single, rows), {'1': expected})
+        # The spelling cannot be restored: reject the reply like any other broken one.
+        with self.assertRaisesRegex(ValueError, 'line 1.*mixes Latin and Cyrillic'):
+            DialogTranslator._parse_both(both('Кулда\u0068\u0061\u0072у\\nДа, <CHARNAME>'), rows)
 
     def test_complete_35_line_graph_is_never_partitioned(self):
         self.dialogue([['PLAYER', f'original_{i}', f'original_{i-1}' if i else '',

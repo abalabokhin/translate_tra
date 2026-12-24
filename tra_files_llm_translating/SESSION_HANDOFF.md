@@ -5,7 +5,7 @@ Current state, open items and standing decisions. Commands and details are in
 section. The full earlier log is in git:
 `git show 7786ca09:tra_files_llm_translating/SESSION_HANDOFF.md`.
 
-## Current state — 2026-12-22
+## Current state — 2026-12-24
 
 **Workflow.** Follow the [seven steps](README.md#complete-mod-routine-and-readiness-audit--2026-11-07).
 Translation uses Codex, `gpt-6.2-sol`, `high` effort and both protagonist variants
@@ -50,8 +50,24 @@ the matching glossary with each export.
 - **Spell names:** when updated IWDEE and BG2EE localizations arrive, check that they
   contain the wording below.
 
+- **TODO: finish the live test of speaker names in the prompt (2026-12-24).** `actors.csv` now has a third
+  column, the character's English name, and every request describes its speakers with their
+  `dict.csv` rows. Before, 64 of 80 Dendjelion dialogues and 28 of 50 Orra dialogues lacked at
+  least one speaker's description. The live comparison stopped at the Codex usage limit after 11 of
+  48 dialogues, so there is no result yet and the drafts have not been retranslated. To continue,
+  also on another PC, follow the
+  [test README](experiments/translate_verify/20261224-actor-names/README.md#todo-continue-on-any-pc).
+  Do not change `dict.csv` or the prompt before it is finished.
+
 ## Standing instructions from the user
 
+- Information about characters belongs in `dict.csv`, not in a separate file about the mod.
+- The goal is the best possible machine translation. Fix weak lines through the prompt or the
+  algorithm; do not ask the user to check or edit lines.
+- A second pass where Sol reviews its own dialogue was tested and is not worth doubling the
+  requests: [results](experiments/translate_verify/20261224-people-wording/REPORT.md#attempts-to-improve-the-weak-lines).
+- «Люди» and «человек» are only for humans as a race, not for people in general. The rule
+  is in the prompt: [report](experiments/translate_verify/20261224-people-wording/REPORT.md).
 - Terminology is uniform across all games: `dict.csv` decides, even when the target game's
   own localization differs (Icewind Dale = «Долина Ледяного Ветра»). The
   `change_russian_eet_terms` mod aligns the games' own texts with it.

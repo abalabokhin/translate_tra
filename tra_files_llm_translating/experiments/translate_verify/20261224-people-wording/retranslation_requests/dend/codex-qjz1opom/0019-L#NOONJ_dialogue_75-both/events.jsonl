@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2a8d9-f1bd-7532-9a42-332bd8f922e8"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"4\":{\"male\":\"Я уже ненавижу этого типа. Похоже, он ещё и гордится тем, что здесь натворил.\",\"female\":\"Я уже ненавижу этого типа. Похоже, он ещё и гордится тем, что здесь натворил.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":18576,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":121,"reasoning_output_tokens":44}}

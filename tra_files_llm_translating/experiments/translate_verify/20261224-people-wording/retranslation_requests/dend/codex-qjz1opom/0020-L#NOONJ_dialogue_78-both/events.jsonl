@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2a8da-0ad0-7703-9205-679388f2737c"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"2\":{\"male\":\"Странная у него аура. И при нынешних обстоятельствах мне это не нравится, <CHARNAME>.\",\"female\":\"Странная у него аура. И при нынешних обстоятельствах мне это не нравится, <CHARNAME>.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":18394,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":165,"reasoning_output_tokens":90}}

@@ -1,0 +1,532 @@
+#1 L#DENDJJ_dialogue_19.c @290 PLAYER
+ EN Look, I understand you like sharing things, but I have no time for this. I hope you understand what I'm saying.
+ A  Слушай, я понимаю, ты любишь делиться всякими историями, но у меня на это нет времени. Надеюсь, ты понимаешь, о чём я.
+ B  Слушай, я понимаю, ты любишь делиться со мной всяким, но у меня на это нет времени. Надеюсь, ты понимаешь, о чём я.
+#2 L#DENDJJ_dialogue_19.c @293 L#DENDJJ
+ EN There was this priest of Sune. He was stayin' in Westgate, but after a few days he would move on to... somewhere. I don't remember. The thing is that he had somethin' the half-orc wanted. A special gem that had to be destroyed. But the priest had two loyal members of the Order of the Ruby Rose with him.
+ A  Был там один жрец Суны. Он остановился в Западных Вратах, а через несколько дней собирался ехать дальше... куда-то там. Не помню. Дело в том, что полуорк хотел заполучить одну вещицу, которая была у жреца. Особый драгоценный камень, который надо было уничтожить. Только вот жреца сопровождали двое верных членов Ордена Рубиновой Розы.
+ B  Был там один жрец Суны. Он остановился в Западных Вратах, а через несколько дней собирался ехать дальше... куда-то там. Не помню. Суть в том, что у него было кое-что, что полуорку позарез требовалось. Особый драгоценный камень, который надо было уничтожить. Только вот жреца сопровождали двое верных рыцарей Ордена Рубиновой Розы.
+#3 L#DENDJJ_dialogue_19.c @293 L#DENDJJ
+ EN There was this priest of Sune. He was stayin' in Westgate, but after a few days he would move on to... somewhere. I don't remember. The thing is that he had somethin' the half-orc wanted. A special gem that had to be destroyed. But the priest had two loyal members of the Order of the Ruby Rose with him.
+ A  Был там один жрец Суны. Он остановился в Западных Вратах, а через несколько дней собирался отправиться дальше... куда-то там. Не помню. Дело в том, что полуорк хотел кое-что у него заполучить. Особый драгоценный камень, который нужно было уничтожить. Но со жрецом были двое верных ему членов Ордена Рубиновой Розы.
+ B  Был там один жрец Суны. Он остановился в Западных Вратах, а через несколько дней собирался отправиться дальше... куда-то там. Не помню. Суть в том, что у него было кое-что, что хотелось заполучить полуорку. Особый драгоценный камень, который нужно было уничтожить. Но со жрецом были двое верных ему членов Ордена Рубиновой Розы.
+#4 L#DENDJJ_dialogue_19.c @293 L#DENDJJ
+ EN There was this priest of Sune. He was stayin' in Westgate, but after a few days he would move on to... somewhere. I don't remember. The thing is that he had somethin' the half-orc wanted. A special gem that had to be destroyed. But the priest had two loyal members of the Order of the Ruby Rose with him.
+ A  Был там один жрец Суны. Он остановился в Западных Вратах, а через несколько дней собирался отправиться дальше... куда-то. Не помню. Так вот, у него было кое-что, что полуорк хотел заполучить. Особый самоцвет, который надо было уничтожить. Да только со жрецом были двое верных членов ордена Рубиновой Розы.
+ B  Был там один жрец Суны. Он остановился в Западных Вратах, а через несколько дней собирался отправиться дальше... куда-то. Не помню. Так вот, у него было кое-что, что полуорку позарез хотелось заполучить. Особый самоцвет, который надо было уничтожить. Да только со жрецом были двое верных членов ордена Рубиновой Розы.
+#5 L#DENDJJ_dialogue_19.c @294 L#DENDJJ
+ EN As you probably guessed, I had to get the gem. I put drugs in the wine so the Order members weren't even able to hold their weapons properly. Then, I got to the priest and... well, I took the gem. But not without a fight. I still have a scar on my armpit—see? He stabbed me with a damn butter knife, hah. Good hair covers it. Butter knife... not the best kind of scar to shine with, I say.
+ A  Как ты, наверно, уже догадался, мне надо было раздобыть этот камень. Я подмешал в вино дурману, так что эти двое из Ордена даже оружие в руках толком держать не могли. Потом я добрался до жреца и... ну, забрал камень. Но без драки не обошлось. У меня до сих пор под мышкой шрам — видишь? Он пырнул меня проклятым ножом для масла, ха. Хорошо хоть под волосами шрама не видно. Нож для масла... таким шрамом, скажу я тебе, особо не похвастаешься.
+ B  Как ты, наверно, уже догадался, мне надо было раздобыть этот камень. Я подмешал в вино дурману, так что рыцари Ордена даже оружие в руках толком держать не могли. Потом я добрался до жреца и... ну, забрал камень. Но без драки не обошлось. У меня до сих пор под мышкой шрам — видишь? Он пырнул меня проклятым ножом для масла, ха. Хорошо хоть под волосами шрама не видно. Нож для масла... таким шрамом, скажу я тебе, особо не похвастаешься.
+#6 L#DENDJJ_dialogue_19.c @295 L#DENDJJ
+ EN But I ran, locked him away in his own chamber. He never found out who I was, the half-orc got the gem, I could study the book.
+ A  Но я удрал, а жреца запер в его же покоях. Он так и не узнал, кто я, полуорк получил камень, а я смог изучить книгу.
+ B  Но я удрал, заперев его в его же покоях. Он так и не узнал, кто я, полуорк получил камень, а я смог изучить книгу.
+#7 L#DENDJJ_dialogue_19.c @295 L#DENDJJ
+ EN But I ran, locked him away in his own chamber. He never found out who I was, the half-orc got the gem, I could study the book.
+ A  А я удрал, заперев его в его же покоях. Он так и не узнал, кто я такой, полуорк получил самоцвет, а я смог изучить книгу.
+ B  А я удрал, заперев жреца в его же покоях. Он так и не узнал, кто я такой, полуорк получил самоцвет, а я смог изучить книгу.
+#8 L#DENDJJ_dialogue_19.c @297 L#DENDJJ
+ EN My damn brother is proof of it, I guess. Anyway, when the half-orc left, he gave me few less valuable scrolls. So I read more. I had to kill to survive anyway, so...
+ A  Мой проклятый братец, пожалуй, тому доказательство. В общем, на прощание полуорк дал мне несколько свитков из тех, что подешевле. Вот я и почитал ещё. Убивать, чтобы выжить, мне и так приходилось, так что...
+ B  Мой проклятый братец, пожалуй, тому доказательство. В общем, когда полуорк уезжал, он дал мне несколько свитков из тех, что попроще да подешевле. Вот я и почитал ещё. Убивать, чтобы выжить, мне и так приходилось, так что...
+#9 L#DENDJJ_dialogue_19.c @297 L#DENDJJ
+ EN My damn brother is proof of it, I guess. Anyway, when the half-orc left, he gave me few less valuable scrolls. So I read more. I had to kill to survive anyway, so...
+ A  Мой проклятый брат, пожалуй, тому доказательство. В общем, на прощание полуорк отдал мне несколько свитков из тех, что ценились поменьше. Вот я ещё и почитал. Убивать мне и так приходилось, чтобы выжить, так что...
+ B  Мой проклятый брат, пожалуй, тому доказательство. В общем, когда полуорк уезжал, он отдал мне несколько свитков из тех, что попроще да подешевле. Вот я ещё и почитал. Убивать мне и так приходилось, чтобы выжить, так что...
+#10 L#DENDJJ_dialogue_19.c @297 L#DENDJJ
+ EN My damn brother is proof of it, I guess. Anyway, when the half-orc left, he gave me few less valuable scrolls. So I read more. I had to kill to survive anyway, so...
+ A  Мой проклятый братец, пожалуй, тому доказательство. В общем, когда полуорк уходил, он подарил мне несколько свитков из тех, что подешевле. Вот я ещё и почитал. Мне всё равно приходилось убивать, чтобы выжить, так что...
+ B  Мой проклятый братец, пожалуй, тому доказательство. В общем, когда полуорк уходил, он дал мне несколько свитков из тех, что ценились поменьше. Вот я ещё и почитал. Мне всё равно приходилось убивать, чтобы выжить, так что...
+#11 L#DENDJJ_dialogue_19.c @303 PLAYER
+ EN Gods, you bored me to death. I'm done talking. I just want to move on. Really. Now. Get it?
+ A  Боги, ты мне до смерти наскучил. С меня хватит разговоров. Я просто хочу идти дальше. Правда. Сейчас же. Понял?
+ B  Боги, ты меня до смерти утомил своей болтовнёй. С меня хватит разговоров. Я просто хочу идти дальше. Правда. Сейчас же. Понял?
+#12 L#DENDJJ_dialogue_19.c @303 PLAYER
+ EN Gods, you bored me to death. I'm done talking. I just want to move on. Really. Now. Get it?
+ A  О боги, я с тобой чуть не помер со скуки. Хватит с меня разговоров. Я просто хочу идти дальше. Серьёзно. Сейчас же. Дошло?
+ B  О боги, ты меня до смерти утомил своей болтовнёй. Хватит с меня разговоров. Я просто хочу идти дальше. Серьёзно. Сейчас же. Дошло?
+#13 L#DENDJJ_dialogue_19.c @304 L#DENDJJ
+ EN Hah! Of course it is! Consequences, remember? I killed. I took things. Drugged people. I deserve this life, heh. And it's fine with me.
+ A  Ха! Ясное дело, сам! Последствия, помнишь? Я убивал. Брал чужое. Подпаивал других всякой дрянью. Я такую жизнь заслужил, хе. И меня она вполне устраивает.
+ B  Ха! Ясное дело, сам! Последствия, помнишь? Я убивал. Брал чужое. Опaивал других дурманом. Я такую жизнь заслужил, хе. И меня она вполне устраивает.
+#14 L#DENDJJ_dialogue_19.c @304 L#DENDJJ
+ EN Hah! Of course it is! Consequences, remember? I killed. I took things. Drugged people. I deserve this life, heh. And it's fine with me.
+ A  Ха! Ну конечно, сам! Последствия, помнишь? Я убивал. Брал чужое. Опáивал других дурманом. Такую жизнь я заслужил, хе. И меня она вполне устраивает.
+ B  Ха! Ну конечно, сам! Последствия, помнишь? Я убивал. Брал чужое. Подпаивал других дурманом. Такую жизнь я заслужил, хе. И меня она вполне устраивает.
+#15 L#DENDJJ_dialogue_19.c @304 L#DENDJJ
+ EN Hah! Of course it is! Consequences, remember? I killed. I took things. Drugged people. I deserve this life, heh. And it's fine with me.
+ A  Ха! Конечно, сам! Последствия, помнишь? Я убивал. Брал чужое. Подмешивал другим дурман. Такую жизнь я заслужил, хе. И меня она вполне устраивает.
+ B  Ха! Конечно, сам! Последствия, помнишь? Я убивал. Брал чужое. Опaивал других дурманом. Такую жизнь я заслужил, хе. И меня она вполне устраивает.
+#16 L#DENDJJ_dialogue_19.c @305 L#DENDJJ
+ EN Well, we all do everythin' we can to survive, no? I appreciate it, but I do not need sympathy. It's not why I told you my story.
+ A  Ну, все мы делаем всё, что можем, чтобы выжить, разве нет? Спасибо, конечно, но я в сочувствии не нуждаюсь. Я не за этим рассказал тебе свою историю.
+ B  Ну, все мы делаем что можем, чтобы выжить, разве нет? Спасибо, конечно, но я в сочувствии не нуждаюсь. Я не за этим рассказал тебе свою историю.
+#17 L#DENDJJ_dialogue_19.c @306 L#DENDJJ
+ EN Nah, I don't think I'm gonna live long enough to get wrinkled, haha. With my style of life? Not gonna happen.
+ A  Не, вряд ли я до морщин доживу, ха-ха. С моим-то образом жизни? Да куда там.
+ B  Не, вряд ли я до морщин доживу, ха-ха. С моим-то образом жизни? Ни за что.
+#18 L#DENDJJ_dialogue_19.c @308 PLAYER
+ EN I still do. And... perhaps that's indeed why I can't leave all of that and go somewhere else.
+ A  Да, всё ещё думаю. И... может, я и вправду потому и не могу всё это бросить и уйти куда-нибудь ещё.
+ B  Да, всё ещё думаю. И... может, я и вправду поэтому не могу всё это бросить и уйти куда-нибудь ещё.
+#19 L#DENDJJ_dialogue_19.c @310 PLAYER
+ EN I do think about them sometimes, but they're not the reason why I do what I do. I have my own reasons.
+ A  Да, я иногда о них думаю, но всё, что я делаю, я делаю не из-за них. У меня на то свои причины.
+ B  Да, я иногда о них думаю, но всё, что я делаю, я делаю не ради них. У меня на то свои причины.
+#20 L#DENDJJ_dialogue_19.c @312 PLAYER
+ EN I do all of that in their names. Yes. I didn't want that initiative to die with them.
+ A  Я всё это делаю в память о них. Да. Я не хотел, чтобы их начинание погибло вместе с ними.
+ B  Я всё это делаю во имя тех, кто погиб. Да. Я не хотел, чтобы их начинание погибло вместе с ними.
+#21 L#DENDJJ_dialogue_19.c @314 L#DENDJJ
+ EN I see. Well, I think it would be better if you were doin' things for your own good rather than becomin' what someone else wanted', but hey—it's your life.
+ A  Понятно. Ну, по-моему, лучше бы ты делал то, что тебе самому на пользу, а не становился таким, каким тебя хотел видеть кто-то другой, но что уж там — жизнь твоя.
+ B  Понятно. Ну, по-моему, лучше бы ты действовал себе во благо, а не становился таким, каким тебя хотел видеть кто-то другой, но что уж там — жизнь твоя.
+#22 L#DENDJJ_dialogue_19.c @317 L#DENDJJ
+ EN Also, I wouldn't like Bhaal to get jealous! I heard he can be a rapacious god, haha.
+ A  Да и не хотелось бы мне, чтобы Баал приревновал! Слыхал я, у этого бога аппетиты ого-го, ха-ха.
+ B  Да и не хотелось бы мне, чтобы Баал приревновал! Слыхал я, этот бог бывает весьма хищным, ха-ха.
+#23 L#IGSTA_dialogue_51.cs @111 ANOMENJ
+ EN No matter if it stays in this holy water or not, I believe it should be gone. No matter what any of you think or believe.
+ A  Останется книга в этой святой воде или нет, я считаю, что от неё следует избавиться. Что бы каждый из вас ни думал и во что бы ни верил.
+ B  Останется книга в этой святой воде или нет, я считаю, что от неё следует избавиться. Что бы вы об этом ни думали и во что бы ни верили.
+#24 L#IGSTA_dialogue_51.cs @76 PLAYER
+ EN That damn book! I knew I shouldn't have touched it! I should have never agreed to any of this! It made me see these... people again...
+ A  Проклятая книга! Я так и знал, что не стоило к ней прикасаться! Зря я вообще на всё это согласился! Она заставила меня снова увидеть их... тех самых...
+ B  Проклятая книга! Я так и знал, что не стоило к ней прикасаться! Зря я вообще на всё это согласился! Она заставила меня снова увидеть их... всех этих знакомых...
+#25 L#IGSTA_dialogue_51.cs @78 PLAYER
+ EN I think my heritage triggered something in this book. It made me see people somewhat connected to my blood and to my story. But it also felt like it was studying me, trying to accept who I am and—it's really hard to describe it.
+ A  Думаю, моё наследие что-то пробудило в этой книге. Она показала мне тех, кто так или иначе связан с моей кровью и с моей историей. Но ещё у меня было ощущение, будто она изучает меня, пытается принять меня таким, какой я есть, и... Это и правда трудно описать.
+ B  Думаю, моё наследие что-то пробудило в этой книге. Она показала мне тех, кто так или иначе связан с моей кровью и с моей историей. Но ещё у меня было ощущение, будто она изучает меня, пытается принять меня таким, какой я есть, и — это и правда трудно описать.
+#26 L#IGSTA_dialogue_51.cs @94 L#IGSTA
+ EN I understand, and—yes, of course I will put it to good use. I usually try to be a proud and helpful part of the neighborhood, so if I find out anything useful, I'll help the people of Athkatla keep the city better, or perhaps safer. I think I should also give you a small token of my gratitude.
+ A  Понимаю, и... да, конечно, я употреблю эти знания во благо. Я горжусь тем, что живу в этом квартале, и обычно стараюсь быть полезной соседям, так что если я узнаю что-нибудь полезное, то помогу жителям Аткатлы сделать город лучше или, быть может, безопаснее. Думаю, мне стоит и тебе сделать небольшой подарок в знак благодарности.
+ B  Понимаю, и... да, конечно, я употреблю эти знания во благо. Я горжусь тем, что живу в этом квартале, и обычно стараюсь быть полезной соседям, так что если я узнаю что-нибудь полезное, то помогу жителям Аткатлы сделать город лучше или, быть может, безопаснее. Думаю, мне стоит и тебе кое-что подарить в знак благодарности.
+#27 L#IGSTA_dialogue_51.cs @94 L#IGSTA
+ EN I understand, and—yes, of course I will put it to good use. I usually try to be a proud and helpful part of the neighborhood, so if I find out anything useful, I'll help the people of Athkatla keep the city better, or perhaps safer. I think I should also give you a small token of my gratitude.
+ A  Понимаю, и... да, конечно же, я употреблю эти знания во благо. Я горжусь тем, что живу в этом квартале, и обычно стараюсь быть полезной соседям, так что если я узнаю что-нибудь полезное, то помогу жителям Аткатлы сделать город лучше или, быть может, безопаснее. Думаю, мне стоит ещё сделать тебе небольшой подарок в знак благодарности.
+ B  Понимаю, и... да, конечно же, я употреблю эти знания во благо. Я горжусь тем, что живу в этом квартале, и обычно стараюсь быть полезной соседям, так что если я узнаю что-нибудь полезное, то помогу жителям Аткатлы сделать город лучше или, быть может, безопаснее. Думаю, мне стоит ещё кое-что подарить тебе в знак благодарности.
+#28 L#IGSTA_dialogue_51.cs @94 L#IGSTA
+ EN I understand, and—yes, of course I will put it to good use. I usually try to be a proud and helpful part of the neighborhood, so if I find out anything useful, I'll help the people of Athkatla keep the city better, or perhaps safer. I think I should also give you a small token of my gratitude.
+ A  Понимаю, и — да, конечно же, я обращу эти знания во благо. Я обычно стараюсь приносить пользу соседям, чтобы они могли мной гордиться, так что если узнаю что-нибудь полезное, то помогу жителям Аткатлы сделать город лучше или, быть может, безопаснее. Думаю, мне стоит и тебе кое-что подарить в знак благодарности.
+ B  Понимаю, и — да, конечно же, я обращу эти знания во благо. Я горжусь тем, что живу в этом квартале, и обычно стараюсь приносить пользу соседям, так что если узнаю что-нибудь полезное, то помогу жителям Аткатлы сделать город лучше или, быть может, безопаснее. Думаю, мне стоит и тебе кое-что подарить в знак благодарности.
+#29 L#IGSTA_dialogue_51.cs @98 L#IGSTA
+ EN While I do not have much to offer you, know that you're always welcome. And in case you were looking for more souvenirs: you know where to find me!
+ A  Хоть я и мало что могу тебе предложить, знай, что я всегда рада тебя видеть. А если захочешь ещё что-нибудь на память, ты знаешь, где меня найти!
+ B  Хоть мне и мало что есть тебе предложить, знай, что я всегда рада тебя видеть. А если захочешь ещё что-нибудь на память, ты знаешь, где меня найти!
+#30 L#NOONJ_dialogue_59.cs @76 L#NOONJ
+ EN Well, I must admit that when facing enemies like demons, the undead, or creatures of truly vile hearts, they don't need much more than the fact I am an aasimar and that I am holding a weapon... in their eyes, I am quite often just someone that needs to die.
+ A  Что ж, должен признать, когда я сталкиваюсь с такими врагами, как демоны, нежить или твари с поистине гнусной душой, им почти всегда хватает одного того, что я аасимар и держу в руке оружие... в их глазах я очень часто всего лишь тот, кого надо убить.
+ B  Что ж, должен признать, когда я сталкиваюсь с такими врагами, как демоны, нежить или твари с поистине гнусной душой, им особого повода и не нужно. Достаточно уже того, что я аасимар с оружием в руках... в их глазах я очень часто всего лишь тот, кого надо убить.
+#31 L#NOONJ_dialogue_59.cs @81 PLAYER
+ EN I don't care who you are. What I care about is our mission. If we don't want to fail, we can't just sit and talk, not now.
+ A  Мне всё равно, кто ты. Меня заботит наше задание. Если мы не хотим его провалить, нам нельзя просто так сидеть и болтать, во всяком случае сейчас.
+ B  Мне всё равно, кто ты. Меня заботит наше задание. Если мы не хотим его провалить, мы не можем просто сидеть и болтать — уж точно не сейчас.
+#32 L#NOONJ_dialogue_59.cs @81 PLAYER
+ EN I don't care who you are. What I care about is our mission. If we don't want to fail, we can't just sit and talk, not now.
+ A  Мне всё равно, кто ты. Меня заботит наше задание. Если мы не хотим его провалить, нам нельзя просто сидеть и болтать — уж во всяком случае, не сейчас.
+ B  Мне всё равно, кто ты. Меня заботит наше задание. Если мы не хотим его провалить, нам некогда рассиживаться и болтать, уж во всяком случае, не сейчас.
+#33 L#NOONJ_dialogue_59.cs @84 L#NOONJ
+ EN Many people assume that one of my parents was some sort of god. But it was actually my grandmother from my father's side who was of heavenly heritage. She was an aasimon. A light aasimon, to be more precise.
+ A  Многие думают, что кто-то из моих родителей был божеством. Но на самом деле небесного происхождения была моя бабушка со стороны отца. Она была аасимоном. Точнее, аасимоном света.
+ B  Многие думают, что кто-то из моих родителей был каким-то божеством. Но на самом деле небесная кровь текла в жилах моей бабушки со стороны отца. Она была аасимоном. Точнее, аасимоном света.
+#34 L#NOONJ_dialogue_59.cs @84 L#NOONJ
+ EN Many people assume that one of my parents was some sort of god. But it was actually my grandmother from my father's side who was of heavenly heritage. She was an aasimon. A light aasimon, to be more precise.
+ A  Многие полагают, что кто-то из моих родителей был каким-то божеством. Но на самом деле небесного происхождения была моя бабушка по отцовской линии. Она была аасимоном. Точнее, аасимоном света.
+ B  Многие полагают, что кто-то из моих родителей был божеством. Но на самом деле небесного происхождения была моя бабушка по отцовской линии. Она была аасимоном. Точнее, аасимоном света.
+#35 L#NOONJ_dialogue_59.cs @84 L#NOONJ
+ EN Many people assume that one of my parents was some sort of god. But it was actually my grandmother from my father's side who was of heavenly heritage. She was an aasimon. A light aasimon, to be more precise.
+ A  Многие думают, что кто-то из моих родителей был божеством. Но на самом деле небесного происхождения была моя бабушка со стороны отца. Она была аасимоном. Точнее, аасимоном света.
+ B  Многие думают, что кто-то из моих родителей был божеством. Но на самом деле небесное происхождение у меня от бабушки по отцовской линии. Она была аасимоном. Точнее, аасимоном света.
+#36 L#NOONJ_dialogue_59.cs @85 L#NOONJ
+ EN I am unsure how... my father happened, if my grandmother was able to become something more than just light, or if he was created in a different way, shaped from light and flesh. There are many theories and versions of that story told in our family. What I can tell you is that my father had these radiant eyes, like little suns.
+ A  Я не знаю точно, как... появился на свет мой отец, смогла ли бабушка стать чем-то большим, чем просто свет, или же его создали как-то иначе, придав форму свету и плоти. В нашей семье на этот счёт строят самые разные догадки, да и саму историю рассказывают на разные лады. Одно могу тебе сказать наверняка — у отца были такие сияющие глаза, словно маленькие солнца.
+ B  Я не знаю точно, как... появился на свет мой отец — смогла ли бабушка стать чем-то большим, чем просто свет, или же отца создали как-то иначе, соткав из света и плоти. В нашей семье на этот счёт строят самые разные догадки, да и саму историю рассказывают на разные лады. Одно могу тебе сказать наверняка — у отца были такие сияющие глаза, словно маленькие солнца.
+#37 L#NOONJ_dialogue_59.cs @85 L#NOONJ
+ EN I am unsure how... my father happened, if my grandmother was able to become something more than just light, or if he was created in a different way, shaped from light and flesh. There are many theories and versions of that story told in our family. What I can tell you is that my father had these radiant eyes, like little suns.
+ A  Я не знаю толком, как... появился на свет мой отец, смогла ли бабушка стать чем-то большим, чем просто свет, или же его создали как-то иначе, соткав из света и плоти. В нашей семье на этот счёт ходит много догадок, да и саму эту историю рассказывают на разные лады. Одно могу сказать тебе наверняка — у отца были такие лучистые глаза, словно маленькие солнца.
+ B  Я не знаю толком, как... появился на свет мой отец, смогла ли бабушка стать чем-то большим, чем просто свет, или же его создали как-то иначе, соткав из света и плоти. В нашей семье на этот счёт строят самые разные догадки, да и саму эту историю рассказывают на разные лады. Одно могу сказать тебе наверняка — у отца были такие лучистые глаза, словно маленькие солнца.
+#38 L#NOONJ_dialogue_59.cs @86 L#NOONJ
+ EN My, as you probably noticed, are colder. Perhaps like those of smaller stars? Heh, that's what they were compared to by my husband, but let's be honest, he just wanted to win my heart!
+ A  Мои глаза, как ты, наверное, заметил, светят холоднее. Может, так светят звёзды поменьше? Хе-хе, мой муж как раз с ними и сравнил мои глаза, но, будем честны, он просто хотел покорить моё сердце!
+ B  Мои глаза, как ты, наверное, заметил, светят холоднее. Может, как звёзды поменьше? Хе-хе, именно с ними их и сравнил мой муж, но, будем честны, он просто хотел покорить моё сердце!
+#39 L#NOONJ_dialogue_59.cs @86 L#NOONJ
+ EN My, as you probably noticed, are colder. Perhaps like those of smaller stars? Heh, that's what they were compared to by my husband, but let's be honest, he just wanted to win my heart!
+ A  А мои, как ты, наверное, заметил, светят холоднее. Может, так светят звёзды поменьше? Хе-хе, именно с такими звёздами мой муж и сравнивал мои глаза, но, будем честны, он просто хотел покорить моё сердце!
+ B  А мои, как ты, наверное, заметил, светят холоднее. Может, они больше похожи на звёздочки поменьше? Хе-хе, именно с ними и сравнивал мои глаза мой муж, но, будем честны, он просто хотел покорить моё сердце!
+#40 L#NOONJ_dialogue_59.cs @88 PLAYER
+ EN Your... chest? Is there something wrong with your chest?
+ A  Твоей... груди? А что, у тебя с грудью что-то не так?
+ B  Твоей... груди? А что у тебя с грудью не так?
+#41 L#NOONJ_dialogue_59.cs @88 PLAYER
+ EN Your... chest? Is there something wrong with your chest?
+ A  Твоей... груди? У тебя что-то не так с грудью?
+ B  Твоей... груди? А что у тебя с грудью не так?
+#42 L#NOONJ_dialogue_59.cs @88 PLAYER
+ EN Your... chest? Is there something wrong with your chest?
+ A  Твоей... груди? А что у тебя с грудью не так?
+ B  Твоей... груди? У тебя что-то не так с грудью?
+#43 L#NOONJ_dialogue_59.cs @90 L#NOONJ
+ EN You can actually see my heart through my flesh. I assume that's because light was my grandmother's domain, the heritage's strongest essence must have nested in my heart. That's why I don't often show my bare chest, some may find it... troubling. Or amusing. I've decided it's something intimate so that part of myself I show only to my beloved one.
+ A  У меня сквозь плоть и впрямь видно сердце. Думаю, дело в том, что стихией моей бабушки был свет, и, должно быть, в моём сердце нашла приют сама суть того, что я от неё унаследовал. Вот почему я редко обнажаю грудь — кого-то это может... встревожить. Или позабавить. Я решил, что это нечто сокровенное, и потому эту часть себя я открываю только любимому.
+ B  У меня сквозь плоть и впрямь видно сердце. Думаю, дело в том, что стихией моей бабушки был свет, а в моём сердце, должно быть, нашла приют самая яркая искра того света, что я от неё унаследовал. Вот почему я редко обнажаю грудь — кого-то это может... встревожить. Или позабавить. Я решил, что это нечто сокровенное, и потому эту часть себя я открываю только любимому.
+#44 L#NOONJ_dialogue_59.cs @90 L#NOONJ
+ EN You can actually see my heart through my flesh. I assume that's because light was my grandmother's domain, the heritage's strongest essence must have nested in my heart. That's why I don't often show my bare chest, some may find it... troubling. Or amusing. I've decided it's something intimate so that part of myself I show only to my beloved one.
+ A  У меня сквозь плоть и впрямь видно сердце. Думаю, дело в том, что стихией моей бабушки был свет. Должно быть, именно в сердце сильнее всего проявилось то, что я от неё унаследовал. Вот почему я редко обнажаю грудь — кое-кого это может... встревожить. Или позабавить. Я решил, что это нечто сокровенное, и потому эту часть себя показываю лишь тому, кого люблю.
+ B  Сквозь плоть у меня и впрямь видно сердце. Думаю, дело в том, что стихией моей бабушки был свет, и, должно быть, вся сила, что я от неё унаследовал, сосредоточилась в моём сердце. Вот почему я редко обнажаю грудь, кое-кого это может... встревожить. Или позабавить. Я решил, что это нечто сокровенное, и потому эту часть себя показываю лишь тому, кого люблю.
+#45 L#NOONJ_dialogue_59.cs @91 PLAYER
+ EN Would you mind me taking a look? So I don't have to imagine what it actually looks like.
+ A  Ты не против, если я взгляну? Чтобы мне не пришлось гадать, как это выглядит на самом деле.
+ B  Ты не против, если я взгляну? Чтобы мне не пришлось представлять себе, как это выглядит на самом деле.
+#46 L#NOONJ_dialogue_59.cs @93 PLAYER
+ EN I care little about you and your heart and your heritage. I just want to move on.
+ A  Мне мало дела до тебя, до твоего сердца и до твоего наследия. Я просто хочу идти дальше.
+ B  Меня мало волнуешь и ты, и твоё сердце, и твоё наследие. Я просто хочу идти дальше.
+#47 L#NOONJ_dialogue_59.cs @94 PLAYER
+ EN It's good you have someone like that.
+ A  Хорошо, что у тебя есть тот, кого ты так любишь.
+ B  Хорошо, что у тебя есть кому его показать.
+#48 L#NOONJ_dialogue_59.cs @95 L#NOONJ
+ EN I am sorry, but no. As I said, I find it too intimate. You are a very good-looking <PRO_MANWOMAN>, but exploring this... intimacy is something for me and my husband. It's ours and only ours.
+ A  Прости, но нет. Как я уже сказал, для меня это слишком интимно. Ты очень красивый мужчина, но познавать такую... близость я хочу только с мужем. Это наше и только наше.
+ B  Прости, но нет. Как я уже сказал, для меня это слишком интимно. Ты очень красивый мужчина, но познавать такую... близость мы с мужем можем только вдвоём. Это наше и только наше.
+#49 L#NOONJ_dialogue_59.cs @96 L#NOONJ
+ EN No, I am not ashamed of my look. Letting someone see my heart is something intimate. Something I can allow my husband. I trust you, we work together, but this is something else.
+ A  Нет, я не стыжусь своей внешности. Позволить кому-то увидеть моё сердце — для меня это нечто сокровенное. Такое я могу позволить своему мужу. Я тебе доверяю, мы с тобой делаем одно дело, но тут совсем другое.
+ B  Нет, я не стыжусь своей внешности. Позволить кому-то увидеть моё сердце — для меня это нечто сокровенное. Такое я могу позволить своему мужу. Я тебе доверяю, мы вместе делаем одно дело, но тут совсем другое.
+#50 L#NOONJ_dialogue_80.cs @146 PLAYER
+ EN Do you think Dendjelion really had to die?
+ A  Как думаешь, Денджелион и правда должен был умереть?
+ B  Как думаешь, неужели Денджелион должен был умереть?
+#51 L#NOONJ_dialogue_80.cs @146 PLAYER
+ EN Do you think Dendjelion really had to die?
+ A  Как думаешь, неужели Денджелион и вправду должен был умереть?
+ B  Как думаешь, Денджелион и вправду должен был умереть?
+#52 L#NOONJ_dialogue_80.cs @155 PLAYER
+ EN Have you truly killed Dendjelion's brother? It's hard for me to imagine you killing someone with cold blood.
+ A  Ты и правда убил брата Денджелиона? Мне трудно представить, как ты хладнокровно убиваешь кого-то.
+ B  Ты и правда убил брата Денджелиона? Мне трудно представить, что ты можешь хладнокровно кого-то убить.
+#53 L#NOONJ_dialogue_80.cs @159 L#NOONJ
+ EN Dendjelion is gone, but that isn't going to bring my brother back. And his brother is gone forever. That's a lot of death for just one reckless quarrel.
+ A  Денджелиона больше нет, но моего брата это не вернёт. И брата Денджелиона тоже уже никогда не вернуть. Слишком много смертей из-за одной безрассудной ссоры.
+ B  Денджелиона больше нет, но моего брата это не вернёт. И его брат тоже ушёл навсегда. Слишком много смертей из-за одной безрассудной ссоры.
+#54 L#NOONJ_dialogue_80.cs @159 L#NOONJ
+ EN Dendjelion is gone, but that isn't going to bring my brother back. And his brother is gone forever. That's a lot of death for just one reckless quarrel.
+ A  Денджелиона больше нет, но моего брата это не вернёт. Да и его брата мы потеряли навсегда. Сколько смертей из-за одной безрассудной ссоры.
+ B  Денджелиона больше нет, но моего брата это не вернёт. И его брата тоже уже никогда не вернуть. Сколько смертей из-за одной безрассудной ссоры.
+#55 L#NOONJ_dialogue_80.cs @161 L#NOONJ
+ EN I'm fine. But it may take some time until I can sleep well again.
+ A  Я в порядке. Но, пожалуй, пройдёт ещё какое-то время, прежде чем я снова смогу спокойно спать.
+ B  Я в порядке. Но, пожалуй, ещё нескоро я снова смогу спать спокойно.
+#56 L#NOONJ_dialogue_80.cs @169 L#NOONJ
+ EN I DO regret I taunted him. I mentioned that he and his brother weren't sharing the same blood, but... actually, he was right. It never truly mattered.
+ A  Я и ПРАВДА жалею, что насмехался над ним. Я сказал ему, что они с братом не одной крови, но... он ведь был прав. На самом деле это никогда не имело значения.
+ B  Я и ПРАВДА жалею, что насмехался над ним. Я напомнил ему, что в нём и его брате течёт разная кровь, но... он ведь был прав. На самом деле это никогда не имело значения.
+#57 L#NOONJ_dialogue_80.cs @169 L#NOONJ
+ EN I DO regret I taunted him. I mentioned that he and his brother weren't sharing the same blood, but... actually, he was right. It never truly mattered.
+ A  Я И ПРАВДА жалею, что стал его подначивать. Я упомянул, что они с братом не одной крови, но... вообще-то он был прав. Это никогда не имело особого значения.
+ B  Я И ПРАВДА жалею, что стал над ним насмехаться. Я упомянул, что они с братом не одной крови, но... вообще-то он был прав. На самом деле это никогда не имело значения.
+#58 L#NOONJ_dialogue_80.cs @169 L#NOONJ
+ EN I DO regret I taunted him. I mentioned that he and his brother weren't sharing the same blood, but... actually, he was right. It never truly mattered.
+ A  Я и ПРАВДА жалею, что стал над ним насмехаться. Я сказал, что они с братом не одной крови, но... по сути, он был прав. Это никогда не имело особого значения.
+ B  Я и ПРАВДА жалею, что стал его поддразнивать. Я сказал, что они с братом не одной крови, но... по сути, он был прав. Это никогда не имело особого значения.
+#59 L#NOONJ_dialogue_80.cs @170 L#NOONJ
+ EN However, I am unsure if being more polite would change his heart. I somehow doubt he would let me go without a fight. But I should have been less harsh.
+ A  Впрочем, не уверен, что он сменил бы гнев на милость, будь я повежливее. Что-то сомневаюсь, что он отпустил бы меня без боя. Но мне стоило быть с ним помягче.
+ B  Впрочем, не уверен, что он передумал бы, будь я повежливее. Что-то сомневаюсь, что он отпустил бы меня без боя. Но мне стоило быть с ним помягче.
+#60 L#NOONJ_dialogue_80.cs @172 L#NOONJ
+ EN He might have served Bhaal and he was quite aggressive, but I was told he was always honest. And quite strong, so I can see how you could consider him useful.
+ A  Пусть он и служил Баалу и был довольно агрессивен, но, как мне говорили, он всегда был честен. А ещё он был весьма силён, так что я понимаю, почему ты мог счесть его полезным.
+ B  Пусть он и служил Баалу и был весьма драчлив, мне говорили, что он всегда был честен. И к тому же весьма силён, так что я понимаю, почему ты считал его полезным.
+#61 L#NOONJ_dialogue_80.cs @172 L#NOONJ
+ EN He might have served Bhaal and he was quite aggressive, but I was told he was always honest. And quite strong, so I can see how you could consider him useful.
+ A  Он, может, и служил Баалу, да и нрав у него был довольно воинственный, но мне говорили, что он всегда был честен. И силён он был изрядно, так что я понимаю, почему ты мог счесть его полезным.
+ B  Пусть он и служил Баалу и был довольно драчлив, но мне говорили, что он всегда был честен. И силён он был изрядно, так что я понимаю, почему ты мог счесть его полезным.
+#62 L#NOONJ_dialogue_80.cs @172 L#NOONJ
+ EN He might have served Bhaal and he was quite aggressive, but I was told he was always honest. And quite strong, so I can see how you could consider him useful.
+ A  Пусть он и служил Баалу и был довольно вспыльчив, но мне говорили, что он всегда был честен. Да и силы ему было не занимать, так что я понимаю, почему ты мог счесть его полезным.
+ B  Он, конечно, служил Баалу и был довольно агрессивен, но мне говорили, что он всегда был честен. Да и силы ему было не занимать, так что я понимаю, почему ты мог счесть его полезным.
+#63 L#NOONJ_dialogue_80.cs @173 L#NOONJ
+ EN I wish he was more mindful and forgiving, though. If that was the case, perhaps he would be alive.
+ A  И всё же мне бы хотелось, чтобы он был осмотрительнее и охотнее прощал обиды. Тогда он, возможно, до сих пор был бы жив.
+ B  И всё же жаль, что он не был осмотрительнее и не умел прощать. Будь он таким, возможно, до сих пор был бы жив.
+#64 L#NOONJ_dialogue_80.cs @173 L#NOONJ
+ EN I wish he was more mindful and forgiving, though. If that was the case, perhaps he would be alive.
+ A  И всё же жаль, что он был так неосмотрителен и не умел прощать. Будь он осмотрительнее и снисходительнее, может, и остался бы жив.
+ B  И всё же хотелось бы мне, чтобы он был осмотрительнее и охотнее прощал обиды. Тогда, может, он был бы жив.
+#65 L#NOONJ_dialogue_80.cs @174 L#NOONJ
+ EN The one that values joy doesn't have to laugh all the time. Know, however, that I used to be... happier. Perhaps I will return to being my former self, but I need time. Especially after everything that happened recently...
+ A  Тому, кто ценит радость, вовсе не обязательно всё время смеяться. Впрочем, знай, что раньше я был... счастливее. Может, я ещё стану таким, как прежде, но мне нужно время. Особенно после всего, что случилось в последнее время...
+ B  Тому, кто ценит радость, вовсе не обязательно всё время смеяться. Впрочем, знай, раньше я был... счастливее. Может, я ещё стану таким, как прежде, но мне нужно время. Особенно после всего, что случилось в последнее время...
+#66 L#NOONJ_dialogue_80.cs @175 L#NOONJ
+ EN ...and after our mission is finished and Icewind Dale is free from the influence of evil. At least that particular evil we are facing right now.
+ A  ...и ещё нужно, чтобы мы завершили нашу миссию и Долина Ледяного Ветра освободилась от влияния зла. По крайней мере, того зла, с которым мы сейчас боремся.
+ B  ...и, пожалуй, лишь после того, как мы выполним наше задание и Долина Ледяного Ветра освободится от влияния зла. По крайней мере, того зла, с которым мы сейчас боремся.
+#67 L#NOONJ_dialogue_80.cs @175 L#NOONJ
+ EN ...and after our mission is finished and Icewind Dale is free from the influence of evil. At least that particular evil we are facing right now.
+ A  ...и, пожалуй, стану я таким лишь тогда, когда мы выполним своё задание и Долина Ледяного Ветра освободится от влияния зла. Хотя бы того зла, с которым мы сейчас боремся.
+ B  ...и когда мы выполним своё задание и Долина Ледяного Ветра освободится от влияния зла. Хотя бы того зла, с которым мы сейчас боремся.
+#68 L#NOONJ_dialogue_80.cs @175 L#NOONJ
+ EN ...and after our mission is finished and Icewind Dale is free from the influence of evil. At least that particular evil we are facing right now.
+ A  ...и, может быть, я стану прежним, когда мы выполним свою задачу и Долина Ледяного Ветра освободится от влияния зла. Хотя бы того зла, с которым мы сейчас боремся.
+ B  ...и ещё нужно, чтобы мы выполнили свою задачу и Долина Ледяного Ветра освободилась от влияния зла. Хотя бы того зла, с которым мы сейчас боремся.
+#69 L#NOONJ_dialogue_80.cs @176 L#NOONJ
+ EN Of course. Liira is also known as The Goddess of Joy, Joybringer, Our Lady of Joy, The Everchanging Goddess, and Mistress of Revels. She may have many names, but her goal remains the same: to bring happiness, inspire, and bless those who want to entertain, cheer, and fight despair.
+ A  Конечно. У Ллииры есть и другие имена: Богиня Радости, Дарующая радость, наша Богиня Счастья, Вечно меняющаяся богиня и Госпожа Празднеств. Сколько бы имён у неё ни было, цель у неё одна: дарить счастье, вдохновлять и благословлять тех, кто хочет развлекать и ободрять других и бороться с отчаянием.
+ B  Конечно. У Ллииры есть и другие имена: Богиня радости, Дарующая радость, наша Богиня Счастья, Вечно меняющаяся богиня и Госпожа Празднеств. Сколько бы имён у неё ни было, цель у неё одна: дарить счастье, вдохновлять и благословлять тех, кто хочет развлекать и ободрять других и бороться с отчаянием.
+#70 L#NOONJ_dialogue_80.cs @176 L#NOONJ
+ EN Of course. Liira is also known as The Goddess of Joy, Joybringer, Our Lady of Joy, The Everchanging Goddess, and Mistress of Revels. She may have many names, but her goal remains the same: to bring happiness, inspire, and bless those who want to entertain, cheer, and fight despair.
+ A  Конечно. Ллиира известна и под другими именами — Богиня Радости, Дарующая радость, наша Богиня Счастья, Вечно меняющаяся богиня и Госпожа Празднеств. И пусть у неё много имён, цель у неё всегда одна — дарить счастье, вдохновлять и благословлять тех, кто хочет развлекать других, поднимать им дух и бороться с отчаянием.
+ B  Конечно. У Ллииры есть и другие имена — Богиня Радости, Дарующая радость, наша Богиня Счастья, Вечно меняющаяся богиня и Госпожа Празднеств. И пусть у неё много имён, цель у неё всегда одна — дарить счастье, вдохновлять и благословлять тех, кто хочет развлекать других, поднимать им настроение и бороться с отчаянием.
+#71 L#NOONJ_dialogue_80.cs @181 L#NOONJ
+ EN I certainly try to.
+ A  Я во всяком случае стараюсь.
+ B  Я, во всяком случае, стараюсь.
+#72 L#NOONJ_dialogue_80.cs @181 L#NOONJ
+ EN I certainly try to.
+ A  Уж я-то стараюсь.
+ B  Я, во всяком случае, очень стараюсь.
+#73 L#NOONJ_dialogue_80.cs @183 L#NOONJ
+ EN But I must say that helping others feel much easier with someone like you, <PLAYER1>.
+ A  Но должен сказать, когда рядом такой, как ты, помогать другим гораздо легче, <PLAYER1>.
+ B  Но должен сказать, с таким спутником, как ты, <PLAYER1>, помогать другим гораздо легче.
+#74 L#NOONJ_dialogue_80.cs @183 L#NOONJ
+ EN But I must say that helping others feel much easier with someone like you, <PLAYER1>.
+ A  Но должен сказать, с таким спутником, как ты, <PLAYER1>, помогать другим куда легче.
+ B  Но должен сказать, когда рядом такой, как ты, <PLAYER1>, помогать другим куда легче.
+#75 L#NOONJ_dialogue_80.cs @185 L#NOONJ
+ EN He is a wonderful man and while I may be the one who shines when we dance, it is he who actually shines with his talent rather than hair and eyes! Haha!
+ A  Он замечательный мужчина, и пусть в танце у нас двоих свечусь я, по-настоящему блистает он, причём талантом, а не волосами и глазами! Ха-ха!
+ B  Он замечательный мужчина, и пусть, когда мы танцуем вместе, свечусь я, по-настоящему блистает он — талантом, а не волосами и глазами! Ха-ха!
+#76 L#NOONJ_dialogue_80.cs @187 L#NOONJ
+ EN But that is good because that means we can teach each other something.
+ A  Но это и хорошо, ведь, значит, нам есть чему поучиться друг у друга.
+ B  Но это и хорошо, ведь это значит, что нам есть чему поучиться друг у друга.
+#77 L#NOONJ_dialogue_80.cs @188 L#NOONJ
+ EN Ondar is a wonderful man. A fine dancer. A man of a keen mind. But his life wasn't exactly easy. He had to sell his... time and pretend to be interested in others if you know what I mean. Men. Women. But then he earned enough money to find a different life for himself. And that's not easy, especially in Westgate.
+ A  Ондар — замечательный мужчина. Прекрасный танцор. У него острый ум. Но жилось ему совсем несладко. Ему приходилось продавать своё... время и делать вид, будто его влекут другие, если ты понимаешь, о чём я. Мужчины. Женщины. Но потом он заработал достаточно денег, чтобы начать новую жизнь. А это нелегко, особенно в Западных Вратах.
+ B  Ондар — замечательный мужчина. Прекрасный танцор. У него острый ум. Но жилось ему совсем не сладко. Ему приходилось продавать своё... время и делать вид, будто его влекут другие, если ты понимаешь, о чём я. Мужчины. Женщины. Но потом он заработал достаточно денег, чтобы начать новую жизнь. А это нелегко, особенно в Западных Вратах.
+#78 L#NOONJ_dialogue_80.cs @188 L#NOONJ
+ EN Ondar is a wonderful man. A fine dancer. A man of a keen mind. But his life wasn't exactly easy. He had to sell his... time and pretend to be interested in others if you know what I mean. Men. Women. But then he earned enough money to find a different life for himself. And that's not easy, especially in Westgate.
+ A  Ондар — замечательный мужчина. Прекрасный танцор. Острого ума. Но жилось ему совсем не сладко. Ему приходилось продавать своё... время и делать вид, будто его влекут другие, если ты понимаешь, о чём я. Мужчины. Женщины. Но потом он заработал достаточно, чтобы начать новую жизнь. А это нелегко, особенно в Западных Вратах.
+ B  Ондар — замечательный мужчина. Прекрасный танцор. Ум у него острый. Но жилось ему совсем несладко. Ему приходилось продавать своё... время и делать вид, будто его влекут другие, если ты понимаешь, о чём я. Мужчины. Женщины. Но потом он заработал достаточно, чтобы начать новую жизнь. А это нелегко, особенно в Западных Вратах.
+#79 L#NOONJ_dialogue_80.cs @189 L#NOONJ
+ EN He told me about his past and I feel... that in a way he may be stronger than I am. Not physically, but his heart, his mind... Oh, and his stubbornness, of course!
+ A  Он рассказал мне о своём прошлом, и я чувствую... что в чём-то он, пожалуй, сильнее меня. Не телом, а сердцем, духом... Ах да, и упрямством, конечно!
+ B  Он рассказал мне о своём прошлом, и я чувствую... что в чём-то он, пожалуй, сильнее меня. Не телом, а сердцем, умом... Ах да, и упрямством, конечно!
+#80 L#NOONJ_dialogue_80.cs @189 L#NOONJ
+ EN He told me about his past and I feel... that in a way he may be stronger than I am. Not physically, but his heart, his mind... Oh, and his stubbornness, of course!
+ A  Он рассказал мне о своём прошлом, и мне кажется... что в чём-то он, пожалуй, сильнее меня. Не телом, а сердцем, умом... О, и упрямством, конечно!
+ B  Он рассказал мне о своём прошлом, и мне кажется... что в чём-то он, пожалуй, сильнее меня. Не телом, а сердцем, духом... О, и упрямством, конечно!
+#81 L#NOONJ_dialogue_80.cs @189 L#NOONJ
+ EN He told me about his past and I feel... that in a way he may be stronger than I am. Not physically, but his heart, his mind... Oh, and his stubbornness, of course!
+ A  Он рассказал мне о своём прошлом, и мне кажется... что в чём-то он, пожалуй, сильнее меня. Не телом, а сердцем, духом... Ах да, и упрямством, конечно!
+ B  Он рассказал мне о своём прошлом, и мне кажется... что в чём-то он, пожалуй, сильнее меня. Не телом, а сердцем, умом... Ах да, и упрямством, конечно!
+#82 L#NOONJ_dialogue_80.cs @197 L#NOONJ
+ EN But it doesn't mean everyone sees me as someone trustworthy. Many believe that being of such a bloodline makes it all easier, but that's not always true. There are situations when people assumed I might be some godlike messenger. Or that I do not feel or think the same way others do.
+ A  Но это ещё не значит, что все считают меня достойным доверия. Многие думают, что с таким происхождением всё даётся легче, но это не всегда так. Бывало, меня принимали за какого-нибудь посланника богов. Или думали, что я чувствую и мыслю совсем иначе, чем остальные.
+ B  Но это ещё не значит, что все считают меня достойным доверия. Многие думают, что с таким происхождением всё даётся легче, но это не всегда так. Бывало, меня принимали за какого-то богоподобного вестника. Или думали, что я чувствую и мыслю иначе, чем остальные.
+#83 L#NOONJ_dialogue_80.cs @198 L#NOONJ
+ EN And that's, let me call it... a bull shite.
+ A  А это, позволь мне так выразиться... дерьмо собачье.
+ B  А это, позволь мне так выразиться... хрень собачья.
+#84 L#NOONJ_dialogue_80.cs @200 L#NOONJ
+ EN I... did, yes. He charged at me, when I was holding my sword and... I was trained to defend myself. There wasn't much thinking in it, I just took my sword and...
+ A  Я... да, убил. Он бросился на меня, а у меня в руке был меч, и... меня учили защищаться. Я почти не раздумывал, просто вскинул меч и...
+ B  Я... да, убил. Он бросился на меня, а у меня в руке был меч, и... меня учили защищаться. Я почти не раздумывал, просто взял меч и...
+#85 L#NOONJ_dialogue_80.cs @200 L#NOONJ
+ EN I... did, yes. He charged at me, when I was holding my sword and... I was trained to defend myself. There wasn't much thinking in it, I just took my sword and...
+ A  Я... да, убил. Он бросился на меня, а у меня в руке был меч, и... меня учили защищаться. Я особо не раздумывал, просто пустил в ход меч и...
+ B  Я... да, убил. Он бросился на меня, а у меня в руке был меч, и... меня учили защищаться. Я особо не раздумывал, просто взял меч и...
+#86 L#NOONJ_dialogue_80.cs @201 L#NOONJ
+ EN He was a crude man. Just like his brother, but killing men does not bring me joy. Sometimes it feels excused when I am facing poachers, slavers, cruel thugs, but...
+ A  Он был грубияном. Таким же, как его брат, но убивать мне не в радость. Иногда, когда я сражаюсь с браконьерами, работорговцами, жестокими головорезами, мне кажется, что этому есть оправдание, но...
+ B  Он был грубияном. Весь в брата, но убивать мне не в радость. Иногда, когда я сражаюсь с браконьерами, работорговцами, жестокими головорезами, мне кажется, что этому есть оправдание, но...
+#87 PLAYER_dialogue_6.csv @19 DEDION
+ EN Ah. *cough* The monument to the insanity of zealotry.
+ A  А. *кашляет* Памятник безумию, до которого доводит фанатизм.
+ B  А. *кашляет* Памятник безумию фанатизма.
+#88 PLAYER_dialogue_6.csv @19 DEDION
+ EN Ah. *cough* The monument to the insanity of zealotry.
+ A  А. *кашляет* Памятник фанатическому безумию.
+ B  А. *кашляет* Памятник безумию фанатизма.
+#89 PLAYER_dialogue_6.csv @20 DEDION
+ EN That statue was present before my inhabitation of this isle, but from the... tales I have been told by the native spirits, it is the petrified form of a most wretched man... one known as Karakus, servant of Bhaal.
+ A  Эта статуя стояла здесь ещё до того, как я поселился на острове, но, судя по... рассказам здешних духов, это обращённый в камень горемыка... некто Каракус, слуга Баала.
+ B  Эта статуя стояла здесь ещё до того, как я поселился на острове, но, судя по... тому, что поведали мне здешние духи, это один из несчастнейших смертных, обращённый в камень... некто Каракус, слуга Баала.
+#90 PLAYER_dialogue_6.csv @20 DEDION
+ EN That statue was present before my inhabitation of this isle, but from the... tales I have been told by the native spirits, it is the petrified form of a most wretched man... one known as Karakus, servant of Bhaal.
+ A  Эта статуя стояла там ещё до того, как я поселился на острове, но, судя по... рассказам здешних духов, это обращённый в камень несчастнейший из смертных... некто Каракус, слуга Баала.
+ B  Эта статуя стояла там ещё до того, как я поселился на острове, но, судя по... тому, что поведали мне здешние духи, это несчастнейший из смертных, обращённый в камень... некто Каракус, слуга Баала.
+#91 PLAYER_dialogue_6.csv @22 DEDION
+ EN Many years ago, Karakus and his arch-enemy, the necromancer Malfus—who served Myrkul, Lord of Bones—fought a battle to the death here on the isle. The spirits were *cough* greatly angered, further fueled by the unholy servants using their dark powers to forcibly command them to fight the two's petty feuds.
+ A  Много лет назад здесь, на острове, Каракус и его заклятый враг, некромант Малфус, служивший Миркулу, Владыке Костей, сошлись в смертельной схватке. Духи были *кашляет* в великом гневе, а эти нечестивые слуги лишь сильнее разъярили их, пустив в ход свои тёмные силы и принудив духов сражаться из-за мелочных распрей Каракуса и Малфуса.
+ B  Много лет назад здесь, на острове, Каракус и его заклятый враг, некромант Малфус, служивший Миркулу, Владыке Костей, сошлись в смертельной схватке. Духи были *кашляет* в великом гневе, а пуще всего их разгневало то, что эти нечестивые слуги силой своей тёмной магии принуждали их сражаться из-за мелочных распрей между ними двумя.
+#92 PLAYER_dialogue_6.csv @22 DEDION
+ EN Many years ago, Karakus and his arch-enemy, the necromancer Malfus—who served Myrkul, Lord of Bones—fought a battle to the death here on the isle. The spirits were *cough* greatly angered, further fueled by the unholy servants using their dark powers to forcibly command them to fight the two's petty feuds.
+ A  Много лет назад здесь, на острове, Каракус и его заклятый враг, некромант Малфус — слуга Миркула, Владыки Костей, — сошлись в смертельной схватке. Духи *кашляет* страшно разгневались, а ещё пуще их разгневало то, что эти двое нечестивых слуг прибегли к своим тёмным силам и принудили духов сражаться за них в их мелочных распрях.
+ B  Много лет назад здесь, на острове, Каракус и его заклятый враг, некромант Малфус — слуга Миркула, Владыки Костей, — сошлись в смертельной схватке. Духи *кашляет* страшно разгневались, а пуще того их разгневало, что эти нечестивые слуги силой своей тёмной магии принуждали их сражаться из-за мелочных распрей между собой.
+#93 PLAYER_dialogue_6.csv @22 DEDION
+ EN Many years ago, Karakus and his arch-enemy, the necromancer Malfus—who served Myrkul, Lord of Bones—fought a battle to the death here on the isle. The spirits were *cough* greatly angered, further fueled by the unholy servants using their dark powers to forcibly command them to fight the two's petty feuds.
+ A  Много лет назад здесь, на острове, Каракус и его заклятый враг, некромант Малфус, служивший Миркулу, Владыке Костей, сошлись в смертельном поединке. Духов это *кашляет* сильно разгневало, а ещё пуще их гнев разгорелся, когда эти два нечестивых слуги, пустив в ход свои тёмные силы, заставили духов сражаться за них в их мелочных распрях.
+ B  Много лет назад здесь, на острове, Каракус и его заклятый враг, некромант Малфус, служивший Миркулу, Владыке Костей, сошлись в смертельном поединке. Духи были *кашляет* в великом гневе, а пуще того их разгневало, что эти нечестивые слуги тёмной силой принудили их сражаться из-за своих мелочных распрей.
+#94 PLAYER_dialogue_6.csv @23 DEDION
+ EN After a long-fought battle, Karakus was *cough* able to slay Malfus, but the necromancer uttered a final curse with his dying breath, turning him into stone. His statue has been there, where you discovered him, ever since.
+ A  После долгой битвы Каракусу *кашляет* удалось сразить Малфуса, но некромант с последним вздохом изрёк своё последнее проклятие, обратившее Каракуса в камень. С тех пор его статуя так и стоит там, где ты его обнаружил.
+ B  После долгой битвы Каракусу *кашляет* удалось сразить Малфуса, но некромант с последним вздохом изрёк проклятие, обратившее Каракуса в камень. С тех пор его статуя так и стоит там, где ты его обнаружил.
+#95 PLAYER_dialogue_6.csv @23 DEDION
+ EN After a long-fought battle, Karakus was *cough* able to slay Malfus, but the necromancer uttered a final curse with his dying breath, turning him into stone. His statue has been there, where you discovered him, ever since.
+ A  После долгой битвы Каракусу *кашляет* удалось сразить Малфуса, но на последнем издыхании некромант произнёс своё последнее проклятие, обратившее Каракуса в камень. С тех пор его изваяние так и стоит там, где ты его нашёл.
+ B  После долгой битвы Каракусу *кашляет* удалось сразить Малфуса, но на последнем издыхании некромант успел произнести проклятие, обратившее Каракуса в камень. С тех пор его изваяние так и стоит там, где ты его нашёл.
+#96 PLAYER_dialogue_6.csv @23 DEDION
+ EN After a long-fought battle, Karakus was *cough* able to slay Malfus, but the necromancer uttered a final curse with his dying breath, turning him into stone. His statue has been there, where you discovered him, ever since.
+ A  После долгой битвы Каракусу *кашляет* удалось сразить Малфуса, но, испуская дух, некромант изрёк своё последнее проклятие и обратил Каракуса в камень. С тех пор Каракус так и стоит каменным изваянием там, где ты его нашёл.
+ B  После долгой битвы Каракусу *кашляет* удалось сразить Малфуса, но на последнем издыхании некромант произнёс последнее проклятие, обратив Каракуса в камень. С тех пор его статуя так и стоит там, где ты его нашёл.
+#97 PLAYER_dialogue_6.csv @24 DEDION
+ EN His enemy, Malfus, suffered an even worse fate. For his transgressions against the spirits, his own spirit has been cursed to remain on this isle, underground, unable to ever leave or find rest. I have *cough* encountered his shade here in the past, and he has caused me no end of annoyance.
+ A  Его врага, Малфуса, постигла ещё более горькая участь. За то, что он содеял с духами, его собственный дух проклят и обречён вечно пребывать под землёй на этом острове, без надежды когда-либо покинуть его или обрести покой. Мне уже *кашляет* доводилось встречать здесь его тень, и уж сколько же он мне досадил!
+ B  Его врага, Малфуса, постигла ещё более горькая участь. За прегрешения Малфуса перед духами его собственный дух проклят и обречён вечно пребывать под землёй на этом острове, без надежды когда-либо покинуть его или обрести покой. Мне уже *кашляет* доводилось встречать здесь его тень, и уж сколько же он мне досадил!
+#98 PLAYER_dialogue_6.csv @28 DEDION
+ EN That would be most unwise. Blackguards *cough* are not known for their gratitude, and servants of Bhaal, less so. But I could not stop you from attempting it, should you have the power.
+ A  Это было бы крайне неразумно. Чёрные стражи *кашляет* не славятся благодарностью, а слуги Баала и подавно. Но если у тебя хватит на это сил, я не смогу помешать тебе попытаться.
+ B  Это было бы крайне неразумно. Чёрные стражи *кашляет* не славятся благодарностью, а слуги Баала и подавно. Но если тебе такое под силу и ты решишь попытаться, я не смогу тебе помешать.
+#99 PLAYER_dialogue_6.csv @28 DEDION
+ EN That would be most unwise. Blackguards *cough* are not known for their gratitude, and servants of Bhaal, less so. But I could not stop you from attempting it, should you have the power.
+ A  Это было бы в высшей степени неблагоразумно. Чёрные стражи *кашляет* не славятся благодарностью, а слуги Баала и подавно. Но если тебе это по силам, я не смогу помешать тебе попытаться.
+ B  Это было бы в высшей степени неблагоразумно. Чёрные стражи *кашляет* не славятся благодарностью, а слуги Баала и подавно. Но если тебе хватит сил на такую попытку, помешать тебе я не смогу.
+#100 PLAYER_dialogue_6.csv @28 DEDION
+ EN That would be most unwise. Blackguards *cough* are not known for their gratitude, and servants of Bhaal, less so. But I could not stop you from attempting it, should you have the power.
+ A  Это было бы в высшей степени неразумно. Чёрные стражи *кашляет* не славятся благодарностью, а слуги Баала и подавно. Но если у тебя есть на то силы и ты решишь попытаться, я не смогу тебе помешать.
+ B  Это было бы в высшей степени неразумно. Чёрные стражи *кашляет* не славятся благодарностью, а слуги Баала и подавно. Но будь у тебя на то силы, я бы не смог помешать тебе попытаться.
+#101 PLAYER_dialogue_6.csv @29 DEDION
+ EN In any case, I unfortunately *cough* lack the resources to perform the necessary magic. I have little need for scrolls of Stone to Flesh here. Perhaps, if you found the remains of Malfus, who was a mage of no small ability... though he will doubtlessly be guarding his remaining bones.
+ A  Во всяком случае, у меня, к сожалению, *кашляет* нет всего необходимого, чтобы сотворить такое заклинание. Здесь мне редко нужны свитки заклинания «Камень в плоть». Вот если бы тебе удалось отыскать останки Малфуса, а магом он был весьма искусным... хотя уж он-то, без сомнения, будет сторожить свои уцелевшие кости.
+ B  Во всяком случае, у меня, к сожалению, *кашляет* нет всего необходимого, чтобы сотворить такое заклинание. Здесь мне редко нужны свитки заклинания «Камень в плоть». Вот если бы тебе удалось отыскать останки Малфуса, а магом он был весьма искусным... хотя уж он-то, без сомнения, будет сторожить то, что осталось от его костей.
+#102 PLAYER_dialogue_6.csv @29 DEDION
+ EN In any case, I unfortunately *cough* lack the resources to perform the necessary magic. I have little need for scrolls of Stone to Flesh here. Perhaps, if you found the remains of Malfus, who was a mage of no small ability... though he will doubtlessly be guarding his remaining bones.
+ A  Во всяком случае, у меня, к несчастью, *кашляет* нет средств, чтобы сотворить нужное заклинание. Здесь мне редко нужны свитки с заклинанием «Камень в плоть». Быть может, если бы тебе удалось отыскать останки Малфуса, а маг он был весьма искусный... хотя он, без сомнения, будет стеречь те кости, что от него остались.
+ B  Во всяком случае, у меня, к несчастью, *кашляет* нет средств, чтобы сотворить нужное заклинание. Здесь мне редко нужны свитки с заклинанием «Камень в плоть». Быть может, если бы тебе удалось отыскать останки Малфуса, а маг он был весьма искусный... хотя уж то, что осталось от его костей, он, без сомнения, будет стеречь.
+#103 PLAYER_dialogue_6.csv @30 DEDION
+ EN Otherwise, your other option would be seek aid from another arcanist elsewhere. It is no concern of mine.
+ A  Или же можешь поискать помощи у другого мага где-нибудь ещё. Меня это не касается.
+ B  Иначе тебе остаётся лишь поискать в другом месте мага, который тебе поможет. Меня это не касается.
+#104 PLAYER_dialogue_6.csv @30 DEDION
+ EN Otherwise, your other option would be seek aid from another arcanist elsewhere. It is no concern of mine.
+ A  А ещё можешь поискать в других краях другого мага и попросить его о помощи. Меня это не касается.
+ B  А ещё можешь поискать где-нибудь в других краях мага, который тебе поможет. Меня это не касается.
+#105 PLAYER_dialogue_6.csv @30 DEDION
+ EN Otherwise, your other option would be seek aid from another arcanist elsewhere. It is no concern of mine.
+ A  Или же можешь поискать помощи у другого знатока тайной магии в иных краях. Меня это не касается.
+ B  В противном случае тебе остаётся поискать где-нибудь ещё другого знатока тайной магии и обратиться к нему за помощью. Меня это не касается.
+#106 _unused_tra_lines.csv bgee.tra:@10669 
+ EN I must bring a skull back to Thalantyr, so he can try to restore Melicamp to a human form.
+ A  Я должен принести Талантиру череп, чтобы он мог попытаться вернуть Меликампу человеческий облик.
+ B  Я должен вернуться к Талантиру с черепом, чтобы он мог попытаться вернуть Меликампу человеческий облик.
+#107 _unused_tra_lines.csv bgee.tra:@16052 
+ EN You would tempt me so? How cruel! I shall pine away the days on this very spot lamenting your distinct lack of humanity. And picking daisies. Wheeeeee.
+ A  Как ты можешь так меня искушать? Как жестоко! Так и буду я день за днём чахнуть на этом самом месте, оплакивая вопиющее отсутствие в тебе сострадания. И рвать ромашки. Ура-а-а-а-а-а.
+ B  Так и будешь меня дразнить? Как жестоко! Так и буду я день за днём чахнуть на этом самом месте, оплакивая вопиющее отсутствие в тебе сострадания. И рвать ромашки. Ура-а-а-а-а-а.
+#108 _unused_tra_lines.csv bgee.tra:@16052 
+ EN You would tempt me so? How cruel! I shall pine away the days on this very spot lamenting your distinct lack of humanity. And picking daisies. Wheeeeee.
+ A  Как можно так меня искушать? Какая жестокость! Так и буду день за днём томиться на этом самом месте, оплакивая явный недостаток в тебе человечности. И рвать маргаритки. Ура-а-а-а-а-а.
+ B  Так-то ты меня искушаешь? Какая жестокость! Так и буду день за днём томиться на этом самом месте, оплакивая полное отсутствие в тебе человечности. И рвать маргаритки. Ура-а-а-а-а-а.
+#109 _unused_tra_lines.csv bgee.tra:@16350 
+ EN Bandits seem more interested in stealing iron than anything else, though they are not shy about relieving people of their gold as well.
+ A  Похоже, разбойники охотнее всего крадут железо, хотя и от золота они без всякого стеснения избавляют своих жертв.
+ B  Похоже, разбойников больше всего интересует железо, хотя они без всякого стеснения избавляют путников и от золота.
+#110 _unused_tra_lines.csv bgee.tra:@16350 
+ EN Bandits seem more interested in stealing iron than anything else, though they are not shy about relieving people of their gold as well.
+ A  Похоже, разбойников больше всего интересует железо, хотя и избавить кого-нибудь от лишнего золота они тоже не прочь.
+ B  Похоже, разбойники больше всего охотятся за железом, хотя и избавить кого-нибудь от лишнего золота они тоже не прочь.
+#111 _unused_tra_lines.csv bgee.tra:@16898 
+ EN Forgive me, Koveras. There are so few people to trust and so, in my foolishness, I spurn them all, friend and foe alike. Give me my father's ring that I might relieve you of its burden.
+ A  Прости меня, Коверас. Так мало тех, кому можно доверять, что я по глупости отталкиваю всех без разбора, и друзей, и врагов. Отдай мне кольцо моего отца, и я избавлю тебя от этой ноши.
+ B  Прости меня, Коверас. Так мало тех, кому можно доверять, что я по глупости отталкиваю всех без разбора — и друзей, и врагов. Отдай мне кольцо моего отца, и я избавлю тебя от этой ноши.
+#112 _unused_tra_lines.csv bgee.tra:@17971 
+ EN Wow. You guys are real adventurers. Ain't too often that country girls like me get to see a real 'venturer. It must be pretty excitin' to go to far-off places and meet so many different people.
+ A  Ух ты. Да вы и вправду искатели приключений. Нечасто таким деревенским девчатам, как я, доводится повидать заправского искателя приключений. Небось здорово ездить в дальние края да заводить там уйму самых разных знакомств.
+ B  Ух ты. Да вы и вправду искатели приключений. Нечасто таким деревенским девчатам, как я, доводится повидать заправского искателя приключений. Небось здорово ездить в дальние края да знакомиться там с кем только не доведётся.
+#113 _unused_tra_lines.csv bgee.tra:@17971 
+ EN Wow. You guys are real adventurers. Ain't too often that country girls like me get to see a real 'venturer. It must be pretty excitin' to go to far-off places and meet so many different people.
+ A  Ух ты! Да вы ж настоящие искатели приключений! Нечасто таким деревенским девчонкам, как я, доводится повидать заправского искателя приключений. Небось страсть как интересно бывать в дальних краях да знакомиться со столькими разными ребятами.
+ B  Ух ты! Да вы ж настоящие искатели приключений! Нечасто таким деревенским девчонкам, как я, доводится повидать заправского искателя приключений. Небось страсть как интересно бывать в дальних краях да столько всяких знакомств заводить.
+#114 _unused_tra_lines.csv bgee.tra:@17971 
+ EN Wow. You guys are real adventurers. Ain't too often that country girls like me get to see a real 'venturer. It must be pretty excitin' to go to far-off places and meet so many different people.
+ A  Ух ты. Да вы и впрямь искатели приключений. Не часто таким деревенским девчонкам, как я, доводится увидеть заправского искателя приключений. Небось страсть как интересно бывать в дальних краях да знакомиться с такими разными ребятами.
+ B  Ух ты. Да вы и впрямь искатели приключений. Нечасто таким деревенским девчонкам, как я, доводится увидеть заправского искателя приключений. Небось страсть как интересно ездить в дальние края да знакомиться там с уймой всякого народу.
+#115 _unused_tra_lines.csv bgee.tra:@23490 
+ EN I knew that Durlyle person was trouble! He turned on me just like everyone else!
+ A  Я так и знал, что от этого Дурлила жди беды! Он обернулся против меня, как и все остальные!
+ B  Я так и знал, что от этого Дурлила добра не жди! Он выступил против меня, как и все остальные!
+#116 _unused_tra_lines.csv bgee.tra:@23490 
+ EN I knew that Durlyle person was trouble! He turned on me just like everyone else!
+ A  Мне с самого начала было ясно, что от этого Дурлила жди беды! Он ополчился на меня, как и все остальные!
+ B  Я так и знал, что от этого Дурлила жди беды! Он ополчился на меня, как и все остальные!
+#117 _unused_tra_lines.csv bgee.tra:@2700 
+ EN Spare me your repentance and just remove this restraining collar. I shall accept no more gifts or assistance from human kind for some time, to be sure!
+ A  Избавь меня от своих покаянных речей и просто сними с меня этот ошейник, который меня сковывает. Уж теперь-то я ещё долго не приму от людей ни подарков, ни помощи!
+ B  Избавь меня от своих покаянных речей и просто сними с меня этот сковывающий движения ошейник. Уж теперь-то я ещё долго не приму от людей ни подарков, ни помощи!
+#118 _unused_tra_lines.csv bgee.tra:@2700 
+ EN Spare me your repentance and just remove this restraining collar. I shall accept no more gifts or assistance from human kind for some time, to be sure!
+ A  Оставь свои покаянные речи и просто сними с меня этот ошейник, что сковывает мои движения. Уж теперь-то я ещё долго не приму от людей ни подарков, ни помощи!
+ B  Избавь меня от своих покаянных речей и просто сними с меня этот сковывающий меня ошейник. Уж теперь-то я ещё долго не приму от людей ни подарков, ни помощи!
+#119 _unused_tra_lines.csv bgee.tra:@2700 
+ EN Spare me your repentance and just remove this restraining collar. I shall accept no more gifts or assistance from human kind for some time, to be sure!
+ A  Избавь меня от своих покаянных речей и просто сними этот ошейник, который меня сковывает. Уж теперь-то я ещё долго не приму от людей ни подарков, ни помощи!
+ B  Избавь меня от своих покаянных речей и просто сними с меня этот сковывающий меня ошейник. Уж теперь-то я ещё долго не приму от людей ни подарков, ни помощи!
+#120 _unused_tra_lines.csv bgee.tra:@27023 
+ EN The Mysterious Island
+I knew that Durlyle person was trouble! He turned on me, just like everyone else did!
+ A  Таинственный остров
+Я так и знал, что от этого Дурлила жди беды! Он обернулся против меня, как и все остальные!
+ B  Таинственный остров
+Я так и знал, что от этого Дурлила жди беды! Он выступил против меня, как и все остальные!
+#121 _unused_tra_lines.csv bgee.tra:@27257 
+ EN Melicamp the Chicken
+I must bring a skull back to Thalantyr so he can try to restore Melicamp to a human form.
+ A  Курица Меликамп
+Я должен вернуться к Талантиру с черепом, чтобы он мог попытаться вернуть Меликампу человеческий облик.
+ B  Цыплёнок Меликамп
+Я должен принести Талантиру череп, чтобы он мог попытаться вернуть Меликампу человеческий облик.
+#122 _unused_tra_lines.csv bgee.tra:@27404 
+ EN Troubles in the Region: Bandit Problems
+
+The raiders include both humans and hobgoblins, groups of bandits that previously never worked together. Something has caused them to cooperate.
+ A  Беды края: Разбойники
+
+Среди налётчиков есть и люди, и хобгоблины. Прежде разбойники этих двух рас никогда не действовали сообща. Что-то заставило их объединить усилия.
+ B  Беды края: Разбойники
+
+Среди налётчиков есть и люди, и хобгоблины. Прежде эти две шайки разбойников никогда не действовали сообща. Что-то заставило их объединить усилия.
+#123 _unused_tra_lines.csv bgee.tra:@28240 
+ EN Not you! By the gods, you people are thick! I want THAT one!
+ A  Не ты! Клянусь богами, до чего же вы тупые! Мне вон КОГО надо!
+ B  Не ты! Клянусь богами, до чего же вы тупые! Мне ВОН кого надо!
+#124 _unused_tra_lines.csv bgee.tra:@28472 
+ EN After ogres raided my tribe in the Spine of the World, my human mother and I escaped to Luskan. There, I discovered the nature of... "civilized" men.
+ A  После того как огры напали на моё племя в горах Хребет Мира, мы с матерью, а она у меня из людей, бежали в Лускан. Там мне довелось узнать, каковы на самом деле... "цивилизованные" мужчины.
+ B  После того как огры напали на моё племя на Хребте Мира, мы с матерью — она у меня из людей — бежали в Лускан. Там мне довелось узнать, каковы на самом деле... "цивилизованные" мужчины.
+#125 _unused_tra_lines.csv bgee.tra:@29707 
+ EN If you can't keep your people off of me, I can't promise not to paint the floors with their blood.
+ A  Если ты не можешь унять своих, не ручаюсь, что не распишу полы их кровью.
+ B  Если ты не можешь заставить своих оставить меня в покое, не ручаюсь, что не распишу полы их кровью.
+#126 _unused_tra_lines.csv bgee.tra:@30859 
+ EN If you mean her point about human arrogance, I agree we are all afflicted with this flaw to some degree. As for her embrace of Shar, I will never submit to the void.
+ A  Если ты о её словах насчёт людского высокомерия, тут я с ней соглашусь: все мы в той или иной мере страдаем этим недостатком. А что до её преданности Шар, я никогда не покорюсь пустоте.
+ B  Если ты о её словах насчёт людского высокомерия, тут я с ней соглашусь, все мы в той или иной мере страдаем этим недостатком. А что до её преданности Шар, я никогда не покорюсь пустоте.
+#127 _unused_tra_lines.csv bgee.tra:@5783 
+ EN I am Cattack, member of Chill. Chill been ordered to attack all fat humans carrying iron. We do that, we like cause it's fun. We come from bandit base to east.
+ A  Я Каттак, я из Стужи. Стуже велели нападать на всех толстых людей, кто железо везёт. Мы так и делаем, нам нравится, потому как весело. Мы из лагеря разбойников, он к востоку отсюда.
+ B  Я Каттак, я из Стужи. Стуже велели нападать на всех толстых людей, кто железо с собой тащит. Мы так и делаем, нам нравится, потому как весело. Мы из лагеря разбойников, он к востоку отсюда.
+#128 _unused_tra_lines.csv bgee.tra:@6124 
+ EN I am a druid of the Cloakwood forest. My superior is the druid Seniyad. All I can tell you is that there is a human fort that was recently constructed in the northeastern section of the forest.
+ A  Я из друидов леса Клоаквуд. Мой наставник — друид Сенияд. Могу сказать тебе лишь одно. На северо-востоке леса люди недавно построили форт.
+ B  Я из друидов леса Клоаквуд. Я подчиняюсь друиду Сенияду. Могу сказать тебе лишь одно: на северо-востоке леса недавно построили форт для людей.
+#129 _unused_tra_lines.csv bgee.tra:@6124 
+ EN I am a druid of the Cloakwood forest. My superior is the druid Seniyad. All I can tell you is that there is a human fort that was recently constructed in the northeastern section of the forest.
+ A  Я из друидов леса Клоаквуд. Мой наставник — друид Сенияд. Могу сказать тебе лишь одно. На северо-востоке леса люди недавно построили форт.
+ B  Я из друидов леса Клоаквуд. Я подчиняюсь друиду Сенияду. Могу сказать тебе лишь одно. На северо-востоке леса люди недавно построили форт.
+#130 _unused_tra_lines.csv bgee.tra:@6124 
+ EN I am a druid of the Cloakwood forest. My superior is the druid Seniyad. All I can tell you is that there is a human fort that was recently constructed in the northeastern section of the forest.
+ A  Я из друидов леса Клоаквуд. Мой наставник — друид Сенияд. Могу сказать тебе лишь одно: на северо-востоке леса люди недавно построили форт.
+ B  Я из друидов леса Клоаквуд. Я подчиняюсь друиду Сенияду. Могу сказать тебе лишь одно: на северо-востоке леса люди недавно построили форт.

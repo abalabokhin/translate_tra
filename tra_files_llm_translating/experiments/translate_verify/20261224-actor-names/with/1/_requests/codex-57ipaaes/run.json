@@ -1,0 +1,9 @@
+{
+  "started_utc": "2026-12-24T17:04:59.847671+00:00",
+  "backend": "codex",
+  "model": "gpt-6.2-sol",
+  "method": "both",
+  "reasoning_effort": "high",
+  "source_folder": "/home/paladin/source/translations/translate_tra/tra_files_llm_translating/experiments/translate_verify/20261224-actor-names/source",
+  "target_folder": "/home/paladin/source/translations/translate_tra/tra_files_llm_translating/experiments/translate_verify/20261224-actor-names/with/1"
+}

@@ -1,0 +1,4 @@
+bgee.tra:@5783
+  English: I am Cattack, member of Chill. Chill been ordered to attack all fat humans carrying iron. We do that, we like cause it's fun. We come from bandit base to east.
+  male Player1 (added quotation marks): Я Каттак, я из «Стужи». «Стужа» получила приказ нападать на всех толстых людей, что тащат железо. Мы так и делаем, нам нравится, потому как весело. Мы пришли из разбойничьего лагеря на востоке.
+  female Player1 (added quotation marks): Я Каттак, я из «Стужи». «Стужа» получила приказ нападать на всех толстых людей, что тащат железо. Мы так и делаем, нам нравится, потому как весело. Мы пришли из разбойничьего лагеря на востоке.

@@ -1,3 +1,11 @@
+**2026-12-24 — Speaker names in the prompt (unfinished).** The
+[live test](translate_verify/20261224-actor-names/README.md) compares requests with and
+without the speakers' names and descriptions; it lists the steps to continue.
+
+**2026-12-24 — «люди» for people in general.** The
+[audit, prompt rule and live test](translate_verify/20261224-people-wording/REPORT.md)
+keep «люди» and «человек» for the human race.
+
 **2026-12-20 — Forgotten Realms idiom audit.** The
 [localization audit and Sol high rerun](translate_verify/20261220-fr-idioms/REPORT.md)
 review the five base games and both recent mod translations. The production

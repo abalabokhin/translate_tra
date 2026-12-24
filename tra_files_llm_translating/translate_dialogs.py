@@ -24,7 +24,7 @@ from find_closest_spell import SPELL_INSTRUCTION, SpellTemplateIndex, spell_head
 
 from translation_common import (DEFAULT_MECHANICS_DICTIONARY, DIALOGUE_COLUMNS, SPELL_NAME_SCOPE,
                                 TRANSLATION_COLUMNS, describe_engine_tags, expand_player1_tokens, female_source,
-                                existing_russian, is_read_only, match_spell_names, merge_dialogue_rows, parse_reference, read_csv, review_reasons,
+                                existing_russian, fix_mixed_alphabet, is_read_only, match_spell_names, merge_dialogue_rows, parse_reference, read_csv, review_reasons,
                                 strict_json, translation_reference, validate_translation, write_csv)
 
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -61,6 +61,16 @@ Preserve explicit references to the Nine Hells and named planes; use the establi
 glossary form and inflect it. Real devils are дьявол/дьяволы, demons are демон/демоны,
 and specific fiend species retain their names. Preserve these distinctions and literal
 infernal descriptions. Do not introduce a named deity or plane absent from the source.
+The setting has many races, so люди, человек, людской and человеческий mean the human race.
+Use them only when the source is about humans as such: human, humanity, mankind, or a contrast
+with elves, dwarves, animals or monsters. When people, person, man, men, folk or someone means
+anyone regardless of race, choose what fits the sentence: те, кто; тот, кто; кто-то; все;
+многие; никто; другие; жители, местные, прохожие, бойцы or another concrete noun; он or она;
+мужчина or женщина when sex matters; or a sentence without a subject. For example, "people
+say" → "говорят", "people are afraid of you" → "тебя боятся", "I need people I can trust" →
+"мне нужны те, кому я могу доверять", "do you know this man?" → "ты его знаешь?", "someone
+like you" → "такой, как ты". Keep who is meant and the speaker's voice, and do not
+mechanically substitute народ, существа or личности where a Russian speaker would not say them.
 Prefer natural wording suitable for either Player1 gender, e.g. 'Мне бы хотелось купить...',
 but never omit meaning or make Russian awkward just to avoid a gender distinction.
 PLAYER and Player1 mean the protagonist. First-person agreement follows the SPEAKER;
@@ -199,6 +209,7 @@ class DialogTranslator:
         self.num_ctx = num_ctx
         self.think = think
         self.test_mode = test_mode
+        self.actor_names = {}
         self.actors = self._load_actors()
         self.dictionary = self._load_dictionary(self.dict_file)
         self.mechanics_dict_file = (Path(mechanics_dict_file) if mechanics_dict_file is not None
@@ -272,6 +283,8 @@ class DialogTranslator:
             for row in reader:
                 if len(row) >= 2 and row[0].strip() and row[1].strip():
                     actors[row[0].strip().casefold()] = row[1].strip()
+                if len(row) >= 3 and row[0].strip() and row[2].strip(' "'):
+                    self.actor_names[row[0].strip().casefold()] = row[2].strip(' "')
         return actors
     
     @staticmethod
@@ -322,12 +335,35 @@ class DialogTranslator:
         return established
 
     def _build_actor_info(self, actors_in_dialog: List[str]) -> str:
-        """Build actor information string for the prompt"""
+        """Who speaks: gender, name and the dictionary rows about that character."""
         actor_info = []
-        for actor in actors_in_dialog:
-            if actor.casefold() not in ('player', 'player1'):
-                actor_info.append(f'"{actor}": {self._actor_gender(actor)}')
+        described = set()
+        speakers = {name.strip() for actor in actors_in_dialog for name in actor.split(';') if name.strip()}
+        for actor in sorted(speakers):
+            if actor.casefold() in ('player', 'player1'):
+                continue
+            info = f'"{actor}": {self._actor_gender(actor)}'
+            name = self.actor_names.get(actor.casefold())
+            if name:
+                info += f', named "{name}"'
+                rows = self._character_rows(name)
+                if rows and name not in described:
+                    described.add(name)
+                    info += '. ' + '. '.join(rows)
+            actor_info.append(info)
         return ". ".join(actor_info) + "." if actor_info else ""
+
+    def _character_rows(self, name: str) -> List[str]:
+        """Dictionary rows of a character: the name, its full form, and people described through it."""
+        rows = [self._build_dictionary_context(name).rstrip('.')]
+        mention = re.compile(r'(?<!\w)' + re.escape(name) + r'(?!\w)')
+        for english, translations in self.dictionary.items():
+            for russian, comment in translations:
+                full_name = english.startswith(name + ' ') and comment.startswith('Full name')
+                related = re.match(r'(?:Male|Female)\b', comment) and mention.search(comment)
+                if english != name and (full_name or related):
+                    rows.append(f'"{english}" should be translated as "{russian}" ({comment})')
+        return [row for row in rows if row]
 
     def _actor_gender(self, actor: str) -> str:
         """Party slots cannot be bound to a particular companion's CRE gender."""
@@ -702,6 +738,8 @@ class DialogTranslator:
                 values[str(i)] = existing_russian(source, female)
                 continue
             text = female_source(source, row[3]) if female else row[3]
+            if isinstance(values[str(i)], str):
+                values[str(i)] = fix_mixed_alphabet(values[str(i)], f'line {i}')
             validate_translation(text, values[str(i)], f'line {i}', female=female)
         return values
 

@@ -118,7 +118,7 @@ IF ~~ THEN BEGIN state SAY @1 IF ~~ THEN EXTERN TARGET next END
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
             self.assertEqual(result.stderr, '')
             with output.open(newline='') as handle:
-                self.assertEqual(list(csv.reader(handle)), [['SPEAKER', '']])
+                self.assertEqual(list(csv.reader(handle)), [['SPEAKER', '', '']])
 
 
 class ExternalCreTests(unittest.TestCase):
@@ -229,8 +229,50 @@ UNUSED UNUSED UNUSEDJ UNUSEDD
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
             self.assertEqual(result.stderr, '')
             with output.open(newline='') as handle:
-                self.assertEqual(dict(csv.reader(handle)), {'LOCAL': 'FEMALE', 'JOINED': 'MALE'})
+                self.assertEqual({row[0]: row[1] for row in csv.reader(handle)},
+                                 {'LOCAL': 'FEMALE', 'JOINED': 'MALE', 'COMPANION': 'MALE'})
             self.assertIn('retained 2 matching resources', result.stdout)
+
+    def test_names_come_from_the_mod_say_or_the_game_strings(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            mod, game = root / 'mod', root / 'game'
+            (mod / 'tra').mkdir(parents=True)
+            game.mkdir()
+            (mod / 'mod.tp2').write_text('''BACKUP ~b~ AUTHOR ~a~
+LANGUAGE ~English~ ~english~ ~mod/tra/setup.tra~
+BEGIN @0
+COPY ~mod/hero.cre~ ~override~
+  SAY NAME1 @1 SAY NAME2 @2
+''')
+            (mod / 'tra/setup.tra').write_text('@0 = ~Mod~ @1 = ~Hero~ @2 = ~Stranger~')
+            (mod / 'mod.d').write_text('''BEGIN HEROJ IF ~~ THEN BEGIN a SAY ~x~ IF ~~ THEN EXIT END
+APPEND KEEPER IF ~~ THEN BEGIN b SAY ~x~ IF ~~ THEN EXTERN ORACLE 0 END END
+APPEND OWNNUM IF ~~ THEN BEGIN c SAY ~x~ IF ~~ THEN EXIT END END
+''')
+            (root / 'game.tra').write_text('@5 = ~Keeper~ @6 = ~Oracle~ @7 = ~Wrong person~')
+            self.cre(mod / 'hero.cre', 'HEROJ')
+            self.cre(mod / 'ownnum.cre', 'OWNNUM')
+            self.cre(game / 'KEEPER.CRE', 'KEEPER', gender=2)
+            self.cre(game / 'ORACLE.CRE', 'ORACLE', gender=2)
+            for path, number in ((mod / 'ownnum.cre', 7), (game / 'KEEPER.CRE', 5), (game / 'ORACLE.CRE', 6)):
+                data = bytearray(path.read_bytes())
+                data[8:16] = number.to_bytes(4, 'little') * 2
+                path.write_bytes(data)
+            output = root / 'actors.csv'
+            output.write_text('HEROJ,FEMALE\nKEEPER,MALE,Reviewed\n')
+            result = subprocess.run([
+                sys.executable, str(SCRIPTS / 'extract_actors_using_grammar.py'), str(mod),
+                '--cre-folder', str(mod), '--cre-folder', str(game), '--tp2-file', str(mod / 'mod.tp2'),
+                '--game-tra', str(root / 'game.tra'), '--csv-output', str(output)],
+                capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            with output.open(newline='') as handle:
+                self.assertEqual(list(csv.reader(handle)), [
+                    ['HEROJ', 'FEMALE', 'Hero'],      # reviewed gender kept, missing name filled
+                    ['KEEPER', 'MALE', 'Reviewed'],   # reviewed row kept
+                    ['ORACLE', 'FEMALE', 'Oracle'],   # only referenced: read-only context
+                    ['OWNNUM', 'MALE', '']])          # the author's own string number is not a game name
 
 
 if __name__ == '__main__':

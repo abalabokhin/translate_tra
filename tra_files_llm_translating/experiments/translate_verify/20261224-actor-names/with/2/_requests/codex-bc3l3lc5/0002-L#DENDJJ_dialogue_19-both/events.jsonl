@@ -1,0 +1,5 @@
+{"type":"thread.started","thread_id":"01a2a904-4e34-7372-ab33-c05ed2f76c10"}
+{"type":"turn.started"}
+{"type":"error","message":"Reconnecting... 1/5 (Selected model is at capacity. Please try a different model.)"}
+{"type":"error","message":"You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 3:13 PM."}
+{"type":"turn.failed","error":{"message":"You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 3:13 PM."}}

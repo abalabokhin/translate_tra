@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2a8d4-ec73-7243-a3be-db898be0cddb"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"2\":{\"male\":\"Ха, он на тебя глядит, как на бешеного волка! И не знал я, что тебя так боятся, <PLAYER1>!\",\"female\":\"Ха, он на тебя глядит, как на бешеного волка! И не знал я, что тебя так боятся, <PLAYER1>!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":17789,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":92,"reasoning_output_tokens":0}}

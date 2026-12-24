@@ -27,6 +27,9 @@ TOKEN_PATTERN = re.compile(
     r'\\[nrt]|\^[A-Za-z0-9]|[\x00-\x08\x0b\x0c\x0e-\x1f]'
 )
 
+LATIN_LOOKALIKES = str.maketrans('aáceoópxyýABCEHKMOPTX', 'аасеоорхууАВСЕНКМОРТХ')
+MIXED_WORD = re.compile(r'[^\W\d_]*(?:[А-Яа-яЁё][A-Za-zÀ-ɏ]|[A-Za-zÀ-ɏ][А-Яа-яЁё])[^\W\d_]*')
+
 # BG2EE Player1 token values from the English string table, ordered male/female.
 # The corresponding bare tags resolve against an actor at runtime.
 PLAYER1_TOKENS = {
@@ -153,6 +156,19 @@ def validate_translation(source, translated, label='translation', *, female=Fals
         for tag in TOKEN_PATTERN.findall(translated):
             if engine_tags().get(tag.upper(), {}).get('Replacement'):
                 raise ValueError(f'{label}: {tag} has different Russian values across games and must not be kept')
+
+
+def fix_mixed_alphabet(text, label='translation'):
+    """Models sometimes type a Latin letter inside a Russian word ("Кормирa"). Letters that look the
+    same become Cyrillic; any other mixed word ("Кулдаharу") is an error, because its spelling is unknown."""
+    def fix(match):
+        word = match[0].translate(LATIN_LOOKALIKES)
+        if MIXED_WORD.search(word):
+            raise ValueError(f'{label}: {match[0]!r} mixes Latin and Cyrillic letters')
+        return word
+    # Engine tokens keep their Latin letters, also next to Russian text ("\\nДа").
+    parts = re.split(f'({TOKEN_PATTERN.pattern})', text)
+    return ''.join(part if i % 2 else MIXED_WORD.sub(fix, part) for i, part in enumerate(parts))
 
 
 def validate_text(source, translated, label='translation'):

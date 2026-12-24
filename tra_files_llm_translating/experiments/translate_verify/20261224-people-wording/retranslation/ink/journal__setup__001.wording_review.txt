@@ -1,0 +1,105 @@
+TRA:setup.tra:@113
+  English: The Ink Gallery
+I've relived and survived a challenge offered by a book titled Tale of Eight-Legged Strider.
+  male Player1 (added quotation marks): Чернильная галерея
+Я заново пережил испытание, которое уготовила мне книга «Сказание о восьминогом страннике», и остался в живых.
+  female Player1 (added quotation marks): Чернильная галерея
+Я заново пережила испытание, которое уготовила мне книга «Сказание о восьминогом страннике», и осталась в живых.
+TRA:setup.tra:@114
+  English: The Ink Gallery
+I've relived and survived a challenge offered by a book titled The Birth of the Fury.
+  male Player1 (added quotation marks): Чернильная галерея
+Я заново пережил испытание, которое уготовила мне книга «Рождение ярости», и остался в живых.
+  female Player1 (added quotation marks): Чернильная галерея
+Я заново пережила испытание, которое уготовила мне книга «Рождение ярости», и осталась в живых.
+TRA:setup.tra:@115
+  English: The Ink Gallery
+I've relived and survived a challenge offered by a book titled The Deathly Groans.
+  male Player1 (added quotation marks): Чернильная галерея
+Я заново пережил испытание, которое уготовила мне книга «Могильные стоны», и остался в живых.
+  female Player1 (added quotation marks): Чернильная галерея
+Я заново пережила испытание, которое уготовила мне книга «Могильные стоны», и осталась в живых.
+TRA:setup.tra:@116
+  English: The Ink Gallery
+I've relived and survived a challenge offered by a book titled The War Below.
+  male Player1 (added quotation marks): Чернильная галерея
+Я заново пережил испытание, которое уготовила мне книга «Подземная война», и остался в живых.
+  female Player1 (added quotation marks): Чернильная галерея
+Я заново пережила испытание, которое уготовила мне книга «Подземная война», и осталась в живых.
+TRA:setup.tra:@117
+  English: The Ink Gallery
+I've relived and survived a challenge offered by a book titled The Grasp of the Glabrezu.
+  male Player1 (added quotation marks): Чернильная галерея
+Я заново пережил испытание, которое уготовила мне книга «В когтях глабрезу», и остался в живых.
+  female Player1 (added quotation marks): Чернильная галерея
+Я заново пережила испытание, которое уготовила мне книга «В когтях глабрезу», и осталась в живых.
+TRA:setup.tra:@118
+  English: The Ink Gallery
+I've relived and survived a challenge offered by a book titled The Dance of the Swords.
+  male Player1 (added quotation marks): Чернильная галерея
+Я заново пережил испытание, которое уготовила мне книга «Танец мечей», и остался в живых.
+  female Player1 (added quotation marks): Чернильная галерея
+Я заново пережила испытание, которое уготовила мне книга «Танец мечей», и осталась в живых.
+TRA:setup.tra:@119
+  English: The Ink Gallery
+I've relived and survived a challenge offered by a book titled Of Seed & Fire.
+  male Player1 (added quotation marks): Чернильная галерея
+Я заново пережил испытание, которое уготовила мне книга «О семени и огне», и остался в живых.
+  female Player1 (added quotation marks): Чернильная галерея
+Я заново пережила испытание, которое уготовила мне книга «О семени и огне», и осталась в живых.
+TRA:setup.tra:@120
+  English: The Ink Gallery
+I've relived and survived a challenge offered by a book titled The Story of the Moon Sisters.
+  male Player1 (added quotation marks): Чернильная галерея
+Я заново пережил испытание, которое уготовила мне книга «История Лунных сестёр», и остался в живых.
+  female Player1 (added quotation marks): Чернильная галерея
+Я заново пережила испытание, которое уготовила мне книга «История Лунных сестёр», и осталась в живых.
+TRA:setup.tra:@121
+  English: The Ink Gallery
+I've relived and survived a challenge offered by a book titled Tale of the Dead Eye.
+  male Player1 (added quotation marks): Чернильная галерея
+Я заново пережил испытание, которое уготовила мне книга «Сказание о мёртвом глазе», и остался в живых.
+  female Player1 (added quotation marks): Чернильная галерея
+Я заново пережила испытание, которое уготовила мне книга «Сказание о мёртвом глазе», и осталась в живых.
+TRA:setup.tra:@122
+  English: The Ink Gallery
+I've relived and survived a challenge offered by a book titled The Waves of Flesheaters.
+  male Player1 (added quotation marks): Чернильная галерея
+Я заново пережил испытание, которое уготовила мне книга «Волны пожирателей плоти», и остался в живых.
+  female Player1 (added quotation marks): Чернильная галерея
+Я заново пережила испытание, которое уготовила мне книга «Волны пожирателей плоти», и осталась в живых.
+TRA:setup.tra:@123
+  English: The Ink Gallery
+I've relived and survived a challenge offered by a book titled The Light in the Snow.
+  male Player1 (added quotation marks): Чернильная галерея
+Я заново пережил испытание, которое уготовила мне книга «Свет в снегу», и остался в живых.
+  female Player1 (added quotation marks): Чернильная галерея
+Я заново пережила испытание, которое уготовила мне книга «Свет в снегу», и осталась в живых.
+TRA:setup.tra:@125
+  English: The Ink Gallery
+Viscountess asked me to help her investigate The Blood Pages of Bhaal. I told her that I'll think about it.
+  male Player1 (added quotation marks): Чернильная галерея
+Виконтесса попросила меня помочь ей изучить «Кровавые страницы Баала». Я сказал ей, что подумаю об этом.
+  female Player1 (added quotation marks): Чернильная галерея
+Виконтесса попросила меня помочь ей изучить «Кровавые страницы Баала». Я сказала ей, что подумаю об этом.
+TRA:setup.tra:@126
+  English: The Ink Gallery
+I was asked to investigate The Blood Pages of Bhaal, held in the basement of the Ink Gallery in Athkatla. I've accepted the job. Let's see if it's truly as impressive as it seems.
+  male Player1 (added quotation marks): Чернильная галерея
+Меня попросили изучить «Кровавые страницы Баала», которые хранятся в подвале Чернильной галереи в Аткатле. Я взялся за эту работу. Посмотрим, и впрямь ли эта книга так впечатляет, как кажется на первый взгляд.
+  female Player1 (added quotation marks): Чернильная галерея
+Меня попросили изучить «Кровавые страницы Баала», которые хранятся в подвале Чернильной галереи в Аткатле. Я взялась за эту работу. Посмотрим, и впрямь ли эта книга так впечатляет, как кажется на первый взгляд.
+TRA:setup.tra:@127
+  English: The Ink Gallery
+The Ink Gallery is a place filled with powerful books. I was allowed to learn from them; face all the struggles that were immortalized on their pages. One of them was a tome called The Blood Pages of Bhaal. It showed me scenes and characters from my own story. It was a truly bizarre mission, but I managed to finish the job.
+  male Player1 (added quotation marks): Чернильная галерея
+В Чернильной галерее полно книг, наделённых великой силой. Мне позволили учиться по ним, на собственном опыте познавая все тяготы и невзгоды, увековеченные на их страницах. Среди этих книг был и фолиант под названием «Кровавые страницы Баала». Он показал мне сцены и действующих лиц из моей собственной истории. Задание было поистине причудливым, но я сумел довести дело до конца.
+  female Player1 (added quotation marks): Чернильная галерея
+В Чернильной галерее полно книг, наделённых великой силой. Мне позволили учиться по ним, на собственном опыте познавая все тяготы и невзгоды, увековеченные на их страницах. Среди этих книг был и фолиант под названием «Кровавые страницы Баала». Он показал мне сцены и действующих лиц из моей собственной истории. Задание было поистине причудливым, но я сумела довести дело до конца.
+TRA:setup.tra:@128
+  English: The Ink Gallery
+The Ink Gallery is a place filled with powerful books. I was allowed to learn from them; face all the struggles that were immortalized on their pages. One of them was a tome called The Blood Pages of Bhaal. The Viscountess asked me to help her investigate that book, but I declined the job. She took it pretty well, though.
+  male Player1 (added quotation marks): Чернильная галерея
+В Чернильной галерее полно книг, наделённых великой силой. Мне позволили учиться по ним, на собственном опыте познавая все тяготы и невзгоды, увековеченные на их страницах. Среди этих книг был и фолиант под названием «Кровавые страницы Баала». Виконтесса попросила меня помочь ей изучить эту книгу, но я отказался от работы. Впрочем, она восприняла мой отказ довольно спокойно.
+  female Player1 (added quotation marks): Чернильная галерея
+В Чернильной галерее полно книг, наделённых великой силой. Мне позволили учиться по ним, на собственном опыте познавая все тяготы и невзгоды, увековеченные на их страницах. Среди этих книг был и фолиант под названием «Кровавые страницы Баала». Виконтесса попросила меня помочь ей изучить эту книгу, но я отказалась от работы. Впрочем, она восприняла мой отказ довольно спокойно.

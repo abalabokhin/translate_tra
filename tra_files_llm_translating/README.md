@@ -399,6 +399,7 @@ python3 tra_files_llm_translating/extract_actors_using_grammar.py \
   --pdialog-file tra_files_llm_translating/reference/bg2ee_cre/PDIALOG.2DA \
   --interdia-file tra_files_llm_translating/reference/bg2ee_cre/INTERDIA.2DA \
   --tp2-file "$mod_dir/InkGallery.tp2" \
+  --game-tra tra_files_llm_translating/reference/bg2ee-english.tra \
   --csv-output "$work_dir/actors.csv" \
   --output "$work_dir/actor_mapping.txt"
 ```
@@ -428,11 +429,24 @@ character. PDIALOG dream/override script columns are excluded. For a different
 game or installation, supply matching exported resources via these parameters.
 `--tp2-file` additionally recognizes the mod's PDIALOG/INTERDIA APPEND mappings,
 which override supplied table rows for the same character.
-`--csv-output` produces headerless
-`actor,gender/description` rows accepted by the translator; `--output` saves the
-mapping details. `--verbose` adds per-file diagnostics. Existing actor CSVs are
-appended to and existing identifiers are skipped, so rerunning does not refresh
-previously unknown or wrong genders; generate a fresh file when reassessing them.
+`--csv-output` produces headerless `actor,gender,English name` rows accepted by the
+translator; `--output` saves the mapping details. `--verbose` adds per-file diagnostics.
+In an existing actor CSV, rows are kept: a rerun adds new actors and fills missing
+names, but does not refresh genders; generate a fresh file when reassessing them.
+
+The name links a dialogue code to the character (`L#NOONJ` is Noon). It comes from the
+mod's `SAY NAME1`/`NAME2` for that creature (`--source-language` selects the TP2 language),
+or, for the game's own creatures, from the string table given with `--game-tra` (use the
+table of the game whose CREs are searched: `iwdee-english.tra` with `iwdee_cre`). A mod
+creature without a `SAY` gets no name. Creatures with up to three different names are
+listed as `Name / Other name`. The CSV also lists base-game dialogues that the mod only
+interjects into or refers to, because their lines appear as read-only context.
+
+The translator puts each speaker's name and their `dict.csv` rows into `actors`, near the
+beginning of every request, even if nobody says the name in that dialogue: the row with the name,
+its `Full name…` row, and rows whose comment starts with `Male` or `Female` and mentions
+the name (`Ondar`: "Male husband of Noon"). Describe a character there, not in a separate
+file. Actor files with only two columns still work, without names.
 
 On InkGallery, mod CREs alone resolve 29 actors (19 MALE, 6 FEMALE, 4 NEITHER),
 leaving 13 base-game companions unresolved. With the reference game CREs and

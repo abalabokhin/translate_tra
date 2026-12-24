@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
 
 import argparse
+import csv
 import os
 import chardet
 import struct
 from collections import defaultdict
+from pathlib import Path
 
 from antlr4 import *
 from DLexer import DLexer
 from DParser import DParser
+from tra_format import parse_tra, read_text
+from weidu_usage import WeiduUsage
 
 
 def detect_encoding(filepath):
@@ -161,6 +165,75 @@ def scan_cre_files_in_folders(folder_paths, actors=None, death_variables=None):
                     death_var_to_cre[death_var].add(filename)
     print(f'Inspected {scanned} CRE headers; retained {len(cre_to_gender)} matching resources')
     return cre_to_dialog, dialog_to_cre, cre_to_death_var, death_var_to_cre, cre_to_gender
+
+
+def mod_creature_names(usage):
+    """Names the mod gives its creatures: COPY ~x.cre~ ... SAY NAME1 @n, by resource. NAME2 only as a fallback."""
+    names = {'NAME1': defaultdict(set), 'NAME2': defaultdict(set)}
+    for (path, number), sites in usage.consumers.items():
+        entry = usage.table(path).get(number)
+        if not entry or not entry.variants or not entry.variants[0].text.strip():
+            continue
+        for site in sites:
+            slot = {'0X8': 'NAME1', '0X08': 'NAME1', '0XC': 'NAME2', '0X0C': 'NAME2'}.get(
+                site.get('slot', '').upper(), site.get('slot', '').upper())
+            for resource in site.get('resources', ()) if slot in names else ():
+                if resource.lower().endswith('.cre'):
+                    names[slot][os.path.basename(resource).upper()].add(entry.variants[0].text.strip())
+    return {**names['NAME2'], **names['NAME1']}
+
+
+def creature_names(folder_paths, cre_files, mod_names, game_strings=None, mod_folder=None):
+    """English display names by CRE file. The mod's SAY wins; other files use the game's string table.
+
+    A mod CRE without SAY is skipped: its string number comes from the author's own installation.
+    """
+    wanted, names, seen = {f.upper() for f in cre_files}, {}, set()
+    mod_folder = Path(mod_folder).resolve() if mod_folder else None
+    for folder in folder_paths:
+        for path in sorted(Path(folder).rglob('*')):
+            resource = path.name.upper()
+            if resource not in wanted or resource in seen:
+                continue
+            seen.add(resource)
+            if resource in mod_names:
+                names[resource] = set(mod_names[resource])
+            elif game_strings and not (mod_folder and mod_folder in path.resolve().parents):
+                with path.open('rb') as handle:
+                    long_name, short_name = struct.unpack_from('<ii', handle.read(0x10), 8)
+                for number in (long_name, short_name):
+                    entry = game_strings.get(number)
+                    if entry and entry.variants[0].text.strip():
+                        names[resource] = {entry.variants[0].text.strip()}
+                        break
+    return names
+
+
+def resolve_actor_name(cre_files, names):
+    """One display name, or several joined with '/' when an actor's creatures are named differently."""
+    found = sorted(set().union(*(names.get(f.upper(), set()) for f in cre_files)))
+    return ' / '.join(found) if len(found) <= 3 else ''
+
+
+def update_actor_csv(path, entries):
+    """Add new actors. Keep reviewed rows, filling only a missing name."""
+    rows = []
+    if os.path.exists(path):
+        with open(path, encoding='utf-8-sig', newline='') as handle:
+            rows = [row for row in csv.reader(handle) if row and row[0]]
+    known = {row[0].casefold(): row for row in rows}
+    added = named = 0
+    for actor, gender, name in entries:
+        row = known.get(actor.casefold())
+        if row is None:
+            rows.append([actor, gender, name])
+            added += 1
+        elif name and (len(row) < 3 or not row[2].strip()):
+            row[:] = [row[0], row[1] if len(row) > 1 else gender, name] + row[3:]
+            named += 1
+    with open(path, 'w', encoding='utf-8', newline='') as handle:
+        csv.writer(handle, lineterminator='\n').writerows(rows)
+    return added, named
 
 
 def read_dialogue_table(filepath, table_type):
@@ -460,8 +533,11 @@ class ActorExtractionListener(ParseTreeListener):
             self.add_actor_if_valid(speaker)
 
 
-def extract_actors_from_d_file(d_filepath):
-    """Extract actors with NPC text; ignore declarations and references alone."""
+def extract_actors_from_d_file(d_filepath, referenced=None):
+    """Extract actors with NPC text; ignore declarations and references alone.
+
+    Dialogue names that are only referenced are added to the optional `referenced` set.
+    """
     try:
         encoding = detect_encoding(d_filepath)
         with open(d_filepath, 'r', encoding=encoding) as file:
@@ -494,6 +570,8 @@ def extract_actors_from_d_file(d_filepath):
         # Walk the parse tree
         walker = ParseTreeWalker()
         walker.walk(listener, tree)
+        if referenced is not None:
+            referenced.update(listener.referenced_actors)
 
         return listener.actors
 
@@ -502,7 +580,7 @@ def extract_actors_from_d_file(d_filepath):
         return set()
 
 
-def process_d_files_in_folder(folder_path):
+def process_d_files_in_folder(folder_path, referenced=None):
     """Process all D files in a folder and extract unique actors."""
     if not os.path.exists(folder_path):
         print(f"Error: Folder {folder_path} does not exist")
@@ -524,7 +602,7 @@ def process_d_files_in_folder(folder_path):
         print(f"Processing {d_filename}...")
 
         try:
-            actors = extract_actors_from_d_file(d_filepath)
+            actors = extract_actors_from_d_file(d_filepath, referenced)
             if actors:
                 file_actors[d_filename] = actors
                 all_actors.update(actors)
@@ -595,7 +673,10 @@ to the TP2 entries to complete the actor-to-CRE mapping.
                         help='Game INTERDIA.2DA; repeat for additional tables')
     parser.add_argument('--tp2-file', '-t', help='TP2 file to parse for table modifications (optional)')
     parser.add_argument('--output', '-o', help='Output file to save enhanced actor mapping')
-    parser.add_argument('--csv-output', help='CSV output file for actor-gender mapping')
+    parser.add_argument('--csv-output', help='CSV output file: actor, gender, English name')
+    parser.add_argument('--game-tra', action='append', default=[],
+                        help="The game's English string table, for the names of its creatures")
+    parser.add_argument('--source-language', default='english', help="Source language of the mod's TP2")
     parser.add_argument('--verbose', '-v', action='store_true',
                        help='Show detailed per-file actor lists')
 
@@ -603,7 +684,8 @@ to the TP2 entries to complete the actor-to-CRE mapping.
 
     # Process all D files
     print("=== PROCESSING D FILES ===")
-    all_actors, file_actors = process_d_files_in_folder(args.d_folder)
+    referenced_actors = set()
+    all_actors, file_actors = process_d_files_in_folder(args.d_folder, referenced_actors)
 
     if not all_actors:
         print("No valid actors found in any D files")
@@ -651,7 +733,7 @@ to the TP2 entries to complete the actor-to-CRE mapping.
         print("\n=== PROCESSING CRE FILES ===")
         (cre_to_dialog, dialog_to_cre, cre_to_death_var,
          death_var_to_cre, cre_to_gender) = scan_cre_files_in_folders(
-             args.cre_folder, all_actors, relevant_death_vars)
+             args.cre_folder, all_actors | referenced_actors, relevant_death_vars)
 
     # Create enhanced actor mapping
     print(f"\n{'='*80}")
@@ -750,48 +832,31 @@ to the TP2 entries to complete the actor-to-CRE mapping.
                 dynamic_info = f" [{dynamic_type}:{character}]" if character else ""
                 print(f"  - {actor}{cre_info}{dialog_detail}{death_var_detail}{dynamic_info}")
 
+    # Dialogues that this mod only interjects into or refers to appear as read-only context,
+    # and scripts name party members by death variable. List those with a known creature.
+    context_files = {actor: dialog_to_cre[actor] for actor in referenced_actors - all_actors if dialog_to_cre.get(actor)}
+    context_files.update({char: death_var_to_cre[char] for char in relevant_death_vars - all_actors
+                          if death_var_to_cre.get(char)})
+    csv_files = {**{actor: info['cre_files'] for actor, info in actor_info_mapping.items()}, **context_files}
+    usage = None
+    if args.csv_output and args.tp2_file and os.path.exists(args.tp2_file):
+        usage = WeiduUsage(args.tp2_file, args.source_language).analyze()
+    game_strings = {}
+    for filepath in args.game_tra:
+        game_strings.update(parse_tra(read_text(filepath), duplicate_policy='last'))
+    names = creature_names(args.cre_folder, set().union(*csv_files.values()),
+                           mod_creature_names(usage) if usage else {}, game_strings,
+                           os.path.dirname(os.path.abspath(args.tp2_file)) if args.tp2_file else None)
+
     # Save CSV output if specified
     if args.csv_output:
-        try:
-            import csv
-
-            # Read existing CSV entries if file exists
-            existing_actors = set()
-            if os.path.exists(args.csv_output):
-                with open(args.csv_output, 'r', encoding='utf-8') as f:
-                    reader = csv.reader(f)
-                    for row in reader:
-                        if row and row[0]:  # Skip empty rows
-                            existing_actors.add(row[0])
-
-            # Prepare new entries
-            new_entries = []
-            for actor in sorted_actors:
-                if actor not in existing_actors:
-                    info = actor_info_mapping[actor]
-                    all_cre_files = info['cre_files']
-
-                    # Resolve gender for this actor
-                    gender, gender_detail = resolve_actor_gender(actor, all_cre_files, cre_to_gender)
-
-                    # Format the gender column
-                    gender_column = gender + gender_detail if gender_detail else gender
-
-                    new_entries.append([actor, gender_column])
-
-            # Write new entries to CSV file
-            if new_entries:
-                # Use write mode if file doesn't exist, append mode if it does
-                file_mode = 'w' if not os.path.exists(args.csv_output) or not existing_actors else 'a'
-                with open(args.csv_output, file_mode, encoding='utf-8', newline='') as f:
-                    writer = csv.writer(f)
-                    writer.writerows(new_entries)
-                print(f"\nAdded {len(new_entries)} new actor-gender mappings to: {args.csv_output}")
-            else:
-                print(f"\nNo new actors to add to CSV file: {args.csv_output}")
-
-        except Exception as e:
-            print(f"Error saving CSV to {args.csv_output}: {e}")
+        entries = []
+        for actor in sorted(csv_files):
+            gender, detail = resolve_actor_gender(actor, csv_files[actor], cre_to_gender)
+            entries.append([actor, gender + detail, resolve_actor_name(csv_files[actor], names)])
+        added, named = update_actor_csv(args.csv_output, entries)
+        print(f"\nAdded {added} actors and {named} missing names to {args.csv_output}; "
+              f"{sum(not entry[2] for entry in entries)} actors have no known name")
 
     # Save to output file if specified
     if args.output:
