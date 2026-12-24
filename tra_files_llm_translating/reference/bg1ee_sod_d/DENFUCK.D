@@ -1,0 +1,39 @@
+// creator  : /tmp/.mount_NearInHPgIKG/usr/bin/NearInfinity.jar (v2.4-20260322)
+// game     : /home/paladin/Games/Baldur's Gate - Enhanced Edition
+// resource : DENFUCK.DLG
+// source   : data/DIALOG.BIF
+// dialog   : lang/en_US/dialog.tlk
+// dialogF  : lang/en_US/dialogf.tlk
+
+BEGIN ~DENFUCK~
+
+IF ~~ THEN BEGIN 0 // from:
+  SAY #18147 /* ~Приветствую вас, путешественники. М-м, Эдвин, я не ожидал увидеть тебя так скоро. Надеюсь... твои дела продвигаются. Ибо если нет, тебе стоит заняться этим незамедлительно. Думаю, Зулкир Неврон будет очень разочарован, если услышит о твоих неудачах. Собственно, это всё, что я собирался сказать. Еще раз всего хорошего, и до свидания.~ */
+  IF ~~ THEN EXIT
+END
+
+IF ~  True()
+~ THEN BEGIN 1 // from:
+  SAY #18149 /* ~Так печально было повстречать тебя именно сегодня. Обычно мы благосклонны к гостям, но в эти смутные времена мы предпочитаем уединение. Мы просто не можем допустить, чтобы кто-нибудь узнал о нашем присутствии здесь. Поэтому тебе придется умереть.~ */
+  IF ~~ THEN REPLY #18152 /* ~Погоди секунду! Я не потревожу вас, просто позволь мне пойти своей дорогой, и ты никогда не увидишь меня снова.~ */ GOTO 2
+  IF ~~ THEN REPLY #18155 /* ~Я не испугаюсь кучки выродков, разодетых в красные мантии!~ */ GOTO 3
+  IF ~~ THEN REPLY #18157 /* ~Пожалуйста, не убивайте меня. Я не хочу умирать.~ */ GOTO 2
+END
+
+IF ~~ THEN BEGIN 2 // from: 1.0 1.2
+  SAY #18158 /* ~Сожалею, но Красные Волшебники Тэя не славятся своим великодушием. Так что мы вынуждены тебя убить.~ */
+  IF ~~ THEN DO ~ActionOverride("BRENDAN",Enemy())
+ActionOverride("LASALA",Enemy())
+ActionOverride("DIANA",Enemy())
+Enemy()
+~ EXIT
+END
+
+IF ~~ THEN BEGIN 3 // from: 1.1
+  SAY #18159 /* ~Надменное отродье! Это будет тебе наказанием, и сделает твою смерть еще более сладкой.~ */
+  IF ~~ THEN DO ~ActionOverride("BRENDAN",Enemy())
+ActionOverride("LASALA",Enemy())
+ActionOverride("DIANA",Enemy())
+Enemy()
+~ EXIT
+END
