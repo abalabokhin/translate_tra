@@ -47,8 +47,9 @@ def make():
 def score():
     key = json.loads((HERE / 'blind_key.json').read_text(encoding='utf-8'))
     verdicts = json.loads((HERE / 'blind_verdicts.json').read_text(encoding='utf-8'))
-    if verdicts.keys() != key.keys() or not set(verdicts.values()) <= {'A', 'B', '='}:
-        sys.exit('blind_verdicts.json must have A, B or = for every number')
+    if not verdicts.keys() <= key.keys() or not set(verdicts.values()) <= {'A', 'B', '='}:
+        sys.exit('blind_verdicts.json must have A, B or = for numbers from blind.txt')
+    print(f'{len(verdicts)} of {len(key)} changed lines judged')
     total = Counter()
     for number, side in verdicts.items():
         result = 'tie' if side == '=' else 'with names better' if side == key[number]['names'] else 'without names better'

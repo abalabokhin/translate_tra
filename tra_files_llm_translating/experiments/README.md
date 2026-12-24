@@ -1,6 +1,6 @@
-**2026-12-24 — Speaker names in the prompt (unfinished).** The
-[live test](translate_verify/20261224-actor-names/README.md) compares requests with and
-without the speakers' names and descriptions; it lists the steps to continue.
+**2026-12-24 — Speaker names in the prompt.** The
+[live test](translate_verify/20261224-actor-names/README.md) found no measurable difference
+between requests with and without the speakers' names and descriptions (18 : 20, 168 ties).
 
 **2026-12-24 — «люди» for people in general.** The
 [audit, prompt rule and live test](translate_verify/20261224-people-wording/REPORT.md)

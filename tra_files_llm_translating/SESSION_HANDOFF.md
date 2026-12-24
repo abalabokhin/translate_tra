@@ -50,14 +50,16 @@ the matching glossary with each export.
 - **Spell names:** when updated IWDEE and BG2EE localizations arrive, check that they
   contain the wording below.
 
-- **TODO: finish the live test of speaker names in the prompt (2026-12-24).** `actors.csv` now has a third
-  column, the character's English name, and every request describes its speakers with their
-  `dict.csv` rows. Before, 64 of 80 Dendjelion dialogues and 28 of 50 Orra dialogues lacked at
-  least one speaker's description. The live comparison stopped at the Codex usage limit after 11 of
-  48 dialogues, so there is no result yet and the drafts have not been retranslated. To continue,
-  also on another PC, follow the
-  [test README](experiments/translate_verify/20261224-actor-names/README.md#todo-continue-on-any-pc).
-  Do not change `dict.csv` or the prompt before it is finished.
+- **Speaker names in the prompt (2026-12-24):** `actors.csv` has a third column, the character's
+  English name, and every request describes its speakers with their `dict.csv` rows. The
+  [live test](experiments/translate_verify/20261224-actor-names/README.md) found no measurable
+  difference (18 : 20, 168 ties), so the drafts are not retranslated for it. The change
+  stays for now; the user has not decided otherwise.
+- **Possible next test, postponed by the user (2026-12-24):** describe how a character speaks in
+  their `dict.csv` comment (for example Dendjelion: crude, mocking, short street phrases). Start
+  with Dendjelion and Noon only, on the same dialogues, with a copy of `dict.csv` (about 24 Codex
+  requests; the `with/` outputs of the names test are the baseline if the prompt and `dict.csv`
+  are still the same). Ask before starting.
 
 ## Standing instructions from the user
 

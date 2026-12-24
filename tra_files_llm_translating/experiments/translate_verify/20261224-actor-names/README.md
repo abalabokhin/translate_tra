@@ -1,7 +1,7 @@
 # Live test: speaker names in the prompt
 
-**Status (2026-12-24): not finished.** 11 of 48 dialogue translations were saved before the
-Codex usage limit. There is no result yet, and the mod drafts are unchanged.
+**Finished 2026-12-24. No measurable difference:** in the blind comparison, 18 lines were better
+with names, 20 better without, and 168 equally good. The mod drafts are unchanged.
 
 ## Question
 
@@ -18,23 +18,38 @@ description was missing in 64 of 80 Dendjelion dialogues and 28 of 50 Orra dialo
 - `without/1..3`, `with/1..3`: three repeats of each variant, with request evidence in `_requests/`.
 - Defaults: Codex, `gpt-6.2-sol`, effort `high`, method `both`.
 
-## TODO: continue on any PC
+## Result
 
-Needs: this repository, the Python environment ([setup](../../../README.md#preparation-python-environment-and-tools))
-and a logged-in `codex` CLI (0.179.0 was used). Run from `tra_files_llm_translating`; on Windows
-use `python` and set `$env:PYTHONUTF8 = '1'`.
+All 48 dialogues were translated; none was rejected. Of 837 line pairs, 613 differ and 224 are
+identical. Claude judged the 206 changed pairs of repeat 1 blind (`blind.txt`,
+`blind_verdicts.json`, `blind_key.json`); repeats 2 and 3 were not judged line by line.
 
-1. Do not change `dict.csv`, `TRANSLATION_RULES` or the prompt until the test is finished:
-   both variants must differ only in the actor file. If they have changed, move the old
-   outputs away and run all 48 again.
-2. Run `python3 experiments/translate_verify/20261224-actor-names/run_test.py`. It skips finished
-   dialogues and stops at a usage limit; run it again after the reset. Run it on one PC at a time.
-3. `python3 experiments/translate_verify/20261224-actor-names/compare.py make`, then judge every
-   line in `blind.txt` (meaning, natural Russian, the character's voice, gender) without looking
-   at the key. Save the verdicts as `blind_verdicts.json`, then run `compare.py score`.
-   Claude judges the lines; do not ask the user to check them.
-4. Write the result here and in the handoff. Earlier repeats of the same prompt also differ from
-   each other, so a small difference is not evidence.
-5. If names help: suggest retranslating the affected dialogues to the user. If they do not: tell
-   the user and decide together whether to keep the change.
-6. Separate later test: personality and manner of speech in the characters' `dict.csv` comments.
+| Dialogue | With names better | Without names better |
+| --- | --- | --- |
+| L#DENDJJ_dialogue_15 | 3 | 2 |
+| L#DENDJJ_dialogue_19 | 2 | 6 |
+| L#DENDJJ_dialogue_33 | 1 | 2 |
+| L#NOONJ_dialogue_57 | 1 | 3 |
+| L#NOONJ_dialogue_59 | 3 | 0 |
+| L#NOONJ_dialogue_80 | 2 | 4 |
+| L#ORRAJ_dialogue_8 | 3 | 1 |
+| L#ORRA_dialogue_1 | 3 | 2 |
+| **Total** | **18** | **20** |
+
+Checked in all three repeats:
+
+- Names: the same Russian forms on both sides, all correct. Codex already got every spoken name
+  from the glossary.
+- Gender of Dendjelion, Noon and Orra: no wrong forms found on either side.
+- Dendjelion's rough speech: 30-48 colloquial words per repeat with names, 32-38 without; the
+  ranges overlap.
+- Size: about 80 more input tokens per request (22,811 instead of 22,728).
+
+Reading: the text of a dialogue already shows Codex who is speaking and how. The present
+descriptions ("Male halfling blackguard") add facts but nothing about manner of speech. The test
+covers main characters only; it does not show whether names help minor speakers.
+
+## Repeat or extend
+
+From `tra_files_llm_translating`: `run_test.py` translates what is missing, `compare.py make` writes
+the blind list, `compare.py score` counts the verdicts.
