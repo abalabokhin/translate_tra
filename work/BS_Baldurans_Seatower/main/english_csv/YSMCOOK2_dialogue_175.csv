@@ -1,0 +1,12 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+YSMCOOK2,ysmcook2_377af9a2::YSMCOOK2:5_SAY_0,,'Allo. Wot you want this time?,@2035,TRA:bst_setup.tra:@2035,,,
+PLAYER,ysmcook2_377af9a2::YSMCOOK2:5_REPLY_7,ysmcook2_377af9a2::YSMCOOK2:5_SAY_0,A pot of ale...?,@2036,TRA:bst_setup.tra:@2036,,,
+PLAYER,ysmcook2_377af9a2::YSMCOOK2:5_REPLY_8,ysmcook2_377af9a2::YSMCOOK2:5_SAY_0,Nothing.,@2032,TRA:bst_setup.tra:@2032,,,
+YSMCOOK2,ysmcook2_377af9a2::YSMCOOK2:6_SAY_0,ysmcook2_377af9a2::YSMCOOK2:5_REPLY_7,A pot of ale??!! That's more than my life's worth to give you that! Umm. Cookie won't be too 'appy with you wanting that either.,@2037,TRA:bst_setup.tra:@2037,,,
+PLAYER,ysmcook2_377af9a2::YSMCOOK2:6_REPLY_9,ysmcook2_377af9a2::YSMCOOK2:6_SAY_0,Are you sure you can't help?,@2038,TRA:bst_setup.tra:@2038,,,
+PLAYER,ysmcook2_377af9a2::YSMCOOK2:6_REPLY_10,ysmcook2_377af9a2::YSMCOOK2:6_SAY_0,I'll give you a big kiss.,@2039,TRA:bst_setup.tra:@2039,,,
+PLAYER,ysmcook2_377af9a2::YSMCOOK2:6_REPLY_11,ysmcook2_377af9a2::YSMCOOK2:6_SAY_0,I'll give you a big kiss.,@2039,TRA:bst_setup.tra:@2039,,,
+PLAYER,ysmcook2_377af9a2::YSMCOOK2:6_REPLY_12,ysmcook2_377af9a2::YSMCOOK2:6_SAY_0,"Oh, all right.",@2040,TRA:bst_setup.tra:@2040,,,
+YSMCOOK2,ysmcook2_377af9a2::YSMCOOK2:7_SAY_0,ysmcook2_377af9a2::YSMCOOK2:6_REPLY_9,Nah. You'll 'ave to talk to Cookie about that.,@2041,TRA:bst_setup.tra:@2041,,,
+YSMCOOK2,ysmcook2_377af9a2::YSMCOOK2:8_SAY_0,ysmcook2_377af9a2::YSMCOOK2:6_REPLY_10,*giggle* Me boyfriend wouldn't like it. Nah. You'll 'ave to talk to Cookie.,@2042,TRA:bst_setup.tra:@2042,,,
+YSMCOOK2,ysmcook2_377af9a2::YSMCOOK2:9_SAY_0,ysmcook2_377af9a2::YSMCOOK2:6_REPLY_11,"*shriek* But you're a girlie!! Uhh—no. Talk to Cookie, go on.",@2043,TRA:bst_setup.tra:@2043,,,

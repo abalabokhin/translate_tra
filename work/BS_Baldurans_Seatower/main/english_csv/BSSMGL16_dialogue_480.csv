@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSMGL16,z_quest_smugglers_8ab4cc1b::BSSMGL16:3_SAY_0,,"Why don't you join us? The pay's good. All right, so the hours could be better.",@1122,TRA:bst_setup.tra:@1122,,,

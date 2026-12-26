@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSRSD01,zz_quest_dark_power_catacombs_010c80ad::BSRSD01:gerrit_final_SAY_0,,Thank you so much for saving Fuller. And... and help cleaning up our mess...,@24,TRA:zz_quest_dark_power_catacombs.tra:@24,,,"D entry conditions: InMyArea ( ""bsrsd07"" ) ! Dead ( ""bsrsd07"" ); condition creatures: bsrsd07 = Fuller [gender=MALE]",dialogue,,

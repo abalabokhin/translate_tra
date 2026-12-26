@@ -1,0 +1,13 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"The Old Hermit's Notebook
+
+I met an old woman in the library of the Old Temple island. She is looking for her notebook. It could be anywhere inside the temple complex or even outside.",@974,TRA:bst_setup.tra:@974,,,journal,player,,,,setup-bst.tp2:568; area scripts/bs0105.baf:38; area scripts/bs0200.baf:140; area scripts/gamebcs/bgt_ar0602.baf:236; dialog/z_old_temple_island_sidequests.d:23; dialog/z_old_temple_island_sidequests.d:56; dialog/z_old_temple_island_sidequests.d:78; dialog/z_old_temple_island_sidequests.d:91; dialog/z_old_temple_island_sidequests.d:100; dialog/z_old_temple_island_sidequests.d:126; dialog/z_old_temple_island_sidequests.d:132,,
+Player1,2,,"The Old Hermit's Notebook
+
+I found the Old Hermit's notebook. It was... on her desk...",@975,TRA:bst_setup.tra:@975,,,journal,player,,,,setup-bst.tp2:568; area scripts/bs0105.baf:8; area scripts/bs0105.baf:39; area scripts/bs0200.baf:141; area scripts/gamebcs/bgt_ar0602.baf:237; dialog/z_old_temple_island_sidequests.d:127; dialog/z_old_temple_island_sidequests.d:133,,
+Player1,3,,"The Old Hermit's Notebook
+
+I brought the old hermit her notebook. What I got was a smile and a promise about a favor.",@976,TRA:bst_setup.tra:@976,,,journal,player,,,,setup-bst.tp2:568; area scripts/gamebcs/bgt_ar0602.baf:238; dialog/z_old_temple_island_sidequests.d:128; dialog/z_old_temple_island_sidequests.d:134,,
+Player1,4,,"The Old Hermit's Notebook
+
+The Old Hermit doesn't need her notebook any more.",@100048,TRA:bst_setup.tra:@100048,,,journal,player,,,,area scripts/bs0105.baf:40; area scripts/gamebcs/bgt_ar0602.baf:239,,

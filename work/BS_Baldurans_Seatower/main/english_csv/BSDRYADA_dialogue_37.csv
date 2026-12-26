@@ -1,0 +1,4 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSDRYADA,bsdryada_0f5dd830::BSDRYADA:bienchen_SAY_0,,You went to so many places to get water for my tree. Your efforts are appreciated.,@5,TRA:bsdryada.tra:@5,,,
+BSDRYADA,bsdryada_0f5dd830::BSDRYADA:lens_gone_SAY_0,,I see you've already helped yourself to the item that I am here to grant you.,@0,TRA:bsdryada.tra:@0,,,
+BSDRYADA,bsdryada_0f5dd830::BSDRYADA:goodbye_SAY_0,bsdryada_0f5dd830::BSDRYADA:bienchen_SAY_0;bsdryada_0f5dd830::BSDRYADA:lens_gone_SAY_0,My presence here is no longer needed.,@4,TRA:bsdryada.tra:@4,,,

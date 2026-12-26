@@ -1,0 +1,24 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Paladin's Plate +2,@624,TRA:bst_setup.tra:@624,,,item_name,unknown,,bst/items/bsplat01.itm,NAME2,setup-bst.tp2:1119 SAY NAME2,,
+NARRATOR,2,,"This blessed suit of armor was created by the clergy of Lathander for the sole purpose of combating the constant threat of undead as well as fiendish monsters to Faerûn. It has had a great number of owners over the ages, most of whom lived short but exciting and action-filled lives.
+
+Armor Class: 1
+Special: +2 bonus vs. demonic and undead
+Weight: 25
+Requires: 12 Strength
+Only usable by: Good-aligned characters
+Not Usable By:
+ Bard
+ Druid
+ Mage
+ Thief",@625,TRA:bst_setup.tra:@625,,,item_description,unknown,,bst/items/bsplat01.itm,IDENTIFIED_DESC,setup-bst.tp2:1120 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"This blessed suit of armor was created by the clergy of Lathander for the sole purpose of combating the constant threat of undead as well as fiendish monsters to Faerûn. It has had a great number of owners over the ages, most of whom lived short but exciting and action-filled lives.
+
+Equipped abilities:
+– +2 bonus to Armor Class vs. demonic and undead creatures
+
+Armor Class: 1 (-2 vs. slashing)
+Requires:
+ 12 Strength
+
+Weight: 25",@625,TRA:bst_setup_ee.tra:@625,,,item_description,unknown,,bst/items/bsplat01.itm,IDENTIFIED_DESC,setup-bst.tp2:1120 SAY IDENTIFIED_DESC,,

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSMM001,z_quest_missingmonk_4017a3c6::BSMM001:beggar02_09_SAY_0,,What a shame to hear about Martina. I surely hope they'll get the bastard who did this!,@38,TRA:z_quest_missingmonk.tra:@38,,,"D entry conditions: GlobalGT ( ""bsMissingMonk"" , ""GLOBAL"" , 2 ) GlobalLT ( ""bsMissingMonk"" , ""GLOBAL"" , 5 ) GlobalLT ( ""bsAskedMM"" , ""MYAREA"" , 2 )",dialogue,MALE,

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSPRGRD2,bsprgrd1_3dfb9bb0::BSPRGRD2:bandit_dead_SAY_0,,"Did you kill the bandit? Listen, the commander gave you access to the prison, this doesn't mean you can go around threatening the prisoners' lives! I do wish you weren't down here, but there is nothing I can do against the commander's orders. Be done and be gone!",@33,TRA:bsprgrd1.tra:@33,,,

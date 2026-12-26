@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSTQ006,z_quest_rabbits_and_nabassus_fab5e22b::BSTQ006:guest_SAY_0,,Rats! There are rats everywhere! I swear I saw rats running around above. This is so filthy!,@20,TRA:z_quest_rabbits_and_nabassus.tra:@20,,,"D entry conditions: AreaCheck ( ""bs1011"" )",dialogue,FEMALE,

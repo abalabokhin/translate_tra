@@ -1,0 +1,208 @@
+16 Эйрард|Commander of Balduran's Seatower
+17 Азала|Innkeeper's daughter, named Azala in dialogue but Alaza on the name label
+19 Альдаберт|Head of the Dlusker family
+24 Альгин|Mage known as the Mad
+28 Альмиран|The mage whose scroll is sought
+31 Аммариндар|Dwarven realm mentioned in the weapon description
+52 Азала|Innkeeper's daughter. Dialogue spelling of the name on the Alaza label
+55 Бальдуин|Author of the love letters to Ivonne
+70 Барни|Helps at the inn
+82 Бетси|Azala's pet rat, female in the story|bg1@19518
+96 Болтун|Male beggar at the shrine
+102 Брюс|Flaming Fist contact in the palace
+103 Бридв|Chief winch operator
+121 Карлоан|Speaker who calls himself Carloan Noname
+130 Симмон|Person replaced by a doppelganger
+178 Дидди|Female castaway whose dagger went missing
+182 Дласкер|Patriar family of Lord Aldabert II
+188 Дорна|Mother of the children at the tower
+189 Дорсей|Captain held in the prison
+192 Драконье озеро|Lake in the account of Cormyr
+203 Дангарт|Captain of the Seatower guard
+209 Эдгар|Smuggler working with Holger
+242 Бесогон|Named weapon forged by the dwarves of Ammarindar
+256 Фомтард|Male castaway who opposes Hegomee
+263 Фрохлто|Sahuagin baron
+268 Гаралт|Armorer at the Seatower
+271 Геррит|Brother of Muck and Fuller
+272 Корнишон|Nickname used as a creature name
+273 Грумшртл|Sahuagin baron
+293 Гондолейни|Female prisoner
+303 Гуоремор|Abbot of the monastery of Ilmater
+307 Полупращник|Halfling who makes slings, a pun on his race and craft
+318 Хегоми|Leader of the castaways
+339 Хольгер|Leader of the smuggling operation
+349 Яховас|Former lover of Umberlee whose tooth is the sacred relic
+358 Ильксигантль|Female sahuagin priestess
+371 Ивонна|Recipient and author of the love letters
+373 Джай|Male tower guard
+377 Джоффри|Child who died of measles
+379 Хуан|Smuggler
+389 Клаус|Boy at the Seatower
+406 Ленард|Tower guard involved in the missing monk quest
+407 Леонхард|Male slave trader known as the Fierce
+412 Лайм|Male beggar who receives alms
+413 Лиммон|Female sergeant of the Flaming Fist
+432 Маластэр|Family name of Timothy and Lady Malastair
+439 Маннуф|Male character at the Seatower
+441 Марго|Woman mentioned in the handwritten note about the treasure
+442 Мартина|Missing female monk of Ilmater
+448 Мата|Fletcher at the Seatower
+452 Мелли|Girl who lost her necklace
+465 Мурка|Female cat at the monastery of Ilmater
+468 Моллагер|Male priest of Valkur stranded on the island
+479 Мак|Personal name of a male character, brother of Fuller and Gerrit
+482 Мюриаль|High priestess of Umberlee
+491 Наториэль|Male character at the Seatower
+561 Портир|Patriar family of Baldur's Gate
+577 Пурскал|Place mentioned when discussing bows and arrows
+578 Пуруг|Pet squirrel of the pirate mage
+595 Риллин|Patriar family of Baldur's Gate
+605 Рорин|Innkeeper at the Seatower
+667 Шизелл|Mage and proprietor of the magic shop
+669 Шак|Male tower guard
+675 Сильвия|Woman named in the family story
+696 Саутер|Surname of Mrs. Souter
+705 Спрингфолл|Surname of the noblewoman
+719 сут|Hardwood used for crafting weapons, lowercase in prose
+743 Телмов|Sergeant in the guard
+795 Теом|Old hermit on the island
+800 Тиллертёрн|Patriar family of Baldur's Gate
+802 Тимоти|Young member of the Malastair family
+847 Вантампур|Patriar family of Baldur's Gate
+850 Велталар|Capital of Aglarond as given in the library book
+7 аббат Гуоремор|Head of Ilmater's monastery
+26 Альгин Безумный|Epithet of the wizard
+29 Свиток Альмирана|Quest scroll
+63 Морская Башня Балдурана|District and fortress, same place as Seatower of Balduran
+64 трактир «Морская Башня Балдурана»|Inn inside the fortress
+65 Серебряная вилка Балдурана|Silver relic found by the hermit
+66 Башня Балдурана|Short form of the landmark name
+71 барон Фрохлто|One of the sahuagin barons
+72 барон Грумшртл|One of the sahuagin barons
+91 Чёрная линза|Optical component of the tower mechanism
+99 Книга планов|Book describing the planes of existence
+122 Карлоан Безымянный|Made-up name in the riddle about a liar
+124 Цепная башня|Tower by the great chain
+126 Башня Чионтара|Tower named for the river Chionthar
+147 Кухарка|Nickname used for the woman in the kitchen
+156 Плачущий Бог|Title of Ilmater|bg1@5711
+183 квартал Доков|Port district|bg2ee@18372
+190 Башня Драдила|Tower referred to in the list of places
+191 Драконья башня|One of the towers of the fortress
+193 Драконья башня|Map label, joined spelling of Dragon Tower
+217 таверна «Эльфийская Песня»|Tavern in Baldur's Gate|bg1@11674
+225 Чёрная жемчужина в раковине|Black pearl in its shell
+266 Библиотека будущих воспоминаний|Magical library
+291 Эль «Золотой дракон»|Named drink at the inn
+304 род Гутмир|Patriar family, name of the family on a tomb
+310 Зал будущих воспоминаний|Magical hall in the library
+311 Залы будущих воспоминаний|Magical location, also mentioned in reversed speech
+314 Портовая башня|Fortification by the harbor
+324 Шлем и Плащ|Inn in Baldur's Gate|bg1@11672
+350 Зуб Яховаса|Holy tooth sought on Old Temple Island
+351 Зуб Яховаса|Alternate possessive spelling of the holy relic
+357 ильматерец|Follower of Ilmater, adapt for gender and number
+386 королевские слёзы|Gemstones mentioned in the smuggling quest
+437 манип|Flaming Fist rank corresponding to sergeant
+438 манип Лиммон|Female sergeant of the Flaming Fist
+459 Порошок мимика|Quest item derived from a mimic
+466 Благосклонность Мурки|Reward from the monastery cat
+467 Гнев Мурки|Effect caused by angering the monastery cat
+472 Лунный огонь|Enchanted ammunition dedicated to Selûne
+494 Ночные Маски|Thieves' organization in the smuggling plot|bg1@7026
+497 Безымянный|Fictitious surname used in the liar's riddle
+511 Остров Старого храма|Island where the castaways are stranded
+524 Наша Серебряная Дева|Epithet of Selûne|sod@59124
+531 патриар|Member of an old noble family of Baldur's Gate
+609 Священный зуб|Alternate name of the Tooth of Iakhovas
+625 Морская пещера|Location off the coast by the tower
+639 трактир «Морская Башня»|Inn at the fortress
+640 остров Морской Башни|Island on which the fortress stands
+642 Морская Башня Балдурана|Landmark and city district|bg1@18824
+643 тюрьма Морской Башни|Prison inside the fortress
+664 Владыка акул|Divine title used in the sahuagin story
+665 род Расколотого Щита|Patriar family named on a tomb
+673 Серебряная вилка Балдурана|Unique relic also called Balduran's Silver Fork
+720 Копьё из сута|Weapon made from suth timber
+721 Посох из сута|Weapon made from suth timber
+722 Древесина сута|Hard timber used to craft weapons
+809 Зуб Яховаса|Sacred relic of the sahuagin
+822 Башня Предателя|One of the towers of the fortress
+865 Королева Вод|Title of Umberlee|bg1@14977
+10 Абейр-Торил|World also known as Toril|bg1@2516
+18 Альберт|Personal name|bg1@304
+33 амнский|From Amn, use a noun for an inhabitant when appropriate|bg1@9447
+86 Бифф|Biff the Understudy, substitute actor|bg1@11662
+88 Королева-Стерва|Derogatory title of Umberlee|bg1@1398
+97 Бу|Minsc's hamster|bg1@18275
+125 Чессента|Realm on the Sea of Fallen Stars|iwdee@3323
+140 Облачные Вершины|Mountain range south of Nashkel|bg1@16557
+148 Медная корона|Inn in Athkatla|bg2ee@33291
+159 Долины|The Dalelands|bg1@13110
+201 герцог Эльтан|One of the Grand Dukes of Baldur's Gate|bg1@12246
+210 Эдвин|Male Thayan mage|bg1@271
+231 Фаэрун|Accented spelling of Faerun|bg1@4523
+251 наёмник Пламенного Кулака|Member of the Flaming Fist|bg1@9443
+264 Фуллер|Personal name, in this mod the brother of Muck and Gerrit|bg1@16180
+294 Великие Герцоги|Rulers of Baldur's Gate|bg1@7532
+298 Амулет из зеленчака|Magic item|bg1@22138
+321 Крепость Адских Врат|Fortress in the North|bg1@7316
+332 Хестер|Personal name in the family encounter|sod@58259
+378 таверна Джопалина|Tavern in the docks|bg1@20640
+383 король Иксилтетокаль|Sahuagin monarch|bg2ee@46504
+429 Тусклый Фонарь|Ship used as a tavern in Baldur's Gate|bg1@14976
+440 Шагающие горы|Mountain range|bg2ee@70662
+481 мулхорандский|Of Mulhorand|iwd2@32769
+487 карнавал в Нашкеле|Fair outside Nashkel|bg1@15710
+490 Шахты Нашкеля|Mine complex near Nashkel|bg1@19729
+548 Флегетос|Layer of the Nine Hells|sod@34037
+617 Скар|Flaming Fist commander|bg1@12262
+657 Селуна|Moon goddess, spelling variant of Selune|bg1@22634
+661 Шар|Goddess of darkness|bg1@28913
+662 Шар-Тил|Female companion|bg1@269
+717 Стикс|River of the Lower Planes|sod@34020
+726 Шазз Там|Red Wizard of Thay|bg2ee@91761
+797 Три Старых Бочонка|Inn in Baldur's Gate|bg1@11673
+801 Смутное Время|Historical event on Toril|bg1@30735
+828 Ульф|Male character in the catacombs|bg1@22042
+849 Велен|Port of Tethyr|bg1@27599
+878 Лес Острых Зубов|Forest near Baldur's Gate|bg1@14946
+885 Перекрёсток Змия|Bridge leading to Baldur's Gate|bg1@11765
+34 Амнский горький ликёр|Named drink
+54 Балдуран|Source typo for Balduran in the line about his boots
+62 Сапоги Балдурана|Quest relic also called Boots of Balduran
+100 Сапоги Балдурана|Quest relic also called Balduran's Boots
+139 Облачные Вершины|Short form of Cloudpeak Mountains|bg1@16557
+149 кормирцы|People of Cormyr
+216 Стихийный План Огня|Home plane of fire elementals|bg1@26616
+274 Пояс рока|Unique belt
+309 Эль Полупращника|Journal title about the halfling's drink
+315 старший смотритель лебёдки Бридв|Winch operator who needs lubricant
+340 медовая коврижка|Food requested by a child
+375 джаамдатский|Historical culture in the library book
+391 архипелаг Коринн|Islands near the Moonshaes
+393 куо-тоа|Source variant of kuo-toa, a fishlike humanoid
+434 Малболг|Layer of the Nine Hells
+446 мастер Ашер|Tailor, proper name on his shop
+456 Мефистар|City in the Nine Hells
+474 моря Муншаев|Waters around the Moonshae Isles
+582 храм Королевы|Temple of Umberlee
+620 морские дьяволы|Byname of the sahuagin|sod@42846
+621 Море Муншаев|Sea near the Moonshae Isles
+663 Отец акул|Title of Sekolah
+670 Серебряный дротик Селуны|Blessed weapon
+671 Серебряный цеп Селуны|Blessed weapon
+674 Серебряная сфера иоун|Magic stone
+716 Стигия|Layer of the Nine Hells
+734 талфирский|Cultural adjective in a history book
+744 Храмовый остров|Island of the ruined temple
+755 Королева-Стерва|Epithet of Umberlee|bg1@1398
+335 Высокая Топь|Region of Faerûn|bg1@7303
+891 молодой лорд Дласкер|Young member of the Dlusker family
+305 Халбаззер|Misspelling of Halbazzer Drin, wizard at Sorcerous Sundries
+733 Яховас|Typo for Iakhovas in the priestess's reference to the Holy Tooth
+109 Поймать кроликов|Journal title
+401 Ларс|Orphan boy who gives the protagonist a drawing
+495 Ночные Тени|Intentionally false name in the smugglers' dialogue, keep distinct from Night Masks
+794 городская стража|City law enforcement, distinct from the Flaming Fist

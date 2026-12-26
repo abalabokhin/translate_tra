@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSLAV01,z_quest_slavers_0957ff56::BSSLAV01:welcome_SAY_0,,"Welcome, welcome dear guests—Leonhard's my name, Leonhard 'the Fierce', as they like to call me. I organize excursions into the *wild*... Nothing dangerous for our customers, of course. Unfortunately, I am fully booked. So, unless you have a voucher, I am very sorry to say that you'll have to wait until the next round, when the new tours are being planned.",@1,TRA:z_quest_slavers.tra:@1,,,

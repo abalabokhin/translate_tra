@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,l1,,Ahhh!... Uhhhh—uh,@9314,TRA:bst_setup.tra:@9314,,,baf_dialogue,player,Player1,,,"area scripts/bs0138t2.baf:10; block 1, RESPONSE #100; conditions: True ( ); action: DisplayStringHead; actions: CutSceneId, SetGlobal, SetGlobal, DisplayStringHead, FadeToColor, Wait, LeaveAreaLUAPanic, ActionOverride, LeaveAreaLUA, FadeFromColor, EndCutSceneMode",,

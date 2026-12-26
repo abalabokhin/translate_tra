@@ -1,0 +1,15 @@
+IF
+	Range([PC],20)
+	!StateCheck(Myself,CD_STATE_NOTVALID)
+THEN
+	RESPONSE #100
+		StartDialogNoSet([PC])
+END
+
+
+IF
+	!Range([PC],20)
+THEN
+	RESPONSE #100
+		DestroySelf()
+END

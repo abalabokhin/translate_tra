@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSPIRATE,z_old_temple_island_sidequests_5cd356ec::BSPIRATE:pirate_01_SAY_0,,What a godsforsaken island.,@175,TRA:z_old_temple_island_sidequests.tra:@175,,,

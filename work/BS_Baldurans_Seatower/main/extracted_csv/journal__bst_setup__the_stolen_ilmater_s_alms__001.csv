@@ -1,0 +1,10 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"The Stolen Ilmater's Alms
+
+I found the trunk with the stolen gold. I could return it to the abbot of the Ilmater monastery in the Seatower, if I want to.",@750,TRA:bst_setup.tra:@750,,,journal,player,,,,setup-bst.tp2:518; area scripts/gamebcs/bgt_ar0602.baf:21; area scripts/ys0124.baf:18; area scripts/ys0124.baf:30; dialog/bssatos.d:332; dialog/bssatos.d:406,,
+Player1,2,,"The Stolen Ilmater's Alms
+
+I returned what was left of the stolen gold to the monastery. The abbot offered to heal me once completely without asking for payment. Depending on when I call on this offer, this could be a very generous reward.",@751,TRA:bst_setup.tra:@751,,,journal,player,,,,setup-bst.tp2:518; area scripts/gamebcs/bgt_ar0602.baf:22; dialog/bssatos.d:406,,
+Player1,3,,"The Stolen Ilmater's Alms
+
+I decided to keep the stolen gold.",@752,TRA:bst_setup.tra:@752,,,journal,player,,,,setup-bst.tp2:518; area scripts/gamebcs/bgt_ar0602.baf:23; dialog/bssatos.d:332,,

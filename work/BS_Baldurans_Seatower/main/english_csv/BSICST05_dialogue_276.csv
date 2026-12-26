@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSICST05,z_old_temple_island_sidequests_5cd356ec::BSICST05:enough_water_SAY_0,,"And with that, I have my needed 10 bottles. Thank you so much. I'll still take any water you'll bring, but for now, we have enough so no one has to go thirsty.",@360,TRA:z_old_temple_island_sidequests.tra:@360,,,

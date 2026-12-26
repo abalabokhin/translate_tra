@@ -1,0 +1,12 @@
+// Fade to black
+
+IF
+    True()
+THEN
+    RESPONSE #100
+        CutSceneId(Player1)
+        Wait(15)
+        GiveItemCreate("bsdrwate",Player1,0,0,0)
+        ActionOverride("bsidrips",StartDialogueNoSet(Player1))
+        EndCutSceneMode()
+END 

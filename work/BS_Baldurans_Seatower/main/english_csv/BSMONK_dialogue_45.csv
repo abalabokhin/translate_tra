@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSMONK,bsmonk_d6b9359f::BSMONK:7_SAY_0,,A soldier killing a monk! Whoever heard of such a thing?!,@3657,TRA:bst_setup.tra:@3657,,,

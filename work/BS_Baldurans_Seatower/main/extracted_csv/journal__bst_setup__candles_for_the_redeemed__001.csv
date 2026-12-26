@@ -1,0 +1,11 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Candles for the Redeemed
+
+The pirates who were cursed into lacedons and are now at the bottom of the stairs leading to the library would like to have some candles. They can be found in the crypt part of the lower temple ruins.
+They didn't ask me for fetching some, but it will take a while until they are recovered enough to go down there themselves.",@100035,TRA:bst_setup.tra:@100035,,,journal,player,,,,setup-bst.tp2:600; area scripts/bs0101.baf:216; area scripts/bs0200.baf:189; area scripts/gamebcs/bgt_ar0602.baf:329; dialog/z_old_temple_island_sidequests.d:1059; dialog/z_old_temple_island_sidequests.d:1079,,
+Player1,2,,"Candles for the Redeemed
+
+I brought the redeemed pirates a candle. Their smile upon receiving it lit up the room by itself.",@100036,TRA:bst_setup.tra:@100036,,,journal,player,,,,setup-bst.tp2:600; area scripts/gamebcs/bgt_ar0602.baf:330; dialog/z_old_temple_island_sidequests.d:1081,,
+Player1,3,,"Candles for the Redeemed
+
+With the redeemed pirate chief dead, I guess he doesn't have a need for a candle any more, either.",@100045,TRA:bst_setup.tra:@100045,,,journal,player,,,,setup-bst.tp2:600; area scripts/bs0101.baf:217; area scripts/gamebcs/bgt_ar0602.baf:331,,

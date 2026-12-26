@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSSTGC,bsstgc_9ce151af::BSSTGC:reward_smugglers_SAY_0,,"Ah, <CHARNAME>. The raid went smoothly. We gained a very fine ship with a lot of illegal wares. This was only possible due to your help. Take this as a reward and a token of our appreciation.",@2722,TRA:bst_setup.tra:@2722,,,"D entry conditions: Global ( ""bs_ReportSmugglersToSeatower"" , ""GLOBAL"" , 10 )",dialogue,MALE,

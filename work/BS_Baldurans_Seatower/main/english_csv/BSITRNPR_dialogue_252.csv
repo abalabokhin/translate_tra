@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSITRNPR,z_old_temple_island_sidequests_5cd356ec::BSITRNPR:priest_blessing_done_SAY_0,,"It is done. The lacedons are no more, the cursed people are free at last. I blessed the boulder, knocked sand off and applied it to the poor souls. We did a good deed today, my friend. We defied the odds. Valkur will be pleased!",@184,TRA:z_old_temple_island_sidequests.tra:@184,,,

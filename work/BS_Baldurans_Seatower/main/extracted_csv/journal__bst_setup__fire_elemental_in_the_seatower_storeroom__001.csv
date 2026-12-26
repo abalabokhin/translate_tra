@@ -1,0 +1,34 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Fire Elemental in the Seatower Storeroom
+
+There is a fire elemental in the storeroom adjacent to the Seatower kitchen. The cook unlocked the door so I can take care of it—somehow.",@901,TRA:bst_setup.tra:@901,,,journal,player,,,,setup-bst.tp2:556; area scripts/bs1000t3.baf:29; area scripts/gamebcs/baldur.baf:70; area scripts/gamebcs/bgt_ar0602.baf:168; area scripts/ys0112.baf:47; dialog/bsstgc.d:170; dialog/ysmcook1.d:231; dialog/z_well_encounter.d:35,,
+Player1,2,,"Fire Elemental in the Seatower Storeroom
+
+I put the fire elemental into the huge beacon flame. It should be able to return to its home plane now.",@902,TRA:bst_setup.tra:@902,,,journal,player,,,,setup-bst.tp2:556; area scripts/bs1000t3.baf:34; area scripts/gamebcs/bgt_ar0602.baf:169,,
+Player1,3,,"Fire Elemental in the Seatower Storeroom
+
+I killed the fire elemental by drowning it in the tower well.",@903,TRA:bst_setup.tra:@903,,,journal,player,,,,setup-bst.tp2:556; area scripts/gamebcs/bgt_ar0602.baf:170; dialog/z_well_encounter.d:41,,
+Player1,4,,"Fire Elemental in the Seatower Storeroom
+
+The Tower Beacon guard implied the solution to put the fire elemental into the beacon flame on top of the tower—if we manage to find a container that will hold it during transport.",@904,TRA:bst_setup.tra:@904,,,journal,player,,,,setup-bst.tp2:556; area scripts/bs1000t3.baf:30; area scripts/gamebcs/baldur.baf:71; area scripts/gamebcs/bgt_ar0602.baf:171; area scripts/ys0112.baf:48; dialog/bsstgc.d:171; dialog/z_well_encounter.d:36; dialog/zz_quest_fireelemental.d:71,,
+Player1,5,,"Fire Elemental in the Seatower Storeroom
+
+I killed the fire elemental.",@905,TRA:bst_setup.tra:@905,,,journal,player,,,,setup-bst.tp2:556; area scripts/gamebcs/bgt_ar0602.baf:172; area scripts/ys0112.baf:51,,
+Player1,6,,"Fire Elemental in the Seatower Storeroom
+
+Master Shizell, the Tower Mage, suggested the fire elemental could be put back into a fire where it would return to its home plane instead of fighting it.",@906,TRA:bst_setup.tra:@906,,,journal,player,,,,setup-bst.tp2:556; area scripts/bs1000t3.baf:31; area scripts/gamebcs/baldur.baf:72; area scripts/gamebcs/bgt_ar0602.baf:173; area scripts/ys0112.baf:49; dialog/bsstgc.d:172; dialog/bsstgc.d:173; dialog/bstrmage.d:143; dialog/z_well_encounter.d:37,,
+Player1,7,,"Fire Elemental in the Seatower Storeroom
+
+The Seatower Guard took care of the fire elemental in the storeroom.",@907,TRA:bst_setup.tra:@907,,,journal,player,,,,setup-bst.tp2:556; area scripts/gamebcs/bgt_ar0602.baf:174; dialog/bsstgc.d:176,,
+Player1,8,,"Fire Elemental in the Seatower Storeroom
+
+The Seatower fletcher will coat the barrel if I bring her a potion of fire resistance.",@908,TRA:bst_setup.tra:@908,,,journal,player,,,,setup-bst.tp2:556; area scripts/gamebcs/bgt_ar0602.baf:175; dialog/ysfltchr.d:244; dialog/ysfltchr.d:255,,
+Player1,9,,"Fire Elemental in the Seatower Storeroom
+
+The barrel is fireproof now and should hold the fire elemental for at least a day.",@909,TRA:bst_setup.tra:@909,,,journal,player,,,,setup-bst.tp2:556; dialog/ysfltchr.d:245; dialog/zz_quest_fireelemental.d:18,,
+Player1,10,,"Fire Elemental in the Seatower Storeroom
+
+I trapped the fire elemental inside the fireproof barrel. I should decide what to do with it soon, as the barrel will not hold it forever.",@910,TRA:bst_setup.tra:@910,,,journal,player,,,,setup-bst.tp2:556; area scripts/bs1000t3.baf:32; area scripts/gamebcs/baldur.baf:73; area scripts/gamebcs/bgt_ar0602.baf:176; area scripts/ys0112.baf:50; dialog/bsstgc.d:174; dialog/z_well_encounter.d:38; dialog/zz_quest_fireelemental.d:20,,
+Player1,11,,"Fire Elemental in the Seatower Storeroom
+
+I waited too long and the barrel broke. I had to kill the fire elemental.",@911,TRA:bst_setup.tra:@911,,,journal,player,,,,setup-bst.tp2:556; area scripts/gamebcs/baldur.baf:74; area scripts/gamebcs/bgt_ar0602.baf:177,,

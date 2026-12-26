@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+YSBLKSMT,ysblksmt_dc76ad91::YSBLKSMT:umber_plate_done_SAY_0,,"I finished the armor. Here you are! It's a fine piece, if I may say so. By the way, Master Shizell was expressing interest in working with such a fresh armor, too. He seems a little addleheaded, but he knows his way around with magic. You might be able to get yourself a nifty enchantment if you ask him.",@1980,TRA:bst_setup.tra:@1980,,,

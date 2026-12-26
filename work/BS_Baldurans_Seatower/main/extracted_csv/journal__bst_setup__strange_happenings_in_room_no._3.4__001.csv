@@ -1,0 +1,17 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Strange Happenings in Room No. 3.4
+
+A rather upset inn guest talked about rats running all over the third floor of the Seatower. If I know one thing about rats, finding them on the third floor and not in the cellar would be unusual.",@785,TRA:bst_setup.tra:@785,,,journal,player,,,,setup-bst.tp2:530; area scripts/gamebcs/bgt_ar0602.baf:45; dialog/z_quest_rabbits_and_nabassus.d:70; dialog/z_quest_rabbits_and_nabassus.d:100,,
+Player1,2,,"Strange Happenings in Room No. 3.4
+
+Now I have been warned not to open a door to a room on the third floor of the Seatower. The question is: Do I heed the warning, or am I even more tempted to have a look?...",@786,TRA:bst_setup.tra:@786,,,journal,player,,,,setup-bst.tp2:530; area scripts/gamebcs/bgt_ar0602.baf:46; dialog/z_quest_rabbits_and_nabassus.d:80; dialog/z_quest_rabbits_and_nabassus.d:101,,
+Player1,3,,"Strange Happenings in Room No. 3.4
+
+Er, all right. Apparently, a mage conjured rabbits inside the room on the third floor of the Seatower. Why he would do that is still a mystery, though. He got thrown out of the inn by the staff. Something tells me this is not over yet, that man seemed so desperate. I don't expect him to be any kind of threat, though, looking at all the white, fluffy rabbits running around...
+I can also only assume that the rabbits were the ""rats"" the other guest believed to have spotted.",@787,TRA:bst_setup.tra:@787,,,journal,player,,,,setup-bst.tp2:530; area scripts/gamebcs/bgt_ar0602.baf:47; dialog/z_quest_rabbits_and_nabassus.d:101; dialog/z_quest_rabbits_and_nabassus.d:120; dialog/z_quest_rabbits_and_nabassus.d:199; dialog/z_quest_rabbits_and_nabassus.d:206,,
+Player1,4,,"Strange Happenings in Room No. 3.4
+
+That mad mage is still on the Seatower grounds... waiting to show me what he can conjure now. Why is it always me?...",@788,TRA:bst_setup.tra:@788,,,journal,player,,,,setup-bst.tp2:530; area scripts/gamebcs/bgt_ar0602.baf:48; dialog/z_quest_rabbits_and_nabassus.d:120; dialog/z_quest_rabbits_and_nabassus.d:200; dialog/z_quest_rabbits_and_nabassus.d:207,,
+Player1,5,,"Strange Happenings in Room No. 3.4
+
+The mage Klaus found a new home in the Ilmater monastery on the Seatower grounds. The monks took pity on him after he conjured a vampiric rabbit to help his friend.",@789,TRA:bst_setup.tra:@789,,,journal,player,,,,setup-bst.tp2:530; area scripts/gamebcs/bgt_ar0602.baf:49; dialog/z_quest_rabbits_and_nabassus.d:201; dialog/z_quest_rabbits_and_nabassus.d:208,,

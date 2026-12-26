@@ -1,0 +1,4 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+PLAYER,z_quest_smugglers_8ab4cc1b::SCAR:14_REPLY_586,,I would like to report a smuggler organization from Amn operating in Baldur's Gate.,@642,TRA:z_quest_smugglers.tra:@642,,,
+PLAYER,z_quest_smugglers_8ab4cc1b::SCAR:14_REPLY_587,,I would like to report a smuggler organization from Amn operating in Baldur's Gate.,@642,TRA:z_quest_smugglers.tra:@642,,,
+SCAR,z_quest_smugglers_8ab4cc1b::SCAR:report_smuggler_14_SAY_0,z_quest_smugglers_8ab4cc1b::SCAR:14_REPLY_586;z_quest_smugglers_8ab4cc1b::SCAR:14_REPLY_587,Please report this detail to Manip Limmon. You should find her in the headquarters. I am eager to hear about your achievements.,@645,TRA:z_quest_smugglers.tra:@645,,,

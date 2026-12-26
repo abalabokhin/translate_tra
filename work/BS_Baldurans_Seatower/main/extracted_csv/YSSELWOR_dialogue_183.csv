@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSSELWOR,ysselwor_6577f9c9::YSSELWOR:11_SAY_0,,"All these strange goings-on! They frighten me, they do. I get comfort from praying to Selûne.",@1064,TRA:bst_setup.tra:@1064,,,"D entry conditions: RandomNum ( 5 , 2 )",dialogue,FEMALE,

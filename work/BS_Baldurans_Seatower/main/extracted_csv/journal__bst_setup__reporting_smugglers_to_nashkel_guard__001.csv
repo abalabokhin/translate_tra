@@ -1,0 +1,57 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Reporting Smugglers to Nashkel Guard
+
+There is a Sergeant Telmov in front of the Nashkel Garrison who would be interested in information on smugglers, if I'll encounter any at some point.",@100112,TRA:bst_setup.tra:@100112,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/ar4900.baf:88; area scripts/gamebcs/bgt_ar0602.baf:379; cre scripts/bssmgl02.baf:65; dialog/z_quest_smugglers.d:2152; dialog/z_quest_smugglers.d:1402; dialog/z_quest_smugglers.d:2159; dialog/z_quest_smugglers.d:2263; dialog/z_quest_smugglers.d:2303; dialog/z_quest_smugglers.d:2403; dialog/z_quest_smugglers.d:2503; dialog/z_quest_smugglers.d:2505; dialog/z_quest_smugglers.d:2543; dialog/z_quest_smugglers.d:2571,,
+Player1,2,,"Reporting Smugglers to Nashkel Guard
+
+I told the Nashkel Guard about the meeting place of the smugglers, so they can take care of their illegal activities.",@100113,TRA:bst_setup.tra:@100113,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/bgt_ar0602.baf:380; dialog/z_quest_smugglers.d:2556,,
+Player1,3,,"Reporting Smugglers to Nashkel Guard
+
+Praised be my irresistible charms. I received an official document from the Nashkel Guard stating that I am a collaborator working for them in smuggling affairs. Used right, this is a powerful document.",@100114,TRA:bst_setup.tra:@100114,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/ar4900.baf:89; area scripts/gamebcs/bgt_ar0602.baf:381; cre scripts/bssmgl02.baf:66; cre scripts/bssmgl14.baf:10; dialog/z_quest_smugglers.d:2644,,
+Player1,4,,"Reporting Smugglers to Nashkel Guard
+
+I warned Sergeant Telmov that the box was empty and he called off the mission. That would have been a fiasco!",@100115,TRA:bst_setup.tra:@100115,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/bgt_ar0602.baf:382; dialog/z_quest_smugglers.d:2455; dialog/z_quest_smugglers.d:2160; dialog/z_quest_smugglers.d:2201; dialog/z_quest_smugglers.d:2264; dialog/z_quest_smugglers.d:2356; dialog/z_quest_smugglers.d:2364; dialog/z_quest_smugglers.d:2404; dialog/z_quest_smugglers.d:2544; dialog/z_quest_smugglers.d:2572,,
+Player1,5,,"Reporting Smugglers to Nashkel Guard
+
+What a failure! I sold Holger the smuggler head out to the Nashkel Guard, but there weren't any compromising goods, so the whole thing blew up in our faces.",@100116,TRA:bst_setup.tra:@100116,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/bgt_ar0602.baf:383; dialog/z_quest_smugglers.d:917,,
+Player1,6,,"Reporting Smugglers to Nashkel Guard
+
+The big ""Black Lotus box to draw out the Night Masks"" is empty! I should report back to Sergeant Telmov so he is warned that ""busting"" Holger with this will not work!",@100117,TRA:bst_setup.tra:@100117,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/bgt_ar0602.baf:384; dialog/z_quest_smugglers.d:2047; dialog/z_quest_smugglers.d:2109; dialog/z_quest_smugglers.d:2120; dialog/z_quest_smugglers.d:2161; dialog/z_quest_smugglers.d:2191; dialog/z_quest_smugglers.d:2202; dialog/z_quest_smugglers.d:2265; dialog/z_quest_smugglers.d:2405; dialog/z_quest_smugglers.d:2455; dialog/z_quest_smugglers.d:2545; dialog/z_quest_smugglers.d:2573,,
+Player1,7,,"Reporting Smugglers to Nashkel Guard
+
+The Nashkel Guard will bust the smugglers when I'll give the vial back to Holger.",@100118,TRA:bst_setup.tra:@100118,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/bgt_ar0602.baf:385; dialog/z_quest_smugglers.d:2374; dialog/z_quest_smugglers.d:2382; dialog/z_quest_smugglers.d:1403; dialog/z_quest_smugglers.d:2162; dialog/z_quest_smugglers.d:2266; dialog/z_quest_smugglers.d:2406; dialog/z_quest_smugglers.d:2546; dialog/z_quest_smugglers.d:2574,,
+Player1,8,,"Reporting Smugglers to Nashkel Guard
+
+Success! Holger the smuggler head was arrested by the Nashkel Guard. I guess the smugglers are out of business for a while. I should revisit Sergeant Telmov in front of the Nashkel Garrison soon and collect my reward.",@100119,TRA:bst_setup.tra:@100119,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/bgt_ar0602.baf:386; dialog/z_quest_smugglers.d:1404; dialog/z_quest_smugglers.d:2172,,
+Player1,9,,"Reporting Smugglers to Nashkel Guard
+
+Killing the soldiers was a mistake, the Nashkel Guard stopped collaborating with me with regard to the smugglers.",@100121,TRA:bst_setup.tra:@100121,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/bgt_ar0602.baf:387; dialog/z_quest_smugglers.d:2163,,
+Player1,10,,"Reporting Smugglers to Nashkel Guard
+
+I am working with the Nashkel Guard to take down the smugglers. For this, I should report to Sergeant Telmov anything that could be of use to catch the smugglers red-handed. He is in front of the Nashkel Garrison.",@100122,TRA:bst_setup.tra:@100122,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/bgt_ar0602.baf:388; dialog/z_quest_smugglers.d:2503; dialog/z_quest_smugglers.d:2267; dialog/z_quest_smugglers.d:2407; dialog/z_quest_smugglers.d:2547; dialog/z_quest_smugglers.d:2575,,
+Player1,11,,"Reporting Smugglers to Nashkel Guard
+
+Sergeant Telmov knows about the vial of fragrance from Baldur's Gate. I should tell the Nashkel Guard when I'm ready to give the vial back to Holger so the soldiers can be there to arrest the smugglers.",@100123,TRA:bst_setup.tra:@100123,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/bgt_ar0602.baf:389; dialog/z_quest_smugglers.d:2357; dialog/z_quest_smugglers.d:2206; dialog/z_quest_smugglers.d:2268; dialog/z_quest_smugglers.d:2373; dialog/z_quest_smugglers.d:2380; dialog/z_quest_smugglers.d:2396; dialog/z_quest_smugglers.d:2408; dialog/z_quest_smugglers.d:2548; dialog/z_quest_smugglers.d:2576,,
+Player1,12,,"Reporting Smugglers to Nashkel Guard
+
+I collected my reward for helping to stop the smuggler activities in Nashkel.",@100124,TRA:bst_setup.tra:@100124,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/bgt_ar0602.baf:390; dialog/z_quest_smugglers.d:2172,,
+Player1,13,,"Reporting Smugglers to Nashkel Guard
+
+Sergeant Telmov knows about the big box of supposedly Black Lotus I am carrying around to attract Night Masks. The Nashkel Guard will bust the smugglers when I'll give the box back to Holger.",@100125,TRA:bst_setup.tra:@100125,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/bgt_ar0602.baf:391; dialog/z_quest_smugglers.d:2180; dialog/z_quest_smugglers.d:2443; dialog/z_quest_smugglers.d:2269; dialog/z_quest_smugglers.d:2409; dialog/z_quest_smugglers.d:2454; dialog/z_quest_smugglers.d:2549; dialog/z_quest_smugglers.d:2577,,
+Player1,14,,"Reporting Smugglers to Nashkel Guard
+
+My collaboration with the Nashkel Guard with regard to selling out the smugglers ended.",@100126,TRA:bst_setup.tra:@100126,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/bgt_ar0602.baf:392; dialog/z_quest_smugglers.d:2272,,
+Player1,15,,"Reporting Smugglers to Nashkel Guard
+
+I pretended to want to work with the Nashkel Guard to hunt down the smugglers. That can only be an advantage to avert suspicion from me—and also to influence what information the guard will receive.
+For actually reporting anything, I would have to talk to Sergeant Telmov. He is in front of the Nashkel Garrison.",@100127,TRA:bst_setup.tra:@100127,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/bgt_ar0602.baf:393; dialog/z_quest_smugglers.d:2303; dialog/z_quest_smugglers.d:2505; dialog/z_quest_smugglers.d:2270; dialog/z_quest_smugglers.d:2410; dialog/z_quest_smugglers.d:2550; dialog/z_quest_smugglers.d:2578,,
+Player1,16,,"Reporting Smugglers to Nashkel Guard
+
+I have the vial so the Nashkel Guard will be able to arrest the smugglers once Holger takes the smuggled ware back. Regardless of his—understandable—mistrust at the beginning, I managed to convince Captain Dungarth from my honest intentions. This is a real success for the plan of catching the smugglers.
+I should not forget to inform Sergeant Telmov at the Nashkel barracks before I bring back the vial of fragrance back to the smugglers.",@100131,TRA:bst_setup.tra:@100131,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/ar4900.baf:91; area scripts/gamebcs/bgt_ar0602.baf:394; cre scripts/bssmgl02.baf:68; dialog/bsstgc.d:377; dialog/z_quest_smugglers.d:2537,,
+Player1,17,,"Reporting Smugglers to Nashkel Guard
+
+I told the Nashkel Guard that the smugglers are gone.",@100142,TRA:bst_setup.tra:@100142,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/bgt_ar0602.baf:395; dialog/z_quest_smugglers.d:2414; dialog/z_quest_smugglers.d:2583,,
+Player1,18,,"Reporting Smugglers to Nashkel Guard
+
+I told Sergeant Telmov about the vial of fragrance from Baldur's Gate Holger wants me to retrieve. Now the Nashkel guard will wait until I'll tell them that I have it and am about to return it—meaning we should be safe from them as long as I *won't* tell them.",@100165,TRA:bst_setup.tra:@100165,,,journal,player,,,,setup-bst.tp2:618; area scripts/gamebcs/bgt_ar0602.baf:396; dialog/z_quest_smugglers.d:2365; dialog/z_quest_smugglers.d:2207; dialog/z_quest_smugglers.d:2271; dialog/z_quest_smugglers.d:2374; dialog/z_quest_smugglers.d:2381; dialog/z_quest_smugglers.d:2397; dialog/z_quest_smugglers.d:2411; dialog/z_quest_smugglers.d:2551; dialog/z_quest_smugglers.d:2579,,

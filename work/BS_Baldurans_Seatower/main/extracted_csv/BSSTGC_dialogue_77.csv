@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSSTGC,bsstgc_9ce151af::BSSTGC:give_back_fragrant_success_01_SAY_0,,Here it is. I thank you in the name of the Seatower Guard about the warning regarding smuggler activities. We take this very seriously and will investigate the matter also from our side. Good day to you.,@2768,TRA:bst_setup.tra:@2768,,,"D entry conditions: Global ( ""bsSmugglerQuest"" , ""GLOBAL"" , 15 )",dialogue,MALE,

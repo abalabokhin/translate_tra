@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+YSBSNBM1,ysbsnbm1_d0fd4177::YSBSNBM1:6_SAY_0,,"Out of the way, peasant!",@2065,TRA:bst_setup.tra:@2065,,,

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSBSNBM1,ysbsnbm1_d0fd4177::YSBSNBM1:5_SAY_0,,"If you push me one more time, I'll be forced to gut you just for the fun of it, so I will!",@2064,TRA:bst_setup.tra:@2064,,,"D entry conditions: RandomNum ( 10 , 5 )",dialogue,MALE,

@@ -1,0 +1,31 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Ring of Illusions,@626,TRA:bst_setup.tra:@626,,,item_name,unknown,,bst/items/bsring01.itm,NAME2,setup-bst.tp2:1124 SAY NAME2,,
+NARRATOR,2,,"This ring and about a handful others similar to it were some three hundred years ago by a gnome thief/illusionist whose identity has been lost to history. It can cast a number of illusion spells on the wearer on demand. Although anyone can use it, it's a favorite of thieves and wizards who seek to befuddle and mislead their enemies.
+
+STATISTICS:
+
+Special Abilities:
+  Blur once per day
+  Invisibility once per day
+  Mirror Image once per day
+Requires: 14 Intelligence",@627,TRA:bst_setup.tra:@627,,,item_description,unknown,,bst/items/bsring01.itm,IDENTIFIED_DESC,setup-bst.tp2:1125 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"This ring and about a handful others similar to it were some three hundred years ago by a gnome thief/illusionist whose identity has been lost to history. It can cast a number of illusion spells on the wearer on demand. Although anyone can use it, it's a favorite of thieves and wizards who seek to befuddle and mislead their enemies.
+
+STATISTICS:
+
+Charge abilities:
+– Blur once per day
+  Special: Armor Class bonus of +3 and +1 bonus to saving throws
+  Duration: 2 turns
+
+– Invisibility once per day
+  Duration: 24 hours
+
+– Mirror Image once per day
+  Special: Creates 5 illusory duplicates of the wearer
+  Duration: 13 rounds
+
+Requires:
+ 14 Intelligence
+
+Weight: 0",@627,TRA:bst_setup_ee.tra:@627,,,item_description,unknown,,bst/items/bsring01.itm,IDENTIFIED_DESC,setup-bst.tp2:1125 SAY IDENTIFIED_DESC,,

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSPRIS08,z_prisoners_6c32a37f::BSPRIS08:bodyguard_01_SAY_0,,This is close enough.,@201,TRA:z_prisoners.tra:@201,,,

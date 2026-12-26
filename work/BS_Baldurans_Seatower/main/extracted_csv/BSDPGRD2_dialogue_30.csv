@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSDPGRD2,bsdpgrd2_f4cf80ea::BSDPGRD2:1_SAY_0,,Everyone is in the barracksss... I wonder what for.,@10071,TRA:bst_setup.tra:@10071,,,"D entry conditions: ! PartyHasItem ( ""bsdopdr"" ) RandomNum ( 6 , 1 )",dialogue,MALE,

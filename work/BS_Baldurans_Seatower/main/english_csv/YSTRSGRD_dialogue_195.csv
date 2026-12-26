@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+YSTRSGRD,ystrsgrd_1d0fa5cf::YSTRSGRD:3_SAY_0,,"Move back to the other side of the table, please.",@1142,TRA:bst_setup.tra:@1142,,,

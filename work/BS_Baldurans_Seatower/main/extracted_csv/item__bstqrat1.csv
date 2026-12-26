@@ -1,0 +1,8 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Betsy the Rat,@535,TRA:bst_setup.tra:@535,,,item_name,unknown,,bst/items/bstqrat1.itm,NAME1; NAME2,setup-bst.tp2:803 SAY NAME1; setup-bst.tp2:804 SAY NAME2; setup-bst.tp2:809 SAY NAME1; setup-bst.tp2:810 SAY NAME2,Same physical TRA string; one translation must suit all these uses: NARRATOR [unknown]; item_name; setup-bst.tp2:803 SAY NAME1; setup-bst.tp2:804 SAY NAME2; setup-bst.tp2:809 SAY NAME1; setup-bst.tp2:810 SAY NAME2,
+NARRATOR,2,,"This is the rat you caught on the second floor of the Seatower Inn. It is unusually fat and has a tiny pink ribbon on its tail, with ""Betsy"" carefully written on it.
+The rat looks at you, but shows no intent to bite you.",@536,TRA:bst_setup.tra:@536,,,item_description,unknown,,bst/items/bstqrat1.itm,IDENTIFIED_DESC,setup-bst.tp2:805 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"This is the rat you caught on the second floor of the Seatower Inn. It is unusually fat and has a tiny pink ribbon on its tail, with ""Betsy"" carefully written on it.
+The rat looks at you, but shows no intent to bite you.
+
+Weight: 1",@536,TRA:bst_setup_ee.tra:@536,,,item_description,unknown,,bst/items/bstqrat1.itm,IDENTIFIED_DESC,setup-bst.tp2:805 SAY IDENTIFIED_DESC,,

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+YSBSNBM1,ysbsnbm1_d0fd4177::YSBSNBM1:2_SAY_0,,"No, no, go away! You just can't get the staff these days, can you?",@2061,TRA:bst_setup.tra:@2061,,,

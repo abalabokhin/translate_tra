@@ -1,0 +1,22 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Sealed Box,@540,TRA:bst_setup.tra:@540,,,item_name,unknown,,bst/items/bssmq002.itm,NAME1; NAME2,setup-bst.tp2:768 SAY NAME1; setup-bst.tp2:769 SAY NAME2,,
+NARRATOR,2,,"The box is light, and nothing moves inside when shaken.",@541,TRA:bst_setup.tra:@541,,,item_description,unknown,,bst/items/bssmq002.itm,IDENTIFIED_DESC,setup-bst.tp2:770 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,Big Box,@686,TRA:bst_setup.tra:@686,,,item_name,unknown,,bst/items/bssmq002.itm,NAME1; NAME2,setup-bst.tp2:775 SAY NAME1; setup-bst.tp2:776 SAY NAME2,,
+NARRATOR,4,,This is the crate the smuggler Edgar gave you. This should lure out the Night Masks who target the rival Black Lotus smuggling operation.,@687,TRA:bst_setup.tra:@687,,,item_description,unknown,,bst/items/bssmq002.itm,IDENTIFIED_DESC,setup-bst.tp2:777 SAY IDENTIFIED_DESC,,
+NARRATOR,5,,Small Valuable Box,@696,TRA:bst_setup.tra:@696,,,item_name,unknown,,bst/items/bssmq002.itm,NAME1; NAME2,setup-bst.tp2:796 SAY NAME1; setup-bst.tp2:797 SAY NAME2,,
+NARRATOR,6,,"This is the box Holger gave to you to hand to Bruce, a Flaming Fist in the palace.
+When you shake it, you can hear the clink of coins. You have the impression that the box itself is quite valuable, too.",@697,TRA:bst_setup.tra:@697,,,item_description,unknown,,bst/items/bssmq002.itm,IDENTIFIED_DESC,setup-bst.tp2:798 SAY IDENTIFIED_DESC,,
+NARRATOR,7,,"The box is light, and nothing moves inside when shaken.
+
+Weight: 0",@541,TRA:bst_setup_ee.tra:@541,,,item_description,unknown,,bst/items/bssmq002.itm,IDENTIFIED_DESC,setup-bst.tp2:770 SAY IDENTIFIED_DESC,,
+NARRATOR,8,,"This is the crate the smuggler Edgar gave you. This should lure out the Night Masks who target the rival Black Lotus smuggling operation.
+
+STATISTICS:
+
+Weight: 40",@687,TRA:bst_setup_ee.tra:@687,,,item_description,unknown,,bst/items/bssmq002.itm,IDENTIFIED_DESC,setup-bst.tp2:777 SAY IDENTIFIED_DESC,,
+NARRATOR,9,,"This is the box Holger gave to you to hand it to Bruce, a Flaming Fist in the palace.
+When you shake it, you can hear the clink of coins. You have the impression that the box itself is quite valuable, too.
+
+STATISTICS:
+
+Weight: 0",@697,TRA:bst_setup_ee.tra:@697,,,item_description,unknown,,bst/items/bssmq002.itm,IDENTIFIED_DESC,setup-bst.tp2:798 SAY IDENTIFIED_DESC,,

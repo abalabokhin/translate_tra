@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSBSNBM1,ysbsnbm1_d0fd4177::YSBSNBM1:1_SAY_0,,"The food here is very good—but then you wouldn't know that, would you? People like yourself would never be invited to a banquet here. Too far out of your social class, eh?",@2060,TRA:bst_setup.tra:@2060,,,"D entry conditions: RandomNum ( 10 , 1 )",dialogue,MALE,

@@ -1,0 +1,6 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Tankard for Halfslinger,@504,TRA:bst_setup.tra:@504,,,item_name,unknown,,override/ysalepot.itm,NAME2,tpa/create_items.tpa:150 SAY NAME2,,
+NARRATOR,2,,A tankard of Golden Dragon Ale brewed by the cook in Balduran's Seatower. You don't particularly want to remember what it cost you.,@505,TRA:bst_setup.tra:@505,,,item_description,unknown,,override/ysalepot.itm,IDENTIFIED_DESC,tpa/create_items.tpa:159 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"A tankard of Golden Dragon Ale brewed by the cook in Balduran's Seatower. You don't particularly want to remember what it cost you.
+
+Weight: 1",@505,TRA:bst_setup_ee.tra:@505,,,item_description,unknown,,override/ysalepot.itm,IDENTIFIED_DESC,tpa/create_items.tpa:159 SAY IDENTIFIED_DESC,,

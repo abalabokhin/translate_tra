@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSPIRATE,z_old_temple_island_sidequests_5cd356ec::BSPIRATE:pirate_01#2_SAY_0,,"I know what *I'll* do when we get off this island, that's for sure!",@176,TRA:z_old_temple_island_sidequests.tra:@176,,,"D entry conditions: RandomNum ( 4 , 2 )",dialogue,MALE,

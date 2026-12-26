@@ -1,0 +1,186 @@
+{
+  "source_files": 77,
+  "states": 2639,
+  "lines": 5471,
+  "groups": 525,
+  "cross_file_line_edges": 82,
+  "external_targets": [
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/bsalgune.d",
+      "state": "BSALGUNE:505_BLOCK_0_ELEMENT_0",
+      "target": "506",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/yshafslg.d",
+      "state": "YSHAFSLG:17_BLOCK_0_ELEMENT_0",
+      "target": "dwarf",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/yshafslg.d",
+      "state": "YSHAFSLG:17_BLOCK_0_ELEMENT_0",
+      "target": "18",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/yshafslg.d",
+      "state": "YSHAFSLG:17_BLOCK_0_ELEMENT_0",
+      "target": "20",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/yshafslg.d",
+      "state": "YSHAFSLG:12_BLOCK_0_ELEMENT_0",
+      "target": "13",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/yshafslg.d",
+      "state": "YSHAFSLG:12_BLOCK_0_ELEMENT_0",
+      "target": "BuyGoods",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/ysmcook1.d",
+      "state": "YSMCOOK1:dwarffun_BLOCK_7_ELEMENT_0",
+      "target": "dwarf_alestore",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/ysmcook1.d",
+      "state": "YSMCOOK1:dwarffun_BLOCK_7_ELEMENT_0",
+      "target": "dwarf_what",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/ysmcook1.d",
+      "state": "YSMCOOK1:dwarffun_BLOCK_7_ELEMENT_0",
+      "target": "10",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/ysmcook1.d",
+      "state": "YSMCOOK1:dwarffun_BLOCK_7_ELEMENT_0",
+      "target": "dwarffun_01",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/ysmcook1.d",
+      "state": "YSMCOOK1:dwarffun_BLOCK_7_ELEMENT_0",
+      "target": "dwarffun_02",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/ysmcook1.d",
+      "state": "YSMCOOK1:dwarffun_BLOCK_7_ELEMENT_0",
+      "target": "dwarffun_03",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/z_old_temple_island.d",
+      "state": "JALANT:tooth_gone",
+      "target": "16",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/z_old_temple_island.d",
+      "state": "TENYA2:only_tooth",
+      "target": "10",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/z_old_temple_island.d",
+      "state": "TENYA2:evidence",
+      "target": "10",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/z_old_temple_island.d",
+      "state": "TENYA2:evidence_01",
+      "target": "10",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/zz_quest_dark_power_catacombs.d",
+      "state": "BSRSD02:lady_10_BLOCK_1_ELEMENT_0",
+      "target": "lady_12",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/zz_quest_dark_power_catacombs.d",
+      "state": "BSRSD02:lady_10_BLOCK_1_ELEMENT_0",
+      "target": "lady_11",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/bstrcmdr.d",
+      "state": "BSTRCMDR:greeting_BLOCK_1_ELEMENT_0",
+      "target": "prisonpass",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/bstrcmdr.d",
+      "state": "BSTRCMDR:greeting_BLOCK_1_ELEMENT_0",
+      "target": "slaver_dead",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/bstrcmdr.d",
+      "state": "BSTRCMDR:intrigue_BLOCK_0_ELEMENT_0",
+      "target": "hand_in_tooth_evidence_01",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/bstrcmdr.d",
+      "state": "BSTRCMDR:intrigue_BLOCK_0_ELEMENT_0",
+      "target": "hand_in_tooth_evidence",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/z_old_temple_island.d",
+      "state": "JALANT:only_tooth",
+      "target": "11",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/z_old_temple_island.d",
+      "state": "JALANT:tooth_gone_01",
+      "target": "16",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/z_old_temple_island.d",
+      "state": "JALANT:attack",
+      "target": "11",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/z_old_temple_island.d",
+      "state": "JALANT:attack_01",
+      "target": "11",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/z_old_temple_island.d",
+      "state": "TENYA2:attack",
+      "target": "10",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/dialog/z_quest_smugglers.d",
+      "state": "SMUGGL:bsReferToBSTSmugglers_BLOCK_0_ELEMENT_0",
+      "target": "SMUGGL:8",
+      "reason": "Target is not defined in the available D compilation sources"
+    }
+  ],
+  "game_interjections": {
+    "attached": 3,
+    "read_only_lines": 24,
+    "missing_states": [
+      "AMCARRAS:4",
+      "C#STSRV1:%butler%"
+    ],
+    "missing_text": []
+  }
+}

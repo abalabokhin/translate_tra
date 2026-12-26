@@ -1,0 +1,10 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Gnawed Upon Note,@645,TRA:bst_setup.tra:@645,,,item_name,unknown,,override/bsihnot1.itm,NAME1; NAME2,tpa/create_items.tpa:374 SAY NAME1; tpa/create_items.tpa:375 SAY NAME2; tpa/create_items.tpa:387 SAY NAME1; tpa/create_items.tpa:388 SAY NAME2,Same physical TRA string; one translation must suit all these uses: NARRATOR [unknown]; item_name; tpa/create_items.tpa:374 SAY NAME1; tpa/create_items.tpa:375 SAY NAME2; tpa/create_items.tpa:387 SAY NAME1; tpa/create_items.tpa:388 SAY NAME2,
+NARRATOR,2,,"These are handwritten notes from the Old Hermit in the Old Temple library. The note is missing parts, visibly gnawed upon by small teeth.
+This one is about the chapel on the first floor of the Old Temple halls. ""I investigated it thoroughly—even jumped on the altar some until the priest told me to stop—but I couldn't find the mechanism that would open the passage to—""
+The rest of the text is gone.",@646,TRA:bst_setup.tra:@646,,,item_description,unknown,,override/bsihnot1.itm,IDENTIFIED_DESC,tpa/create_items.tpa:380 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"These are handwritten notes from the Old Hermit in the Old Temple library. The note is missing parts, visibly gnawed upon by small teeth.
+This one is about the chapel on the first floor of the Old Temple halls. ""I investigated it thoroughly—even jumped on the altar some until the priest told me to stop, but I couldn't find the mechanism that would open the passage to—""
+The rest of the text is gone.
+
+Weight: 0",@646,TRA:bst_setup_ee.tra:@646,,,item_description,unknown,,override/bsihnot1.itm,IDENTIFIED_DESC,tpa/create_items.tpa:380 SAY IDENTIFIED_DESC,,

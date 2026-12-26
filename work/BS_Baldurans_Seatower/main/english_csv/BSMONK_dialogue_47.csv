@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSMONK,bsmonk_d6b9359f::BSMONK:9_SAY_0,,Please talk to the abbot if you need any services.,@3659,TRA:bst_setup.tra:@3659,,,

@@ -1,0 +1,19 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Ring of Life Force,@596,TRA:bst_setup.tra:@596,,,item_name,unknown,,bst/items/bsdprmhp.itm,NAME2,setup-bst.tp2:956 SAY NAME2,,
+NARRATOR,2,,"This ring does not look much, but it is clearly enchanted with magic. It has a fine engraving stating ""For A. in Love"". You found this ring on one of the corpses under the tailor shop.",@597,TRA:bst_setup.tra:@597,,,item_description,unknown,,bst/items/bsdprmhp.itm,UNIDENTIFIED_DESC,setup-bst.tp2:957 SAY UNIDENTIFIED_DESC,,
+NARRATOR,3,,"This ring does not look like much, but has a fine engraving reading ""For A. in Love"". You found this on one of the corpses under the tailor's shop.
+
+STATISTICS:
+  +4 to maximum HP total while equipped
+",@598,TRA:bst_setup.tra:@598,,,item_description,unknown,,bst/items/bsdprmhp.itm,IDENTIFIED_DESC,setup-bst.tp2:958 SAY IDENTIFIED_DESC,,
+NARRATOR,4,,"This ring does not look like much, but it is clearly enchanted with magic. It has a fine engraving reading ""For A. in Love"". You found this ring on one of the corpses under the tailor's shop.
+
+Weight: 0",@597,TRA:bst_setup_ee.tra:@597,,,item_description,unknown,,bst/items/bsdprmhp.itm,UNIDENTIFIED_DESC,setup-bst.tp2:957 SAY UNIDENTIFIED_DESC,,
+NARRATOR,5,,"This ring does not look like much, but has a fine engraving reading ""For A. in Love"". You found this on one of the corpses under the tailor's shop.
+
+STATISTICS:
+
+Equipped abilities:
+– Hit Points: +4
+
+Weight: 0",@598,TRA:bst_setup_ee.tra:@598,,,item_description,unknown,,bst/items/bsdprmhp.itm,IDENTIFIED_DESC,setup-bst.tp2:958 SAY IDENTIFIED_DESC,,

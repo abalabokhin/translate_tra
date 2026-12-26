@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSMGL18,z_quest_smugglers_8ab4cc1b::BSSMGL18:no_barrel_SAY_0,,Ho there! Where's the delivery? Make haste and get it! Tide is good for leaving.,@681,TRA:z_quest_smugglers.tra:@681,,,

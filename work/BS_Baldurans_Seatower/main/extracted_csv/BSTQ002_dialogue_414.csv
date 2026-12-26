@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSTQ002,z_quest_orphanchild_275792a6::BSTQ002:attendant_02_SAY_0,,"Lars, just be quiet for a moment, yes? *sigh*",@10006,TRA:bst_setup.tra:@10006,,,D entry conditions: NumTimesTalkedToGT ( 0 ),dialogue,MALE,

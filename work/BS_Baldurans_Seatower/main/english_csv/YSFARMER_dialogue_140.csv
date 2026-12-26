@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+YSFARMER,ysfarmer_5edf62da::YSFARMER:crossmod_bg1re_01_SAY_0,,"Oh, that's a pity, but no. My cows have special permission from the Dukes because they are the only ones allowed inside the city walls, and even if I'd go and get another one, there is almost not enough grass here for the ones I've got. I'd need to get hay from afar to feed another cow.",@1374,TRA:bst_setup.tra:@1374,,,

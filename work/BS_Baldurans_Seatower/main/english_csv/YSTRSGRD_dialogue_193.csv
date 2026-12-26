@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+YSTRSGRD,ystrsgrd_1d0fa5cf::YSTRSGRD:1_SAY_0,,No sudden moves now.,@1140,TRA:bst_setup.tra:@1140,,,

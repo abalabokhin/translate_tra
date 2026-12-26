@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSMCOOK1,ysmcook1_f70e8132::YSMCOOK1:fe_in_barrel_SAY_0,,OUT of my kitchen with that fire thing NOW!!,@1237,TRA:bst_setup.tra:@1237,,,"D entry conditions: Global ( ""bsFireElementQuest"" , ""GLOBAL"" , 9 ) PartyHasItem ( ""bsbarrl4"" )",dialogue,FEMALE,

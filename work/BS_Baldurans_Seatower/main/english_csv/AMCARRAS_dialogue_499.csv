@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+AMCARRAS,z_quest_smugglers_8ab4cc1b::AMCARRAS:bs_ToBSmugglerGreeting_BLOCK_0_ELEMENT_0_SAY_646,,"Oh, wait a minute. I think I know you from our associate, Holger. Rings a bell? He praised you to the skies for your big help in reinstating smuggling business in Baldur's Gate. Well, in this case I am even more inclined to make you a good offer.",@732,TRA:z_quest_smugglers.tra:@732,,,

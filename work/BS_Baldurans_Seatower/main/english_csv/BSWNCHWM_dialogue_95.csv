@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSWNCHWM,bswinch1_1cfea963::BSWNCHWM:mother_SAY_0,,It smells of old fish and seaweed in here. As if the usual stink on the tower grounds wouldn't be bad enough already.,@2456,TRA:bst_setup.tra:@2456,,,

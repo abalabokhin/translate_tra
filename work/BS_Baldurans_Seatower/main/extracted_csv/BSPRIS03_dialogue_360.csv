@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSPRIS03,z_prisoners_6c32a37f::BSPRIS03:waiting#2_SAY_0,,Did you do it?,@107,TRA:z_prisoners.tra:@107,,,"D entry conditions: GlobalGT ( ""bs_BanditHiddenGold"" , ""GLOBAL"" , 1 )",dialogue,,

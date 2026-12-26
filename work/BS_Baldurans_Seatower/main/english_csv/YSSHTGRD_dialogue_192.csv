@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+YSSHTGRD,ysshtgrd_3560f52e::YSSHTGRD:6_SAY_0,,"That damn sergeant. He's got us pinned up here watching the city and for what? Will he tell us? No. So how are we supposed to report 'anything out of the ordinary'—you tell me, eh?",@1085,TRA:bst_setup.tra:@1085,,,

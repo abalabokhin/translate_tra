@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSSHTGRD,ysshtgrd_3560f52e::YSSHTGRD:3_SAY_0,,"Why don't you join us? The pay's good. All right, so the hours could be better.",@1082,TRA:bst_setup.tra:@1082,,,"D entry conditions: RandomNum ( 6 , 3 )",dialogue,MALE,

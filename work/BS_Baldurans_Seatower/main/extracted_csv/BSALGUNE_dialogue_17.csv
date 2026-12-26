@@ -1,0 +1,5 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSALGUNE,bsalgune_25797705::BSALGUNE:506_SAY_0,,"Very well; I won't ask further. Are you quite well now, <CHARNAME>?",@2326,TRA:bst_setup.tra:@2326,,,,dialogue,MALE,
+PLAYER,bsalgune_25797705::BSALGUNE:506_REPLY_203,bsalgune_25797705::BSALGUNE:506_SAY_0,I am. Thank you for your help.,@2327,TRA:bst_setup.tra:@2327,,,,dialogue,player,
+BSALGUNE,bsalgune_25797705::BSALGUNE:508_SAY_0,bsalgune_25797705::BSALGUNE:506_REPLY_203,Very well. It seems you saw everything there is for you here inside the future memories. They will all make sense eventually.,@2330,TRA:bst_setup.tra:@2330,,,,dialogue,MALE,
+BSALGUNE,bsalgune_25797705::BSALGUNE:509_SAY_0,bsalgune_25797705::BSALGUNE:508_SAY_0,It was my pleasure to have you here. Now it is time for you to go. Farewell.,@2331,TRA:bst_setup.tra:@2331,,,,dialogue,MALE,

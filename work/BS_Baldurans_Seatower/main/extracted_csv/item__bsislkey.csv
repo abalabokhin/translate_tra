@@ -1,0 +1,8 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,The Key to the Hidden Door,@663,TRA:bst_setup.tra:@663,,,item_name,unknown,,override/bsislkey.itm,NAME2,tpa/create_items.tpa:534 SAY NAME2,,
+NARRATOR,2,,This key opens the hidden door on the lower inner level of the Old Temple Island ruins.,@664,TRA:bst_setup.tra:@664,,,item_description,unknown,,override/bsislkey.itm,IDENTIFIED_DESC,tpa/create_items.tpa:543 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"This key opens the hidden door on the second lower level of the Old Temple Island ruins.
+
+STATISTICS:
+
+Weight: 0",@664,TRA:bst_setup_ee.tra:@664,,,item_description,unknown,,override/bsislkey.itm,IDENTIFIED_DESC,tpa/create_items.tpa:543 SAY IDENTIFIED_DESC,,

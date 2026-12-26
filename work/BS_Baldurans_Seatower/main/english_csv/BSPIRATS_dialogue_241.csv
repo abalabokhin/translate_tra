@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSPIRATS,z_old_temple_island_sidequests_5cd356ec::BSPIRATS:no_longer_squirrel_01_SAY_0,,"I understand now that you were *saving* me. Freed by a good slap! I have to say, I like the humor of that old woman.",@171,TRA:z_old_temple_island_sidequests.tra:@171,,,

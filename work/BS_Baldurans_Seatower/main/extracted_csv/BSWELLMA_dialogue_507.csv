@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSWELLMA,z_well_encounter_5c7fd455::BSWELLMA:mother_SAY_0,,We like coming to the tower. The children like the animals and it is safe here.,@51,TRA:z_well_encounter.tra:@51,,,D entry conditions: True ( ),dialogue,FEMALE,

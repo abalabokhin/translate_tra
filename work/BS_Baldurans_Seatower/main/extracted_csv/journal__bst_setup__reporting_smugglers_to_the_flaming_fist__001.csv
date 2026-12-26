@@ -1,0 +1,54 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Reporting Smugglers to the Flaming Fist
+
+There is a Manip Limmon inside the Flaming Fist headquarters in southwest Baldur's Gate who would be interested in information on smugglers, if I'll encounter any at some point.",@100130,TRA:bst_setup.tra:@100130,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:398; dialog/z_quest_smugglers.d:2693; dialog/z_quest_smugglers.d:2694; dialog/z_quest_smugglers.d:2744; dialog/z_quest_smugglers.d:2749; dialog/z_quest_smugglers.d:2777; dialog/z_quest_smugglers.d:2784; dialog/z_quest_smugglers.d:2794; dialog/z_quest_smugglers.d:2796,,
+Player1,2,,"Reporting Smugglers to the Flaming Fist
+
+I am working with the Flaming Fist to take down the smugglers. For this, I should report to Manip Limmon anything that could be of use to catch the smugglers red-handed inside the city. She is inside the Flaming Fist headquarters in southwest Baldur's Gate.",@100133,TRA:bst_setup.tra:@100133,,,journal,player,,,,dialog/z_quest_smugglers.d:2744,,
+Player1,3,,"Reporting Smugglers to the Flaming Fist
+
+I should keep the Seatower captain of the Guard informed if any smuggling activities were to take place on the tower grounds. He is usually inside the barracks. For the rest of the city, I should go to the Flaming Fist headquarters.",@100134,TRA:bst_setup.tra:@100134,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:399; dialog/bsstgc.d:315; dialog/bstrcmdr.d:316; dialog/z_quest_smugglers.d:2778; dialog/z_quest_smugglers.d:2785; dialog/z_quest_smugglers.d:2795,,
+Player1,4,,"Reporting Smugglers to the Flaming Fist
+
+I pretended to want to work with the Flaming Fist to hunt down the smugglers. An advantage to avert suspicion from me—and also to influence what information the Flaming Fist will receive.
+For actually reporting anything, I would have to talk to Manip Limmon. She is inside the Flaming Fist headquarters in southwest Baldur's Gate.",@100135,TRA:bst_setup.tra:@100135,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:400; dialog/z_quest_smugglers.d:2749; dialog/z_quest_smugglers.d:2779; dialog/z_quest_smugglers.d:2786,,
+Player1,5,,"Reporting Smugglers to the Flaming Fist
+
+I let Manip Limmon know that the smugglers are gone for now.",@100136,TRA:bst_setup.tra:@100136,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:401; dialog/z_quest_smugglers.d:2779; dialog/z_quest_smugglers.d:2786; dialog/z_quest_smugglers.d:2796,,
+Player1,6,,"Reporting Smugglers to the Flaming Fist
+
+I reported the delivery to the cook in Helm and Cloak to the Flaming Fist and they will confront the cook when I'll hand over the box.",@100137,TRA:bst_setup.tra:@100137,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:402; cre scripts/bssmgl15.baf:21; dialog/z_quest_smugglers.d:2876; dialog/z_quest_smugglers.d:2721,,
+Player1,7,,"Reporting Smugglers to the Flaming Fist
+
+I reported the delivery to the cook in Helm and Cloak to the Flaming Fist. They will not confront the cook when I'll hand over the box, leaving me out of this.",@100138,TRA:bst_setup.tra:@100138,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:403; dialog/z_quest_smugglers.d:2907; dialog/z_quest_smugglers.d:2722; dialog/z_quest_smugglers.d:2730,,
+Player1,8,,"Reporting Smugglers to the Flaming Fist
+
+Manip Limmon confronted the cook about the smuggled figs. He didn't go to prison but had to pay a hefty penalty.
+I should return to her in the Flaming Fist headquarters and collect my reward.",@100139,TRA:bst_setup.tra:@100139,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:404; cre scripts/bssmgl15.baf:23; dialog/z_quest_smugglers.d:2723; dialog/z_quest_smugglers.d:2731,,
+Player1,9,,"Reporting Smugglers to the Flaming Fist
+
+I collected my reward for reporting the cook in Helm and Cloak.",@100140,TRA:bst_setup.tra:@100140,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:405; dialog/z_quest_smugglers.d:2725,,
+Player1,10,,"Reporting Smugglers to the Flaming Fist
+
+I found a sealed box and a note on a smuggler I killed in Nashkel. The note mentions the Helm and Cloak, an inn in Baldur's Gate, and something about three days ""the latest"".
+I wonder whether the note could be an instruction to where the box should be delivered—and how quickly.
+Maybe this could be used to convict the customer of smuggling activities, at least.",@100141,TRA:bst_setup.tra:@100141,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/ar4900.baf:338; area scripts/gamebcs/bgt_ar0602.baf:406; cre scripts/bssmgl15.baf:22; dialog/z_quest_smugglers.d:2758,,
+Player1,11,,"Reporting Smugglers to the Flaming Fist
+
+I collected my reward for reporting the cook in Helm and Cloak. Manip Limmon also gave me a written confirmation for my help with uncovering a smuggler operation. This should be very helpful in the further efforts and preparations to catch the actual smugglers in Nashkel!",@100148,TRA:bst_setup.tra:@100148,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:407; dialog/z_quest_smugglers.d:2733,,
+Player1,12,,"Reporting Smugglers to the Flaming Fist
+
+I reported the smuggler quest about carrying a barrel through the smuggler tunnel under the Seatower to the Seatower captain. The Seatower Guard will be there when I hand over the barrel to the smuggler contact to catch them red-handed.",@100149,TRA:bst_setup.tra:@100149,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:408; dialog/bsstgc.d:554; dialog/z_quest_smugglers.d:3257; dialog/z_quest_smugglers.d:3359,,
+Player1,13,,"Reporting Smugglers to the Flaming Fist
+
+Out of the barrel came an ambassador who wanted to flee from his obligations... but he went back after he was exposed. I guess busting the smuggler contact is out of the question now.",@100151,TRA:bst_setup.tra:@100151,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:116; area scripts/gamebcs/bgt_ar0602.baf:409; dialog/z_quest_smugglers.d:3258; dialog/z_quest_smugglers.d:3330; dialog/z_quest_smugglers.d:3336,,
+Player1,14,,"Reporting Smugglers to the Flaming Fist
+
+The Seatower sergeant gave me a scolding for the busted bust.",@100152,TRA:bst_setup.tra:@100152,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:410; dialog/z_quest_smugglers.d:3331; dialog/z_quest_smugglers.d:3337,,
+Player1,15,,"Reporting Smugglers to the Flaming Fist
+
+Busting the smuggler contact went smoothly.
+I should return to the Seatower captain to receive my reward.",@100153,TRA:bst_setup.tra:@100153,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:411; dialog/bsstgc.d:19; dialog/z_quest_smugglers.d:3362,,
+Player1,16,,"Reporting Smugglers to the Flaming Fist
+
+The Seatower captain gave me a nice sum of gold for helping against the smugglers in the city.",@100155,TRA:bst_setup.tra:@100155,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:412; dialog/bsstgc.d:21,,

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSBSNBM1,ysbsnbm1_d0fd4177::YSBSNBM1:8_SAY_0,,Don't touch me! You might be carrying something contagious!,@2067,TRA:bst_setup.tra:@2067,,,"D entry conditions: RandomNum ( 10 , 8 )",dialogue,MALE,

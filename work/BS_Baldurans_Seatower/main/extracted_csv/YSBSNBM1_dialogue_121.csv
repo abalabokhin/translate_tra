@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSBSNBM1,ysbsnbm1_d0fd4177::YSBSNBM1:3_SAY_0,,"Just look at this place! Such a shame no one knows what happened to Balduran, isn't it?",@2062,TRA:bst_setup.tra:@2062,,,"D entry conditions: RandomNum ( 10 , 3 )",dialogue,MALE,

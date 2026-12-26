@@ -1,0 +1,6 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,The Key to the Catacombs,@514,TRA:bst_setup.tra:@514,,,item_name,unknown,,override/bscckey.itm,NAME2,tpa/create_items.tpa:10 SAY NAME2,,
+NARRATOR,2,,This key opens the hidden door in the catacombs under Balduran's Seatower.,@515,TRA:bst_setup.tra:@515,,,item_description,unknown,,override/bscckey.itm,IDENTIFIED_DESC,tpa/create_items.tpa:19 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"This key opens the hidden door in the catacombs under Balduran's Seatower.
+
+Weight: 0",@515,TRA:bst_setup_ee.tra:@515,,,item_description,unknown,,override/bscckey.itm,IDENTIFIED_DESC,tpa/create_items.tpa:19 SAY IDENTIFIED_DESC,,

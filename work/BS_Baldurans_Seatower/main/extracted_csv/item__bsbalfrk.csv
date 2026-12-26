@@ -1,0 +1,27 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Silver Fork,@636,TRA:bst_setup.tra:@636,,,item_name,unknown,,bst/items/bsbalfrk.itm,NAME1,setup-bst.tp2:999 SAY NAME1,,
+NARRATOR,2,,Silver Fork of Balduran,@637,TRA:bst_setup.tra:@637,,,item_name,unknown,,bst/items/bsbalfrk.itm,NAME2,setup-bst.tp2:1000 SAY NAME2,,
+NARRATOR,3,,"This is a silver fork, and it is... magical?",@638,TRA:bst_setup.tra:@638,,,item_description,unknown,,bst/items/bsbalfrk.itm,UNIDENTIFIED_DESC,setup-bst.tp2:1001 SAY UNIDENTIFIED_DESC,,
+NARRATOR,4,,"The legends do not often speak of Balduran's Silver Fork, but that does not mean that it could not have been just as valuable to him as his Butter Knife. There is a small engraving at the shaft which fits the name, and it is of solid silver.
+Someone enchanted it so it can be worn as a magic headgear. You are almost certain that this was not Balduran's doing, but you'll never know.
+
+STATISTICS:
+
+Armor Class Bonus:  None
+Special:
+  Protects Against Critical Hits
+  Grants wearer infravision up to 120 ft
+Weight: 0",@639,TRA:bst_setup.tra:@639,,,item_description,unknown,,bst/items/bsbalfrk.itm,IDENTIFIED_DESC,setup-bst.tp2:1002 SAY IDENTIFIED_DESC,,
+NARRATOR,5,,"This is a silver fork, and it is... magical?
+
+Weight: 0",@638,TRA:bst_setup_ee.tra:@638,,,item_description,unknown,,bst/items/bsbalfrk.itm,UNIDENTIFIED_DESC,setup-bst.tp2:1001 SAY UNIDENTIFIED_DESC,,
+NARRATOR,6,,"The legends do not often speak of Balduran's Silver Fork, but that does not mean that it could not have been just as valuable to him as his Butter Knife. There is a small engraving at the shaft which fits the name, and it is of solid silver.
+Someone enchanted it so it can be worn as a magic headgear. You are almost certain that this was not Balduran's doing, but you'll never know.
+
+STATISTICS:
+
+Equipped abilities:
+– Infravision up to 120 ft.
+– Protects against critical hits
+
+Weight: 0",@639,TRA:bst_setup_ee.tra:@639,,,item_description,unknown,,bst/items/bsbalfrk.itm,IDENTIFIED_DESC,setup-bst.tp2:1002 SAY IDENTIFIED_DESC,,

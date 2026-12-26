@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSQLN002,z_lost_necklace_915ff538::BSQLN002:searching_SAY_0,,"Excuse me, I don't have time to chat. I have to go and pick up my daughter from the Seatower Captain.",@2,TRA:z_lost_necklace.tra:@2,,,"D entry conditions: AreaCheck ( ""ys0103"" ) GlobalGT ( ""bs_LostNecklace"" , ""MYAREA"" , 3 ) GlobalLT ( ""bs_LostNecklace"" , ""MYAREA"" , 9 )",dialogue,,

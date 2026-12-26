@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSSAHU04,bssahu04_0200dc07::BSSAHU04:scout_SAY_0,,Odg! Kla odg gul! Hrrrghh!,@10999,TRA:bst_setup.tra:@10999,,,D entry conditions: True ( ),dialogue,MALE,

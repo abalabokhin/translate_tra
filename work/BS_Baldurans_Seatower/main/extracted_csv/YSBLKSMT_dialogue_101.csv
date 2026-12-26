@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSBLKSMT,ysblksmt_dc76ad91::YSBLKSMT:umberhulk_plate_SAY_0,,"What do I see! A fine umber hulk hide, and a fairly fresh one, I take it. For 10,000 gold I could make you a good plate mail out of it.",@1979,TRA:bst_setup.tra:@1979,,,"D entry conditions: PartyHasItem ( ""bsiumbhh"" ) Global ( ""bs_UmberHulkHide"" , ""MYAREA"" , 0 )",dialogue,MALE,

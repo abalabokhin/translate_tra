@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSBOYBCN,zz_quest_fireelemental_b0283a06::BSBOYBCN:boy_SAY_0,,The beacon is such a great fire! I want to be a beacon guard when I grow up!,@21,TRA:zz_quest_fireelemental.tra:@21,,,

@@ -1,0 +1,10 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"The Door Riddle
+
+I found the riddle that will open the hidden door, it's a torch that needs to be moved to certain sea creatures.",@100069,TRA:bst_setup.tra:@100069,,,journal,player,,,,setup-bst.tp2:608; area scripts/bs0101.baf:149; area scripts/bs0101.baf:279; area scripts/bs0200.baf:203; area scripts/gamebcs/bgt_ar0602.baf:353,,
+Player1,2,,"The Door Riddle
+
+I managed to open the hidden door by moving the torch to pictures of sea creatures that are depicted in the corridor leaving to this room.",@100070,TRA:bst_setup.tra:@100070,,,journal,player,,,,setup-bst.tp2:608; area scripts/bs0101.baf:151; area scripts/gamebcs/bgt_ar0602.baf:354,,
+Player1,3,,"The Door Riddle
+
+The Old Hermit gave me hints regarding the door riddle. Kind of—she didn't remember the exact solution. Apparently it has something to do with the sea creatures on display in the tanks near the hidden door, and then choosing the correct order of those available in the door riddle.",@100082,TRA:bst_setup.tra:@100082,,,journal,player,,,,setup-bst.tp2:608; area scripts/bs0101.baf:150; area scripts/bs0200.baf:204; area scripts/gamebcs/bgt_ar0602.baf:355; dialog/z_old_temple_island_sidequests.d:297,,

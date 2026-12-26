@@ -1,0 +1,3 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+BSOTYUGH,1,,Otyugh,@8100,TRA:bst_highlevel.tra:@8100,,,creature_name,NEITHER,,bst/bst_Highlevel/cre/BSOTYUGH.cre,NAME1,setup-bst.tp2:2468 SAY NAME1; bst_highlevel/bst_highlevel.tpa:101 SAY NAME1,,TRA:bst_highlevel.tra:@8100
+BSOTYUGH,2,,Otyugh,@8101,TRA:bst_highlevel.tra:@8101,,,creature_name,NEITHER,,bst/bst_Highlevel/cre/BSOTYUGH.cre,NAME2,setup-bst.tp2:2469 SAY NAME2; bst_highlevel/bst_highlevel.tpa:101 SAY NAME2,,TRA:bst_highlevel.tra:@8100

@@ -1,0 +1,22 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Doppelgangers Inside the Seatower
+
+Captain Dungarth asked me to help with identifying—and killing—doppelgangers amongst the Seatower soldiers. I should walk the tower grounds with the ""Mimic Powder"" Master Shizell gave me and report any doppelgangers I kill to him. He and Master Shizell can be found in the Seatower Barracks.",@860,TRA:bst_setup.tra:@860,,,journal,player,,,,setup-bst.tp2:544; area scripts/gamebcs/bgt_ar0602.baf:138; dialog/bstanner.d:513; dialog/z_quest_doppelgangers.d:422; dialog/z_quest_doppelgangers.d:505; dialog/z_quest_doppelgangers.d:514; dialog/z_quest_doppelgangers.d:522; dialog/z_quest_doppelgangers.d:530,,
+Player1,2,,"Doppelgangers Inside the Seatower
+
+Might there be a more efficient way to draw out the doppelgangers on the tower grounds? If I could find a way to spread the fumes across the area without them getting burnt, then this could speed up the process of finding the doppelgangers hiding in the Seatower.",@862,TRA:bst_setup.tra:@862,,,journal,player,,,,setup-bst.tp2:544; area scripts/gamebcs/bgt_ar0602.baf:140; dialog/bstanner.d:514; dialog/z_quest_doppelgangers.d:418; dialog/z_quest_doppelgangers.d:507; dialog/z_quest_doppelgangers.d:516; dialog/z_quest_doppelgangers.d:524; dialog/z_quest_doppelgangers.d:532,,
+Player1,3,,"Doppelgangers Inside the Seatower
+
+Not only Captain Dungarth but also a visitor of the tower remarked about the wind direction coming straight from the tanner's side today, spreading the smell of whatever the tanner is brewing over all the tower area...",@863,TRA:bst_setup.tra:@863,,,journal,player,,,,setup-bst.tp2:544; area scripts/gamebcs/bgt_ar0602.baf:141; dialog/bstanner.d:514; dialog/z_quest_doppelgangers.d:702; dialog/z_quest_doppelgangers.d:508; dialog/z_quest_doppelgangers.d:517; dialog/z_quest_doppelgangers.d:525; dialog/z_quest_doppelgangers.d:533,,
+Player1,4,,"Doppelgangers Inside the Seatower
+
+I used the tanner's tub to spread the ""Mimic Powder"" all across the Seatower grounds. This should have lured out all doppelgangers at once. I should return to the main tower area to fight them.",@864,TRA:bst_setup.tra:@864,,,journal,player,,,,setup-bst.tp2:544; area scripts/gamebcs/bgt_ar0602.baf:142; dialog/bstanner.d:519; dialog/z_quest_doppelgangers.d:509; dialog/z_quest_doppelgangers.d:518; dialog/z_quest_doppelgangers.d:526; dialog/z_quest_doppelgangers.d:534,,
+Player1,5,,"Doppelgangers Inside the Seatower
+
+The doppelgangers inside the tower are defeated. I should report to the Seatower commander to receive my reward.",@865,TRA:bst_setup.tra:@865,,,journal,player,,,,setup-bst.tp2:544; area scripts/gamebcs/bgt_ar0602.baf:143; dialog/z_quest_doppelgangers.d:511; dialog/z_quest_doppelgangers.d:520; dialog/z_quest_doppelgangers.d:528; dialog/z_quest_doppelgangers.d:536; dialog/z_quest_doppelgangers.d:228; dialog/z_quest_doppelgangers.d:234; dialog/z_quest_doppelgangers.d:240; dialog/z_quest_doppelgangers.d:244,,
+Player1,6,,"Doppelgangers Inside the Seatower
+
+The doppelganger threat to the Seatower is over.",@866,TRA:bst_setup.tra:@866,,,journal,player,,,,setup-bst.tp2:544; area scripts/gamebcs/bgt_ar0602.baf:144; dialog/z_quest_doppelgangers.d:230; dialog/z_quest_doppelgangers.d:236; dialog/z_quest_doppelgangers.d:242; dialog/z_quest_doppelgangers.d:246,,
+Player1,7,,"Doppelgangers Inside the Seatower
+
+I agreed to help fighting doppelgangers inside the barracks. Captain Dungarth gave me time to prepare but I should not wait too long. I should talk to the captain inside the barracks when I'm ready to fight.",@867,TRA:bst_setup.tra:@867,,,journal,player,,,,setup-bst.tp2:544; area scripts/gamebcs/bgt_ar0602.baf:145; dialog/z_quest_doppelgangers.d:398; dialog/z_quest_doppelgangers.d:403; dialog/z_quest_doppelgangers.d:510; dialog/z_quest_doppelgangers.d:519; dialog/z_quest_doppelgangers.d:527; dialog/z_quest_doppelgangers.d:535,,

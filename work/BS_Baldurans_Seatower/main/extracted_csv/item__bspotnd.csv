@@ -1,0 +1,6 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,The Poisoned Man's Antidote,@526,TRA:bst_setup.tra:@526,,,item_name,unknown,,override/bspotnd.itm,NAME2,tpa/create_items.tpa:699 SAY NAME2,,
+NARRATOR,2,,"A thick red fluid stirs menacingly in the bottle. In taking it, you denied the Poisoned Man his life.",@527,TRA:bst_setup.tra:@527,,,item_description,unknown,,override/bspotnd.itm,IDENTIFIED_DESC,tpa/create_items.tpa:710 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"A thick red fluid stirs menacingly in the bottle. In taking it, you denied the Poisoned Man his life.
+
+Weight: 1",@527,TRA:bst_setup_ee.tra:@527,,,item_description,unknown,,override/bspotnd.itm,IDENTIFIED_DESC,tpa/create_items.tpa:710 SAY IDENTIFIED_DESC,,

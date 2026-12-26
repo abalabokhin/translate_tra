@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSTRCMDR,z_quest_doppelgangers_f965f559::BSTRCMDR:doppelgangers_01_SAY_0,,"Doppelgangers! My Tower is infiltrated by doppelgangers! I thank you for your help, <CHARNAME>, and the gods that sent you here! I have to inform Captain Dungarth and Master Shizell. I hope they are fine...",@6,TRA:z_quest_doppelgangers.tra:@6,,,

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSICST05,z_old_temple_island_sidequests_5cd356ec::BSICST05:more_water_SAY_0,,"Wonderful. I'd take more, but this is already a great help.",@361,TRA:z_old_temple_island_sidequests.tra:@361,,,

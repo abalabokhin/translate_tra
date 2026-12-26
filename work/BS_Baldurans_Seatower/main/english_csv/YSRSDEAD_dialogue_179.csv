@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+YSRSDEAD,ysrsdead_ba70bd03::YSRSDEAD:banning_SAY_0,,You... were told... not to intrude... in my halls. You... have disobeyed that request... Very well... <CHARNAME> of Candlekeep... Pray to your dead father... for salvation... and face the restless dead.,@1441,TRA:bst_setup.tra:@1441,,,

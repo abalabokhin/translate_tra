@@ -1,0 +1,15 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Dagger +3,@669,TRA:bst_setup.tra:@669,,,item_name,unknown,,bst/items_bg2/dagg24.itm,NAME2,setup-bst.tp2:1191 SAY NAME2,,
+NARRATOR,2,,"[EE Description: #71036 BGII:EE]The typical dagger has a pointed, usually double-edged blade, as opposed to a knife, which has a single edge and is a bit shorter. This particular dagger is magical, having special bonuses to its speed, accuracy, and damage. Also, since it is magical, it is capable of striking opponents that are immune to normal weapons, such as vampires, elementals, and mummies.
+
+STATISTICS:
+
+THAC0: +3
+Damage: 1d4+3 (piercing)
+Speed Factor: 0
+Proficiency Type: Dagger
+Type: One-handed
+Requires:
+ 3 Strength
+
+Weight: 0",@670,TRA:bst_setup.tra:@670,,,item_description,unknown,,bst/items_bg2/dagg24.itm,IDENTIFIED_DESC,setup-bst.tp2:1192 SAY IDENTIFIED_DESC,,

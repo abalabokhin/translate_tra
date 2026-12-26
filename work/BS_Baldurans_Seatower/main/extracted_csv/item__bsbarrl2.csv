@@ -1,0 +1,6 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Barrel full of Water,@567,TRA:bst_setup.tra:@567,,,item_name,unknown,,bst/items/bsbarrl2.itm,NAME1; NAME2,setup-bst.tp2:882 SAY NAME1; setup-bst.tp2:883 SAY NAME2,,
+NARRATOR,2,,This is a barrel full of water.,@568,TRA:bst_setup.tra:@568,,,item_description,unknown,,bst/items/bsbarrl2.itm,IDENTIFIED_DESC,setup-bst.tp2:884 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"This is a barrel full of water.
+
+Weight: 20",@568,TRA:bst_setup_ee.tra:@568,,,item_description,unknown,,bst/items/bsbarrl2.itm,IDENTIFIED_DESC,setup-bst.tp2:884 SAY IDENTIFIED_DESC,,

@@ -1,0 +1,16 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"What is Going On in the Guarded Room?
+
+The old hermit thinks it possible the sahuagin are preparing to call upon an avatar of one of their gods.",@982,TRA:bst_setup.tra:@982,,,journal,player,,,,setup-bst.tp2:572; area scripts/bs0200.baf:146; area scripts/gamebcs/bgt_ar0602.baf:247; dialog/z_old_temple_island_sidequests.d:450; dialog/z_old_temple_island_sidequests.d:483,,
+Player1,2,,"What is Going On in the Guarded Room?
+
+The sahuagin are working on portals. One probably went to the sea cave in Balduran's Seatower, before it was closed by the priestess of Umberlee. The other one is still in construction.",@983,TRA:bst_setup.tra:@983,,,journal,player,,,,setup-bst.tp2:572; area scripts/bs0104.baf:550; area scripts/bs0104.baf:561; area scripts/bs0200.baf:147; area scripts/gamebcs/bgt_ar0602.baf:248; dialog/z_old_temple_island_sidequests.d:457; dialog/z_old_temple_island_sidequests.d:484,,
+Player1,3,,"What is Going On in the Guarded Room?
+
+The Old Hermit thinks that the guarded room she calls ""Arena"" has some kind of defense mechanism. I should not go in there unprepared.",@984,TRA:bst_setup.tra:@984,,,journal,player,,,,setup-bst.tp2:572; area scripts/bs0200.baf:148; area scripts/gamebcs/bgt_ar0602.baf:249; dialog/z_old_temple_island_sidequests.d:464; dialog/z_old_temple_island_sidequests.d:466; dialog/z_old_temple_island_sidequests.d:469; dialog/z_old_temple_island_sidequests.d:485,,
+Player1,4,,"What is Going On in the Guarded Room?
+
+It is clear that the sahuagin were working on a portal to call upon a mighty creature to support them in their plundering hunts at the coasts.",@985,TRA:bst_setup.tra:@985,,,journal,player,,,,setup-bst.tp2:572; area scripts/gamebcs/bgt_ar0602.baf:250; dialog/z_old_temple_island_sidequests.d:487,,
+Player1,5,,"What is Going On in the Guarded Room?
+
+On the lower inner level of the Old Temple ruins, sahuagin are guarding an entrance. I am not allowed to go in there.",@100006,TRA:bst_setup.tra:@100006,,,journal,player,,,,setup-bst.tp2:572; area scripts/bs0104.baf:549; area scripts/bs0104.baf:560; area scripts/bs0200.baf:149; area scripts/gamebcs/bgt_ar0602.baf:251; dialog/z_old_temple_island.d:788; dialog/z_old_temple_island_sidequests.d:456; dialog/z_old_temple_island_sidequests.d:486,,

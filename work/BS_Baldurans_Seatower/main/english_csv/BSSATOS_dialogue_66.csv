@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSATOS,bssatos_a3bba6c4::BSSATOS:busy_SAY_0,,"[Abbot]Just one moment, let me finish healing all of you.",@3778,TRA:bst_setup.tra:@3778,,,

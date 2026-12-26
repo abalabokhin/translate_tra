@@ -1,0 +1,10 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"An Orphan in the Seatower
+
+Inside Balduran's Seatower inn, I met a man who is traveling with a boy. The boy is supposed to be picked up by a lady who resides on the second floor, but she has not yet decided to take the boy in. I could ask her what this is all about.",@777,TRA:bst_setup.tra:@777,,,journal,player,,,,setup-bst.tp2:526; area scripts/gamebcs/bgt_ar0602.baf:39; dialog/z_quest_orphanchild.d:13; dialog/z_quest_orphanchild.d:143; dialog/z_quest_orphanchild.d:199,,
+Player1,2,,"An Orphan in the Seatower
+
+Oh, how ""unfortunate""... The grandmother declined to even see her grandson and left without taking him on, after my description of his looks which was not exactly... accurate. Well, that happens if you trust a stranger's testimony more than checking yourself. I don't think I need to feel guilty here, if people are so silly!",@778,TRA:bst_setup.tra:@778,,,journal,player,,,,setup-bst.tp2:526; area scripts/gamebcs/bgt_ar0602.baf:40; dialog/z_quest_orphanchild.d:145,,
+Player1,3,,"An Orphan in the Seatower
+
+This was heartwarming. The grandmother took on her grandson, and I think they will do fine.",@779,TRA:bst_setup.tra:@779,,,journal,player,,,,setup-bst.tp2:526; area scripts/gamebcs/bgt_ar0602.baf:41; dialog/z_quest_orphanchild.d:200,,

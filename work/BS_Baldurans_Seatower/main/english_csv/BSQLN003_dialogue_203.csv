@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSQLN003,z_lost_necklace_915ff538::BSQLN003:in_barracks_SAY_0,,This girl was hiding in one of the baskets—right next to the stones for the trebuchets!,@25,TRA:z_lost_necklace.tra:@25,,,

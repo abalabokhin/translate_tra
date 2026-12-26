@@ -1,0 +1,6 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Tower Prison Pass,@508,TRA:bst_setup.tra:@508,,,item_name,unknown,,override/bsprpass.itm,NAME1; NAME2,tpa/create_items.tpa:60 SAY NAME1; tpa/create_items.tpa:61 SAY NAME2,,
+NARRATOR,2,,"This pass will grant you access to the Seatower's Prison, located in the cellar of the tower. The entrance is down the stairs in the main tower.",@509,TRA:bst_setup.tra:@509,,,item_description,unknown,,override/bsprpass.itm,IDENTIFIED_DESC,tpa/create_items.tpa:68 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"This pass will grant you access to the Seatower's prison, located in the cellar of the tower. The entry is down the stairs in the main tower.
+
+Weight: 0",@509,TRA:bst_setup_ee.tra:@509,,,item_description,unknown,,override/bsprpass.itm,IDENTIFIED_DESC,tpa/create_items.tpa:68 SAY IDENTIFIED_DESC,,

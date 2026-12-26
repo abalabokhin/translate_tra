@@ -1,0 +1,6 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Lars' Drawing,@531,TRA:bst_setup.tra:@531,,,item_name,unknown,,override/bstq001.itm,NAME1; NAME2,tpa/create_items.tpa:210 SAY NAME1; tpa/create_items.tpa:211 SAY NAME2,,
+NARRATOR,2,,"This is the drawing given to you by Lars, the orphan boy. The picture bears a slight resemblance to what could be a dragon. You have absolutely no idea what you would use this for, but if you just dump it, a child will be very sad and a kitten will die somewhere, probably.",@532,TRA:bst_setup.tra:@532,,,item_description,unknown,,override/bstq001.itm,IDENTIFIED_DESC,tpa/create_items.tpa:216 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"This is the drawing given to you by Lars, the orphan boy. The picture bears a slight resemblance to what could be a dragon. You have absolutely no idea what you would use this for, but if you just dump it, a child will be very sad and a kitten will die somewhere, probably.
+
+Weight: 0",@532,TRA:bst_setup_ee.tra:@532,,,item_description,unknown,,override/bstq001.itm,IDENTIFIED_DESC,tpa/create_items.tpa:216 SAY IDENTIFIED_DESC,,

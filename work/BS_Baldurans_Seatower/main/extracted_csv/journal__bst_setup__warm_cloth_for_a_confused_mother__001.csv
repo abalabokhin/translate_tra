@@ -1,0 +1,16 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Warm Cloth for a Confused Mother
+
+There is a confused mother in the castaways hideout on the lower level of the Old Temple ruins. She seems to be searching for something to keep her boy warm. The child is nowhere to be seen, but maybe I can find her something nonetheless.",@100051,TRA:bst_setup.tra:@100051,,,journal,player,,,,setup-bst.tp2:604; area scripts/bs0200.baf:193; area scripts/gamebcs/bgt_ar0602.baf:336; dialog/z_old_temple_island_sidequests.d:1460; dialog/z_old_temple_island_sidequests.d:1404; dialog/z_old_temple_island_sidequests.d:1406; dialog/z_old_temple_island_sidequests.d:1427; dialog/z_old_temple_island_sidequests.d:1434,,
+Player1,2,,"Warm Cloth for a Confused Mother
+
+The pink cloth I found on ""Binky"" sparked the confused mother's interest.",@100052,TRA:bst_setup.tra:@100052,,,journal,player,,,,setup-bst.tp2:604; area scripts/bs0200.baf:194; area scripts/gamebcs/bgt_ar0602.baf:337; dialog/z_old_temple_island_sidequests.d:1405; dialog/z_old_temple_island_sidequests.d:1407; dialog/z_old_temple_island_sidequests.d:1428; dialog/z_old_temple_island_sidequests.d:1435; dialog/z_old_temple_island_sidequests.d:1446,,
+Player1,3,,"Warm Cloth for a Confused Mother
+
+I left the pink cloth with the confused mother. She cuddles it as if there's a child in it... It's a sad sight.",@100053,TRA:bst_setup.tra:@100053,,,journal,player,,,,setup-bst.tp2:604; area scripts/gamebcs/bgt_ar0602.baf:338; dialog/z_old_temple_island_sidequests.d:1449,,
+Player1,4,,"Warm Cloth for a Confused Mother
+
+I can't be bothered by the illusions of that mother. I kept the cloth.",@100054,TRA:bst_setup.tra:@100054,,,journal,player,,,,setup-bst.tp2:604; area scripts/gamebcs/bgt_ar0602.baf:339; dialog/z_old_temple_island_sidequests.d:1438,,
+Player1,5,,"Warm Cloth for a Confused Mother
+
+The pink cloth I found could be something for the mother? It is warm and comfy...",@100071,TRA:bst_setup.tra:@100071,,,journal,player,,,,setup-bst.tp2:604; area scripts/bs0102.baf:266; area scripts/bs0200.baf:195; area scripts/gamebcs/bgt_ar0602.baf:340; dialog/z_old_temple_island_sidequests.d:1436; dialog/z_old_temple_island_sidequests.d:1447,,

@@ -1,0 +1,269 @@
+=== PROCESSING D FILES ===
+Found 59 D files to process
+Processing YSMCOOK1.d...
+  Found 3 actors: %KAGAIN_JOINED%, %YESLICK_JOINED%, YSMCOOK1
+Processing YSMCOOK2.d...
+  Found 1 actors: YSMCOOK2
+Processing bsalgbk.d...
+  Found 1 actors: BSALGBK
+Processing bsalgune.d...
+  Found 2 actors: %IMOEN_JOINED%, BSALGUNE
+Processing bsalmirn.d...
+  Found 1 actors: BSALMIRN
+Processing bscommw1.d...
+  Found 1 actors: BSCOMMW1
+Processing bsdialog.d...
+  Found 1 actors: BSDIALOG
+Processing bsdpgrd1.d...
+  Found 1 actors: BSDPGRD1
+Processing bsdpgrd2.d...
+  Found 1 actors: BSDPGRD2
+Processing bsgoriod.d...
+  Found 1 actors: BSGORIOD
+Processing bsmessed.d...
+  Found 1 actors: BSMESSED
+Processing bsmonk.d...
+  Found 1 actors: BSMONK
+Processing bsogred.d...
+  Found 1 actors: BSOGRED
+Processing bsorced2.d...
+  Found 1 actors: BSORCED2
+Processing bspircpt.d...
+  Found 1 actors: BSPIRCPT
+Processing bspoisod.d...
+  Found 1 actors: BSPOISOD
+Processing bsprgrd1.d...
+  Found 2 actors: BSPRGRD1, BSPRGRD2
+Processing bssahu04.d...
+  Found 1 actors: BSSAHU04
+Processing bssatos.d...
+  Found 1 actors: BSSATOS
+Processing bssmq002.d...
+  Found 1 actors: BSSMQ002
+Processing bssorced.d...
+  Found 1 actors: BSSORCED
+Processing bsstgc.d...
+  Found 1 actors: BSSTGC
+Processing bstanner.d...
+  Found 1 actors: BSTANNER
+Processing bstrcmdr.d...
+  Found 2 actors: BSTRCMDR, YSSGT3
+Processing bstrmage.d...
+  Found 1 actors: BSTRMAGE
+Processing bstrsure.d...
+  Found 1 actors: BSTRSURE
+Processing bsvoice.d...
+  Found 1 actors: BSVOICE
+Processing bswarrid.d...
+  Found 1 actors: BSWARRID
+Processing bswhitkd.d...
+  Found 1 actors: BSWHITKD
+Processing bswinch1.d...
+  Found 3 actors: BSWINCH1, BSWNCHGL, BSWNCHWM
+Processing bswinch2.d...
+  Found 1 actors: BSWINCH2
+Processing bswomand.d...
+  Found 1 actors: BSWOMAND
+Processing halbaz.d...
+  Found 1 actors: HALBAZ
+Processing ysblksmt.d...
+  Found 1 actors: YSBLKSMT
+Processing ysbrkgd2.d...
+  Found 1 actors: YSBRKGD2
+Processing ysbrkgrd.d...
+  Found 1 actors: YSBRKGRD
+Processing ysbsnbm1.d...
+  Found 1 actors: YSBSNBM1
+Processing ysbsnbw1.d...
+  Found 1 actors: YSBSNBW1
+Processing ysfarmer.d...
+  Found 2 actors: %EDWIN_JOINED%, YSFARMER
+Processing ysfarmwi.d...
+  Found 1 actors: YSFARMWI
+Processing ysfltchr.d...
+  Found 1 actors: YSFLTCHR
+Processing ysgrdsgt.d...
+  Found 1 actors: YSGRDSGT
+Processing ysgrdwll.d...
+  Found 1 actors: YSGRDWLL
+Processing ysgrdyrd.d...
+  Found 1 actors: YSGRDYRD
+Processing yshafslg.d...
+  Found 2 actors: %KAGAIN_JOINED%, YSHAFSLG
+Processing ysrsdead.d...
+  Found 1 actors: YSRSDEAD
+Processing ysselune.d...
+  Found 1 actors: YSSELUNE
+Processing ysselwor.d...
+  Found 1 actors: YSSELWOR
+Processing ysshtgrd.d...
+  Found 1 actors: YSSHTGRD
+Processing ystrsgrd.d...
+  Found 1 actors: YSTRSGRD
+Processing z_quest_doppelgangers.d...
+  Found 14 actors: %IMOEN_JOINED%, %JAHEIRA_JOINED%, BSDOPP01, BSDPCIV, BSMIMIC1, BSPRGRD1, BSSMGL06, BSSMGL07, BSSTGC, BSTAIL02, BSTAILOR, BSTRCMDR, BSTRMAGE, YSSGT3
+Processing z_quest_missingmonk.d...
+  Found 4 actors: BEGGBA, BSLENARD, BSMM001, BSMM002
+Processing z_quest_orphanchild.d...
+  Found 3 actors: BSTQ001, BSTQ002, BSTQ003
+Processing z_quest_rabbits_and_nabassus.d...
+  Found 10 actors: %DYNAHEIR_JOINED%, %EDWIN_JOINED%, BSGHAST2, BSRABBIT, BSRORYN, BSTQ004, BSTQ005, BSTQ006, BSTQ007, BSTQ008
+Processing z_quest_slavers.d...
+  Found 5 actors: BSSLAV01, BSSLAV04, BSSLAV07, BSSLAVFF, BSSLVMSG
+Processing z_quest_smugglers.d...
+  Found 8 actors: %TUTU_VAR%, %TUTU_VAR%MCOOK5, BSSHCKBR, BSSHUCK, BSSMGL01, BSSMGL02, BSSMGL03, YSHAFSLG
+Processing z_roryn_ratquest.d...
+  Found 17 actors: %AJANTIS_JOINED%, %DYNAHEIR_JOINED%, %EDWIN_JOINED%, %ELDOTH_JOINED%, %GARRICK_JOINED%, %IMOEN_JOINED%, %JAHEIRA_JOINED%, %KAGAIN_JOINED%, %KHALID_JOINED%, %MINSC_JOINED%, %MONTARON_JOINED%, %SKIE_JOINED%, BSRORYN, BSTQ006, BSTQ009, BSTQ010, MINSCJ
+Processing z_well_encounter.d...
+  Found 22 actors: %AJANTIS_JOINED%, %ALORA_JOINED%, %DYNAHEIR_JOINED%, %EDWIN_JOINED%, %ELDOTH_JOINED%, %GARRICK_JOINED%, %IMOEN_JOINED%, %JAHEIRA_JOINED%, %KAGAIN_JOINED%, %KHALID_JOINED%, %KIVAN_JOINED%, %MINSC_JOINED%, %MONTARON_JOINED%, %SAFANA_JOINED%, %SHARTEEL_JOINED%, %SKIE_JOINED%, %XAN_JOINED%, %YESLICK_JOINED%, BSWELLBO, BSWELLGL, BSWELLMA, BSWLLSPY
+Processing zz_quest_fireelemental.d...
+  Found 9 actors: %AJANTIS_JOINED%, %DYNAHEIR_JOINED%, %IMOEN_JOINED%, %JAHEIRA_JOINED%, %KAGAIN_JOINED%, BSBOYBCN, BSFRELEM, BSGRDBCN, BSMANBCN
+
+=== PROCESSING TP2 FILE ===
+Parsing TP2 file: ../BS_Baldurans_Seatower/bst/setup-bst.tp2
+Found 0 PDIALOG.2DA entries
+Found 0 INTERDIA.2DA entries
+Total TP2 dynamic actors found: 0
+
+=== PROCESSING CRE FILES ===
+Inspected 3955 CRE headers; retained 116 matching resources
+
+================================================================================
+ENHANCED ACTOR MAPPING (D FILES + CRE FILES + TP2 DYNAMIC)
+================================================================================
+%AJANTIS_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+%ALORA_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+%DYNAHEIR_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+%EDWIN_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+%ELDOTH_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+%GARRICK_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+%IMOEN_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+%JAHEIRA_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+%KAGAIN_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+%KHALID_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+%KIVAN_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+%MINSC_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+%MONTARON_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+%SAFANA_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+%SHARTEEL_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+%SKIE_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+%TUTU_VAR%   -> (no CRE)                  ( )                                                 (D_FILE)
+%TUTU_VAR%MCOOK5 -> (no CRE)                  ( )                                                 (D_FILE)
+%XAN_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+%YESLICK_JOINED% -> (no CRE)                  ( )                                                 (D_FILE)
+BEGGBA       -> BEGBAX_A.CRE, BEGBAX_B.CRE, BEGBAX_C.CRE, BEGBAX_D.CRE, BEGGBA.CRE, BEGGBAX.CRE, BEGGBA_A.CRE, BEGGBA_B.CRE, BEGGBA_C.CRE, BEGGBA_D.CRE (D:BEGBAX_A.CRE, BEGBAX_B.CRE, BEGBAX_C.CRE, BEGBAX_D.CRE, BEGGBA.CRE, BEGGBAX.CRE, BEGGBA_A.CRE, BEGGBA_B.CRE, BEGGBA_C.CRE, BEGGBA_D.CRE )                      (D_FILE)
+BSALGBK      -> bsalgbk.cre               (D:bsalgbk.cre )                                    (D_FILE)
+BSALGUNE     -> bsalgune.cre              (D:bsalgune.cre )                                   (D_FILE)
+BSALMIRN     -> (no CRE)                  ( )                                                 (D_FILE)
+BSBOYBCN     -> bsboybcn.cre              (D:bsboybcn.cre )                                   (D_FILE)
+BSCOMMW1     -> bscommw1.cre              (D:bscommw1.cre )                                   (D_FILE)
+BSDIALOG     -> bsdialog.cre              (D:bsdialog.cre )                                   (D_FILE)
+BSDOPP01     -> bsdopp01.cre              (D:bsdopp01.cre )                                   (D_FILE)
+BSDPCIV      -> (no CRE)                  ( )                                                 (D_FILE)
+BSDPGRD1     -> bsdpgrd1.cre              (D:bsdpgrd1.cre )                                   (D_FILE)
+BSDPGRD2     -> bsdpgrd2.cre, bsdpgrd3.cre (D:bsdpgrd2.cre, bsdpgrd3.cre )                      (D_FILE)
+BSFRELEM     -> bsfrelem.cre              (D:bsfrelem.cre )                                   (D_FILE)
+BSGHAST2     -> bsghast2.cre              (D:bsghast2.cre )                                   (D_FILE)
+BSGORIOD     -> bsgoriod.cre              (D:bsgoriod.cre )                                   (D_FILE)
+BSGRDBCN     -> bsgrdbcn.cre              (D:bsgrdbcn.cre )                                   (D_FILE)
+BSLENARD     -> bslenard.cre              (D:bslenard.cre )                                   (D_FILE)
+BSMANBCN     -> bsmanbcn.cre              (D:bsmanbcn.cre )                                   (D_FILE)
+BSMESSED     -> bsmessed.cre              (D:bsmessed.cre )                                   (D_FILE)
+BSMIMIC1     -> bsmimic1.cre              (D:bsmimic1.cre )                                   (D_FILE)
+BSMM001      -> bsmm001.cre               (D:bsmm001.cre )                                    (D_FILE)
+BSMM002      -> bsmm002.cre               (D:bsmm002.cre )                                    (D_FILE)
+BSMONK       -> bsfmonk.cre, bsmonk.cre   (D:bsfmonk.cre, bsmonk.cre )                        (D_FILE)
+BSOGRED      -> bsogred.cre               (D:bsogred.cre )                                    (D_FILE)
+BSORCED2     -> bsorced2.cre              (D:bsorced2.cre )                                   (D_FILE)
+BSPIRCPT     -> bspircpt.cre              (D:bspircpt.cre )                                   (D_FILE)
+BSPOISOD     -> bspoisod.cre              (D:bspoisod.cre )                                   (D_FILE)
+BSPRGRD1     -> bsprgrd1.cre              (D:bsprgrd1.cre )                                   (D_FILE)
+BSPRGRD2     -> bsprgrd2.cre              (D:bsprgrd2.cre )                                   (D_FILE)
+BSRABBIT     -> bsrabbit.cre              (D:bsrabbit.cre )                                   (D_FILE)
+BSRORYN      -> bsroryn.cre               (D:bsroryn.cre )                                    (D_FILE)
+BSSAHU04     -> bssahu04.cre              (D:bssahu04.cre )                                   (D_FILE)
+BSSATOS      -> bssatos.cre               (D:bssatos.cre )                                    (D_FILE)
+BSSHCKBR     -> bsshckbr.cre              (D:bsshckbr.cre )                                   (D_FILE)
+BSSHUCK      -> bsshuck.cre               (D:bsshuck.cre )                                    (D_FILE)
+BSSLAV01     -> bsslav01.cre              (D:bsslav01.cre )                                   (D_FILE)
+BSSLAV04     -> bsslav04.cre, bsslav05.cre, bsslav06.cre (D:bsslav04.cre, bsslav05.cre, bsslav06.cre )                      (D_FILE)
+BSSLAV07     -> bsslav07.cre              (D:bsslav07.cre )                                   (D_FILE)
+BSSLAVFF     -> bsslavff.cre              (D:bsslavff.cre )                                   (D_FILE)
+BSSLVMSG     -> bsslvmsg.cre              (D:bsslvmsg.cre )                                   (D_FILE)
+BSSMGL01     -> bssmgl01.cre              (D:bssmgl01.cre )                                   (D_FILE)
+BSSMGL02     -> bssmgl02.cre              (D:bssmgl02.cre )                                   (D_FILE)
+BSSMGL03     -> bssmgl03.cre, bssmgl04.cre (D:bssmgl03.cre, bssmgl04.cre )                      (D_FILE)
+BSSMGL06     -> bssmgl06.cre              (D:bssmgl06.cre )                                   (D_FILE)
+BSSMGL07     -> bssmgl07.cre              (D:bssmgl07.cre )                                   (D_FILE)
+BSSMQ002     -> (no CRE)                  ( )                                                 (D_FILE)
+BSSORCED     -> bssorced.cre              (D:bssorced.cre )                                   (D_FILE)
+BSSTGC       -> bsstgc.cre                (D:bsstgc.cre )                                     (D_FILE)
+BSTAIL02     -> bstail02.cre              (D:bstail02.cre )                                   (D_FILE)
+BSTAILOR     -> bstailor.cre              (D:bstailor.cre )                                   (D_FILE)
+BSTANNER     -> bstanner.cre              (D:bstanner.cre )                                   (D_FILE)
+BSTQ001      -> bstq001.cre               (D:bstq001.cre )                                    (D_FILE)
+BSTQ002      -> bstq002.cre               (D:bstq002.cre )                                    (D_FILE)
+BSTQ003      -> bstq003.cre               (D:bstq003.cre )                                    (D_FILE)
+BSTQ004      -> bstq004.cre               (D:bstq004.cre )                                    (D_FILE)
+BSTQ005      -> bstq005.cre               (D:bstq005.cre )                                    (D_FILE)
+BSTQ006      -> bstq006.cre               (D:bstq006.cre )                                    (D_FILE)
+BSTQ007      -> bstq007.cre               (D:bstq007.cre )                                    (D_FILE)
+BSTQ008      -> bstq008.cre               (D:bstq008.cre )                                    (D_FILE)
+BSTQ009      -> bstq009.cre               (D:bstq009.cre )                                    (D_FILE)
+BSTQ010      -> (no CRE)                  ( )                                                 (D_FILE)
+BSTRCMDR     -> bstrcmdr.cre              (D:bstrcmdr.cre )                                   (D_FILE)
+BSTRMAGE     -> bstrmage.cre              (D:bstrmage.cre )                                   (D_FILE)
+BSTRSURE     -> bstrsure.cre              (D:bstrsure.cre )                                   (D_FILE)
+BSVOICE      -> bsvoice.cre               (D:bsvoice.cre )                                    (D_FILE)
+BSWARRID     -> bswarrid.cre              (D:bswarrid.cre )                                   (D_FILE)
+BSWELLBO     -> bswellbo.cre              (D:bswellbo.cre )                                   (D_FILE)
+BSWELLGL     -> bswellgl.cre              (D:bswellgl.cre )                                   (D_FILE)
+BSWELLMA     -> bswellma.cre              (D:bswellma.cre )                                   (D_FILE)
+BSWHITKD     -> bswhitkd.cre              (D:bswhitkd.cre )                                   (D_FILE)
+BSWINCH1     -> bswinch1.cre              (D:bswinch1.cre )                                   (D_FILE)
+BSWINCH2     -> bswinch2.cre              (D:bswinch2.cre )                                   (D_FILE)
+BSWLLSPY     -> bswllspy.cre              (D:bswllspy.cre )                                   (D_FILE)
+BSWNCHGL     -> bswnchgl.cre              (D:bswnchgl.cre )                                   (D_FILE)
+BSWNCHWM     -> bswnchwm.cre              (D:bswnchwm.cre )                                   (D_FILE)
+BSWOMAND     -> bswomand.cre              (D:bswomand.cre )                                   (D_FILE)
+HALBAZ       -> HALBAZ.CRE                (D:HALBAZ.CRE )                                     (D_FILE)
+MINSCJ       -> (no CRE)                  ( )                                                 (D_FILE)
+YSBLKSMT     -> ysblksmt.cre              (D:ysblksmt.cre )                                   (D_FILE)
+YSBRKGD2     -> ysbrkgd2.cre              (D:ysbrkgd2.cre )                                   (D_FILE)
+YSBRKGRD     -> ysbrkgrd.cre              (D:ysbrkgrd.cre )                                   (D_FILE)
+YSBSNBM1     -> ysbsnbm1.cre, ysbsnbm2.cre, ysbsnbm3.cre (D:ysbsnbm1.cre, ysbsnbm2.cre, ysbsnbm3.cre )                      (D_FILE)
+YSBSNBW1     -> ysbsnbw1.cre, ysbsnbw2.cre, ysbsnbw3.cre, ysbsnbw4.cre (D:ysbsnbw1.cre, ysbsnbw2.cre, ysbsnbw3.cre, ysbsnbw4.cre )                      (D_FILE)
+YSFARMER     -> ysfarmer.cre              (D:ysfarmer.cre )                                   (D_FILE)
+YSFARMWI     -> ysfarmwi.cre              (D:ysfarmwi.cre )                                   (D_FILE)
+YSFLTCHR     -> ysfltchr.cre              (D:ysfltchr.cre )                                   (D_FILE)
+YSGRDSGT     -> yssgt1.cre, yssgt2.cre    (D:yssgt1.cre, yssgt2.cre )                         (D_FILE)
+YSGRDWLL     -> ysguard1.cre, ysguard2.cre, ysguard3.cre, ysguard4.cre, ysguard5.cre (D:ysguard1.cre, ysguard2.cre, ysguard3.cre, ysguard4.cre, ysguard5.cre )                      (D_FILE)
+YSGRDYRD     -> ysstcgrd.cre              (D:ysstcgrd.cre )                                   (D_FILE)
+YSHAFSLG     -> yshafslg.cre              (D:yshafslg.cre )                                   (D_FILE)
+YSMCOOK1     -> ysmcook1.cre              (D:ysmcook1.cre )                                   (D_FILE)
+YSMCOOK2     -> ysmcook2.cre              (D:ysmcook2.cre )                                   (D_FILE)
+YSRSDEAD     -> ysrsdead.cre              (D:ysrsdead.cre )                                   (D_FILE)
+YSSELUNE     -> ysselune.cre              (D:ysselune.cre )                                   (D_FILE)
+YSSELWOR     -> ysselwor.cre              (D:ysselwor.cre )                                   (D_FILE)
+YSSGT3       -> yssgt3.cre                (D:yssgt3.cre )                                     (D_FILE)
+YSSHTGRD     -> ysshtgrd.cre              (D:ysshtgrd.cre )                                   (D_FILE)
+YSTRSGRD     -> ystrsgrd.cre              (D:ystrsgrd.cre )                                   (D_FILE)
+
+============================================================
+ENHANCED SUMMARY
+============================================================
+Total unique actors from D files: 117
+Total unique actors from TP2 dynamic: 0
+Total combined unique actors: 117
+Actors with CRE files: 92
+Actors without CRE files: 25
+Actors with dialogue-table mapping: 0
+Actors from D files only: 117
+Actors from TP2 only: 0
+Total CRE files with dialog references: 92
+PDIALOG.2DA characters: 0
+INTERDIA.2DA characters: 0
+
+Added 117 actors and 0 missing names to work/BS_Baldurans_Seatower/actors.csv; 50 actors have no known name
+
+Actor-to-CRE mapping saved to: work/BS_Baldurans_Seatower/actor_mapping.txt

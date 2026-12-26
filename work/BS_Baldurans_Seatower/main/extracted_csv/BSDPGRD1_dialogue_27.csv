@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSDPGRD1,bsdpgrd1_446aaa7a::BSDPGRD1:4_SAY_0,,It's rare that Master Shizell shows himself in the barracks. Something is going on for sure.,@10080,TRA:bst_setup.tra:@10080,,,"D entry conditions: RandomNum ( 6 , 4 )",dialogue,MALE,

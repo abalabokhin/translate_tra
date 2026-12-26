@@ -1,0 +1,8 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+YSMCOOK2,ysmcook2_377af9a2::YSMCOOK2:10_SAY_0,,'Oo—a dwarf. Cookie don't like dwarves.,@2044,TRA:bst_setup.tra:@2044,,,
+PLAYER,ysmcook2_377af9a2::YSMCOOK2:10_REPLY_0,ysmcook2_377af9a2::YSMCOOK2:10_SAY_0,What??,@2045,TRA:bst_setup.tra:@2045,,,
+PLAYER,ysmcook2_377af9a2::YSMCOOK2:10_REPLY_1,ysmcook2_377af9a2::YSMCOOK2:10_SAY_0,"Yes, I noticed.",@2052,TRA:bst_setup.tra:@2052,,,
+PLAYER,ysmcook2_377af9a2::YSMCOOK2:10_REPLY_2,ysmcook2_377af9a2::YSMCOOK2:10_SAY_0,So what's new? I've heard that a few too many times for one lifetime.,@2046,TRA:bst_setup.tra:@2046,,,
+PLAYER,ysmcook2_377af9a2::YSMCOOK2:10_REPLY_3,ysmcook2_377af9a2::YSMCOOK2:10_SAY_0,"Oh, all right.",@2040,TRA:bst_setup.tra:@2040,,,
+YSMCOOK2,ysmcook2_377af9a2::YSMCOOK2:11_INITIAL_0_SAY_13,ysmcook2_377af9a2::YSMCOOK2:10_REPLY_0,Cookie don't like dwarves. You know—little hairy things like you. Says they're only here to steal her ale.,@2047,TRA:bst_setup.tra:@2047,,,
+YSMCOOK2,ysmcook2_377af9a2::YSMCOOK2:11_BLOCK_0_ELEMENT_0_SAY_14,ysmcook2_377af9a2::YSMCOOK2:11_INITIAL_0_SAY_13,You talk to cookie an' see.,@2051,TRA:bst_setup.tra:@2051,,,

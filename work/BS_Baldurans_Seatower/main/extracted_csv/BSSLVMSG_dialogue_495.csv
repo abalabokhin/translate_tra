@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSSLVMSG,z_quest_smugglers_8ab4cc1b::BSSLVMSG:message_bonus_SAY_0,,"Hey, I have a message for <CHARNAME>. Greetings from Holger. If you are available, please come and meet him in the Three Old Kegs.",@729,TRA:z_quest_smugglers.tra:@729,,,"D entry conditions: OR ( 2 ) Global ( ""bsSmugglerQuestBonus"" , ""GLOBAL"" , 1 ) Global ( ""bsSmugglerQuestBonus"" , ""GLOBAL"" , 2 )",dialogue,MALE,

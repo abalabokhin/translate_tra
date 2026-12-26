@@ -1,0 +1,4 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSWINCH2,bswinch2_c00c89ac::BSWINCH2:0_SAY_0,,Yes?,@2400,TRA:bst_setup.tra:@2400,,,
+PLAYER,bswinch2_c00c89ac::BSWINCH2:0_REPLY_0,bswinch2_c00c89ac::BSWINCH2:0_SAY_0,Who are you?,@2401,TRA:bst_setup.tra:@2401,,,
+BSWINCH2,bswinch2_c00c89ac::BSWINCH2:1_SAY_0,bswinch2_c00c89ac::BSWINCH2:0_REPLY_0,I'm his assistant. If you want to know more about this place then best ask him. I only started here last week.,@2402,TRA:bst_setup.tra:@2402,,,

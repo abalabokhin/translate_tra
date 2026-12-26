@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSPRIS01,z_prisoners_6c32a37f::BSPRIS01:pyromaniac_02_SAY_0,,"See the flames, the flames!",@4,TRA:z_prisoners.tra:@4,,,

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSLVMSG,z_quest_slavers_0957ff56::BSSLVMSG:message_SAY_0,,"Hey, I have a message for <CHARNAME>. Greetings from Holger, our partners requested backup now. Go into the Seatower and talk to Leonhard 'the Fierce' on the third floor. Tell him Holger sent you.",@87,TRA:z_quest_slavers.tra:@87,,,

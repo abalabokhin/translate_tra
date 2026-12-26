@@ -1,0 +1,6 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+YSMCOOK2,ysmcook2_377af9a2::YSMCOOK2:3_SAY_0,,"'Allo. Cookie been bending your ear again, 'as she? Wot can I do to 'elp?",@2030,TRA:bst_setup.tra:@2030,,,
+PLAYER,ysmcook2_377af9a2::YSMCOOK2:3_REPLY_4,ysmcook2_377af9a2::YSMCOOK2:3_SAY_0,'Cookie' there says you've got two plump geese to pluck. The fletcher would like the feathers for her arrows.,@2031,TRA:bst_setup.tra:@2031,,,
+PLAYER,ysmcook2_377af9a2::YSMCOOK2:3_REPLY_5,ysmcook2_377af9a2::YSMCOOK2:3_SAY_0,Nothing.,@2032,TRA:bst_setup.tra:@2032,,,
+YSMCOOK2,ysmcook2_377af9a2::YSMCOOK2:4_SAY_0,ysmcook2_377af9a2::YSMCOOK2:3_REPLY_4,Oh them old things. Get all over the kitchen they do. Take as many as you like.,@2033,TRA:bst_setup.tra:@2033,,,
+PLAYER,ysmcook2_377af9a2::YSMCOOK2:4_REPLY_6,ysmcook2_377af9a2::YSMCOOK2:4_SAY_0,Thank you.,@2034,TRA:bst_setup.tra:@2034,,,

@@ -1,0 +1,19 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Block the Malenti Water Hole
+
+The quartermaster of the castaways mentioned that there is a water hole in the caves where Malenti are emerging. He speculated that if I manage to close this, no more Malenti will come up and the castaways could go and collect water themselves in the future.",@100009,TRA:bst_setup.tra:@100009,,,journal,player,,,,setup-bst.tp2:590; area scripts/bs0101.baf:265; area scripts/bs0200.baf:170; area scripts/gamebcs/bgt_ar0602.baf:299; dialog/z_old_temple_island_sidequests.d:1600; dialog/z_old_temple_island_sidequests.d:1649,,
+Player1,2,,"Block the Malenti Water Hole
+
+I told the quartermaster of the castaways that the hole is closed and the danger by Malenti is over.",@100010,TRA:bst_setup.tra:@100010,,,journal,player,,,,setup-bst.tp2:590; area scripts/bs0101.baf:266; area scripts/bs0200.baf:171; area scripts/gamebcs/bgt_ar0602.baf:300; dialog/z_old_temple_island_sidequests.d:1656,,
+Player1,3,,"Block the Malenti Water Hole
+
+I could try to block the water hole where the Malenti are emerging with the huge boulder.",@100011,TRA:bst_setup.tra:@100011,,,journal,player,,,,setup-bst.tp2:590; area scripts/bs0103t2.baf:34; area scripts/bs0103t2.baf:61; area scripts/bs0103t2.baf:73; area scripts/bs0200.baf:172; area scripts/gamebcs/bgt_ar0602.baf:301; dialog/z_old_temple_island_sidequests.d:1650,,
+Player1,4,,"Block the Malenti Water Hole
+
+I blocked the water hole where the Malenti are emerging with a huge boulder.",@100012,TRA:bst_setup.tra:@100012,,,journal,player,,,,setup-bst.tp2:590; area scripts/bs0103t2.baf:62; area scripts/bs0103t2.baf:74; area scripts/gamebcs/bgt_ar0602.baf:302; dialog/z_old_temple_island_sidequests.d:1651,,
+Player1,5,,"Block the Malenti Water Hole
+
+There is a water hole where Malenti can emerge into the caves. I could try to block the water hole somehow to prevent more Malenti to emerge through there.",@100042,TRA:bst_setup.tra:@100042,,,journal,player,,,,setup-bst.tp2:590; area scripts/bs0103t2.baf:9; area scripts/bs0103t2.baf:33; area scripts/bs0200.baf:173; area scripts/gamebcs/bgt_ar0602.baf:303; dialog/z_old_temple_island_sidequests.d:1612; dialog/z_old_temple_island_sidequests.d:1654,,
+Player1,6,,"Block the Malenti Water Hole
+
+The quartermaster is dead, whatever I'll do with the water hole is of no importance, I guess.",@100046,TRA:bst_setup.tra:@100046,,,journal,player,,,,setup-bst.tp2:590; area scripts/bs0101.baf:267; area scripts/gamebcs/bgt_ar0602.baf:304,,

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Darkness,@400,TRA:bst_setup.tra:@400,,,spell_name,unknown,,bst/spells/bsdark01.spl,NAME1,setup-bst.tp2:694 SAY NAME1,,

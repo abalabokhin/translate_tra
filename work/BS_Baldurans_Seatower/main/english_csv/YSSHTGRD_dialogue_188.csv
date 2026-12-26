@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+YSSHTGRD,ysshtgrd_3560f52e::YSSHTGRD:2_SAY_0,,Do not disturb me when I'm on duty!,@1081,TRA:bst_setup.tra:@1081,,,

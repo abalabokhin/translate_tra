@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSMGL01,z_quest_smugglers_8ab4cc1b::BSSMGL01:slaver_dead_SAY_0,,"Hello, there, traveller! There are many fine berries to find here, if you know where to look... Oh, it's you. Guys, we've got company!",@115,TRA:z_quest_smugglers.tra:@115,,,

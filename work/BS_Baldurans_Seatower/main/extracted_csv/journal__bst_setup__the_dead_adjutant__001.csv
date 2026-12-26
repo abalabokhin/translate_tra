@@ -1,0 +1,10 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"The Dead Adjutant
+
+I found a dead sergeant in the sea cave beneath the Seatower that I entered through the opening in the prison. I should report this to the Seatower authorities! What is especially strange is that it seems to be the adjutant of the Seatower commander, whom I saw only recently in the commander's office—alive.",@819,TRA:bst_setup.tra:@819,,,journal,player,,,,setup-bst.tp2:550; area scripts/bs0200.baf:232; area scripts/gamebcs/bgt_ar0602.baf:77; dialog/z_quest_doppelgangers.d:107,,
+Player1,2,,"The Dead Adjutant
+
+I found the poor dead adjutant's body in the sea cave beneath the Seatower that I entered through the opening in the prison. I should report this to the Seatower commander.",@820,TRA:bst_setup.tra:@820,,,journal,player,,,,setup-bst.tp2:550; area scripts/bs0200.baf:242; area scripts/gamebcs/bgt_ar0602.baf:78; dialog/z_quest_doppelgangers.d:108,,
+Player1,3,,"The Dead Adjutant
+
+I told the Seatower commander about the adjutant's body in the sea cave beneath the Seatower. He said he will arrange a proper burial.",@821,TRA:bst_setup.tra:@821,,,journal,player,,,,setup-bst.tp2:550; area scripts/gamebcs/bgt_ar0602.baf:79; dialog/z_quest_doppelgangers.d:108,,

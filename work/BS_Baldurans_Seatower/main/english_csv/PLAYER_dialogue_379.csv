@@ -1,0 +1,3 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+PLAYER,z_prisoners_6c32a37f::BDELTAN:10_REPLY_156,,I have evidence here to prove that your cousin Malastair is innocent of the attempt on your life for which he was convicted. It was Sarevok all along!,@204,TRA:z_prisoners.tra:@204,,,
+BDELTAN,z_prisoners_6c32a37f::BDELTAN:give_evidence_SAY_0,z_prisoners_6c32a37f::BDELTAN:10_REPLY_156,Timothy? He would be innocent? Let me have this at once! Ah—just how far did this snake's intrigues go?! I thank you for bringing this to my attention. I swear on my honor as commander of the Flaming Fist that I will see to it that Timothy gets to his rights.,@209,TRA:z_prisoners.tra:@209,,,

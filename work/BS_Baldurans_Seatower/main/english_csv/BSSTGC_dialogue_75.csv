@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSTGC,bsstgc_9ce151af::BSSTGC:notices_smugglertunnel_SAY_0,,"[Dungarth]Good work on revealing the smuggler tunnels! Right under our noses, too. I'll make sure using them will be out of the question in the future!",@2811,TRA:bst_setup.tra:@2811,,,

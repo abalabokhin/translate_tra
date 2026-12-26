@@ -1,0 +1,13 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSWHITKD,bswhitkd_9cde8762::BSWHITKD:0_SAY_0,,You there! Help me dispose of this beast! His kind are a plague on the land!,@9280,TRA:bst_setup.tra:@9280,,,
+BSOGRED,bsogred_3c8a1b3c::BSOGRED:0_SAY_0,bswhitkd_9cde8762::BSWHITKD:0_SAY_0,Me no beast! Me don't want fight! Go 'way!,@9277,TRA:bst_setup.tra:@9277,,,
+BSWHITKD,bswhitkd_9cde8762::BSWHITKD:1_SAY_0,bsogred_3c8a1b3c::BSOGRED:0_SAY_0,Don't believe a word it says! Born evil they are! Everyone knows that! The only good ogre is a dead ogre!,@9281,TRA:bst_setup.tra:@9281,,,
+BSVOICE,bsvoice_27dc0f28::BSVOICE:15_SAY_0,bswhitkd_9cde8762::BSWHITKD:1_SAY_0,Look at them! The knight is obviously the one to help! The beast cannot be other than it was born to be! Kill it!,@9229,TRA:bst_setup.tra:@9229,,,
+BSOGRED,bsogred_3c8a1b3c::BSOGRED:1_SAY_0,bsvoice_27dc0f28::BSVOICE:15_SAY_0,Shiny man attack ME! I be good but he make fight! He want kill for no reason!,@9278,TRA:bst_setup.tra:@9278,,,
+BSVOICE,bsvoice_27dc0f28::BSVOICE:16_SAY_0,bsogred_3c8a1b3c::BSOGRED:1_SAY_0,The beast is an ogre! They are evil; they cannot be otherwise! Do what you know MUST be done! Will you attack it or not?!,@9230,TRA:bst_setup.tra:@9230,,,
+PLAYER,bsvoice_27dc0f28::BSVOICE:16_REPLY_4,bsvoice_27dc0f28::BSVOICE:16_SAY_0,"Ogre or not, this creature is no threat. I'll not harm him!",@9231,TRA:bst_setup.tra:@9231,,,
+BSOGRED,bsogred_3c8a1b3c::BSOGRED:2_SAY_0,bsvoice_27dc0f28::BSVOICE:16_REPLY_4,"You no hurt me, me no hurt you! Me don't care if me born bad! Me be good if me want to! You too... remember. You born VERY bad. Maybe you be good if you want too.",@9279,TRA:bst_setup.tra:@9279,,,
+PLAYER,bsvoice_27dc0f28::BSVOICE:16_REPLY_5,bsvoice_27dc0f28::BSVOICE:16_SAY_0,"The beast will die, as all of its kind should!",@9232,TRA:bst_setup.tra:@9232,,,
+BSWHITKD,bswhitkd_9cde8762::BSWHITKD:2_SAY_0,bsvoice_27dc0f28::BSVOICE:16_REPLY_5,"You chose right! Beings of flesh ARE what they ARE. There is no escaping your destiny. Best you remember that! Here, this is yours!",@9282,TRA:bst_setup.tra:@9282,,,
+BSVOICE,bsvoice_27dc0f28::BSVOICE:17_SAY_0,bswhitkd_9cde8762::BSWHITKD:2_SAY_0,A dagger of bone. A piece of the father bred in the child. You will be what you were born to be.,@9233,TRA:bst_setup.tra:@9233,,,
+BSVOICE,bsvoice_27dc0f28::BSVOICE:18_SAY_0,bsogred_3c8a1b3c::BSOGRED:2_SAY_0,You disrespect your true calling at every turn. It will make your destiny all the more painful!,@9234,TRA:bst_setup.tra:@9234,,,

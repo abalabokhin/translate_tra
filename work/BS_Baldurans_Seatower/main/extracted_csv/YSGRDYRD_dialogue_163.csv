@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSGRDYRD,ysgrdyrd_d8ea2792::YSGRDYRD:4_SAY_0,,Better down here than up on the wall. I got no head for heights.,@1133,TRA:bst_setup.tra:@1133,,,"D entry conditions: RandomNum ( 6 , 4 )",dialogue,MALE,

@@ -1,0 +1,28 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,False Arla's Dragonsbane,@506,TRA:bst_setup.tra:@506,,,item_name,unknown,,override/ysalbane.itm,NAME2,tpa/create_items.tpa:77 SAY NAME2,,
+NARRATOR,2,,"A notably poor copy of the original and famous Arla's Dragonsbane sling. After all you went through to get this, it really wasn't worth the effort, as the copy is only marginally better than an ordinary sling.
+
+
+STATISTICS:
+
+THAC0:  +1 bonus
+Damage:  +1 (missile damage)
+Weight: 0
+Speed Factor: 3
+Proficiency Type: Sling
+Type:  1-handed
+Requires: 3 Strength",@507,TRA:bst_setup.tra:@507,,,item_description,unknown,,override/ysalbane.itm,IDENTIFIED_DESC,tpa/create_items.tpa:90 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"A notably poor copy of the original and very famous Arla's Dragonsbane sling. After all you went through to get this, it really wasn't worth the effort, as the copy is only marginally better than an ordinary sling.
+
+
+STATISTICS:
+
+THAC0: +1
+Damage: +1 (missile)
+Speed Factor: 3
+Proficiency Type: Sling
+Type: One-handed
+Requires:
+ 3 Strength
+
+Weight: 0",@507,TRA:bst_setup_ee.tra:@507,,,item_description,unknown,,override/ysalbane.itm,IDENTIFIED_DESC,tpa/create_items.tpa:90 SAY IDENTIFIED_DESC,,

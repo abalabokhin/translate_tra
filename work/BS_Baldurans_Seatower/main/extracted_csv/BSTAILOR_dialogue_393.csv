@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSTAILOR,z_quest_doppelgangers_f965f559::BSTAILOR:transformation_SAY_0,,"So, you found out about our little secret. You will not get away with thissss!",@142,TRA:z_quest_doppelgangers.tra:@142,,,"D entry conditions: Global ( ""bsDoppelAttacked"" , ""MYAREA"" , 1 )",dialogue,MALE,

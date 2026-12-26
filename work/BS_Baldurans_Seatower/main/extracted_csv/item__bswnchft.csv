@@ -1,0 +1,6 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Sea Troll's Sebaceous Gland,@575,TRA:bst_setup.tra:@575,,,item_name,unknown,,bst/items/bswnchft.itm,NAME1; NAME2,setup-bst.tp2:913 SAY NAME1; setup-bst.tp2:914 SAY NAME2,,
+NARRATOR,2,,The sebaceous gland you gained from a sea troll. It's constantly oozing a gelatinous substance that is said to protect metal against water exceptionally well.,@576,TRA:bst_setup.tra:@576,,,item_description,unknown,,bst/items/bswnchft.itm,IDENTIFIED_DESC,setup-bst.tp2:915 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"The sebaceous gland you gained from a Sea Troll. It's constantly oozing a gelatinous substance that is said to protect metal against water exceptionally well.
+
+Weight: 1",@576,TRA:bst_setup_ee.tra:@576,,,item_description,unknown,,bst/items/bswnchft.itm,IDENTIFIED_DESC,setup-bst.tp2:915 SAY IDENTIFIED_DESC,,

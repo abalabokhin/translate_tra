@@ -1,0 +1,7 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+YSHAFSLG,yshafslg_babbe5d5::YSHAFSLG:dwarf_SAY_0,,Well... now you know why I'm avoiding going into that kitchen—at least for now!,@1350,TRA:bst_setup.tra:@1350,,,
+PLAYER,yshafslg_babbe5d5::YSHAFSLG:dwarf_REPLY_6,yshafslg_babbe5d5::YSHAFSLG:dwarf_SAY_0,"Indeed, and that's the wiser choice. There's no more where that came from.",@1351,TRA:bst_setup.tra:@1351,,,
+PLAYER,yshafslg_babbe5d5::YSHAFSLG:dwarf_REPLY_7,yshafslg_babbe5d5::YSHAFSLG:dwarf_SAY_0,"The cook made it pretty clear that's the last ale for you for a very long time. You shouldn't show your face in the kitchen, to be precise.",@1337,TRA:bst_setup.tra:@1337,,,
+PLAYER,yshafslg_babbe5d5::YSHAFSLG:dwarf_REPLY_8,yshafslg_babbe5d5::YSHAFSLG:dwarf_SAY_0,"You have your ale—the last one I might add, at least from the cook. Now give me my sling.",@1349,TRA:bst_setup.tra:@1349,,,
+YSHAFSLG,yshafslg_babbe5d5::YSHAFSLG:18_SAY_0,yshafslg_babbe5d5::YSHAFSLG:dwarf_REPLY_6,"Ah, but there is—there always is!",@1336,TRA:bst_setup.tra:@1336,,,
+YSHAFSLG,yshafslg_babbe5d5::YSHAFSLG:20_SAY_0,yshafslg_babbe5d5::YSHAFSLG:dwarf_REPLY_7;yshafslg_babbe5d5::YSHAFSLG:dwarf_REPLY_8;yshafslg_babbe5d5::YSHAFSLG:18_SAY_0,*BELCH* Here's your sling an' good luck with it.,@1338,TRA:bst_setup.tra:@1338,,,

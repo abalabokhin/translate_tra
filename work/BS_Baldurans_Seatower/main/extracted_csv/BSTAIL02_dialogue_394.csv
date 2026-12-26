@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSTAIL02,z_quest_doppelgangers_f965f559::BSTAIL02:greetings_SAY_0,,Master Usher is such an artist! His clothes are magnificent.,@143,TRA:z_quest_doppelgangers.tra:@143,,,"D entry conditions: Global ( ""bsFoundExitDocks"" , ""GLOBAL"" , 0 )",dialogue,FEMALE,

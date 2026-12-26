@@ -1,0 +1,13 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Fletcher's Woodwork
+
+The Seatower fletcher mentioned that she would take any special wood I'll find on my journey.",@100167,TRA:bst_setup.tra:@100167,,,journal,player,,,,setup-bst.tp2:624; area scripts/bs0101.baf:289; area scripts/gamebcs/bgt_ar0602.baf:428; dialog/ysfltchr.d:12; dialog/ysfltchr.d:24,,
+Player1,2,,"Fletcher's Woodwork
+
+I found a piece of Suth Timber. It might be interesting for the Seatower fletcher.",@100168,TRA:bst_setup.tra:@100168,,,journal,player,,,,setup-bst.tp2:624; area scripts/bs0101.baf:290; area scripts/gamebcs/bgt_ar0602.baf:429; dialog/ysfltchr.d:81,,
+Player1,3,,"Fletcher's Woodwork
+
+The fletcher bought the timber and said she'd make a staff out of it. I should come back in a few days and see what she made.",@100169,TRA:bst_setup.tra:@100169,,,journal,player,,,,setup-bst.tp2:624; area scripts/gamebcs/bgt_ar0602.baf:430; dialog/ysfltchr.d:83; dialog/ysfltchr.d:50,,
+Player1,4,,"Fletcher's Woodwork
+
+The fletcher finished making a staff out of the Suth Timber I brought her.",@100170,TRA:bst_setup.tra:@100170,,,journal,player,,,,setup-bst.tp2:624; area scripts/gamebcs/bgt_ar0602.baf:431; dialog/ysfltchr.d:51,,

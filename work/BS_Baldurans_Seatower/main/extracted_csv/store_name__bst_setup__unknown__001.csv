@@ -1,0 +1,7 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Temple of Selûne,@20,TRA:bst_setup.tra:@20,,,store_name,unknown,,bst/stores/ysselune.sto,0xc,setup-bst.tp2:2790 SAY 0xc; setup-bst.tp2:2874  ,,
+NARRATOR,2,,Armorer,@22,TRA:bst_setup.tra:@22,,,store_name,unknown,,bst/stores/ysblksmt.sto,0xc,setup-bst.tp2:2794 SAY 0xc; setup-bst.tp2:2876  ,,
+NARRATOR,3,,Fletcher,@23,TRA:bst_setup.tra:@23,,,store_name,unknown,,bst/stores/ysfltch2.sto; bst/stores/ysfltchr.sto,0xc,setup-bst.tp2:2799 SAY 0xc; setup-bst.tp2:2877  ,,
+NARRATOR,4,,Halfslinger,@25,TRA:bst_setup.tra:@25,,,store_name,unknown,,bst/stores/yshafslg.sto,0xc,setup-bst.tp2:2803 SAY 0xc; setup-bst.tp2:2879  ,,
+NARRATOR,5,,Seatower Inn,@35,TRA:bst_setup.tra:@35,,,store_name,unknown,,bst/stores/bsroryn.sto,0xc,setup-bst.tp2:2811 SAY 0xc,,
+NARRATOR,6,,Master Shizell's Magic Items,@48,TRA:bst_setup.tra:@48,,,store_name,unknown,,bst/stores/bstrmage.sto,0xc,setup-bst.tp2:2816 SAY 0xc,,

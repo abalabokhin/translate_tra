@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+REGION:Trigger_heptagram,l1,,You can't decipher anything from this distance.,@8203,TRA:bst_highlevel.tra:@8203,,,baf_dialogue,unknown,REGION:Trigger_heptagram,,,"bst_highlevel/scripts/bs#114in.baf:6; block 1, RESPONSE #100; conditions: Clicked ( [ ANYONE ] ) ! Range ( LastTrigger , 12 ); action: DisplayString; actions: DisplayString",,

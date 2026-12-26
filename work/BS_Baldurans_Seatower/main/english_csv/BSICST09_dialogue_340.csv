@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSICST09,z_old_temple_island_sidequests_5cd356ec::BSICST09:random_02#4_SAY_0,,"Great thing you did there, leaving us unprotected like this!",@473,TRA:z_old_temple_island_sidequests.tra:@473,,,

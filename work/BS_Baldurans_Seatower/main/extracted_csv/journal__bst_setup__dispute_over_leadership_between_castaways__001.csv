@@ -1,0 +1,19 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Dispute over Leadership between Castaways
+
+The Castaways in the hidden rooms of the Old Temple ruins have a leadership dispute going on. If I want to support Fomthard to take over control, I should kill the guard that is with him.",@100024,TRA:bst_setup.tra:@100024,,,journal,player,,,,setup-bst.tp2:596; area scripts/bs0200.baf:181; area scripts/gamebcs/bgt_ar0602.baf:317; dialog/z_old_temple_island_sidequests.d:1291; dialog/z_old_temple_island_sidequests.d:1378; dialog/z_old_temple_island_sidequests.d:1386,,
+Player1,2,,"Dispute over Leadership between Castaways
+
+Fomthard plans on making a deal with the sahuagin to secure peace with them. This will include sacrificing some of the castaways.",@100025,TRA:bst_setup.tra:@100025,,,journal,player,,,,setup-bst.tp2:596; area scripts/bs0200.baf:182; area scripts/gamebcs/bgt_ar0602.baf:318; dialog/z_old_temple_island_sidequests.d:1311; dialog/z_old_temple_island_sidequests.d:1379; dialog/z_old_temple_island_sidequests.d:1387,,
+Player1,3,,"Dispute over Leadership between Castaways
+
+I killed the guard and freed Fomthard. He went upstairs to confront Hegomee.",@100026,TRA:bst_setup.tra:@100026,,,journal,player,,,,setup-bst.tp2:596; area scripts/bs0200.baf:183; area scripts/gamebcs/bgt_ar0602.baf:319; dialog/z_old_temple_island_sidequests.d:1353; dialog/z_old_temple_island_sidequests.d:1380,,
+Player1,4,,"Dispute over Leadership between Castaways
+
+I killed the guard, but it was for nothing. Fomthard didn't want to become leader any more.",@100027,TRA:bst_setup.tra:@100027,,,journal,player,,,,setup-bst.tp2:596; area scripts/gamebcs/bgt_ar0602.baf:320; dialog/z_old_temple_island_sidequests.d:1359; dialog/z_old_temple_island_sidequests.d:1372,,
+Player1,5,,"Dispute over Leadership between Castaways
+
+Fomthard is leader of the castaways now.",@100028,TRA:bst_setup.tra:@100028,,,journal,player,,,,setup-bst.tp2:596; area scripts/gamebcs/bgt_ar0602.baf:321; dialog/z_old_temple_island_sidequests.d:1381,,
+Player1,6,,"Dispute over Leadership between Castaways
+
+Fomthard left, because the reason for their dispute is now gone.",@100029,TRA:bst_setup.tra:@100029,,,journal,player,,,,setup-bst.tp2:596; area scripts/gamebcs/bgt_ar0602.baf:322; dialog/z_old_temple_island_sidequests.d:1285,,

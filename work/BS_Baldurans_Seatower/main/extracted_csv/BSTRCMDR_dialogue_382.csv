@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSTRCMDR,z_quest_doppelgangers_f965f559::BSTRCMDR:doppelganger_notyet_SAY_0,,What is happening here?!,@5,TRA:z_quest_doppelgangers.tra:@5,,,"D entry conditions: Global ( ""bsDoppelgangerQuest"" , ""GLOBAL"" , 3 )",dialogue,MALE,

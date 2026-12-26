@@ -1,0 +1,4 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSPIRATD,z_old_temple_island_sidequests_5cd356ec::BSPIRATD:store_SAY_0,,Heyho! Can I interest you in some of my things?,@172,TRA:z_old_temple_island_sidequests.tra:@172,,,D entry conditions: True ( ),dialogue,,
+PLAYER,z_old_temple_island_sidequests_5cd356ec::BSPIRATD:store_REPLY_151,z_old_temple_island_sidequests_5cd356ec::BSPIRATD:store_SAY_0,"Sure, show me what you've got.",@173,TRA:z_old_temple_island_sidequests.tra:@173,,,D entry conditions: True ( ),dialogue,player,
+PLAYER,z_old_temple_island_sidequests_5cd356ec::BSPIRATD:store_REPLY_152,z_old_temple_island_sidequests_5cd356ec::BSPIRATD:store_SAY_0,Not today.,@174,TRA:z_old_temple_island_sidequests.tra:@174,,,D entry conditions: True ( ),dialogue,player,

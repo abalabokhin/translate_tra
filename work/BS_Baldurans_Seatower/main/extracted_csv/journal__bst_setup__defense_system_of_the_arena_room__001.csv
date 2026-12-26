@@ -1,0 +1,13 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Defense System of the ""Arena"" Room
+
+The Shell Horn seems to deactivate the defense system of the ""Arena"" room on the Old Temple Island.",@100030,TRA:bst_setup.tra:@100030,,,journal,player,,,,setup-bst.tp2:598; area scripts/bs0104.baf:11; area scripts/bs0104.baf:532; area scripts/bs0200.baf:185; area scripts/gamebcs/bgt_ar0602.baf:324,,
+Player1,2,,"Defense System of the ""Arena"" Room
+
+I faught all monster spawns of the defense system in the ""Arena"" room. It should be safe now, even without the Shell Horn.",@100031,TRA:bst_setup.tra:@100031,,,journal,player,,,,setup-bst.tp2:598; area scripts/bs0104.baf:535; area scripts/gamebcs/bgt_ar0602.baf:325,,
+Player1,3,,"Defense System of the ""Arena"" Room
+
+I activated the defense system of the ""Arena"" room all right. There has to be some sort of mechanism with which the sahuagin prevented it from activating for them. I should search the sahuagin that were in this room for any clues.",@100033,TRA:bst_setup.tra:@100033,,,journal,player,,,,setup-bst.tp2:598; area scripts/bs0104.baf:9; area scripts/bs0104.baf:533; area scripts/bs0104t3.baf:16; area scripts/bs0200.baf:186; area scripts/gamebcs/bgt_ar0602.baf:326,,
+Player1,4,,"Defense System of the ""Arena"" Room
+
+The Old Hermit mentioned the possibility of some kind of mechanism to deactivate the ""Arena's"" defense system. The sahuagin must make use of it to be able to work in the room unharmed.",@100072,TRA:bst_setup.tra:@100072,,,journal,player,,,,setup-bst.tp2:598; area scripts/bs0104.baf:10; area scripts/bs0104.baf:534; area scripts/bs0200.baf:187; area scripts/gamebcs/bgt_ar0602.baf:327; dialog/z_old_temple_island_sidequests.d:464; dialog/z_old_temple_island_sidequests.d:466; dialog/z_old_temple_island_sidequests.d:468,,

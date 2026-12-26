@@ -1,0 +1,13 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Fireproof Barrel for the Seatower Armorer
+
+If I get a fireproof barrel, the Seatower Armorer will buy it in case I no longer need it.",@913,TRA:bst_setup.tra:@913,,,journal,player,,,,setup-bst.tp2:558; area scripts/gamebcs/bgt_ar0602.baf:178; area scripts/ys0112.baf:36; dialog/ysblksmt.d:89; dialog/ysblksmt.d:100; dialog/ysblksmt.d:110; dialog/ysfltchr.d:259,,
+Player1,2,,"Fireproof Barrel for the Seatower Armorer
+
+The armorer will pay me extra if I bring him the fireproof barrel filled with well water.",@914,TRA:bst_setup.tra:@914,,,journal,player,,,,setup-bst.tp2:558; area scripts/gamebcs/bgt_ar0602.baf:179; area scripts/ys0112.baf:37; dialog/ysblksmt.d:105; dialog/ysblksmt.d:88; dialog/ysblksmt.d:100; dialog/ysblksmt.d:110,,
+Player1,3,,"Fireproof Barrel for the Seatower Armorer
+
+I sold the fireproof barrel to the Seatower Armorer.",@915,TRA:bst_setup.tra:@915,,,journal,player,,,,setup-bst.tp2:558; area scripts/gamebcs/bgt_ar0602.baf:180; dialog/ysblksmt.d:100; dialog/ysblksmt.d:110,,
+Player1,4,,"Fireproof Barrel for the Seatower Armorer
+
+I have no fireproof barrel I can sell to the Seatower armorer.",@916,TRA:bst_setup.tra:@916,,,journal,player,,,,setup-bst.tp2:558; area scripts/gamebcs/bgt_ar0602.baf:181; area scripts/ys0112.baf:38,,

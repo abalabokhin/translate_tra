@@ -1,0 +1,35 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Longbow of Speed +2,@622,TRA:bst_setup.tra:@622,,,item_name,unknown,,bst/items/bslbow01.itm,NAME2,setup-bst.tp2:1114 SAY NAME2,,
+NARRATOR,2,,"This enchanted longbow can launch deadly volleys of arrows. There is no known name or history; it seems to be a relatively recently made item that hasn't had the time to gather any real fame yet.
+
+STATISTICS:
+
+THAC0:  +3 bonus
+Damage:  +2
+Special:  1 extra attack per round
+Weight: 3
+Speed Factor: 5
+Proficiency Type: Longbow
+Type:  2-handed
+Requires: 6 Strength
+Not Usable By:
+ Druid
+ Cleric
+ Mage
+ Thief",@623,TRA:bst_setup.tra:@623,,,item_description,unknown,,bst/items/bslbow01.itm,IDENTIFIED_DESC,setup-bst.tp2:1115 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"This enchanted longbow can launch deadly volleys of arrows. There is no known name or history; it seems to be a relatively recently made item that hasn't had the time to gather any real fame yet.
+
+STATISTICS:
+
+Combat abilities:
+– 1 extra attack per round
+
+THAC0: +3
+Damage: +2 (missile)
+Speed Factor: 5
+Proficiency Type: Longbow
+Type: Two-handed
+Requires:
+ 6 Strength
+
+Weight: 3",@623,TRA:bst_setup_ee.tra:@623,,,item_description,unknown,,bst/items/bslbow01.itm,IDENTIFIED_DESC,setup-bst.tp2:1115 SAY IDENTIFIED_DESC,,

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSPIRATS,z_old_temple_island_sidequests_5cd356ec::BSPIRATS:no_longer_squirrel_SAY_0,,"Oh, wow! I have hands again! And a voice! Listen, I won't hold a grudge that you attacked me. Can we just part in peace? I want to enjoy my true form a little longer.",@170,TRA:z_old_temple_island_sidequests.tra:@170,,,"D entry conditions: GlobalLT ( ""bs_ti_SquirrelQuest"" , ""GLOBAL"" , 6 )",dialogue,MALE,

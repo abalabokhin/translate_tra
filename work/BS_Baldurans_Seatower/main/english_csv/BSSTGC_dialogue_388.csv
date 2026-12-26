@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSTGC,z_quest_doppelgangers_f965f559::BSSTGC:investigate_wallbreach_SAY_0,,"The Commander asked you to investigate the breach in the prison wall, didn't he? Well, I suggest you report to him soon so I can have my men close the hole in the wall.",@114,TRA:z_quest_doppelgangers.tra:@114,,,

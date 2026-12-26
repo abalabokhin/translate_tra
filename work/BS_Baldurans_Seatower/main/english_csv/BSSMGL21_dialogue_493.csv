@@ -1,0 +1,5 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSMGL21,z_quest_smugglers_8ab4cc1b::BSSMGL21:bribe_SAY_0,,[BG:EE #7549]You there. Make sure you don't make any trouble.,@725,TRA:z_quest_smugglers.tra:@725,,,
+PLAYER,z_quest_smugglers_8ab4cc1b::BSSMGL21:bribe_REPLY_641,z_quest_smugglers_8ab4cc1b::BSSMGL21:bribe_SAY_0,"I have this for you, with greetings from Holger.",@726,TRA:z_quest_smugglers.tra:@726,,,
+PLAYER,z_quest_smugglers_8ab4cc1b::BSSMGL21:bribe_REPLY_642,z_quest_smugglers_8ab4cc1b::BSSMGL21:bribe_SAY_0,I'm on my way.,@727,TRA:z_quest_smugglers.tra:@727,,,
+BSSMGL21,z_quest_smugglers_8ab4cc1b::BSSMGL21:bribe_01_SAY_0,z_quest_smugglers_8ab4cc1b::BSSMGL21:bribe_REPLY_641,"Holger? What the... A-ahahaha! This is *brilliant*. I told him to impress me and, well—having you deliver this to me, *here* of all places—yes, I am impressed. Tell him I'm in—actually, I can tell him myself. It's my break time now. See you around!",@728,TRA:z_quest_smugglers.tra:@728,,,

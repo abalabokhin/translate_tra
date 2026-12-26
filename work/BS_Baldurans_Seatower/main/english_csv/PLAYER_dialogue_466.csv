@@ -1,0 +1,4 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+PLAYER,z_quest_smugglers_8ab4cc1b::BARDOL:%bardol_jap_6%_REPLY_538,,I would like to report a smuggler organization having their meeting point near here.,@528,TRA:z_quest_smugglers.tra:@528,,,
+PLAYER,z_quest_smugglers_8ab4cc1b::BARDOL:%bardol_jap_6%_REPLY_539,,I would like to report a smuggler organization having their meeting point near here.,@528,TRA:z_quest_smugglers.tra:@528,,,
+BARDOL,z_quest_smugglers_8ab4cc1b::BARDOL:report_smuggler_SAY_0,z_quest_smugglers_8ab4cc1b::BARDOL:%bardol_jap_6%_REPLY_538;z_quest_smugglers_8ab4cc1b::BARDOL:%bardol_jap_6%_REPLY_539,"That is good information. Go to the barracks and let Sergeant Telmov know, he'll discuss the details.",@593,TRA:z_quest_smugglers.tra:@593,,,

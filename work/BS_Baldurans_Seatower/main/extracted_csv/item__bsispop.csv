@@ -1,0 +1,6 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Dry Powder of Myconid Spores,@628,TRA:bst_setup.tra:@628,,,item_name,unknown,,bst/items/bsispop.itm,NAME1; NAME2,setup-bst.tp2:992 SAY NAME1; setup-bst.tp2:993 SAY NAME2,,
+NARRATOR,2,,"This is a cluster of myconid spores. The powder is completely dry, which allows the spores to persist for a long time.",@629,TRA:bst_setup.tra:@629,,,item_description,unknown,,bst/items/bsispop.itm,IDENTIFIED_DESC; UNIDENTIFIED_DESC,setup-bst.tp2:994 SAY UNIDENTIFIED_DESC; setup-bst.tp2:995 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"This is a cluster of myconid spores. The powder is completely dry, which allows the spores to persist for a long time.
+
+Weight: 1",@629,TRA:bst_setup_ee.tra:@629,,,item_description,unknown,,bst/items/bsispop.itm,IDENTIFIED_DESC; UNIDENTIFIED_DESC,setup-bst.tp2:994 SAY UNIDENTIFIED_DESC; setup-bst.tp2:995 SAY IDENTIFIED_DESC,,

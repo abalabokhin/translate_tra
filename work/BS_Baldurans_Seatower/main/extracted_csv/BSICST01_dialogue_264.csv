@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSICST01,z_old_temple_island_sidequests_5cd356ec::BSICST01:mother_happy_SAY_0,,"You did a good deed there. I never saw the mother that happy. She's still trapped in her own mind, but at least she is happy. Thank you.",@278,TRA:z_old_temple_island_sidequests.tra:@278,,,"D entry conditions: Global ( ""bs_MotherhasCloth"" , ""MYAREA"" , 4 )",dialogue,,

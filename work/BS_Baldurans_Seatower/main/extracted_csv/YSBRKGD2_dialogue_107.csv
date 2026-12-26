@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSBRKGD2,ysbrkgd2_6647bfe2::YSBRKGD2:4_SAY_0,,The Blade and Stars is the best tavern in this area. Have you seen the new barmaid? Wow!,@1093,TRA:bst_setup.tra:@1093,,,"D entry conditions: RandomNum ( 7 , 4 )",dialogue,MALE,

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSBSNBM1,ysbsnbm1_d0fd4177::YSBSNBM1:9_SAY_0,,"Go and get—oh! You're not one of the servants, are you? Be off then. I have no time for the likes of you.",@2068,TRA:bst_setup.tra:@2068,,,"D entry conditions: RandomNum ( 10 , 9 )",dialogue,MALE,

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSVOICE,bsvoice_27dc0f28::BSVOICE:20_SAY_0,,The potion you seek is here! Search the bodies! Their dead hold the prize!,@9236,TRA:bst_setup.tra:@9236,,,

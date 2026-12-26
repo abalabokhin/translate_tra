@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSTRMAGE,bstrmage_e4c4480a::BSTRMAGE:enchant_umberplate_done_SAY_0,,"And—here you are! I think this worked quite well. I found potential to optimize a few things, though. I need to return to the drawing board, so please do not bring any more armor to me for the time being.",@31,TRA:bstrmage.tra:@31,,,

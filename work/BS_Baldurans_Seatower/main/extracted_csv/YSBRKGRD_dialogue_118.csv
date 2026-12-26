@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSBRKGRD,ysbrkgrd_2abd4fb0::YSBRKGRD:7_SAY_0,,Well who would have thought it—doppelgangers inside the tower!,@1106,TRA:bst_setup.tra:@1106,,,"D entry conditions: RandomNum ( 7 , 7 ) OR ( 3 ) Global ( ""bsDoppelgangerQuest"" , ""GLOBAL"" , 6 ) Global ( ""bsDoppelgangerQuest"" , ""GLOBAL"" , 9 ) GlobalGT ( ""bsDGQuestAborted"" , ""GLOBAL"" , 0 )",dialogue,MALE,

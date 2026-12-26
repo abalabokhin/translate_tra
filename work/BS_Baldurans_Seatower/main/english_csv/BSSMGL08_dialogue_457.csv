@@ -1,0 +1,6 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSMGL08,z_quest_smugglers_8ab4cc1b::BSSMGL08:nightmasks_quest_SAY_0,,"There you are, our new muscle. Ready?",@444,TRA:z_quest_smugglers.tra:@444,,,
+PLAYER,z_quest_smugglers_8ab4cc1b::BSSMGL08:nightmasks_quest_REPLY_430,z_quest_smugglers_8ab4cc1b::BSSMGL08:nightmasks_quest_SAY_0,Yes. What am I to do?,@445,TRA:z_quest_smugglers.tra:@445,,,
+PLAYER,z_quest_smugglers_8ab4cc1b::BSSMGL08:nightmasks_quest_REPLY_431,z_quest_smugglers_8ab4cc1b::BSSMGL08:nightmasks_quest_SAY_0,Not quite. I'll be back in a minute.,@446,TRA:z_quest_smugglers.tra:@446,,,
+BSSMGL08,z_quest_smugglers_8ab4cc1b::BSSMGL08:nightmasks_quest_01_SAY_0,z_quest_smugglers_8ab4cc1b::BSSMGL08:nightmasks_quest_REPLY_431,"Sure, I'll be here.",@447,TRA:z_quest_smugglers.tra:@447,,,
+BSSMGL08,z_quest_smugglers_8ab4cc1b::BSSMGL08:nightmasks_quest_02_SAY_0,z_quest_smugglers_8ab4cc1b::BSSMGL08:nightmasks_quest_REPLY_430,"First, here's the box. Just take this and walk north from here, in the direction of Baldur's Gate. But do it without haste, and especially, not in the shadows or even invisible! This is not about arriving, this is about luring them devils out. Once you're done with the Night Masks, just return to Holger.",@448,TRA:z_quest_smugglers.tra:@448,,,

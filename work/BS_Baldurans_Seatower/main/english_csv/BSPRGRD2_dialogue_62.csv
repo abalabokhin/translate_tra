@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSPRGRD2,bsprgrd1_3dfb9bb0::BSPRGRD2:innocent_prisoner_SAY_0,,"What happened back there with Sir Malastair? Ah, he shouldn't have gotten involved in intrigue if his heart can't take life in prison. I was afraid he'd die on us someday. I hope his mother won't give us any trouble.",@34,TRA:bsprgrd1.tra:@34,,,

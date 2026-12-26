@@ -1,0 +1,6 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,The Key to the Chionthar Tower,@516,TRA:bst_setup.tra:@516,,,item_name,unknown,,override/bscdkey.itm,NAME2,tpa/create_items.tpa:27 SAY NAME2,,
+NARRATOR,2,,The key to the mausoleum in the Chionthar Tower. The Seatower catacombs lie below the tower.,@517,TRA:bst_setup.tra:@517,,,item_description,unknown,,override/bscdkey.itm,IDENTIFIED_DESC,tpa/create_items.tpa:36 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"The key to the mausoleum in the Chionthar Tower. The Seatower catacombs lie below the tower.
+
+Weight: 0",@517,TRA:bst_setup_ee.tra:@517,,,item_description,unknown,,override/bscdkey.itm,IDENTIFIED_DESC,tpa/create_items.tpa:36 SAY IDENTIFIED_DESC,,

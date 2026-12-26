@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSTRMAGE,z_quest_doppelgangers_f965f559::BSTRMAGE:test_device_01_SAY_0,,Just one drop... and -,@117,TRA:z_quest_doppelgangers.tra:@117,,,

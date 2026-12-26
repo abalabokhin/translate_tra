@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSISAGR1,z_old_temple_island_b4d84b36::BSISAGR1:hostile_portalroom_SAY_0,,"(The creature says something heated in the sahuagin tongue of whistles, clicks and snarls. It is obvious that it is hostile.)",@84,TRA:z_old_temple_island.tra:@84,,,

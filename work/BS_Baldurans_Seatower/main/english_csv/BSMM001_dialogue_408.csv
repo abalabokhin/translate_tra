@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSMM001,z_quest_missingmonk_4017a3c6::BSMM001:beggar02_10_SAY_0,,"Ah, it's you again. Thank you for helping to get that bastard who killed Martina! Poor gal, she was such a good woman.",@39,TRA:z_quest_missingmonk.tra:@39,,,

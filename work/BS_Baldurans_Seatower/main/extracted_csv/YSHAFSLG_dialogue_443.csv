@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSHAFSLG,z_quest_smugglers_8ab4cc1b::YSHAFSLG:inquisitor_03_SAY_0,,"Please, leave... so I can start working. I'll be available for buy and sell shortly in my house.",@114,TRA:z_quest_smugglers.tra:@114,,,"D entry conditions: Global ( ""bsInquisitorsWork"" , ""GLOBAL"" , 2 )",dialogue,MALE,

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSWINCH2,bswinch2_c00c89ac::BSWINCH2:2_SAY_0,,Didn't I just tell you that you'd be best talking to Brydw over there?,@2403,TRA:bst_setup.tra:@2403,,,"D entry conditions: Global ( ""bsWinch2"" , ""GLOBAL"" , 1 )",dialogue,MALE,

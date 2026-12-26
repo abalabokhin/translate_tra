@@ -1,0 +1,6 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,The Warrior's Talon,@524,TRA:bst_setup.tra:@524,,,item_name,unknown,,override/bsclawd.itm,NAME2,tpa/create_items.tpa:1034 SAY NAME2,,
+NARRATOR,2,,The creature that once owned this desiccated talon did not live on this plane.,@525,TRA:bst_setup.tra:@525,,,item_description,unknown,,override/bsclawd.itm,IDENTIFIED_DESC,tpa/create_items.tpa:1044 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"The creature that once owned this desiccated talon did not live on this plane.
+
+Weight: 1",@525,TRA:bst_setup_ee.tra:@525,,,item_description,unknown,,override/bsclawd.itm,IDENTIFIED_DESC,tpa/create_items.tpa:1044 SAY IDENTIFIED_DESC,,

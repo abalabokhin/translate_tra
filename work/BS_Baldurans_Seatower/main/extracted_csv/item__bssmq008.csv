@@ -1,0 +1,7 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,"This is an unusually heavy barrel. It is closed, but there are several smaller holes in the hull, as if the contents should be well ventilated.",@693,TRA:bst_setup.tra:@693,,,item_description,unknown,,bst/items/bssmq008.itm,IDENTIFIED_DESC,setup-bst.tp2:792 SAY IDENTIFIED_DESC,,
+NARRATOR,2,,"This is an unusually heavy barrel. It is closed, but there are several smaller holes in the hull, as if the contents should be well ventilated.
+
+STATISTICS:
+
+Weight: 120",@693,TRA:bst_setup_ee.tra:@693,,,item_description,unknown,,bst/items/bssmq008.itm,IDENTIFIED_DESC,setup-bst.tp2:792 SAY IDENTIFIED_DESC,,

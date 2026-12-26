@@ -1,0 +1,44 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"The Mysterious Scroll
+
+The mage Klaus has given me a strange scroll. The letters do not stay still on the page and it is unreadable. He said it opens a dungeon in old ruins in the Wood of Sharp Teeth. He also seemed quite desperate to save someone who is trapped inside. Maybe I can show this to someone versed in magic who can tell me more and give me a better starting point for where to look for these ruins.",@760,TRA:bst_setup.tra:@760,,,journal,player,,,,setup-bst.tp2:520; area scripts/bs0128.baf:40; area scripts/gamebcs/bgt_ar0602.baf:28; dialog/halbaz.d:56; dialog/z_quest_rabbits_and_nabassus.d:202,,
+Player1,2,,"The Mysterious Scroll
+
+The mage Klaus has given me a strange scroll. The letters do not stay still on the page and it is unreadable. He also seemed quite desperate to save someone who is trapped inside. It has some Thayan notes on it, though. Edwin says he recognizes the work and that the message says something about the ruins of a temple in Peldvale. Perhaps we should investigate Tazok's campsite; there were some ruins there.",@761,TRA:bst_setup.tra:@761,,,journal,player,,,,setup-bst.tp2:520; area scripts/bs0128.baf:41; area scripts/gamebcs/bgt_ar0602.baf:29; dialog/halbaz.d:57; dialog/halbaz.d:78; dialog/z_quest_rabbits_and_nabassus.d:209,,
+Player1,3,,"The Mysterious Scroll
+
+Halbazzar Drin has identified where the scroll must be used. It's the old temple ruins in Peldvale where Tazok set up his camp.",@762,TRA:bst_setup.tra:@762,,,journal,player,,,,setup-bst.tp2:520; area scripts/bs0128.baf:42; area scripts/gamebcs/bgt_ar0602.baf:30; dialog/halbaz.d:54; dialog/halbaz.d:79,,
+Player1,4,,"The Mysterious Scroll
+
+I gained entry to the labyrinth the Thayan scroll talked about.",@763,TRA:bst_setup.tra:@763,,,journal,player,,,,setup-bst.tp2:520; area scripts/bs0128.baf:43; area scripts/gamebcs/bgt_ar0602.baf:31; dialog/bsalgune.d:803; dialog/bsalgune.d:955; dialog/bsalgune.d:1044; dialog/z_quest_rabbits_and_nabassus.d:53,,
+Player1,5,,"The Mysterious Scroll
+
+I met a man inside the labyrinth under the bandit camp ruins. He seems to be the one the mage Klaus wanted us to save. We saved him from the clutches of a nabassu fledgling. Once I find the exit myself, I should see whether he found his way to Klaus.",@764,TRA:bst_setup.tra:@764,,,journal,player,,,,setup-bst.tp2:520; area scripts/gamebcs/bgt_ar0602.baf:32; dialog/z_quest_rabbits_and_nabassus.d:55; dialog/z_quest_rabbits_and_nabassus.d:279; dialog/z_quest_rabbits_and_nabassus.d:284,,
+Player1,6,,"The Mysterious Scroll
+
+I found my way out of that labyrinth and learned some weird things about my future life, or at least got a little glimpse of things I don't understand yet.",@765,TRA:bst_setup.tra:@765,,,journal,player,,,,setup-bst.tp2:520; area scripts/gamebcs/bgt_ar0602.baf:33; dialog/bsalgune.d:1051; dialog/z_quest_rabbits_and_nabassus.d:285,,
+Player1,7,,"The Mysterious Scroll
+
+I found my way out of that labyrinth and learned some weird things about my future life, or at least got a little glimpse of things I don't understand yet.
+Also, Ulf found his way to Klaus safely.",@766,TRA:bst_setup.tra:@766,,,journal,player,,,,setup-bst.tp2:520; area scripts/gamebcs/bgt_ar0602.baf:34; dialog/z_quest_rabbits_and_nabassus.d:286,,
+Player1,8,,"The Mysterious Scroll
+
+I angered the host of the dungeon and was kicked out without really learning anything.
+Also, I didn't free Klaus' friend.",@767,TRA:bst_setup.tra:@767,,,journal,player,,,,setup-bst.tp2:520; dialog/bsalgune.d:804,,
+Player1,9,,"The Mysterious Scroll
+
+I angered the host of the dungeon and was kicked out without really learning anything.",@768,TRA:bst_setup.tra:@768,,,journal,player,,,,setup-bst.tp2:520; dialog/bsalgune.d:810; dialog/z_quest_rabbits_and_nabassus.d:280,,
+Player1,10,,"The Mysterious Scroll
+
+I didn't learn much in this weird ""Hall of Future Memories"", but at least Ulf found his way to Klaus safely.",@769,TRA:bst_setup.tra:@769,,,journal,player,,,,setup-bst.tp2:520; dialog/z_quest_rabbits_and_nabassus.d:282,,
+Player1,11,,"The Mysterious Scroll
+
+I decided against exploring the dungeon.
+Also, I didn't free Klaus' friend.",@770,TRA:bst_setup.tra:@770,,,journal,player,,,,setup-bst.tp2:520; dialog/bsalgune.d:956; dialog/halbaz.d:80,,
+Player1,12,,"The Mysterious Scroll
+
+I left the dungeon early and didn't really learn anything.",@771,TRA:bst_setup.tra:@771,,,journal,player,,,,setup-bst.tp2:520; dialog/bsalgune.d:962; dialog/z_quest_rabbits_and_nabassus.d:281,,
+Player1,13,,"The Mysterious Scroll
+
+I found my way out of that labyrinth and learned some weird things about my future life, or at least got a little glimpse of things I don't understand yet.
+Unfortunately, I didn't save Klaus' friend.",@772,TRA:bst_setup.tra:@772,,,journal,player,,,,setup-bst.tp2:520; dialog/bsalgune.d:1045,,

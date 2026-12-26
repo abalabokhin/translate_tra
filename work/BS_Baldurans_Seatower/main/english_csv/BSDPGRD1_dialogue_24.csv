@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSDPGRD1,bsdpgrd1_446aaa7a::BSDPGRD1:1_SAY_0,,Captain is quite edgy as of late.,@10082,TRA:bst_setup.tra:@10082,,,

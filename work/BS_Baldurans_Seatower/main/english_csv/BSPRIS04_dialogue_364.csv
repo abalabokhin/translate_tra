@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSPRIS04,z_prisoners_6c32a37f::BSPRIS04:talona_pr_02_SAY_0,,"All for you, only for you!",@111,TRA:z_prisoners.tra:@111,,,

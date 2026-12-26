@@ -1,0 +1,4 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSISAGP1,z_old_temple_island_b4d84b36::BSISAGP1:idle_SAY_0,,Do you need the Shark Father's services?,@161,TRA:z_old_temple_island.tra:@161,,,"D entry conditions: GlobalGT ( ""bs_ti_SahuaginMeeting"" , ""GLOBAL"" , 4 )",dialogue,,
+PLAYER,z_old_temple_island_b4d84b36::BSISAGP1:idle_REPLY_156,z_old_temple_island_b4d84b36::BSISAGP1:idle_SAY_0,"Yes, show me what you've got.",@162,TRA:z_old_temple_island.tra:@162,,,"D entry conditions: GlobalGT ( ""bs_ti_SahuaginMeeting"" , ""GLOBAL"" , 4 )",dialogue,player,
+PLAYER,z_old_temple_island_b4d84b36::BSISAGP1:idle_REPLY_157,z_old_temple_island_b4d84b36::BSISAGP1:idle_SAY_0,Not now.,@163,TRA:z_old_temple_island.tra:@163,,,"D entry conditions: GlobalGT ( ""bs_ti_SahuaginMeeting"" , ""GLOBAL"" , 4 )",dialogue,player,

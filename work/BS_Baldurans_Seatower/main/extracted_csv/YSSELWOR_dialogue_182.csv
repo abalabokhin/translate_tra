@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSSELWOR,ysselwor_6577f9c9::YSSELWOR:1_SAY_0,,The goddess of the moon is sooo beautiful. You should worship her too.,@1060,TRA:bst_setup.tra:@1060,,,"D entry conditions: RandomNum ( 5 , 1 )",dialogue,FEMALE,

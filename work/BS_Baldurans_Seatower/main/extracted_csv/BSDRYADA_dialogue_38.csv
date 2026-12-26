@@ -1,0 +1,3 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSDRYADA,bsdryada_0f5dd830::BSDRYADA:brings_water_INITIAL_0_SAY_0,,You come bearing a gift for my tree.,@2,TRA:bsdryada.tra:@2,,,"D entry conditions: PartyHasItem ( ""bsdrwate"" ) Global ( ""bsDryadWater"" , ""GLOBAL"" , 1 )",dialogue,FEMALE,
+BSDRYADA,bsdryada_0f5dd830::BSDRYADA:brings_water_BLOCK_0_ELEMENT_0_SAY_1,bsdryada_0f5dd830::BSDRYADA:brings_water_INITIAL_0_SAY_0,"As promised, I will gift you what I have in my possession.",@3,TRA:bsdryada.tra:@3,,,"D line conditions: HasItem ( ""bslense1"" , Myself )",dialogue,FEMALE,

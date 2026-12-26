@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSBSNBW1,ysbsnbw1_05ba7d9a::YSBSNBW1:5_SAY_0,,"I wonder what happened to Balduran, hmm? Such a hero!",@2074,TRA:bst_setup.tra:@2074,,,"D entry conditions: RandomNum ( 10 , 5 )",dialogue,FEMALE,

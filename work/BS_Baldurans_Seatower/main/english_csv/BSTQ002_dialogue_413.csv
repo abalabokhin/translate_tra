@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSTQ002,z_quest_orphanchild_275792a6::BSTQ002:attendant_01_SAY_0,,"Great, just great. The old crone left without talking to me. At least she sent some gold my way. Come on, Lars, let's find you a new home.",@10005,TRA:bst_setup.tra:@10005,,,

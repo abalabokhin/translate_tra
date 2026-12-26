@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSTQ004,z_quest_rabbits_and_nabassus_fab5e22b::BSTQ004:inmonastery_04_SAY_0,,Someone needs to save him...,@63,TRA:z_quest_rabbits_and_nabassus.tra:@63,,,

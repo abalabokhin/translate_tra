@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSTQ004,z_quest_rabbits_and_nabassus_fab5e22b::BSTQ004:rabbits_SAY_0,,I need to conjure the right ones. The right ones will free him! The right ones will kill the beast. The right ones...,@22,TRA:z_quest_rabbits_and_nabassus.tra:@22,,,"D entry conditions: Global ( ""bsRabbitQuest"" , ""GLOBAL"" , 0 )",dialogue,MALE,

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSMGL09,z_quest_smugglers_8ab4cc1b::BSSMGL09:box_open_SAY_0,,"What can I say—do you think we are dumb and blind? So that box is empty. Well played! Well, except for the part where you stumbled all over the place with an empty box. We decided to kill you anyway—and I brought a few more friends with me, because you wanted to play dirty too.",@449,TRA:z_quest_smugglers.tra:@449,,,

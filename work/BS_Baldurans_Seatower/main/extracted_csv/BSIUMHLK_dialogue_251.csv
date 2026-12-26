@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSIUMHLK,z_old_temple_island_sidequests_5cd356ec::BSIUMHLK:now_SAY_0,,The umber hulk notices you!,@183,TRA:z_old_temple_island_sidequests.tra:@183,,,"D entry conditions: Global ( ""bs_AngerTheHulk"" , ""MYAREA"" , 1 )",dialogue,,

@@ -1,0 +1,27 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Umber Hulk Plate +2,@50008,TRA:bst_setup.tra:@50008,,,item_name,unknown,,bst/items/bsplat03.itm,NAME2,setup-bst.tp2:1174 SAY NAME2,,
+NARRATOR,2,,"The hard plates that protect umber hulks are reasonably easy to craft into humanoid armor. This dark suit of armor was fashioned into plate mail for <CHARNAME> by the Seatower armorer and then enchanted by the Seatower mage, further increasing its protection.
+
+STATISTICS:
+  Immunity to Confusion and Feeblemindedness
+
+Armor Class: 1
+Weight: 40
+Requires: 12 Strength
+Not Usable By:
+ Bard
+ Mage
+ Thief",@50009,TRA:bst_setup.tra:@50009,,,item_description,unknown,,bst/items/bsplat03.itm,IDENTIFIED_DESC,setup-bst.tp2:1175 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"The hard plates that protect umber hulks are reasonably easy to craft into humanoid armor. This dark suit of armor was fashioned into plate mail for <CHARNAME> by the Seatower armorer and then enchanted by the Seatower mage, further increasing its protection.
+
+STATISTICS:
+
+Equipped abilities:
+– Immunity to confusion and feeblemindedness
+
+Armor Class: 1 (-3 vs. slashing, 0 vs. piercing and missile)
+
+Requires:
+ 12 Strength
+
+Weight: 40",@50009,TRA:bst_setup_ee.tra:@50009,,,item_description,unknown,,bst/items/bsplat03.itm,IDENTIFIED_DESC,setup-bst.tp2:1175 SAY IDENTIFIED_DESC,,

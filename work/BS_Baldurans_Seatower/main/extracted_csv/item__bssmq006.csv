@@ -1,0 +1,4 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Official Amnian Collaboration Pass,@690,TRA:bst_setup.tra:@690,,,item_name,unknown,,override/bssmq006.itm,NAME1; NAME2,tpa/create_items.tpa:637 SAY NAME1; tpa/create_items.tpa:638 SAY NAME2,,
+NARRATOR,2,,"You received this ""Official Collaboration Pass"" from Sergeant Telmov of the Nashkel Guard. It states that you are an official informant regarding smuggling activities around Nashkel.
+You have the gut feeling that he might have second thoughts about giving this to you. If you do not start delivering intelligence, this pass will probably not work forever, or the sergeant could try to take it away again.",@691,TRA:bst_setup.tra:@691,,,item_description,unknown,,override/bssmq006.itm,IDENTIFIED_DESC,tpa/create_items.tpa:645 SAY IDENTIFIED_DESC,,

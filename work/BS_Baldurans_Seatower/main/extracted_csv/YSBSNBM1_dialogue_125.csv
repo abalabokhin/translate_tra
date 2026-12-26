@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSBSNBM1,ysbsnbm1_d0fd4177::YSBSNBM1:7_SAY_0,,Have you seen the girls in the Blushing Mermaid? Such a deliciously wicked place!,@2066,TRA:bst_setup.tra:@2066,,,"D entry conditions: RandomNum ( 10 , 7 )",dialogue,MALE,

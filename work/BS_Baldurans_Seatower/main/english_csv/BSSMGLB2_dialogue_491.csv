@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSMGLB2,z_quest_smugglers_8ab4cc1b::BSSMGLB2:hello_again_waiting_SAY_0,,It's always good to see you.,@721,TRA:z_quest_smugglers.tra:@721,,,

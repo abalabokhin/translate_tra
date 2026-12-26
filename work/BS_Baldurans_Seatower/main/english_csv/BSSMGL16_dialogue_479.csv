@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSMGL16,z_quest_smugglers_8ab4cc1b::BSSMGL16:2_SAY_0,,Do not disturb me when I'm on duty!,@1111,TRA:bst_setup.tra:@1111,,,

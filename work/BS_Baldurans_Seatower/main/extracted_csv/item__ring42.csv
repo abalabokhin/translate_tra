@@ -1,0 +1,18 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Ring of Improved Invisibility,@498,TRA:bst_setup.tra:@498,,,item_name,unknown,,ring42.itm,NAME2,setup-bst.tp2:823 SAY NAME2; setup-bst.tp2:827 SAY NAME2,Same physical TRA string; one translation must suit all these uses: NARRATOR [unknown]; item_name; setup-bst.tp2:823 SAY NAME2; setup-bst.tp2:827 SAY NAME2,
+NARRATOR,2,,"Even a lord or a lady has moments when they simply want to disappear and not be seen by anyone, be it to avoid increased public attention or to escape an assassination attempt. The wearer of such a ring has certainly heard the words ""I don't know where they went, they were just here a moment ago"" many a time as they slipped away unnoticed.
+
+STATISTICS:
+
+Charge abilities:
+– Cast Improved Invisibility on the wearer once per day",@499,TRA:bst_setup.tra:@499,,,item_description,unknown,,ring42.itm,IDENTIFIED_DESC,setup-bst.tp2:824 SAY IDENTIFIED_DESC; setup-bst.tp2:828 SAY IDENTIFIED_DESC,Same physical TRA string; one translation must suit all these uses: NARRATOR [unknown]; item_description; setup-bst.tp2:824 SAY IDENTIFIED_DESC; setup-bst.tp2:828 SAY IDENTIFIED_DESC,
+NARRATOR,3,,"Even a lord or a lady has moments when they simply want to disappear and not be seen by anyone, be it to avoid increased public attention or to escape an assassination attempt. The wearer of such a ring has certainly heard the words ""I don't know where they went, they were just here a moment ago"" many a time as they slipped away unnoticed.
+
+STATISTICS:
+
+Charge abilities:
+– Improved Invisibility once per day
+  Duration: 12 hours
+  Area of Effect: The user
+
+Weight: 0",@499,TRA:bst_setup_ee.tra:@499,,,item_description,unknown,,ring42.itm,IDENTIFIED_DESC,setup-bst.tp2:824 SAY IDENTIFIED_DESC; setup-bst.tp2:828 SAY IDENTIFIED_DESC,Same physical TRA string; one translation must suit all these uses: NARRATOR [unknown]; item_description; setup-bst.tp2:824 SAY IDENTIFIED_DESC; setup-bst.tp2:828 SAY IDENTIFIED_DESC,

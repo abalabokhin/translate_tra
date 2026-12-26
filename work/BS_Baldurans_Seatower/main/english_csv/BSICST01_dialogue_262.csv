@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSICST01,z_old_temple_island_sidequests_5cd356ec::BSICST01:notices_SAY_0,,"Ah, you're a real smart one, yes? Stealing the key. Well, you better behave yourself, because I am watching you!",@275,TRA:z_old_temple_island_sidequests.tra:@275,,,

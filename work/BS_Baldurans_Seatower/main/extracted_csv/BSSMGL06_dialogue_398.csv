@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSSMGL06,z_quest_doppelgangers_f965f559::BSSMGL06:fight_still_SAY_0,,Aaaaaah!,@154,TRA:z_quest_doppelgangers.tra:@154,,,"D entry conditions: AreaCheck ( ""BS0111"" ) GlobalLT ( ""bsDoppelgangerChange"" , ""BS0111"" , 2 ) Global ( ""bsPCMetSmugglerDoppelgangers"" , ""GLOBAL"" , 1 )",dialogue,MALE,

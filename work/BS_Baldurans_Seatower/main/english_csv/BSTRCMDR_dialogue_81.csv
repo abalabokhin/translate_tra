@@ -1,0 +1,4 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSTRCMDR,bstrcmdr_6678ddb3::BSTRCMDR:greeting_INITIAL_0_SAY_0,,"Welcome to the Seatower. I am Commander Airard, captain of the Seatower. If you have any official business concerning Balduran's Seatower, I am the person to talk to. If you are looking for your lost children, the garrison commander, Captain Dungarth, is the one you want. You can find him in the barracks.",@1,TRA:bstrcmdr.tra:@1,,,
+BSTRCMDR,bstrcmdr_6678ddb3::BSTRCMDR:greeting_BLOCK_0_ELEMENT_0_SAY_1,bstrcmdr_6678ddb3::BSTRCMDR:greeting_INITIAL_0_SAY_0,"Sergeant, one of the lamps is out again. Would you please let the chamber servant know that the oil needs refilling!",@2,TRA:bstrcmdr.tra:@2,,,
+YSSGT3,bstrcmdr_6678ddb3::BSTRCMDR:greeting_BLOCK_1_ELEMENT_0_SAY_2,bstrcmdr_6678ddb3::BSTRCMDR:greeting_BLOCK_0_ELEMENT_0_SAY_1,"Aye, sir!",@3,TRA:bstrcmdr.tra:@3,,,

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSICST04,z_old_temple_island_sidequests_5cd356ec::BSICST04:guard_dead_SAY_0,,"You killed the guard! What was that for? I will let it slide, but make sure not to cause any more trouble!",@330,TRA:z_old_temple_island_sidequests.tra:@330,,,

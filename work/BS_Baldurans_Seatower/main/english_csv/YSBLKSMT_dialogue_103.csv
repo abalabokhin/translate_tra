@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+YSBLKSMT,ysblksmt_dc76ad91::YSBLKSMT:give_spear_SAY_0,,Here it is—a spear out of a staff!,@1999,TRA:bst_setup.tra:@1999,,,

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSIUMHLK,z_old_temple_island_sidequests_5cd356ec::BSIUMHLK:busy_SAY_0,,"The umber hulk seems to be busy digging. It's not paying any attention to you—yet. However, you can't be sure that you'll be able to approach it again unscathed.",@182,TRA:z_old_temple_island_sidequests.tra:@182,,,

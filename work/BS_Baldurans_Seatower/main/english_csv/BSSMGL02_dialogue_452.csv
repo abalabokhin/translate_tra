@@ -1,0 +1,8 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSMGL02,z_quest_smugglers_8ab4cc1b::BSSMGL02:checkup_SAY_0,,We are taking a short break. Everything still all right here?,@408,TRA:z_quest_smugglers.tra:@408,,,
+PLAYER,z_quest_smugglers_8ab4cc1b::BSSMGL02:checkup_REPLY_406,z_quest_smugglers_8ab4cc1b::BSSMGL02:checkup_SAY_0,"Yes, nothing happened so far.",@409,TRA:z_quest_smugglers.tra:@409,,,
+PLAYER,z_quest_smugglers_8ab4cc1b::BSSMGL02:checkup_REPLY_407,z_quest_smugglers_8ab4cc1b::BSSMGL02:checkup_SAY_0,How did negotiations go so far?,@410,TRA:z_quest_smugglers.tra:@410,,,
+PLAYER,z_quest_smugglers_8ab4cc1b::BSSMGL02:checkup_REPLY_408,z_quest_smugglers_8ab4cc1b::BSSMGL02:checkup_SAY_0,Will it take long still?,@411,TRA:z_quest_smugglers.tra:@411,,,
+BSSMGL02,z_quest_smugglers_8ab4cc1b::BSSMGL02:checkup_01_SAY_0,z_quest_smugglers_8ab4cc1b::BSSMGL02:checkup_REPLY_408,"It takes as long as it takes, I'm afraid.",@412,TRA:z_quest_smugglers.tra:@412,,,
+BSSMGL02,z_quest_smugglers_8ab4cc1b::BSSMGL02:checkup_03_SAY_0,z_quest_smugglers_8ab4cc1b::BSSMGL02:checkup_REPLY_407,"Not bad, not bad at all.",@414,TRA:z_quest_smugglers.tra:@414,,,
+BSSMGL02,z_quest_smugglers_8ab4cc1b::BSSMGL02:checkup_02_SAY_0,z_quest_smugglers_8ab4cc1b::BSSMGL02:checkup_REPLY_406;z_quest_smugglers_8ab4cc1b::BSSMGL02:checkup_01_SAY_0;z_quest_smugglers_8ab4cc1b::BSSMGL02:checkup_03_SAY_0,Keep it up!,@413,TRA:z_quest_smugglers.tra:@413,,,

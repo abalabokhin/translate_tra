@@ -1,0 +1,22 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"The Innocent Prisoner
+
+I have found convincing evidence that the prisoner I met in Seatower Prison, Timothy Malastair, Duke Eltan's cousin, is indeed innocent. It was Sarevok who orchestrated the assassination attempt on Duke Eltan and framed him for it!",@100094,TRA:bst_setup.tra:@100094,,,journal,player,,,,setup-bst.tp2:616; area scripts/gamebcs/baldur.baf:134; area scripts/gamebcs/bgt_ar0602.baf:369; area scripts/ys0106.baf:14; dialog/bstrcmdr.d:299; dialog/z_prisoners.d:704; dialog/z_prisoners.d:708; dialog/z_prisoners.d:713; dialog/z_prisoners.d:724; dialog/z_prisoners.d:739; dialog/z_prisoners.d:744; dialog/z_prisoners.d:748; dialog/z_prisoners.d:815; dialog/z_prisoners.d:860; dialog/z_prisoners.d:875; dialog/z_prisoners.d:893; dialog/z_prisoners.d:910; dialog/z_prisoners.d:939,,
+Player1,2,,"The Innocent Prisoner
+
+I gave the evidence about his cousin's innocence to Duke Eltan. As commander of the Flaming Fist, he seemed the right person to deal with setting this right. He definitely sounded like he will do so quickly, and I trust he will.",@100095,TRA:bst_setup.tra:@100095,,,journal,player,,,,setup-bst.tp2:616; area scripts/gamebcs/bgt_ar0602.baf:370; dialog/z_prisoners.d:819; dialog/z_prisoners.d:864; dialog/z_prisoners.d:879; dialog/z_prisoners.d:897; dialog/z_prisoners.d:914; dialog/z_prisoners.d:943,,
+Player1,3,,"The Innocent Prisoner
+
+Woops, seems I went a bit overboard with teasing the innocent prisoner. I'm sure he's in a better place now.",@100096,TRA:bst_setup.tra:@100096,,,journal,player,,,,setup-bst.tp2:616; area scripts/gamebcs/bgt_ar0602.baf:371; area scripts/ys0106.baf:16,,
+Player1,4,,"The Innocent Prisoner
+
+I requested a ransom for the evidence about the prisoner's innocence. I am to meet his contact at dawn behind the Temple of Helm in North Baldur's Gate.",@100097,TRA:bst_setup.tra:@100097,,,journal,player,,,,setup-bst.tp2:616; area scripts/gamebcs/bgt_ar0602.baf:372; area scripts/ys0106.baf:15; dialog/bstrcmdr.d:300; dialog/z_prisoners.d:624; dialog/z_prisoners.d:705; dialog/z_prisoners.d:709; dialog/z_prisoners.d:714; dialog/z_prisoners.d:725; dialog/z_prisoners.d:740; dialog/z_prisoners.d:745; dialog/z_prisoners.d:749; dialog/z_prisoners.d:816; dialog/z_prisoners.d:861; dialog/z_prisoners.d:876; dialog/z_prisoners.d:894; dialog/z_prisoners.d:911; dialog/z_prisoners.d:940,,
+Player1,5,,"The Innocent Prisoner
+
+I made a nice sum with the evidence—and the prisoner gets free, too! That was enough good deeds for today.",@100098,TRA:bst_setup.tra:@100098,,,journal,player,,,,setup-bst.tp2:616; area scripts/gamebcs/bgt_ar0602.baf:373; dialog/z_prisoners.d:711; dialog/z_prisoners.d:716; dialog/z_prisoners.d:727; dialog/z_prisoners.d:742; dialog/z_prisoners.d:751,,
+Player1,6,,"The Innocent Prisoner
+
+I gave the evidence about Duke Eltan's cousin's innocence to the Seatower commander. Seeing how the prisoner is in his dungeon, he seemed the right person to deal with setting this right.",@100099,TRA:bst_setup.tra:@100099,,,journal,player,,,,setup-bst.tp2:616; area scripts/gamebcs/bgt_ar0602.baf:374; dialog/bstrcmdr.d:303,,
+Player1,7,,"The Innocent Prisoner
+
+I just gave the evidence about Duke Eltan's cousin's innocence to his mother without requesting any gold... me and my soft heart.",@100100,TRA:bst_setup.tra:@100100,,,journal,player,,,,setup-bst.tp2:616; area scripts/gamebcs/bgt_ar0602.baf:375; dialog/z_prisoners.d:706; dialog/z_prisoners.d:746,,

@@ -1,0 +1,202 @@
+[
+  [
+    "bs0102.baf",
+    200,
+    "        ActionOverride(\"bsicst01\",TakePartyItemNum(\"arow01\",10)"
+  ],
+  [
+    "bs0102.baf",
+    201,
+    "        ActionOverride(\"bsicst01\",DestroyItem(\"bsislkey\")"
+  ],
+  [
+    "bs1011.baf",
+    168,
+    "\t\tActionOverride(\"bstq010\",Kill(Myself())"
+  ],
+  [
+    "bs1000t4.baf",
+    54,
+    "\t\tActionOverride(\"wallhole\",DestroyItem(\"bshdlet1\")"
+  ],
+  [
+    "bs1000t4.baf",
+    55,
+    "\t\tActionOverride(\"wallhole\",CreateItem(\"bshdlet2\",1,0,0)"
+  ],
+  [
+    "bs1000t4.baf",
+    70,
+    "\t\tActionOverride(\"wallhole\",DestroyItem(\"bshdlet2\")"
+  ],
+  [
+    "bs1000t4.baf",
+    71,
+    "\t\tActionOverride(\"wallhole\",CreateItem(\"bshdlet3\",1,0,0)"
+  ],
+  [
+    "bs1000t4.baf",
+    86,
+    "\t\tActionOverride(\"wallhole\",DestroyItem(\"bshdlet3\")"
+  ],
+  [
+    "bs1000t4.baf",
+    87,
+    "\t\tActionOverride(\"wallhole\",CreateItem(\"bshdlet4\",1,0,0)"
+  ],
+  [
+    "bs1000t4.baf",
+    88,
+    "\t\tActionOverride(\"wallhole\",CreateItem(\"ring16\",1,0,0)"
+  ],
+  [
+    "ys0122.baf",
+    6,
+    "\t\tActionOverride(\"Container001\",CreateItem(\"arow02\",10,0,0)"
+  ],
+  [
+    "ys0122.baf",
+    7,
+    "\t\tActionOverride(\"Container001\",CreateItem(\"bolt02\",10,0,0)"
+  ],
+  [
+    "ys0122.baf",
+    8,
+    "\t\tActionOverride(\"Container002\",CreateItem(\"misc07\",35,0,0)"
+  ],
+  [
+    "ys0122.baf",
+    9,
+    "\t\tActionOverride(\"Container003\",CreateItem(\"potn19\",1,0,0)"
+  ],
+  [
+    "ys0122.baf",
+    10,
+    "\t\tActionOverride(\"Container003\",CreateItem(\"potn08\",1,0,0)"
+  ],
+  [
+    "ys0124.baf",
+    8,
+    "\t\tActionOverride(\"Chest\",CreateItem(\"MISC07\",1467,0,0)"
+  ],
+  [
+    "bs1000t1.baf",
+    12,
+    "    ActionOverride(Player1,LeaveAreaLUA(\"bs1001\",\"\",[296.229],2)"
+  ],
+  [
+    "bs1000t1.baf",
+    13,
+    "    ActionOverride(Player2,LeaveAreaLUA(\"bs1001\",\"\",[296.229],2)"
+  ],
+  [
+    "bs1000t1.baf",
+    14,
+    "    ActionOverride(Player3,LeaveAreaLUA(\"bs1001\",\"\",[296.229],2)"
+  ],
+  [
+    "bs1000t1.baf",
+    15,
+    "    ActionOverride(Player4,LeaveAreaLUA(\"bs1001\",\"\",[296.229],2)"
+  ],
+  [
+    "bs1000t1.baf",
+    16,
+    "    ActionOverride(Player5,LeaveAreaLUA(\"bs1001\",\"\",[296.229],2)"
+  ],
+  [
+    "bs1000t1.baf",
+    17,
+    "    ActionOverride(Player6,LeaveAreaLUA(\"bs1001\",\"\",[296.229],2)"
+  ],
+  [
+    "bs0101.baf",
+    170,
+    "\t\tActionOverride(\"Crate01\",CreateItem(\"potn08\",1,0,0)"
+  ],
+  [
+    "bs0101.baf",
+    171,
+    "\t\tActionOverride(\"Crate01\",CreateItem(\"potn17\",1,0,0)"
+  ],
+  [
+    "bs0101.baf",
+    172,
+    "\t\tActionOverride(\"Barrel01\",CreateItem(\"misc07\",735,0,0)"
+  ],
+  [
+    "bs0101.baf",
+    173,
+    "\t\tActionOverride(\"Barrel01\",CreateItem(\"potn10\",3,0,0)"
+  ],
+  [
+    "bs0101.baf",
+    174,
+    "\t\tActionOverride(\"Barrel01\",CreateItem(\"potn34\",1,0,0)"
+  ],
+  [
+    "bs0101.baf",
+    175,
+    "\t\tActionOverride(\"Barrel01\",CreateItem(\"amul11\",1,0,0)"
+  ],
+  [
+    "bs0101.baf",
+    176,
+    "\t\tActionOverride(\"Barrel02\",CreateItem(\"misc07\",5,0,0)"
+  ],
+  [
+    "bs0101.baf",
+    177,
+    "\t\tActionOverride(\"Barrel03\",CreateItem(\"misc07\",1,0,0)"
+  ],
+  [
+    "bs0101.baf",
+    178,
+    "\t\tActionOverride(\"Barrel03\",CreateItem(\"potn08\",1,0,0)"
+  ],
+  [
+    "bs1001t1.baf",
+    13,
+    "    ActionOverride(Player1,LeaveAreaLUA(\"bs1000\",\"\",[4405.836],13)"
+  ],
+  [
+    "bs1001t1.baf",
+    14,
+    "    ActionOverride(Player2,LeaveAreaLUA(\"bs1000\",\"\",[4405.836],13)"
+  ],
+  [
+    "bs1001t1.baf",
+    15,
+    "    ActionOverride(Player3,LeaveAreaLUA(\"bs1000\",\"\",[4405.836],13)"
+  ],
+  [
+    "bs1001t1.baf",
+    16,
+    "    ActionOverride(Player4,LeaveAreaLUA(\"bs1000\",\"\",[4405.836],13)"
+  ],
+  [
+    "bs1001t1.baf",
+    17,
+    "    ActionOverride(Player5,LeaveAreaLUA(\"bs1000\",\"\",[4405.836],13)"
+  ],
+  [
+    "bs1001t1.baf",
+    18,
+    "    ActionOverride(Player6,LeaveAreaLUA(\"bs1000\",\"\",[4405.836],13)"
+  ],
+  [
+    "ar2302.baf",
+    8,
+    "\t\tActionOverride(\"Container 8\",CreateItem(\"bsproclm\",1,0,0)"
+  ],
+  [
+    "ar4900.baf",
+    347,
+    "\t\tActionOverride(\"Container 1\",CreateItem(\"bsproclm\",1,0,0)"
+  ],
+  [
+    "ar0800.baf",
+    18,
+    "\t\tActionOverride(\"Container 3\",CreateItem(\"bsproclm\",1,0,0)"
+  ]
+]

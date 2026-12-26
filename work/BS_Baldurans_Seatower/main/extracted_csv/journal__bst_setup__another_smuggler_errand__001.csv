@@ -1,0 +1,20 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Another Smuggler Errand
+
+Holger is waiting for me in the Three Old Kegs, the inn at the east side of the palace in north Baldur's Gate. He has another job for me, apparently.",@100158,TRA:bst_setup.tra:@100158,,,journal,player,,,,setup-bst.tp2:622; area scripts/gamebcs/ar0119.baf:24; area scripts/gamebcs/bd0106.baf:32; area scripts/gamebcs/bgt_ar0602.baf:414; area scripts/gamebcs/bgt_ar0602.baf:421; dialog/z_quest_smugglers.d:3486; dialog/z_quest_smugglers.d:3417; dialog/z_quest_smugglers.d:3442; dialog/z_quest_smugglers.d:3446,,
+Player1,2,,"Another Smuggler Errand
+
+I met Holger again, but I didn't have time for another of his smuggler dealings.",@100159,TRA:bst_setup.tra:@100159,,,journal,player,,,,setup-bst.tp2:622; area scripts/gamebcs/ar0119.baf:25; area scripts/gamebcs/bd0106.baf:33; area scripts/gamebcs/bgt_ar0602.baf:415; area scripts/gamebcs/bgt_ar0602.baf:422; dialog/z_quest_smugglers.d:3443,,
+Player1,3,,"Another Smuggler Errand
+
+Holger has another job for me. He gave me a small box I should hand to a Flaming Fist Mercenary inside the palace. He is supposed to have duty on the second level.",@100160,TRA:bst_setup.tra:@100160,,,journal,player,,,,setup-bst.tp2:622; area scripts/gamebcs/ar0119.baf:26; area scripts/gamebcs/bd0106.baf:34; area scripts/gamebcs/bgt_ar0602.baf:416; area scripts/gamebcs/bgt_ar0602.baf:423; dialog/z_quest_smugglers.d:3418; dialog/z_quest_smugglers.d:3447; dialog/z_quest_smugglers.d:3468,,
+Player1,4,,"Another Smuggler Errand
+
+I handed the box to the Flaming Fist Mercenary. I should go back to Holger soon to collect my reward.",@100161,TRA:bst_setup.tra:@100161,,,journal,player,,,,setup-bst.tp2:622; area scripts/gamebcs/ar0119.baf:27; area scripts/gamebcs/bd0106.baf:35; area scripts/gamebcs/bgt_ar0602.baf:417; area scripts/gamebcs/bgt_ar0602.baf:424; dialog/z_quest_smugglers.d:3471; dialog/z_quest_smugglers.d:3448,,
+Player1,5,,"Another Smuggler Errand
+
+I received my reward from Holger for delivering the box, and we separated on friendly terms.
+He said I am too famous now for his line of work—go figure!",@100162,TRA:bst_setup.tra:@100162,,,journal,player,,,,setup-bst.tp2:622; area scripts/gamebcs/ar0119.baf:28; area scripts/gamebcs/bd0106.baf:36; area scripts/gamebcs/bgt_ar0602.baf:418; area scripts/gamebcs/bgt_ar0602.baf:425; dialog/z_quest_smugglers.d:3449,,
+Player1,6,,"Another Smuggler Errand
+
+I killed Holger.",@100163,TRA:bst_setup.tra:@100163,,,journal,player,,,,setup-bst.tp2:622; area scripts/gamebcs/ar0119.baf:29; area scripts/gamebcs/bd0106.baf:37; area scripts/gamebcs/bgt_ar0602.baf:419; area scripts/gamebcs/bgt_ar0602.baf:426,,

@@ -1,0 +1,8 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Candle,@671,TRA:bst_setup.tra:@671,,,item_name,unknown,,override/bsicandl.itm,NAME1; NAME2,tpa/create_items.tpa:563 SAY NAME1; tpa/create_items.tpa:564 SAY NAME2,,
+NARRATOR,2,,"A candle, as old as the ancient temple ruins, but still usable.",@672,TRA:bst_setup.tra:@672,,,item_description,unknown,,override/bsicandl.itm,IDENTIFIED_DESC,tpa/create_items.tpa:570 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"A candle, as old as the ancient temple ruins, but still usable.
+
+STATISTICS:
+
+Weight: 1",@672,TRA:bst_setup_ee.tra:@672,,,item_description,unknown,,override/bsicandl.itm,IDENTIFIED_DESC,tpa/create_items.tpa:570 SAY IDENTIFIED_DESC,,

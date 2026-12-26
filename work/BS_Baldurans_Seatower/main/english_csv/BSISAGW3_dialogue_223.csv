@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSISAGW3,z_old_temple_island_b4d84b36::BSISAGW3:oneliner_SAY_0,,"Talk to the priestess, not me.",@204,TRA:z_old_temple_island.tra:@204,,,

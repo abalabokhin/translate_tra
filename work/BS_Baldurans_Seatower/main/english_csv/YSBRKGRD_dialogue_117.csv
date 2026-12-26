@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+YSBRKGRD,ysbrkgrd_2abd4fb0::YSBRKGRD:6_SAY_0,,"Not now, I have a patrol to do.",@1105,TRA:bst_setup.tra:@1105,,,

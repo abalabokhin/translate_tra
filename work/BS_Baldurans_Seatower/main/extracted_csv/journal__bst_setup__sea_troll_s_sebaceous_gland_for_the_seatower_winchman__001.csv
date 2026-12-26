@@ -1,0 +1,7 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Sea Troll's Sebaceous Gland for the Seatower Winchman
+
+The head winchman of Balduran's Seatower is interested in the sebaceous gland of a sea troll.",@918,TRA:bst_setup.tra:@918,,,journal,player,,,,setup-bst.tp2:560; area scripts/gamebcs/bgt_ar0602.baf:183; dialog/bswinch1.d:59; dialog/bswinch1.d:64,,
+Player1,2,,"Sea Troll's Sebaceous Gland for the Seatower Winchman
+
+I brought a sebaceous gland of a sea troll to the head winchman of Balduran's Seatower. In case I get more I can always sell it to him.",@919,TRA:bst_setup.tra:@919,,,journal,player,,,,setup-bst.tp2:560; area scripts/gamebcs/bgt_ar0602.baf:184; dialog/bswinch1.d:64,,

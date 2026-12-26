@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSSMGL16,z_quest_smugglers_8ab4cc1b::BSSMGL16:get_out_SAY_0,,This is no place for you at this hour! Leave at once.,@660,TRA:z_quest_smugglers.tra:@660,,,"D entry conditions: Global ( ""bs_ItIsNight"" , ""MYAREA"" , 1 )",dialogue,,

@@ -1,0 +1,12 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSWARRID,bswarrid_58162699::BSWARRID:0_SAY_0,,Help! I need your aid! There are too many!,@9261,TRA:bst_setup.tra:@9261,,,"D entry conditions: Global ( ""bsDream"" , ""GLOBAL"" , 0 )",dialogue,MALE,
+BSVOICE,bsvoice_27dc0f28::BSVOICE:0_SAY_0,bswarrid_58162699::BSWARRID:0_SAY_0,You've not the time for this! You must get the talon before it's taken by another!,@9194,TRA:bst_setup.tra:@9194,,,,dialogue,UNKNOWN,
+BSVOICE,bsvoice_27dc0f28::BSVOICE:1_SAY_0,bsvoice_27dc0f28::BSVOICE:0_SAY_0,Leave the fool to his own battle! You have a destiny to follow!,@9195,TRA:bst_setup.tra:@9195,,,,dialogue,UNKNOWN,
+BSWARRID,bswarrid_58162699::BSWARRID:1_SAY_0,bsvoice_27dc0f28::BSVOICE:1_SAY_0,I am so cold... (moan)... I... am dying... Please... stay with me awhile...,@9262,TRA:bst_setup.tra:@9262,,,,dialogue,MALE,
+BSVOICE,bsvoice_27dc0f28::BSVOICE:2_SAY_0,bswarrid_58162699::BSWARRID:1_SAY_0,Leave him. Get the talon! He is beyond help. It is pointless to stay!,@9196,TRA:bst_setup.tra:@9196,,,,dialogue,UNKNOWN,
+PLAYER,bsvoice_27dc0f28::BSVOICE:2_REPLY_0,bsvoice_27dc0f28::BSVOICE:2_SAY_0,You are right. Only a weakling asks for help.,@9292,TRA:bst_setup.tra:@9292,,,,dialogue,player,
+PLAYER,bsvoice_27dc0f28::BSVOICE:2_REPLY_1,bsvoice_27dc0f28::BSVOICE:2_SAY_0,I cannot leave him to die alone!,@9293,TRA:bst_setup.tra:@9293,,,,dialogue,player,
+BSWARRID,bswarrid_58162699::BSWARRID:3_SAY_0,bsvoice_27dc0f28::BSVOICE:2_REPLY_1,Thank you...,@9264,TRA:bst_setup.tra:@9264,,,,dialogue,MALE,
+BSVOICE,bsvoice_27dc0f28::BSVOICE:3_SAY_0,bswarrid_58162699::BSWARRID:3_SAY_0,You have squandered your time and lost the talon! Unfortunate. Changes will have to be made.,@9197,TRA:bst_setup.tra:@9197,,,,dialogue,UNKNOWN,
+BSWARRID,bswarrid_58162699::BSWARRID:2_SAY_0,bsvoice_27dc0f28::BSVOICE:2_REPLY_0,I don't want to die alone...,@9263,TRA:bst_setup.tra:@9263,,,,dialogue,MALE,
+BSVOICE,bsvoice_27dc0f28::BSVOICE:4_SAY_0,bswarrid_58162699::BSWARRID:2_SAY_0,"The talon that gives power to those demanding, and abandons the weak to their fate. You are stronger for it.",@9198,TRA:bst_setup.tra:@9198,,,D entry conditions: False ( ),dialogue,UNKNOWN,

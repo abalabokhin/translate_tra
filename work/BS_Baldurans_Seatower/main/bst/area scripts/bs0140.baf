@@ -1,0 +1,8 @@
+/* place book into shelf */
+IF
+  Global("bsSpawnBooks","MYAREA",0)
+THEN
+  RESPONSE #100
+		ActionOverride("Shelf01",CreateItem("BSBOOKA1",0,0,0)) //Fire Elementals
+		SetGlobal("bsSpawnBooks","MYAREA",1)
+END

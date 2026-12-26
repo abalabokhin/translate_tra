@@ -1,0 +1,4 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSSMGL18,z_quest_smugglers_8ab4cc1b::BSSMGL18:barrel_delivery_SAY_0,,"Ah, here you are. And I see the barrel.",@682,TRA:z_quest_smugglers.tra:@682,,,"D entry conditions: PartyHasItem ( ""bssmq008"" )",dialogue,,
+BSSMGL18,z_quest_smugglers_8ab4cc1b::BSSMGL18:barrel_delivery_01_SAY_0,z_quest_smugglers_8ab4cc1b::BSSMGL18:barrel_delivery_SAY_0,Let me take this off your hands.,@683,TRA:z_quest_smugglers.tra:@683,,,,dialogue,,
+BSSMGL18,z_quest_smugglers_8ab4cc1b::BSSMGL18:busted_SAY_0,z_quest_smugglers_8ab4cc1b::BSSMGL18:barrel_delivery_SAY_0,Let me take this off your... wait! Soldiers!,@685,TRA:z_quest_smugglers.tra:@685,,,,dialogue,,

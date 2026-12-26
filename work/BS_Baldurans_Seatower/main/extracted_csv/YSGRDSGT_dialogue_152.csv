@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSGRDSGT,ysgrdsgt_33ef5d60::YSGRDSGT:5_SAY_0,,Shift is almost over—watch these lazy sods abandon the wall like rats off a sinking ship.,@1114,TRA:bst_setup.tra:@1114,,,"D entry conditions: RandomNum ( 6 , 5 )",dialogue,MALE,

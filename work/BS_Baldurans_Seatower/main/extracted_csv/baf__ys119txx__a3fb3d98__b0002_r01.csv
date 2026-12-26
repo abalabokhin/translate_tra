@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+UNKNOWN:ys119txx,l1,,This tomb is now empty.,@11000,TRA:bst_setup.tra:@11000,,,baf_dialogue,unknown,UNKNOWN:ys119txx,,,"area scripts/patch/ys119txx.baf:72; block 2, RESPONSE #100; conditions: Clicked ( [ ANYONE ] ) Global ( ""bs_ys0119TombTrigger%tomb_number%"" , ""MYAREA"" , 1 ); action: DisplayStringHead; actions: ForceSpellRes, DisplayStringHead",,

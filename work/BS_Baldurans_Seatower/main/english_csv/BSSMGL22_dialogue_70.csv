@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSMGL22,bssmq008_14d2ad5f::BSSMGL22:coughs_INITIAL_0_SAY_0,,From inside the barrel you can unmistakably hear the sound of someone coughing.,@1540,TRA:bst_setup.tra:@1540,,,

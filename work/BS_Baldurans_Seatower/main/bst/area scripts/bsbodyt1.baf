@@ -1,0 +1,9 @@
+IF
+	Clicked([ANYONE])
+	Range(LastTrigger,20)
+	Global("bsMissingMonk","GLOBAL",2)
+THEN
+	RESPONSE #100
+		DisplayStringHead(Myself,@11084)
+		SetGlobal("bsMissingMonk","GLOBAL",3)
+END

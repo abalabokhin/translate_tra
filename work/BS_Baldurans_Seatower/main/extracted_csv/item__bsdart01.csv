@@ -1,0 +1,32 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Silver Dart of Selûne,@618,TRA:bst_setup.tra:@618,,,item_name,unknown,,bst/items/bsdart01.itm,NAME2,setup-bst.tp2:1079 SAY NAME2,,
+NARRATOR,2,,"This small weapon has been blessed by Selûne, the  Moonmaiden, and as such, it has special powers against lycanthropes and other creatures only harmed by silver weapons, which are affected by the moon's pure silver light.
+
+STATISTICS:
+
+THAC0: +2 bonus (+4 bonus vs. Lycanthropes)
+Damage: 1D3+2 (+4 vs. Lycanthropes)
+Damage type:  missile (piercing)
+Special:  Returns to users hand once thrown
+Weight: 0
+Speed Factor: 1
+Proficiency Type: Dart
+Type:  1-handed
+Not Usable By:
+ Cleric
+ Mage",@619,TRA:bst_setup.tra:@619,,,item_description,unknown,,bst/items/bsdart01.itm,IDENTIFIED_DESC,setup-bst.tp2:1080 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"This small weapon has been blessed by Selûne, the Moonmaiden, and as such, it has special powers against lycanthropes, which are affected by the moon's pure silver light.
+
+STATISTICS:
+
+Combat abilities:
+– Returns to the wielder's hand when thrown
+– Can harm creatures that can only be harmed by silver weapons
+
+THAC0: +2, +4 vs. lycanthropes
+Damage: 1d3+2, +4 vs. lycanthropes (missile)
+Speed Factor: 1
+Proficiency Type: Dart
+Type: One-handed
+
+Weight: 0",@619,TRA:bst_setup_ee.tra:@619,,,item_description,unknown,,bst/items/bsdart01.itm,IDENTIFIED_DESC,setup-bst.tp2:1080 SAY IDENTIFIED_DESC,,

@@ -1,0 +1,18 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,<CHARNAME>'s Golden Dragon Ale,@573,TRA:bst_setup.tra:@573,,,item_name,unknown,,bst/items/bsalepo2.itm,NAME1; NAME2,setup-bst.tp2:900 SAY NAME1; setup-bst.tp2:901 SAY NAME2,,
+NARRATOR,2,,"A tankard of Golden Dragon Ale brewed by the cook in Balduran's Seatower. Getting it was a bit bothersome, but it was poured for you with best intentions in mind.
+
+STATISTICS:
+
+Dexterity:  -2 penalty
+Special:  Prevents fear
+Duration:  15 turns",@574,TRA:bst_setup.tra:@574,,,item_description,unknown,,bst/items/bsalepo2.itm,IDENTIFIED_DESC,setup-bst.tp2:902 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"A tankard of Golden Dragon Ale brewed by the cook in Balduran's Seatower. Getting it was a bit bothersome, but it was poured for you with best intentions in mind.
+
+STATISTICS:
+
+Special: Prevents fear
+Dexterity: -2
+Duration: 15 turns
+
+Weight: 1",@574,TRA:bst_setup_ee.tra:@574,,,item_description,unknown,,bst/items/bsalepo2.itm,IDENTIFIED_DESC,setup-bst.tp2:902 SAY IDENTIFIED_DESC,,

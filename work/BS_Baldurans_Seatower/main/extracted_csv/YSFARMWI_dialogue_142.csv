@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSFARMWI,ysfarmwi_1829c52a::YSFARMWI:11_SAY_0,,"I just milk the cows and feed the chickens—and feed my husband, of course. You need to speak to him to learn anything about how the farm runs.",@1367,TRA:bst_setup.tra:@1367,,,"D entry conditions: RandomNum ( 3 , 2 )",dialogue,FEMALE,

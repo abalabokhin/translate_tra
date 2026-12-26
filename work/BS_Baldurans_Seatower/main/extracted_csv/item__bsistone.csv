@@ -1,0 +1,6 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Boulder,@632,TRA:bst_setup.tra:@632,,,item_name,unknown,,override/bsistone.itm,NAME1; NAME2,tpa/create_items.tpa:428 SAY NAME1; tpa/create_items.tpa:429 SAY NAME2,,
+NARRATOR,2,,This is a fairly heavy boulder.,@633,TRA:bst_setup.tra:@633,,,item_description,unknown,,override/bsistone.itm,IDENTIFIED_DESC,tpa/create_items.tpa:435 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"This is a fairly heavy boulder.
+
+Weight: 100",@633,TRA:bst_setup_ee.tra:@633,,,item_description,unknown,,override/bsistone.itm,IDENTIFIED_DESC,tpa/create_items.tpa:435 SAY IDENTIFIED_DESC,,

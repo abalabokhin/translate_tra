@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSTGC,bsstgc_9ce151af::BSSTGC:missingmonk_SAY_0,,"Ah, you are the one who found the missing monk and therefore helped us find the guilt of one of our soldiers. It's hard, knowing one of my soldiers did this, and out of greed, as it seems. Our thanks be with you. If you haven't already, the Seatower commander and the monastery abbot wanted to talk to you about it, too.",@2739,TRA:bst_setup.tra:@2739,,,

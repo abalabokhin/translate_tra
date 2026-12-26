@@ -1,0 +1,27 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Boots of Balduran,@661,TRA:bst_setup.tra:@661,,,item_name,unknown,,bst/items/bsbdboot.itm,NAME1; NAME2,setup-bst.tp2:1006 SAY NAME1; setup-bst.tp2:1007 SAY NAME2,,
+NARRATOR,2,,"These boots were supposedly worn by Balduran, the founder of Baldur's Gate. They were magically enhanced to protect against both Grease and cold feet, and seem worthy of the famous sailor he was known as.
+There is a rumor that a mage friend of Balduran's added the Zone of Sweet Air spell after they spent weeks crammed together on a ship in stormy seas, but there is no record of this, so it could be a malicious rumor spread by whoever owned the used boots after our hero.
+
+STATISTICS:
+
+Special Abilities (once per day):
+ Zone of Sweet Air
+Equipped Abilities:
+ Cold resistance:  +15%
+ Immunity to Grease
+Weight:  4",@662,TRA:bst_setup.tra:@662,,,item_description,unknown,,bst/items/bsbdboot.itm,IDENTIFIED_DESC,setup-bst.tp2:1008 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"These boots were supposedly worn by Balduran, the founder of Baldur's Gate. They were magically enhanced to protect against both Grease and cold feet, and seem worthy of the famous sailor he was known as.
+There is a rumor that a mage friend of Balduran's added the Zone of Sweet Air spell after they spent weeks crammed together on a ship in stormy seas, but there is no record of this, so it could be a malicious rumor spread by whoever owned the used boots after our hero.
+
+STATISTICS:
+
+Equipped abilities:
+– Cold Resistance: +15%
+– Immunity to Grease
+
+Charge abilities:
+– Zone of Sweet Air once per day
+  Special: Repels all noxious elements from poisonous vapors and clouds
+
+Weight: 4",@662,TRA:bst_setup_ee.tra:@662,,,item_description,unknown,,bst/items/bsbdboot.itm,IDENTIFIED_DESC,setup-bst.tp2:1008 SAY IDENTIFIED_DESC,,

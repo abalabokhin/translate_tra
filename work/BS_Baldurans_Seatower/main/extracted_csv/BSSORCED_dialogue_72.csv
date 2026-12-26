@@ -1,0 +1,5 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSSORCED,bssorced_bd47ccbe::BSSORCED:0_SAY_0,,"Young one! Please stop a while. I need your help. I am old and dying... and I've one hope left to me. In my room... there is an enchanted candle. It has one last wish spell within it. I am too weak to retrieve it, but you could.",@9274,TRA:bst_setup.tra:@9274,,,"D entry conditions: Global ( ""bsDream"" , ""GLOBAL"" , 0 )",dialogue,MALE,
+BSVOICE,bsvoice_27dc0f28::BSVOICE:9_SAY_0,bssorced_bd47ccbe::BSSORCED:0_SAY_0,It is the candle you must seek!,@9203,TRA:bst_setup.tra:@9203,,,,dialogue,UNKNOWN,
+BSSORCED,bssorced_bd47ccbe::BSSORCED:1_SAY_0,bsvoice_27dc0f28::BSVOICE:9_SAY_0,"This candle is my last chance, child. Please... bring it to me.",@9275,TRA:bst_setup.tra:@9275,,,,dialogue,MALE,
+BSVOICE,bsvoice_27dc0f28::BSVOICE:10_SAY_0,bssorced_bd47ccbe::BSSORCED:1_SAY_0,Forget the old man! His time is past! The wish should be yours!,@9224,TRA:bst_setup.tra:@9224,,,,dialogue,UNKNOWN,

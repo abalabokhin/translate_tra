@@ -1,0 +1,5 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+PLAYER,z_quest_smugglers_8ab4cc1b::FLAMBG:0_REPLY_578,,I would like to report a smuggler organization from Amn operating in Baldur's Gate.,@642,TRA:z_quest_smugglers.tra:@642,,,
+PLAYER,z_quest_smugglers_8ab4cc1b::FLAMBG:0_REPLY_579,,I would like to report a smuggler organization from Amn operating in Baldur's Gate.,@642,TRA:z_quest_smugglers.tra:@642,,,
+FLAMBG,z_quest_smugglers_8ab4cc1b::FLAMBG:report_smuggler_INITIAL_0_SAY_580,z_quest_smugglers_8ab4cc1b::FLAMBG:0_REPLY_578;z_quest_smugglers_8ab4cc1b::FLAMBG:0_REPLY_579,Ah. Our manip would be the right address for these sorts of reports—Manip Limmon. She should be at the headquarters.,@643,TRA:z_quest_smugglers.tra:@643,,,
+FLAMBG,z_quest_smugglers_8ab4cc1b::FLAMBG:report_smuggler_BLOCK_0_ELEMENT_0_SAY_581,z_quest_smugglers_8ab4cc1b::FLAMBG:report_smuggler_INITIAL_0_SAY_580,She's right over there.,@644,TRA:z_quest_smugglers.tra:@644,,,

@@ -1,0 +1,3 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSPRGRD2,bsprgrd1_3dfb9bb0::BSPRGRD2:innocent_prisoner_gone_INITIAL_0_SAY_21,,Who would've thought Sir Malastair was innocent all along! They just came and took him with them to bring him home.,@35,TRA:bsprgrd1.tra:@35,,,
+BSPRGRD2,bsprgrd1_3dfb9bb0::BSPRGRD2:innocent_prisoner_gone_BLOCK_0_ELEMENT_0_SAY_22,bsprgrd1_3dfb9bb0::BSPRGRD2:innocent_prisoner_gone_INITIAL_0_SAY_21,"I overheard that it was you who freed him. Well done, I would say.",@36,TRA:bsprgrd1.tra:@36,,,

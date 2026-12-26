@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSIPSQRL,z_old_temple_island_sidequests_5cd356ec::BSIPSQRL:squirrel_SAY_0,,"This squirrel seems a little too trusting for a squirrel, but it still escapes being caught.",@169,TRA:z_old_temple_island_sidequests.tra:@169,,,D entry conditions: True ( ),dialogue,,

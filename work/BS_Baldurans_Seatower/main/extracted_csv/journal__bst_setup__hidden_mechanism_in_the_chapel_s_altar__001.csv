@@ -1,0 +1,7 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Hidden Mechanism in the Chapel's Altar?
+
+When I placed the heavy boulder on the chapel's altar, it seemed like it budged a little. There seems to be a mechanism there, but one boulder doesn't seem enough to activate it.",@100002,TRA:bst_setup.tra:@100002,,,journal,player,,,,setup-bst.tp2:588; area scripts/bs0101.baf:102; area scripts/bs0101.baf:114; area scripts/bs0101.baf:129; area scripts/bs0200.baf:168; area scripts/gamebcs/bgt_ar0602.baf:296,,
+Player1,2,,"Hidden Mechanism in the Chapel's Altar?
+
+The mechanism in the chapel's altar opened a hidden passageway. I don't know where to, I should be careful when entering.",@100004,TRA:bst_setup.tra:@100004,,,journal,player,,,,setup-bst.tp2:588; area scripts/bs0101.baf:115; area scripts/bs0101.baf:130; area scripts/gamebcs/bgt_ar0602.baf:297,,

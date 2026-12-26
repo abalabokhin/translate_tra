@@ -1,0 +1,4 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSTQ009,z_roryn_ratquest_328cc495::BSTQ009:azala_SAY_0,,Hullo!,@56,TRA:z_roryn_ratquest.tra:@56,,,
+BSRORYN,z_roryn_ratquest_328cc495::BSRORYN:azala_hello_SAY_0,z_roryn_ratquest_328cc495::BSTQ009:azala_SAY_0,That's my little Azala.,@57,TRA:z_roryn_ratquest.tra:@57,,,
+BSRORYN,z_roryn_ratquest_328cc495::BSRORYN:azala_hello_SAY_1,z_roryn_ratquest_328cc495::BSTQ009:azala_SAY_0,"She's my daughter. My other two are ill and me wife, Dorna has her hands full nursing 'em, so I brought her to work with me. I hope she didn't do anything, she's usually quiet and no bother at all.",@58,TRA:z_roryn_ratquest.tra:@58,,,

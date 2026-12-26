@@ -1,0 +1,6 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Flask with Water,@583,TRA:bst_setup.tra:@583,,,item_name,unknown,,bst/items/bsdrwate.itm,NAME1; NAME2,setup-bst.tp2:944 SAY NAME1; setup-bst.tp2:945 SAY NAME2,,
+NARRATOR,2,,This is a flask of drinkable water.,@584,TRA:bst_setup.tra:@584,,,item_description,unknown,,bst/items/bsdrwate.itm,IDENTIFIED_DESC,setup-bst.tp2:946 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"This is a flask of drinkable water.
+
+Weight: 0",@584,TRA:bst_setup_ee.tra:@584,,,item_description,unknown,,bst/items/bsdrwate.itm,IDENTIFIED_DESC,setup-bst.tp2:946 SAY IDENTIFIED_DESC,,

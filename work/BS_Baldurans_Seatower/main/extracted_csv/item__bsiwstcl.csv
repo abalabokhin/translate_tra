@@ -1,0 +1,12 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Pink Waistcloth,@650,TRA:bst_setup.tra:@650,,,item_name,unknown,,bst/items/bsiwstcl.itm,NAME1; NAME2,setup-bst.tp2:1029 SAY NAME1; setup-bst.tp2:1030 SAY NAME2,,
+NARRATOR,2,,"This is a very comforting waistcloth out of pink silk. The words ""Girdle of Doom"" are embroidered with an unsteady hand.
+
+STATISTICS:
+
+Weight: 1",@651,TRA:bst_setup.tra:@651,,,item_description,unknown,,bst/items/bsiwstcl.itm,IDENTIFIED_DESC; UNIDENTIFIED_DESC,setup-bst.tp2:1031 SAY UNIDENTIFIED_DESC; setup-bst.tp2:1032 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"This is a very comforting waistcloth out of pink silk. The words ""Girdle of Doom"" are embroidered with an unsteady hand.
+
+STATISTICS:
+
+Weight: 1",@651,TRA:bst_setup_ee.tra:@651,,,item_description,unknown,,bst/items/bsiwstcl.itm,IDENTIFIED_DESC; UNIDENTIFIED_DESC,setup-bst.tp2:1031 SAY UNIDENTIFIED_DESC; setup-bst.tp2:1032 SAY IDENTIFIED_DESC,,

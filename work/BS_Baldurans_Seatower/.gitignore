@@ -1,0 +1,7 @@
+# Large or duplicate intermediate files
+main/base.json
+main/source_csv/
+main/bg1_csv/
+main/glossary_review.zip
+# CblblP's unpublished translation
+main/reference_ru/

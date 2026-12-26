@@ -1,0 +1,16 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Water for the Castaways
+
+The castaways are in need of water. It can be collected by the stalactites in the caves. I can bring any water I gather to the quartermaster in the castaways' hideout.",@100014,TRA:bst_setup.tra:@100014,,,journal,player,,,,setup-bst.tp2:592; area scripts/bs0101.baf:248; area scripts/bs0200.baf:175; area scripts/gamebcs/bgt_ar0602.baf:306; dialog/z_old_temple_island_sidequests.d:1600; dialog/z_old_temple_island_sidequests.d:1610; dialog/z_old_temple_island_sidequests.d:1652,,
+Player1,2,,"Water for the Castaways
+
+I got rid of the Malenti threat so the castaways will be able to collect water on their own in the future.",@100015,TRA:bst_setup.tra:@100015,,,journal,player,,,,setup-bst.tp2:592; area scripts/bs0101.baf:249; area scripts/gamebcs/bgt_ar0602.baf:307; dialog/z_old_temple_island_sidequests.d:1656,,
+Player1,3,,"Water for the Castaways
+
+The castaways would need at least 10 bottles of water.",@100016,TRA:bst_setup.tra:@100016,,,journal,player,,,,setup-bst.tp2:592; area scripts/bs0101.baf:250; area scripts/bs0200.baf:176; area scripts/gamebcs/bgt_ar0602.baf:308; dialog/z_old_temple_island_sidequests.d:1666; dialog/z_old_temple_island_sidequests.d:1667; dialog/z_old_temple_island_sidequests.d:1668; dialog/z_old_temple_island_sidequests.d:1611; dialog/z_old_temple_island_sidequests.d:1653,,
+Player1,4,,"Water for the Castaways
+
+I brought the castaways 10 bottles of water. They should have enough for the time being.",@100017,TRA:bst_setup.tra:@100017,,,journal,player,,,,setup-bst.tp2:592; area scripts/gamebcs/bgt_ar0602.baf:309; dialog/z_old_temple_island_sidequests.d:1613,,
+Player1,5,,"Water for the Castaways
+
+The quartermaster is dead, I guess I don't have to bring him water any more.",@100047,TRA:bst_setup.tra:@100047,,,journal,player,,,,setup-bst.tp2:592; area scripts/bs0101.baf:251; area scripts/gamebcs/bgt_ar0602.baf:310,,

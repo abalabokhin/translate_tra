@@ -1,0 +1,19 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Ring of Acid Immunity,@599,TRA:bst_setup.tra:@599,,,item_name,unknown,,bst/items/bsdparst.itm,NAME2,setup-bst.tp2:962 SAY NAME2,,
+NARRATOR,2,,This ring was artistically crafted of green metal and adorned with a valuable gemstone. You found this on one of the corpses under the tailor shop.,@600,TRA:bst_setup.tra:@600,,,item_description,unknown,,bst/items/bsdparst.itm,UNIDENTIFIED_DESC,setup-bst.tp2:963 SAY UNIDENTIFIED_DESC,,
+NARRATOR,3,,"This ring was artistically crafted of green metal and adorned with a valuable gemstone. You found this on one of the corpses under the tailor shop.
+
+STATISTICS:
+  Acid Resistance set to 100%
+",@601,TRA:bst_setup.tra:@601,,,item_description,unknown,,bst/items/bsdparst.itm,IDENTIFIED_DESC,setup-bst.tp2:964 SAY IDENTIFIED_DESC,,
+NARRATOR,4,,"This ring was artistically crafted of green metal and adorned with a valuable gemstone. You found this on one of the corpses under the tailor shop.
+
+Weight: 0",@600,TRA:bst_setup_ee.tra:@600,,,item_description,unknown,,bst/items/bsdparst.itm,UNIDENTIFIED_DESC,setup-bst.tp2:963 SAY UNIDENTIFIED_DESC,,
+NARRATOR,5,,"This ring was artistically crafted of green metal and adorned with a valuable gemstone. You found this on one of the corpses under the tailor shop.
+
+STATISTICS:
+
+Equipped abilities:
+– Acid Resistance set to 100%
+
+Weight: 0",@601,TRA:bst_setup_ee.tra:@601,,,item_description,unknown,,bst/items/bsdparst.itm,IDENTIFIED_DESC,setup-bst.tp2:964 SAY IDENTIFIED_DESC,,

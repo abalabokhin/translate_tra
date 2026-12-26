@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BSVOICE,bsvoice_27dc0f28::BSVOICE:19_SAY_0,,Pathetic! You are not even worthy of the true test! It is a wonder you are suitable at all!,@9235,TRA:bst_setup.tra:@9235,,,,dialogue,UNKNOWN,

@@ -1,0 +1,6 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,The Ogre's Bone Dagger,@518,TRA:bst_setup.tra:@518,,,item_name,unknown,,override/bsdaggd.itm,NAME2,tpa/create_items.tpa:1161 SAY NAME2,,
+NARRATOR,2,,The blade of this dagger is made of a bone cut from some long-dead and forgotten monster. The edge is still as sharp as the day it was carved—and cursed.,@519,TRA:bst_setup.tra:@519,,,item_description,unknown,,override/bsdaggd.itm,IDENTIFIED_DESC,tpa/create_items.tpa:1175 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"The blade of this dagger is made of a bone cut from some long-dead and forgotten monster. The edge is still as sharp as the day it was carved—and cursed.
+
+Weight: 1",@519,TRA:bst_setup_ee.tra:@519,,,item_description,unknown,,override/bsdaggd.itm,IDENTIFIED_DESC,tpa/create_items.tpa:1175 SAY IDENTIFIED_DESC,,

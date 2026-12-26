@@ -1,0 +1,22 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Herb Liqueur,@552,TRA:bst_setup.tra:@552,,,item_name,unknown,,bst/items/bsdpliqu.itm,NAME1; NAME2,setup-bst.tp2:840 SAY NAME1; setup-bst.tp2:841 SAY NAME2,,
+NARRATOR,2,,"This is a very dusty bottle of herbal liqueur from some faraway distillery.
+This looks like a bottle that is best kept safe until you can give it to the right connoisseur.",@553,TRA:bst_setup.tra:@553,,,item_description,unknown,,bst/items/bsdpliqu.itm,IDENTIFIED_DESC,setup-bst.tp2:842 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,Plum Liqueur,@560,TRA:bst_setup.tra:@560,,,item_name,unknown,,bst/items/bsdpliqu.itm,NAME1; NAME2,setup-bst.tp2:845 SAY NAME1; setup-bst.tp2:846 SAY NAME2,,
+NARRATOR,4,,"This is a very exquisite-looking bottle of Calimshan Plum Liqueur.
+This looks like a bottle that is best kept safe until you can give it to the right connoisseur.",@561,TRA:bst_setup.tra:@561,,,item_description,unknown,,bst/items/bsdpliqu.itm,IDENTIFIED_DESC,setup-bst.tp2:847 SAY IDENTIFIED_DESC,,
+NARRATOR,5,,Bitter Liqueur,@562,TRA:bst_setup.tra:@562,,,item_name,unknown,,bst/items/bsdpliqu.itm,NAME1; NAME2,setup-bst.tp2:850 SAY NAME1; setup-bst.tp2:851 SAY NAME2,,
+NARRATOR,6,,"This is a very exquisite-looking bottle of Amnian Bitter Liqueur.
+This looks like a bottle that is best kept safe until you can give it to the right connoisseur.",@563,TRA:bst_setup.tra:@563,,,item_description,unknown,,bst/items/bsdpliqu.itm,IDENTIFIED_DESC,setup-bst.tp2:852 SAY IDENTIFIED_DESC,,
+NARRATOR,7,,"This is a very dusty bottle of herbal liqueur from some faraway distillery.
+This looks like a bottle that is best kept safe until you can give it to the right connoisseur.
+
+Weight: 0",@553,TRA:bst_setup_ee.tra:@553,,,item_description,unknown,,bst/items/bsdpliqu.itm,IDENTIFIED_DESC,setup-bst.tp2:842 SAY IDENTIFIED_DESC,,
+NARRATOR,8,,"This is a very exquisite-looking bottle of Calimshan Plum Liqueur.
+This looks like a bottle that is best kept safe until you can give it to the right connoisseur.
+
+Weight: 1",@561,TRA:bst_setup_ee.tra:@561,,,item_description,unknown,,bst/items/bsdpliqu.itm,IDENTIFIED_DESC,setup-bst.tp2:847 SAY IDENTIFIED_DESC,,
+NARRATOR,9,,"This is a very exquisite-looking bottle of Amnian Bitter Liqueur.
+This looks like a bottle that is best kept safe until you can give it to the right connoisseur.
+
+Weight: 1",@563,TRA:bst_setup_ee.tra:@563,,,item_description,unknown,,bst/items/bsdpliqu.itm,IDENTIFIED_DESC,setup-bst.tp2:852 SAY IDENTIFIED_DESC,,

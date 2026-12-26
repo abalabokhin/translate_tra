@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSMGL02,z_quest_smugglers_8ab4cc1b::BSSMGL02:smugglerquest_killed_leonhard_SAY_0,,"Ah, I heard you also killed Leonhard. Well, I guess I can't blame you after the slavers broke our contract.",@247,TRA:z_quest_smugglers.tra:@247,,,

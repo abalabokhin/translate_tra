@@ -1,0 +1,6 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Black Lens,@579,TRA:bst_setup.tra:@579,,,item_name,unknown,,bst/items/bslense2.itm,NAME1; NAME2,setup-bst.tp2:938 SAY NAME1; setup-bst.tp2:939 SAY NAME2,,
+NARRATOR,2,,This crystal is round like a lens but completely black and opaque.,@580,TRA:bst_setup.tra:@580,,,item_description,unknown,,bst/items/bslense2.itm,IDENTIFIED_DESC,setup-bst.tp2:940 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"This crystal is round like a lens but completely black and opaque.
+
+Weight: 0",@580,TRA:bst_setup_ee.tra:@580,,,item_description,unknown,,bst/items/bslense2.itm,IDENTIFIED_DESC,setup-bst.tp2:940 SAY IDENTIFIED_DESC,,

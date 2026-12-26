@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSPRIS03,z_prisoners_6c32a37f::BSPRIS03:done_SAY_0,,You still here?,@108,TRA:z_prisoners.tra:@108,,,

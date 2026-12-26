@@ -1,0 +1,10 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Myconids in the Seatower Prison
+
+A prison guard told me that there is a spore colony with angry myconids in the Seatower dungeon.",@753,TRA:bst_setup.tra:@753,,,journal,player,,,,setup-bst.tp2:542; area scripts/gamebcs/bgt_ar0602.baf:25; area scripts/ys0106.baf:213; dialog/bsprgrd1.d:105; dialog/bsprgrd1.d:258,,
+Player1,2,,"Myconids in the Seatower Prison
+
+I killed the myconids and destroyed the spore colony in the Seatower dungeon.",@754,TRA:bst_setup.tra:@754,,,journal,player,,,,setup-bst.tp2:542; area scripts/gamebcs/bgt_ar0602.baf:26; area scripts/ys0106.baf:214; dialog/bsprgrd1.d:259,,
+Player1,3,,"Myconids in the Seatower Prison
+
+I reported to the prison guard that the threat is over.",@100076,TRA:bst_setup.tra:@100076,,,journal,player,,,,setup-bst.tp2:542; area scripts/gamebcs/bgt_ar0602.baf:27; dialog/bsprgrd1.d:260,,

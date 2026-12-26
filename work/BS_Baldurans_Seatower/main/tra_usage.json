@@ -1,0 +1,2023 @@
+{
+  "tp2": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2",
+  "language": "english",
+  "language_declarations": [
+    [
+      "English",
+      "english",
+      "bst/language/english/bst_install.tra",
+      "bst/language/english/bst_setup.tra",
+      "bst/language/english/bst_highlevel.tra"
+    ],
+    [
+      "German",
+      "german",
+      "bst/language/english/bst_install.tra",
+      "bst/language/german/bst_install.tra",
+      "bst/language/english/bst_setup.tra",
+      "bst/language/german/bst_setup.tra",
+      "bst/language/german/bst_highlevel.tra"
+    ],
+    [
+      "Simplified Chinese",
+      "schinese",
+      "bst/language/english/bst_install.tra",
+      "bst/language/schinese/bst_install.tra",
+      "bst/language/english/bst_setup.tra",
+      "bst/language/schinese/bst_setup.tra",
+      "bst/language/schinese/bst_highlevel.tra"
+    ]
+  ],
+  "skip_reason": null,
+  "source_data_issues": [],
+  "opaque_external_hook": false,
+  "notes": [
+    "Resolved shared source 'bst/bam/.' from /home/paladin/source/BS_Baldurans_Seatower/bst/bam",
+    "Resolved shared source 'bst/bams_bg2/.' from /home/paladin/source/BS_Baldurans_Seatower/bst/bams_bg2",
+    "Resolved shared source 'bst/bams_ee/.' from /home/paladin/source/BS_Baldurans_Seatower/bst/bams_ee",
+    "Resolved shared source 'bst/vvc/.' from /home/paladin/source/BS_Baldurans_Seatower/bst/vvc",
+    "Resolved shared source 'bst/sounds/.' from /home/paladin/source/BS_Baldurans_Seatower/bst/sounds",
+    "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/bst_highlevel/bst_highlevel.tpa:110: game resource BS#114C1.bcs is an opaque source with no mod TRA IDs; patch strings are scanned separately",
+    "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/bst_highlevel/bst_highlevel.tpa:113: game resource BS#114C2.bcs is an opaque source with no mod TRA IDs; patch strings are scanned separately",
+    "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/bst_highlevel/bst_highlevel.tpa:116: game resource BS#114C3.bcs is an opaque source with no mod TRA IDs; patch strings are scanned separately",
+    "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/bst_highlevel/bst_highlevel.tpa:119: game resource BS#114C4.bcs is an opaque source with no mod TRA IDs; patch strings are scanned separately",
+    "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/bst_highlevel/bst_highlevel.tpa:122: game resource BS#114C5.bcs is an opaque source with no mod TRA IDs; patch strings are scanned separately",
+    "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/bst_highlevel/bst_highlevel.tpa:125: game resource BS#114C6.bcs is an opaque source with no mod TRA IDs; patch strings are scanned separately",
+    "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2: expanded file domain '%BASH_FOR_FILESPEC%' to 363 source paths",
+    "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2: expanded file domain '%BASH_FOR_FILESPEC%' to 371 source paths",
+    "Resolved shared source 'bst/bamwav_bgee/AM0310B.WAV' from /home/paladin/source/BS_Baldurans_Seatower/bst/bamwav_bgee/AM0310B.WAV",
+    "Resolved shared source 'bst/bamwav_bgee/AM0802.WAV' from /home/paladin/source/BS_Baldurans_Seatower/bst/bamwav_bgee/AM0802.WAV",
+    "Resolved shared source 'bst/bamwav_bgee/AM3017.WAV' from /home/paladin/source/BS_Baldurans_Seatower/bst/bamwav_bgee/AM3017.WAV",
+    "Resolved shared source 'bst/bamwav_bgee/FIRE_1.BAM' from /home/paladin/source/BS_Baldurans_Seatower/bst/bamwav_bgee/FIRE_1.BAM",
+    "Resolved shared source 'bst/bamwav_bgee/FIRE_4BL.BAM' from /home/paladin/source/BS_Baldurans_Seatower/bst/bamwav_bgee/FIRE_4BL.BAM",
+    "Resolved shared source 'bst/bamwav_bgee/FIRE_4GS.BAM' from /home/paladin/source/BS_Baldurans_Seatower/bst/bamwav_bgee/FIRE_4GS.BAM",
+    "Resolved shared source 'bst/bamwav_bgee/GATRCH03.WAV' from /home/paladin/source/BS_Baldurans_Seatower/bst/bamwav_bgee/GATRCH03.WAV",
+    "Resolved shared source 'bst/mos_bg2' from /home/paladin/source/BS_Baldurans_Seatower/bst/mos_bg2",
+    "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/area scripts/gamebcs/bgt_ar0602.baf: compiled in multiple TRA contexts",
+    "Resolved shared source 'bst/wmp/areas.tbl' from /home/paladin/source/BS_Baldurans_Seatower/bst/wmp/areas.tbl",
+    "Resolved shared source 'bst/wmp/bgee/links.tbl' from /home/paladin/source/BS_Baldurans_Seatower/bst/wmp/bgee/links.tbl",
+    "Resolved shared source 'bst/wmp/bgt/links.tbl' from /home/paladin/source/BS_Baldurans_Seatower/bst/wmp/bgt/links.tbl",
+    "Resolved shared source 'bst/wmp/eet/links.tbl' from /home/paladin/source/BS_Baldurans_Seatower/bst/wmp/eet/links.tbl",
+    "Resolved shared source 'bst/wmp/eet/BST_Icon.bam' from /home/paladin/source/BS_Baldurans_Seatower/bst/wmp/eet/BST_Icon.bam",
+    "Resolved shared source 'bst/wmp/eet/eet_areas.tbl' from /home/paladin/source/BS_Baldurans_Seatower/bst/wmp/eet/eet_areas.tbl",
+    "Resolved shared source 'bst/wmp/BGEE/v2/BST_Icon.bam' from /home/paladin/source/BS_Baldurans_Seatower/bst/wmp/bgee/v2/BST_Icon.bam",
+    "Resolved shared source 'bst/wmp/BGEE/v1/BST_Icon.bam' from /home/paladin/source/BS_Baldurans_Seatower/bst/wmp/bgee/v1/BST_Icon.bam",
+    "Resolved shared source 'bst/wmp/bgee/bgee_areas.tbl' from /home/paladin/source/BS_Baldurans_Seatower/bst/wmp/bgee/bgee_areas.tbl",
+    "Resolved shared source 'bst/wmp/BGT/BST_Icon.bam' from /home/paladin/source/BS_Baldurans_Seatower/bst/wmp/bgt/BST_Icon.bam",
+    "Resolved shared source 'bst/wmp/bgt/bgt_areas.tbl' from /home/paladin/source/BS_Baldurans_Seatower/bst/wmp/bgt/bgt_areas.tbl"
+  ],
+  "fallbacks": [
+    "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+    "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+    "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_highlevel.tra"
+  ],
+  "weidu_files": 21,
+  "compiled_sources": 397,
+  "complete": true,
+  "warnings": [],
+  "unresolved": [],
+  "unresolved_reference_occurrences": 0,
+  "journal_entries": [
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 700
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 701
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 702
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 703
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 704
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 705
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 706
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 707
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 708
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 709
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 710
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 711
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 712
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 713
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 714
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 715
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 716
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 717
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 718
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 719
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 720
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 721
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 722
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 723
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 724
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 730
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 731
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 732
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 740
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 741
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 742
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 743
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 744
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 745
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 746
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 747
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 750
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 751
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 752
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 753
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 754
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 760
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 761
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 762
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 763
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 764
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 765
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 766
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 767
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 768
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 769
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 770
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 771
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 772
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 774
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 775
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 776
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 777
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 778
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 779
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 780
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 781
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 782
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 785
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 786
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 787
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 788
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 789
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 790
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 791
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 792
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 793
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 794
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 795
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 796
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 797
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 798
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 799
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 800
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 801
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 802
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 805
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 806
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 807
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 808
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 809
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 810
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 811
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 812
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 813
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 814
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 815
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 816
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 817
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 818
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 819
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 820
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 821
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 822
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 823
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 824
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 825
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 826
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 827
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 828
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 829
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 830
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 831
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 832
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 833
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 834
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 835
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 836
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 837
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 838
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 839
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 840
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 841
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 842
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 843
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 844
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 845
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 846
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 847
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 848
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 849
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 850
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 851
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 852
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 853
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 854
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 855
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 856
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 857
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 858
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 860
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 861
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 862
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 863
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 864
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 865
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 866
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 867
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 871
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 872
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 873
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 874
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 875
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 876
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 877
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 878
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 879
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 880
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 881
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 882
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 883
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 884
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 885
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 886
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 887
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 888
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 889
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 900
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 901
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 902
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 903
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 904
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 905
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 906
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 907
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 908
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 909
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 910
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 911
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 912
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 913
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 914
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 915
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 916
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 917
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 918
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 919
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 920
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 921
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 922
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 923
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 924
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 925
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 930
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 931
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 932
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 933
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 934
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 935
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 936
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 937
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 938
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 940
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 941
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 942
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 943
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 944
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 945
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 946
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 947
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 948
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 949
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 950
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 951
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 952
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 953
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 954
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 955
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 956
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 957
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 958
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 959
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 960
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 961
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 962
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 963
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 964
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 965
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 966
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 967
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 968
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 969
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 970
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 971
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 972
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 973
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 974
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 975
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 976
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 977
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 978
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 979
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 980
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 981
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 982
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 983
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 984
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 985
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 986
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 987
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 988
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 989
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 990
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 991
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 992
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 993
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 994
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 995
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 996
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 997
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 998
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 999
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 1000
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 1001
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 1002
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 1003
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 1004
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 1005
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 1006
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 1007
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 1008
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 1009
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 1010
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 1011
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 1012
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 1013
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 1014
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100000
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100001
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100002
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100003
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100004
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100005
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100006
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100007
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100008
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100009
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100010
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100011
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100012
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100013
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100014
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100015
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100016
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100017
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100018
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100019
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100020
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100021
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100022
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100023
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100024
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100025
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100026
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100027
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100028
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100029
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100030
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100031
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100032
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100033
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100034
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100035
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100036
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100037
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100038
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100039
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100040
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100041
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100042
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100043
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100044
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100045
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100046
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100047
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100048
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100049
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100050
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100051
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100052
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100053
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100054
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100055
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100056
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100057
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100058
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100059
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100060
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100061
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100062
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100063
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100064
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100065
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100066
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100067
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100068
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100069
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100070
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100071
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100072
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100073
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100074
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100075
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100076
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100077
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100078
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100079
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100080
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100081
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100082
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100083
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100084
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100085
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100086
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100087
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100088
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100089
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100090
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100091
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100092
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100093
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100094
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100095
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100096
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100097
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100098
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100099
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100100
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100101
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100102
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100103
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100104
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100105
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100106
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100107
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100108
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100109
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100110
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100111
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100112
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100113
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100114
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100115
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100116
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100117
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100118
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100119
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100120
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100121
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100122
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100123
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100124
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100125
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100126
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100127
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100128
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100129
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100130
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100131
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100132
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100133
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100134
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100135
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100136
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100137
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100138
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100139
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100140
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100141
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100142
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100143
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100144
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100145
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100146
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100147
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100148
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100149
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100150
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100151
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100152
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100153
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100154
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100155
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100156
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100157
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100158
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100159
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100160
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100161
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100162
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100163
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100164
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100165
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100166
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100167
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100168
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100169
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100170
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100171
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100172
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100173
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100174
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100175
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100176
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100177
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100178
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100179
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_setup.tra",
+      "id": 100180
+    }
+  ],
+  "excluded": [
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+      "id": 1000001,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:217 (installer)"
+      ]
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+      "id": 1000002,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:222 (installer)"
+      ]
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+      "id": 1000004,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7060 (installer)"
+      ]
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+      "id": 1000005,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:224 (installer)",
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:225 (installer)"
+      ]
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+      "id": 1000006,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7366 (installer)",
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7367 (installer)"
+      ]
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+      "id": 1000007,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7320 (installer)",
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7334 (installer)",
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7343 (installer)",
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7351 (installer)",
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7365 (installer)"
+      ]
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+      "id": 1000008,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7368 (installer)"
+      ]
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+      "id": 1000009,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7362 (installer)"
+      ]
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+      "id": 1000026,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7317 (installer)"
+      ]
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+      "id": 1000027,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7333 (installer)",
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7342 (installer)",
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7350 (installer)"
+      ]
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+      "id": 1000028,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7330 (installer)"
+      ]
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+      "id": 1000029,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7339 (installer)"
+      ]
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+      "id": 1000030,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7347 (installer)"
+      ]
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+      "id": 1000031,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:61 (installer)"
+      ]
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+      "id": 1000032,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:88 (installer)"
+      ]
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+      "id": 1000033,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:116 (installer)"
+      ]
+    },
+    {
+      "file": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/language/english/bst_install.tra",
+      "id": 1000034,
+      "locations": [
+        "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/bst/setup-bst.tp2:7212 (installer)"
+      ]
+    }
+  ]
+}

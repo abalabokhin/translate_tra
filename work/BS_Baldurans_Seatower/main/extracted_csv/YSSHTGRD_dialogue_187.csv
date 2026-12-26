@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSSHTGRD,ysshtgrd_3560f52e::YSSHTGRD:1_SAY_0,,Give me Land Gate or wall duty any day. At least you get to do something more than just stare out of a hole in the walls.,@1080,TRA:bst_setup.tra:@1080,,,"D entry conditions: RandomNum ( 6 , 1 )",dialogue,MALE,

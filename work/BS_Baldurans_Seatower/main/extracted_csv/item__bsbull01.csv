@@ -1,0 +1,21 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Moonfire Bullet +1,@50004,TRA:bst_setup.tra:@50004,,,item_name,unknown,,bst/items/bsbull01.itm,NAME2,setup-bst.tp2:1164 SAY NAME2,,
+NARRATOR,2,,"This sling bullet has been drenched in the magical substance known as moonfire. As a result it has become more accurate in hitting opponents. When the bullet connects it unleashes a wave of numbing cold.
+
+STATISTICS:
+
+Damage:  1D4 + 2, +2 Cold Damage
+THAC0:  +1
+Damage type:  missile (piercing)
+Weight: 0
+Launcher:  sling",@50005,TRA:bst_setup.tra:@50005,,,item_description,unknown,,bst/items/bsbull01.itm,IDENTIFIED_DESC,setup-bst.tp2:1165 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"This sling bullet has been drenched in the magical substance known as moonfire. As a result it has become more accurate in hitting opponents. When the bullet connects it unleashes a wave of numbing cold.
+
+STATISTICS:
+
+THAC0: +1
+Damage: 1d4+2, +2 cold damage
+Damage type: Missile
+Launcher: Sling
+
+Weight: 0",@50005,TRA:bst_setup_ee.tra:@50005,,,item_description,unknown,,bst/items/bsbull01.itm,IDENTIFIED_DESC,setup-bst.tp2:1165 SAY IDENTIFIED_DESC,,

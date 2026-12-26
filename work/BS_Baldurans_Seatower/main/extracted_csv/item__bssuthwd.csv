@@ -1,0 +1,8 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Suth Timber,@673,TRA:bst_setup.tra:@673,,,item_name,unknown,,bst/items/bssuthwd.itm,NAME1; NAME2,setup-bst.tp2:1048 SAY NAME1; setup-bst.tp2:1049 SAY NAME2,,
+NARRATOR,2,,"This is the wood of a suth tree, known for its ability not to splinter even under heavy blows.",@674,TRA:bst_setup.tra:@674,,,item_description,unknown,,bst/items/bssuthwd.itm,IDENTIFIED_DESC; UNIDENTIFIED_DESC,setup-bst.tp2:1050 SAY UNIDENTIFIED_DESC; setup-bst.tp2:1051 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,"This is the wood of a suth tree, known for its ability not to splinter even under heavy blows.
+
+STATISTICS:
+
+Weight: 4",@674,TRA:bst_setup_ee.tra:@674,,,item_description,unknown,,bst/items/bssuthwd.itm,IDENTIFIED_DESC; UNIDENTIFIED_DESC,setup-bst.tp2:1050 SAY UNIDENTIFIED_DESC; setup-bst.tp2:1051 SAY IDENTIFIED_DESC,,

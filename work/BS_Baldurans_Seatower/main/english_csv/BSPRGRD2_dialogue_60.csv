@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSPRGRD2,bsprgrd1_3dfb9bb0::BSPRGRD2:bandit_gone_SAY_0,,"The bandit managed to escape somehow. I can't prove anything, but I am sure you had something to do with this! I do wish you weren't down here, but there is nothing I can do against the commander's orders. Be done and be gone!",@32,TRA:bsprgrd1.tra:@32,,,

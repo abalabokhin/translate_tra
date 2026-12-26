@@ -1,0 +1,11 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Bandit Communication
+
+I accepted a note from a bandit in the Seatower Prison and am supposed to bring it to a hiding place. The place is under the bark of a tree north from the bridge outside Baldur's Gate. The tree stands alone and has red leaves. There is supposed to be a gold reward, and it might well be there will be more gold again later, when the note was collected, at the same place.",@100085,TRA:bst_setup.tra:@100085,,,journal,player,,,,setup-bst.tp2:614; area scripts/bs0900t1.baf:66; area scripts/gamebcs/bgt_ar0602.baf:365; dialog/z_prisoners.d:420,,
+Player1,2,,"Bandit Communication
+
+I put the note inside the hiding place. I should come back sometime and see if there will be more gold as promised.
+The place is under the bark of a tree north from the bridge outside Baldur's Gate. The tree stands alone and has red leaves.",@100086,TRA:bst_setup.tra:@100086,,,journal,player,,,,setup-bst.tp2:614; area scripts/bs0900t1.baf:12; area scripts/bs0900t1.baf:67; area scripts/gamebcs/bgt_ar0602.baf:366,,
+Player1,3,,"Bandit Communication
+
+The note was found and they left some more gold. I guess we all kept our word.",@100087,TRA:bst_setup.tra:@100087,,,journal,player,,,,setup-bst.tp2:614; area scripts/bs0900t1.baf:13; area scripts/gamebcs/bgt_ar0602.baf:367,,

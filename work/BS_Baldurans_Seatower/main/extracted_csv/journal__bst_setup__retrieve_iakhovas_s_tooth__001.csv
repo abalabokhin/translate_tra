@@ -1,0 +1,48 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+Player1,1,,"Retrieve Iakhovas's Tooth
+
+I was... persuaded to retrieve a relic for the Temple of Umberlee, the Tooth of Iakhovas. I need to enter a portal in the sea cave beneath Balduran's Seatower to follow the sahuagin who took the artefact.
+The portal leads to a secluded island and I don't know what exactly will await me there, only that I will only be able to return with the sacred item.
+It seems I do not have to—literally—dive into this right away, but no one knows what the sahuagin are planning and whether they'll gather in strength the longer I'll wait.",@958,TRA:bst_setup.tra:@958,,,journal,player,,,,setup-bst.tp2:566; area scripts/gamebcs/bgt_ar0602.baf:220; dialog/z_old_temple_island.d:116; dialog/z_old_temple_island.d:316; dialog/z_old_temple_island.d:323,,
+Player1,2,,"Retrieve Iakhovas's Tooth
+
+I killed my quest giver. Let's see what this'll lead to once I'll come back with the relic...",@960,TRA:bst_setup.tra:@960,,,journal,player,,,,setup-bst.tp2:566; area scripts/gamebcs/bgt_ar0602.baf:222; dialog/z_old_temple_island.d:191; dialog/z_old_temple_island.d:196; dialog/z_old_temple_island.d:317; dialog/z_old_temple_island.d:324,,
+Player1,3,,"Retrieve Iakhovas's Tooth
+
+I had a deadly confrontation with a priestess of Umberlee in the sea cave beneath Balduran's Seatower who tried to guilt-trip me into doing a quest for her temple.",@961,TRA:bst_setup.tra:@961,,,journal,player,,,,setup-bst.tp2:566; area scripts/gamebcs/bgt_ar0602.baf:223,,
+Player1,4,,"Retrieve Iakhovas's Tooth
+
+I gave the relic to the priestess of Umberlee.",@962,TRA:bst_setup.tra:@962,,,journal,player,,,,setup-bst.tp2:566; area scripts/gamebcs/bgt_ar0602.baf:224; dialog/z_old_temple_island.d:318,,
+Player1,5,,"Retrieve Iakhovas's Tooth
+
+I need to talk to the sahuagin priestess again, before I venture deeper into the Old Temple ruins to find the other sahuagin.",@963,TRA:bst_setup.tra:@963,,,journal,player,,,,setup-bst.tp2:566; area scripts/bs0101.baf:84; area scripts/bs0102.baf:98; area scripts/bs0102.baf:290; area scripts/bs0200.baf:128; area scripts/gamebcs/bgt_ar0602.baf:225; dialog/z_old_temple_island.d:396; dialog/z_old_temple_island.d:635,,
+Player1,6,,"Retrieve Iakhovas's Tooth
+
+I declined the rebel baron's deal and attacked him instead.",@964,TRA:bst_setup.tra:@964,,,journal,player,,,,setup-bst.tp2:566; area scripts/bs0101.baf:60; area scripts/bs0101.baf:71; area scripts/bs0101.baf:85; area scripts/bs0102.baf:291; area scripts/bs0200.baf:129; area scripts/gamebcs/bgt_ar0602.baf:226; dialog/z_old_temple_island.d:475; dialog/z_old_temple_island.d:476; dialog/z_old_temple_island.d:758; dialog/z_old_temple_island.d:759,,
+Player1,7,,"Retrieve Iakhovas's Tooth
+
+I accepted the sahuagin rebel baron's deal to kill the other ""official"" baron for him. He promised me the tooth as a reward.",@965,TRA:bst_setup.tra:@965,,,journal,player,,,,setup-bst.tp2:566; area scripts/bs0101.baf:58; area scripts/bs0101.baf:72; area scripts/bs0101.baf:86; area scripts/bs0102.baf:292; area scripts/bs0200.baf:130; area scripts/gamebcs/bgt_ar0602.baf:227; dialog/z_old_temple_island.d:436; dialog/z_old_temple_island.d:447; dialog/z_old_temple_island.d:448; dialog/z_old_temple_island.d:473; dialog/z_old_temple_island.d:477,,
+Player1,8,,"Retrieve Iakhovas's Tooth
+
+I decided to kill the sahuagin rebel baron for the ""official"" one.",@966,TRA:bst_setup.tra:@966,,,journal,player,,,,setup-bst.tp2:566; area scripts/bs0101.baf:74; area scripts/bs0101.baf:87; area scripts/bs0102.baf:278; area scripts/bs0102.baf:293; area scripts/bs0200.baf:131; area scripts/gamebcs/bgt_ar0602.baf:228; dialog/z_old_temple_island.d:479,,
+Player1,9,,"Retrieve Iakhovas's Tooth
+
+The sahuagin rebel baron honored our agreement. I can take the tooth and leave the island.",@967,TRA:bst_setup.tra:@967,,,journal,player,,,,setup-bst.tp2:566; area scripts/bs0101.baf:88; area scripts/bs0102.baf:294; area scripts/bs0200.baf:132; area scripts/gamebcs/bgt_ar0602.baf:229; dialog/z_old_temple_island.d:448,,
+Player1,10,,"Retrieve Iakhovas's Tooth
+
+I accepted the deal of the official sahuagin baron to kill the rebel baron for him. He promised me the tooth as a reward.",@968,TRA:bst_setup.tra:@968,,,journal,player,,,,setup-bst.tp2:566; area scripts/bs0101.baf:89; area scripts/bs0102.baf:279; area scripts/bs0102.baf:295; area scripts/bs0200.baf:133; area scripts/gamebcs/bgt_ar0602.baf:230,,
+Player1,11,,"Retrieve Iakhovas's Tooth
+
+I decided to kill the official sahuagin baron for the rebel one.",@969,TRA:bst_setup.tra:@969,,,journal,player,,,,setup-bst.tp2:566; area scripts/bs0101.baf:59; area scripts/bs0101.baf:73; area scripts/bs0101.baf:90; area scripts/bs0102.baf:280; area scripts/bs0102.baf:296; area scripts/bs0200.baf:134; area scripts/gamebcs/bgt_ar0602.baf:231; dialog/z_old_temple_island.d:474; dialog/z_old_temple_island.d:478,,
+Player1,12,,"Retrieve Iakhovas's Tooth
+
+I have the tooth. I should be able to return to Baldur's Gate now, using the underwater portal I arrived through.",@970,TRA:bst_setup.tra:@970,,,journal,player,,,,setup-bst.tp2:566; area scripts/bs0102.baf:99; area scripts/bs0200.baf:135; area scripts/gamebcs/bgt_ar0602.baf:232,,
+Player1,13,,"Retrieve Iakhovas's Tooth
+
+I gave the tooth relic back to the priestess of Umberlee.",@971,TRA:bst_setup.tra:@971,,,journal,player,,,,setup-bst.tp2:566; area scripts/bs0200.baf:136; area scripts/gamebcs/bgt_ar0602.baf:233,,
+Player1,14,,"Retrieve Iakhovas's Tooth
+
+I agreed to talk to the sahuagin baron deeper in the Old Temple ruins. The sahuagin priestess went already downstairs to prepare my arrival. She will be in one of the quarters on the lower inner level of the Old Temple ruins.",@100007,TRA:bst_setup.tra:@100007,,,journal,player,,,,setup-bst.tp2:566; area scripts/bs0101.baf:91; area scripts/bs0102.baf:277; area scripts/bs0102.baf:297; area scripts/bs0200.baf:137; area scripts/gamebcs/bgt_ar0602.baf:234; dialog/z_old_temple_island.d:635; dialog/z_old_temple_island.d:666; dialog/z_old_temple_island.d:668; dialog/z_old_temple_island.d:670; dialog/z_old_temple_island.d:672; dialog/z_old_temple_island.d:674,,
+Player1,15,,"Retrieve Iakhovas's Tooth
+
+I retrieved the tooth but killed my quest givers.",@100060,TRA:bst_setup.tra:@100060,,,journal,player,,,,setup-bst.tp2:566; dialog/z_old_temple_island.d:325,,

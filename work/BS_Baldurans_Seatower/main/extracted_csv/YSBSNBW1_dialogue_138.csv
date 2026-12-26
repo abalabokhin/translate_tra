@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSBSNBW1,ysbsnbw1_05ba7d9a::YSBSNBW1:10_SAY_0,,"If you see my husband you'll let me know, won't you? I'm trying desperately to avoid the drunken fool.",@2079,TRA:bst_setup.tra:@2079,,,"D entry conditions: RandomNum ( 10 , 10 )",dialogue,FEMALE,

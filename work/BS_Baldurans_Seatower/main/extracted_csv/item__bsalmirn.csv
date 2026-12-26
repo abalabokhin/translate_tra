@@ -1,0 +1,13 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,Almiran's Scroll,@510,TRA:bst_setup.tra:@510,,,item_name,unknown,,bst/items/bsalmirn.itm,NAME1; NAME2,setup-bst.tp2:756 SAY NAME1; setup-bst.tp2:757 SAY NAME2,,
+NARRATOR,2,,This scroll is supposed to open a hidden door to some ruins in the Wood of Sharp Teeth.,@511,TRA:bst_setup.tra:@511,,,item_description,unknown,,bst/items/bsalmirn.itm,IDENTIFIED_DESC,setup-bst.tp2:758 SAY IDENTIFIED_DESC,,
+NARRATOR,3,,Scroll with Myrkul's Symbol,@592,TRA:bst_setup.tra:@592,,,item_name,unknown,,bst/items/bsalmirn.itm,NAME2,setup-bst.tp2:950 SAY NAME2,,
+NARRATOR,4,,"This is a scroll covered with several symbols.
+Although you are not able to read it, the scroll seems ready to be used by whoever is holding it.",@593,TRA:bst_setup.tra:@593,,,item_description,unknown,,bst/items/bsalmirn.itm,IDENTIFIED_DESC,setup-bst.tp2:951 SAY IDENTIFIED_DESC,,
+NARRATOR,5,,"This scroll is supposed to open a hidden door to some ruins in the Wood of Sharp Teeth.
+
+Weight: 0",@511,TRA:bst_setup_ee.tra:@511,,,item_description,unknown,,bst/items/bsalmirn.itm,IDENTIFIED_DESC,setup-bst.tp2:758 SAY IDENTIFIED_DESC,,
+NARRATOR,6,,"This is a scroll covered with several symbols.
+Although you are not able to read it, the scroll seems ready to be used by whoever is holding it.
+
+Weight: 0",@593,TRA:bst_setup_ee.tra:@593,,,item_description,unknown,,bst/items/bsalmirn.itm,IDENTIFIED_DESC,setup-bst.tp2:951 SAY IDENTIFIED_DESC,,

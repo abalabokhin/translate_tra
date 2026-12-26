@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+YSFLTCHR,ysfltchr_a0f74956::YSFLTCHR:coat_barrel_00_SAY_0,,Here you go. It should be fireproof enough to trap a fire elemental for at least a day.,@1264,TRA:bst_setup.tra:@1264,,,"D entry conditions: Global ( ""bsAskedCoatBarrel"" , ""LOCALS"" , 2 )",dialogue,MALE,

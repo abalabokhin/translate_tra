@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSSTGC,z_quest_doppelgangers_f965f559::BSSTGC:doppelgangerquest_10_SAY_0,,This is not over yet. I need to speak to <CHARNAME> when the barracks are clear.,@87,TRA:z_quest_doppelgangers.tra:@87,,,

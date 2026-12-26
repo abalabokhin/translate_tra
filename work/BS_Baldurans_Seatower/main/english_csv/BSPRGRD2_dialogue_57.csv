@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSPRGRD2,bsprgrd1_3dfb9bb0::BSPRGRD2:myconides_start_SAY_0,,"Be careful. The spore colony was obviously agitated by the sergeant investigating that corner. From the sounds of it, we're going to have to deal with some angry myconids again. It's high time we got rid of that spore colony, but I can't do so right away. Be careful when moving around.",@29,TRA:bsprgrd1.tra:@29,,,

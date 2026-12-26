@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSIDGIRL,z_old_temple_island_sidequests_5cd356ec::BSIDGIRL:second_time_SAY_0,,"Aww, now you broke Binky. Oh well. I guess I'll search for another hiding place.",@180,TRA:z_old_temple_island_sidequests.tra:@180,,,

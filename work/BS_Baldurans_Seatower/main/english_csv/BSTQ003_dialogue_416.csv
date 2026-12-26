@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSTQ003,z_quest_orphanchild_275792a6::BSTQ003:boy_01_SAY_0,,This is my grandma! My grandma! She looks a bit scary but I think I like her.,@10008,TRA:bst_setup.tra:@10008,,,

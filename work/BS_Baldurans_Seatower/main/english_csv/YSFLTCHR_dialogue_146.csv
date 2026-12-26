@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+YSFLTCHR,ysfltchr_a0f74956::YSFLTCHR:fletchers_staff_SAY_0,,"I finished the staff! It is the first one I'd offer for selling, but it is not the first one I made. It is a good staff and worth its price. I would sell it to you, if you are interested! Just let me know.",@1270,TRA:bst_setup.tra:@1270,,,

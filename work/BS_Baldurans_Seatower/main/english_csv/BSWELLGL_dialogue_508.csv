@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context
+BSWELLGL,z_well_encounter_5c7fd455::BSWELLGL:girl_SAY_0,,I will save some of my bread and feed the seagulls later!,@52,TRA:z_well_encounter.tra:@52,,,
