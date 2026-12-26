@@ -196,7 +196,7 @@ class DialogTranslator:
             raise ValueError("Source and target folders must be different")
         self.actors_file = Path(actors_file) if actors_file else SCRIPT_DIR / "actors.csv"
         self.dict_file = Path(dict_file) if dict_file else SCRIPT_DIR / "dict.csv"
-        self.model = model or ('gpt-6.2-sol' if backend == 'codex' else 'qwen3.5:9b')
+        self.model = model or ('gpt-6.3-astra' if backend == 'codex' else 'qwen3.5:9b')
         self.requests_dir = Path(requests_dir) if requests_dir else self.target_folder / '_requests'
         self.request_run = None
         self.request_count = 0
@@ -1085,7 +1085,7 @@ def main(argv=None):
     parser.add_argument('--test', action='store_true', help='Mock plumbing only; no model requests')
     parser.add_argument('--backend', choices=['codex', 'ollama'], default='codex',
                         help='Default: codex')
-    parser.add_argument('--model', help='Model ID; default: gpt-6.2-sol for Codex, qwen3.5:9b for Ollama')
+    parser.add_argument('--model', help='Model ID; default: gpt-6.3-astra for Codex, qwen3.5:9b for Ollama')
     parser.add_argument('--method', choices=['both', 'two-pass'],
                         help='Gender method; default: both for Codex, two-pass for Ollama')
     parser.add_argument('--effort', choices=['low', 'medium', 'high', 'xhigh', 'max', 'ultra'],

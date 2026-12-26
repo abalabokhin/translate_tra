@@ -5,11 +5,13 @@ Current state, open items and standing decisions. Commands and details are in
 section. The full earlier log is in git:
 `git show 7786ca09:tra_files_llm_translating/SESSION_HANDOFF.md`.
 
-## Current state — 2026-12-24
+## Current state — 2026-12-26
 
 **Workflow.** Follow the [seven steps](README.md#complete-mod-routine-and-readiness-audit--2026-11-07).
-Translation uses Codex, `gpt-6.2-sol`, `high` effort and both protagonist variants
-in one pass. These are now the defaults of `translate_dialogs.py`.
+Translation uses Codex, `gpt-6.3-astra`, `high` effort and both protagonist variants
+in one pass. These are the defaults of `translate_dialogs.py`. The user
+chose Astra on 2026-12-26 and wants no more model tests. The drafts below were made with Sol 6.2 high.
+A ChatGPT Plus five-hour window fits about 59 Astra high requests (115 with Sol high).
 
 **Environment.** Work now also runs on Windows 11. All offline tests pass in the
 repository `venv` with `PYTHONUTF8=1`, which is required on Windows. See the
@@ -44,6 +46,25 @@ the matching glossary with each export.
   1 HP per second (@43) or per round (@39).
   Japanese speech is written in Cyrillic with sh = «ш» (Йошимо, вакизаши), except
   «Ханся» and «Хансяками».
+- **Balduran's Seatower v1.0_beta260923 (BG1EE/BGT/EET), waiting for CblblP's answer about the terms
+  (2026-12-26). Do not start translating before the user says so.** Files are in
+  `work/BS_Baldurans_Seatower/main`, source `origin/main` `3a230b1` of `~/source/BS_Baldurans_Seatower`.
+  Done: 875 CSVs in `extracted_csv` with 5,613 entries, `actors.csv` (217 of 218 speakers), and a glossary of 185
+  terms. The user wants everything translated from scratch; CblblP decides what to do with the result.
+  Next steps:
+  1. Put CblblP's and the user's corrections into `main/build_glossary.py` (not into the CSVs) and run it.
+     [All terms](reviews/BS_Baldurans_Seatower/dictionary_review_final.csv) ·
+     [27 without a source](reviews/BS_Baldurans_Seatower/to_check.csv) ·
+     [sent to CblblP](reviews/BS_Baldurans_Seatower/cblblp_against_bg1.csv). Also ask about his two spellings of
+     Iakhovas (Йаховас, Иаховас) and Telmov (Тэлмо, Телмов).
+  2. After the user approves, merge `main/mod_terms_final.csv` into `dict.csv` (sorted, no duplicates).
+  3. Translate `main/extracted_csv` with `--actors main/actors.csv --dictionary main/reviewed_dictionary_final.csv
+     --target main/russian_csv_astra63_high --resume`. That dictionary is `dict.csv` plus the terms, without "Er",
+     "Familiar" and "Wa", which match ordinary words here. About 10 five-hour windows of ChatGPT Plus.
+  4. Export, and write «Морская###Башня###Балдурана» into `worldmap.tra` by hand: its entry has a name, not a number.
+  Sources: `dict.csv` and BG1, then CblblP's hand translation (`bst_setup`, `bst_setup_ee`, `bst_highlevel`, `worldmap`
+  in `reference_ru/russian`, not in git), then ours. The other archive files are machine-translated, and so is the
+  2024 `russian_translation` branch of the clone: do not use their terms.
 - **Full spell descriptions:** not yet checked in a live translation. In the first mod
   that has them, check level, school, range, duration, casting time, area, saves and
   numbers.
@@ -55,17 +76,11 @@ the matching glossary with each export.
   [live test](experiments/translate_verify/20261224-actor-names/README.md) found no measurable
   difference (18 : 20, 168 ties), so the drafts are not retranslated for it. The change
   stays for now; the user has not decided otherwise.
-- **Astra 6.3 as the default model (2026-12-26), undecided:** in a
-  [blind dialogue test](experiments/translate_verify/20261226-astra63/README.md) Astra `high` beat Sol
-  high 45 : 11 with 569 ties; Astra `medium` led 36 : 18. A Plus five-hour window fits about 59 such
-  requests with Astra high and 115 with Sol high. Opus 5.6 `high` lost clearly to Astra `high`, so it is
-  not a candidate. Items, spells and scripts are not tested yet; the
-  proposed check is the 2026-12-10 InkGallery rubric. Sol high stays the default until the user decides.
 - **Possible next test, postponed by the user (2026-12-24):** describe how a character speaks in
   their `dict.csv` comment (for example Dendjelion: crude, mocking, short street phrases). Start
   with Dendjelion and Noon only, on the same dialogues, with a copy of `dict.csv` (about 24 Codex
-  requests; the `with/` outputs of the names test are the baseline if the prompt and `dict.csv`
-  are still the same). Ask before starting.
+  requests; the `astra_high/` outputs of the [Astra test](experiments/translate_verify/20261226-astra63/README.md)
+  are the baseline if the prompt and `dict.csv` are still the same). Ask before starting.
 
 ## Standing instructions from the user
 
@@ -76,6 +91,8 @@ the matching glossary with each export.
   requests: [results](experiments/translate_verify/20261224-people-wording/REPORT.md#attempts-to-improve-the-weak-lines).
 - «Люди» and «человек» are only for humans as a race, not for people in general. The rule
   is in the prompt: [report](experiments/translate_verify/20261224-people-wording/REPORT.md).
+- Only names of some sort belong in `dict.csv` (people, places, titles, item names, setting terms), plus typos of
+  names in the source. Ordinary words stay out: synonyms are fine. Search BG1 ignoring case before adding a term.
 - Terminology is uniform across all games: `dict.csv` decides, even when the target game's
   own localization differs (Icewind Dale = «Долина Ледяного Ветра»). The
   `change_russian_eet_terms` mod aligns the games' own texts with it.
@@ -135,8 +152,10 @@ scene notes or approving individual fixes. Use deterministic code for extraction
 validation and export. InkGallery is a test fixture: its corrections should show where
 the engine needs to improve.
 
-Sol high was chosen on the [InkGallery pilot](experiments/translate_verify/20261210-inkgallery-paired-review/REPORT.md):
-67/69, against 66/69 for Sol low with a high-effort audit and 62/69 for Sol low. The
+Astra 6.3 high was chosen on a [blind dialogue test](experiments/translate_verify/20261226-astra63/README.md):
+45 : 11 against Sol 6.2 high with 569 ties, and 85 : 9 against Opus 5.6 high. Items, spells and scripts
+were not compared. Sol high had been chosen on the
+[InkGallery pilot](experiments/translate_verify/20261210-inkgallery-paired-review/REPORT.md): 67/69, against 66/69 for Sol low with a high-effort audit and 62/69 for Sol low. The
 rubric covered 23 entries from one familiar mod, so other mods remain unmeasured.
 
 Ideas, not agreed for implementation:

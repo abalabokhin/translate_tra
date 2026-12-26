@@ -41,7 +41,7 @@ This is a collection of Python scripts for working with TRA files (localization 
   ```bash
   python3 translate_dialogs.py [source_folder] [--target target_folder] [--actors actors.csv] [--resume]
   ```
-  - Translates CSV dialog files from English to Russian. Defaults: `--backend codex --model gpt-6.2-sol
+  - Translates CSV dialog files from English to Russian. Defaults: `--backend codex --model gpt-6.3-astra
     --effort high --method both`; use `--backend ollama` for a local model
   - Supports gender-specific translations for Player1
   - Also translates categorized text CSVs and the legacy `_unused_tra_lines.csv`

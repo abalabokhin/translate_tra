@@ -6,12 +6,20 @@ state, user constraints and pending decisions.
 This is the current reference for these scripts. It also records failed and
 partially successful approaches so they are not accidentally reintroduced.
 
-## Current workflow choice — 2026-12-10
+## Current workflow choice — 2026-12-26
 
-Use **Codex CLI, `gpt-6.2-sol`, explicit `high` effort, both protagonist variants
+Use **Codex CLI, `gpt-6.3-astra`, explicit `high` effort, both protagonist variants
 in one pass** for the next full-mod translation. Give the model the reviewed
 glossary and extracted scene context, then validate and export the translated
-CSVs. The [paired InkGallery pilot](experiments/translate_verify/20261210-inkgallery-paired-review/REPORT.md)
+CSVs. In a [blind dialogue test](experiments/translate_verify/20261226-astra63/README.md)
+Astra high beat Sol 6.2 high 45 : 11 with 569 ties, and Opus 5.6 high 85 : 9 with 620
+ties. Items, spells and scripts were not compared. A ChatGPT Plus five-hour window
+fits about 59 such requests with Astra high and 115 with Sol high; pass
+`--model gpt-6.2-sol` if the allowance matters more.
+
+### Earlier workflow choice — 2026-12-10
+
+Sol 6.2 high was the default until 2026-12-26. The [paired InkGallery pilot](experiments/translate_verify/20261210-inkgallery-paired-review/REPORT.md)
 scored Sol high at 67/69, Sol low with a high-effort audit at 66/69, and Sol low
 at 62/69. One-pass high took about 30% less summed request time than the
 two-stage pipeline. The rubric covered 23 of 75 sampled strings from InkGallery,
@@ -156,7 +164,7 @@ modified during this audit. Tests write only to temporary directories.
 | 2. Review/translate dictionary | Manual editing; `find_translations_with_llm.py` | Manual route available. Automatic finder is legacy Ollama-only, requires existing parallel Russian TRA files and still uses a narrow line parser. |
 | 3. Associate CRE genders | `extract_actors_using_grammar.py` | With mod CREs and the BG2EE reference CREs/dialogue tables: all 42 speaking actors resolve (28 MALE, 10 FEMALE, 4 NEITHER). Empty declarations are excluded; NEITHER still needs translation context. |
 | 4. Build source CSVs | `parse_d_grammar.py` | With TP2 analysis: 417 unique references across 56 dialogue CSVs; the other 178 entries are split into contextual BAF, journal and resource CSVs. Three installer-only entries deliberately stay English. Cross-file D targets are linked after parsing all sources; arbitrary runtime-generated resource transformations remain a boundary. |
-| 5. Translate CSVs | `translate_dialogs.py` | Codex backend works in offline tests and shares the live-tested transport. Codex, `gpt-6.2-sol`, `high` effort and one pass for both variants are the CLI defaults. |
+| 5. Translate CSVs | `translate_dialogs.py` | Codex backend works in offline tests and shares the live-tested transport. Codex, `gpt-6.3-astra`, `high` effort and one pass for both variants are the CLI defaults. |
 | 6. Rebuild Russian TRA | `update_tra_from_csv.py` | Synthetic tests and an InkGallery mock round trip pass: all 598 entries/original variants preserved in 26 output TRA files. Does not register a new WeiDU language. |
 | 7. Install/review | Game/WeiDU plus human review | Not performed; Russian language registration, unresolved strings, terminology and in-game review remain. |
 
@@ -657,12 +665,12 @@ The same translation/export commands work for both layouts:
 
 ```bash
 python3 tra_files_llm_translating/translate_dialogs.py "$work_dir/english_csv" \
-  --target "$work_dir/russian_csv_sol62_high" --backend codex --model gpt-6.2-sol \
+  --target "$work_dir/russian_csv_astra63_high" --backend codex --model gpt-6.3-astra \
   --effort high --method both --actors "$work_dir/actors.csv" \
   --dictionary tra_files_llm_translating/dict.csv
 
 python3 tra_files_llm_translating/update_tra_from_csv.py \
-  "$mod_dir/languages/english" "$work_dir/russian_csv_sol62_high" \
+  "$mod_dir/languages/english" "$work_dir/russian_csv_astra63_high" \
   --output "$mod_dir/languages/russian"
 ```
 
@@ -718,14 +726,14 @@ the required Russian entries in `dict.csv` in steps 1 and 2.
 
 ```bash
 python3 tra_files_llm_translating/translate_dialogs.py "$work_dir/english_csv" \
-  --target "$work_dir/russian_csv_sol62_high" \
-  --backend codex --model gpt-6.2-sol --effort high --method both \
+  --target "$work_dir/russian_csv_astra63_high" \
+  --backend codex --model gpt-6.3-astra --effort high --method both \
   --actors "$work_dir/actors.csv" --dictionary "$glossary" --resume
 ```
 
 The backend, model, effort and method flags above match the CLI defaults, so they
 can be omitted. All defaults are listed under [Backend parameters](#backend-parameters). Use a fresh target
-directory for the first Sol-high run and use `--resume` within that run.
+directory for the first Astra-high run and use `--resume` within that run.
 The installed Codex CLI must already be logged in. `--backend ollama` selects the
 local alternative; its `--url`, `--num-ctx` and `--think` options apply only there.
 Both backends generate JSON text and Python writes CSV metadata/escaping.
@@ -960,7 +968,7 @@ python3 tra_files_llm_translating/find_closest_spell.py --list-keywords \
 
 ```bash
 python3 tra_files_llm_translating/update_tra_from_csv.py \
-  "$mod_dir/languages/english" "$work_dir/russian_csv_sol62_high" \
+  "$mod_dir/languages/english" "$work_dir/russian_csv_astra63_high" \
   --output "$mod_dir/languages/russian"
 ```
 
@@ -1009,7 +1017,7 @@ uncapped generation and complete-line verifier corrections.
 
 ## Decisions and scope
 
-- The current workflow uses `--backend codex --model gpt-6.2-sol --effort high
+- The current workflow uses `--backend codex --model gpt-6.3-astra --effort high
   --method both`. The Ollama backend defaults to Qwen3.5 and male-then-female editing.
 - Send the **complete connected dialogue graph** in each request. Never silently
   partition it into a fixed number of rows or discard context lines.
@@ -1045,8 +1053,8 @@ python3 tra_files_llm_translating/parse_d_grammar.py \
   /path/to/dialogue /path/to/languages/english /path/to/english_csv
 
 python3 tra_files_llm_translating/translate_dialogs.py /path/to/english_csv \
-  --target /path/to/russian_csv_sol62_high --backend codex \
-  --model gpt-6.2-sol --effort high --method both \
+  --target /path/to/russian_csv_astra63_high --backend codex \
+  --model gpt-6.3-astra --effort high --method both \
   --actors /path/to/actors.csv --dictionary /path/to/dict.csv
 
 # Local alternative:
@@ -1056,7 +1064,7 @@ python3 tra_files_llm_translating/translate_dialogs.py /path/to/english_csv \
 
 # After reviewing the translations, export to a separate directory:
 python3 tra_files_llm_translating/update_tra_from_csv.py \
-  /path/to/languages/english /path/to/russian_csv_sol62_high --output /path/to/translated_tra
+  /path/to/languages/english /path/to/russian_csv_astra63_high --output /path/to/translated_tra
 
 python3 -m unittest discover -s tra_files_llm_translating/tests -v
 ```
@@ -1066,7 +1074,7 @@ python3 -m unittest discover -s tra_files_llm_translating/tests -v
 | Parameter | Behavior |
 | --- | --- |
 | `--backend codex\|ollama` | Default `codex`. Pass `ollama` explicitly for a local model. Python callers of `DialogTranslator` still default to `ollama`, so older experiments stay reproducible. |
-| `--model ID` | Provider-specific default: `gpt-6.2-sol` for Codex, `qwen3.5:9b` for Ollama. |
+| `--model ID` | Provider-specific default: `gpt-6.3-astra` for Codex, `qwen3.5:9b` for Ollama. |
 | `--method both\|two-pass` | Available for either backend; default `two-pass` for Ollama, `both` for Codex. |
 | `--effort LEVEL` | Codex only; defaults to explicit `high`. Accepts low, medium, high, xhigh, max, ultra; model/client must support the selection. |
 | `--codex-bin PATH` | Codex executable; default `codex` on PATH. |

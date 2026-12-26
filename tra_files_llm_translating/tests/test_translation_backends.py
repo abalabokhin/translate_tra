@@ -78,7 +78,7 @@ class BackendTests(unittest.TestCase):
         old=self.translator()
         self.assertEqual((old.model,old.method,old.effort),('qwen3.5:9b','two-pass',None))
         codex=self.translator(backend='codex')
-        self.assertEqual((codex.model,codex.method,codex.effort),('gpt-6.2-sol','both','high'))
+        self.assertEqual((codex.model,codex.method,codex.effort),('gpt-6.3-astra','both','high'))
         custom=self.translator(backend='codex',model='other',method='two-pass',effort='low')
         self.assertEqual((custom.model,custom.method,custom.effort),('other','two-pass','low'))
         for kwargs in ({'backend':'codex','think':False},{'backend':'codex','num_ctx':4096},

@@ -1,8 +1,8 @@
 # Astra 6.3 against Sol 6.2 high and Opus 5.6 high
 
 **Finished 2026-12-26. Astra `high` is better than Sol high on dialogue; Astra `medium` has a small,
-inconclusive lead. Opus 5.6 `high` is clearly weaker than Astra `high`.** Production defaults are
-unchanged.
+inconclusive lead. Opus 5.6 `high` is clearly weaker than Astra `high`.** The user
+made Astra `high` the production default the same day.
 
 ## Astra 6.3 medium and high against Sol 6.2 high
 
