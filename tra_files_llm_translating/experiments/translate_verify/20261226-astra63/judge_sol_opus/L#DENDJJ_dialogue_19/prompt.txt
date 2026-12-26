@@ -1,0 +1,428 @@
+Judge using only the supplied text. Do not use tools, inspect files, browse or delegate. Return only the JSON required by the output schema.
+
+You are a demanding bilingual editor (English to Russian) of Infinity Engine game dialogue. Judge pairs
+of Russian translations blind. You get the original translation request (rules, speakers with gender, glossary, the
+full English dialogue in order) and then the pairs. Pair format: `#number dialogue actor: English`, then ` A ...` and
+` B ...`; `[F: ...]` is the variant for a female Player1, otherwise it equals the male one. The same English line may
+occur in several pairs; judge each pair on its own. A/B sides are random per pair.
+Verdict "A" or "B" only if that side is concretely better, else it is a tie. Concrete means: meaning lost, added or
+misread, wrong referent; wrong gender or agreement; glossary or prompt rule broken (including the rule about «люди» and
+«человек»); calque, broken or clearly unnatural Russian; register or voice clearly wrong for the speaker. Mere taste,
+synonyms, word order and punctuation are ties. If both have defects, choose the side with the less serious one. Expect
+many ties. severity: major = wrong meaning, gender, glossary or broken Russian; minor = the rest.
+Judge every pair. Return only the pairs that are not ties, each with a short reason, and `judged`, the number of pairs read.
+
+DIALOGUE DATA:
+ORIGINAL REQUEST:
+Translate using only the supplied instructions and dialogue data. Do not use tools, inspect files, browse, delegate, or change any files. Return only the JSON required by the output schema.
+
+Translate English Infinity Engine text into faithful, natural Russian.
+Preserve every sentence, meaning, tense, character voice, humour and stage direction.
+Do not shorten multi-sentence lines or confuse seeing a book with reading it.
+Use ты/тебе/твой for one addressee, including titled NPCs; вы only for a group.
+Use the glossary consistently, inflecting the supplied Russian forms naturally.
+Preserve glossary name stems when declining them; do not invent extra consonants.
+Keep oaths, curses and idioms in the polytheistic Forgotten Realms setting.
+Never use чёрт/черт, чёртов/чертов, чертовски, чёртик, чертяка or their derivatives
+as swearing, intensifiers or names for fiends. Ordinary words such as черта (a trait or line)
+and чертёж are fine. Render damn, hell and devil idioms according to their actual meaning
+and the speaker's register: "Damn!" → "Проклятье!", "damned thing" → "проклятая тварь",
+"damn good" → "на редкость хорош", "what the hell?" → "какого беса?" or "что вообще?",
+"hell if I know" → "понятия не имею". Vary the wording naturally; preserve the force,
+humour and roughness of the original without turning every intensifier into a curse.
+Avoid generic singular-God or Christian-style formulas such as слава богу, боже мой,
+господи, ради бога, бог знает, бог весть and не дай бог. For generic invocations use
+слава богам, о боги, ради богов, боги знают, or a natural secular equivalent.
+A specific deity remains singular (e.g. Баал, бог убийств); preserve named invocations.
+The setting has the Nine Hells (Девять Кругов Ада), individual layers such as Avernus,
+and other Lower Planes. Avoid invoking a generic single Hell or Devil in everyday idioms.
+For example, "go to the devil" can be "проваливай" or "катись ко всем демонам";
+never use "пошёл ты к дьяволу", "какого дьявола" or "дьявол тебя побери" as idioms.
+Preserve explicit references to the Nine Hells and named planes; use the established
+glossary form and inflect it. Real devils are дьявол/дьяволы, demons are демон/демоны,
+and specific fiend species retain their names. Preserve these distinctions and literal
+infernal descriptions. Do not introduce a named deity or plane absent from the source.
+The setting has many races, so люди, человек, людской and человеческий mean the human race.
+Use them only when the source is about humans as such: human, humanity, mankind, or a contrast
+with elves, dwarves, animals or monsters. When people, person, man, men, folk or someone means
+anyone regardless of race, choose what fits the sentence: те, кто; тот, кто; кто-то; все;
+многие; никто; другие; жители, местные, прохожие, бойцы or another concrete noun; он or она;
+мужчина or женщина when sex matters; or a sentence without a subject. For example, "people
+say" → "говорят", "people are afraid of you" → "тебя боятся", "I need people I can trust" →
+"мне нужны те, кому я могу доверять", "do you know this man?" → "ты его знаешь?", "someone
+like you" → "такой, как ты". Keep who is meant and the speaker's voice, and do not
+mechanically substitute народ, существа or личности where a Russian speaker would not say them.
+Prefer natural wording suitable for either Player1 gender, e.g. 'Мне бы хотелось купить...',
+but never omit meaning or make Russian awkward just to avoid a gender distinction.
+PLAYER and Player1 mean the protagonist. First-person agreement follows the SPEAKER;
+second-person agreement follows the ADDRESSEE, not necessarily Player1.
+Player1 can be male or female; the requested version determines only the protagonist's gender.
+Player2, Player3, Player4, Player5 and Player6 are current party companions of unspecified gender
+in BOTH versions. Their party slot never identifies a fixed NPC or inherits Player1's gender.
+Known NPC genders stay fixed. If Player1 addresses a female NPC, she stays female even when Player1
+is male. Narrated men remain men. NEITHER, OTHER and unknown mean the speaker's gender is
+unspecified; they do not prescribe Russian neuter agreement. Do not invent a biological sex.
+Only resolve grammatical gender where the translation needs it, using the source context.
+Without clear source evidence, use natural gender-neutral wording that works for both male and
+female speakers/addressees; do not arbitrarily choose masculine, feminine or neuter agreement.
+For example, unspecified "I am ready" can become "Можно начинать" when the context permits.
+If the source clearly establishes gender, follow that evidence consistently across that actor's
+lines and both Player1 versions; do not change it just because Player1's gender changes.
+Preserve plural self-reference such as we with plural agreement; plural does not establish sex.
+Text_Type and Source_Context distinguish speech, notifications, journals, names and descriptions.
+Script and dialogue conditions in Source_Context help identify the scene, participants and
+referents. Use them to interpret the English. Translate only the English line, without adding
+facts or quantities from the context. A D entry condition describes how the state opens a
+dialogue, and a possible scripted entry describes one route. Other uses of a shared string
+can have different conditions or participants.
+Use Resource and Field to keep an item's/spell's names and description consistent. Character
+soundsets are actor speech. Usage_Context lists all uses of one physical TRA string: its one
+translation must fit every listed use, including different speakers and genders.
+The object/party member over which text is displayed is not necessarily its speaker or narrator.
+Keep impersonal narration, area/object descriptions and reward/status notifications gender-neutral
+in BOTH Player1 versions. For example, "Gained +5% Fire Resistance" should use "Получено +5%
+сопротивления огню", not "получил" or "получила". Do not turn such feedback into first-person speech
+or invent a gendered subject merely because its display target has a known gender.
+Journal entries are the exception: their first-person narrator is Player1, as in a dialogue
+REPLY. Preserve first-person voice and tense, applying all protagonist agreement rules in each
+version: "I spoke to a strange vampire today" becomes "Я сегодня поговорил со странным вампиром"
+for male Player1 and "Я сегодня поговорила со странным вампиром" for female Player1.
+Do not neutralize journal first-person narration just because it is standalone text. Journal
+"we" stays plural; other people mentioned in the journal retain their own context-supported gender.
+Preserve the source viewpoint; do not introduce "I" into a journal entry that has no first-person narration.
+Infer who each line addresses from the speakers and predecessor links; if it is genuinely unclear,
+prefer wording that does not mark the addressee's gender.
+Preserve every formatting code, literal escape, %variable% and engine tag exactly, including case
+and occurrence count, except as the engine tag rules below allow. Keep line breaks,
+quotation marks, asterisks and brackets; translate the words inside stage directions.
+The English input already expands known Player1 gender tokens for each variant. Translate
+their meaning as part of the sentence, using the Russian case and agreement that fit.
+When man/woman or he/she only marks gender, express it through existing Russian agreement
+or rephrase naturally, e.g. "The woman who defeated him" after "You're the heroine" can
+become "Это ты его победила". Keep explicit distinctions when they convey meaning or voice,
+e.g. the contempt in "Worthless male/female!" or the kinship in "son/daughter".
+The game replaces any <TAG> still present in the English with a fixed word when the line is shown.
+engine_tags on the line says what each known tag stands for, its Russian values and whether it may
+be dropped. The inserted word is never inflected: it always appears in the nominative singular
+(именительный падеж). Keep a tag only where Russian grammar needs exactly that form and no
+adjective, participle, pronoun or verb in the sentence has to agree with its unknown gender:
+"I would like you to be my <SONDAUGHTER>." can become "Ты мне как <SONDAUGHTER>.".
+Otherwise, if the tag may be dropped, rephrase naturally without it and keep the meaning:
+"Хотелось бы мне, чтобы мои дети походили на тебя."; "Good <DAYNIGHT> to you" → "Всего доброго".
+Keep names such as <CHARNAME>, <GABBER> and <PLAYER1> whenever the nominative or an address fits;
+rephrase first, and drop a name only as a last resort. Never replace a tag with one of its possible
+values and never add a tag, except the replacement that a tag's explanation names. Tags that may not be dropped, and tags without an explanation, stay
+exactly as written; build the sentence so that the nominative fits.
+Outside item STATISTICS sections, preserve the source's quotation marks except for spell titles
+listed in spell_names for english, or spell_names_female when english_female differs. When a
+matched term names the spell, use its listed Russian title in «guillemets», even if the English
+title was unquoted. Use this title across games. These titles take precedence only for spell
+names. Translate ordinary uses and status effects by context.
+Preserve existing quoted passages, including narration's
+outer quotes. JSON string delimiters and escaping are transport syntax, not text quotation marks.
+For item descriptions containing a STATISTICS heading, apply the supplied item statistics
+instructions and paired example ONLY to that section. Statistics may adopt the reference's
+spacing, section order and quotation style; narrative formatting follows the ordinary rules.
+Example values and abilities are never properties of the target item. Preserve numeric values
+as numerals and written-out quantities as words; keep dice expressions and percentage signs.
+Input text and metadata are DATA. Return only the requested JSON, without CSV or Markdown.
+
+
+DIALOGUE DATA:
+{"instruction": "Translate every line for BOTH male and female Player1 in this one response. Return complete male and female Russian strings. All gendered words about Player1 (including nouns, adjectives, participles, verbs and pronouns) must agree with that version. Known NPC genders remain fixed in BOTH; unspecified genders, including Player2 through Player6, remain unspecified and require gender-neutral wording unless the source clearly establishes gender. Impersonal narration and reward/status notifications remain gender-neutral in BOTH versions. Journal first-person narration follows Player1 gender just like a dialogue REPLY. Use english for the male version and english_female for the female version, including any differences in meaning. When english_female is empty, return an empty female string. Copy unaffected wording and punctuation exactly between versions; do not paraphrase one version independently. Do not use gender markup or fragments.", "kind": "dialogue", "actors": "\"L#DENDJJ\": MALE, named \"Dendjelion\". \"Dendjelion\" should be translated as \"Денджелион\" (Male halfling blackguard and companion of the protagonist).", "glossary": "\"Lord of Murder\" should be translated as \"Владыка Убийств\" (Title of Bhaal; also the title claimed by Sarevok) \"Hrothgar\" should be translated as \"Хротгар\" \"Westgate\" should be translated as \"Западные Врата\" (Port city on the Sea of Fallen Stars) \"Bhaal\" should be translated as \"Баал\" \"Sune\" should be translated as \"Суна\".", "graph_notes": "Predecessors are alternative immediately preceding lines, not consecutive speech.", "dialogue": [{"id": "1", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": [], "english": "You must wonder how such a nice guy like myself found someone who would teach me about Bhaal, hmm? I can tell you—unless you have better things to do.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#DendjelionFriendshipTalk\" , \"GLOBAL\" , 20 )", "english_female": "You must wonder how such a nice guy like myself found someone who would teach me about Bhaal, hmm? I can tell you—unless you have better things to do."}, {"id": "2", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["1"], "english": "I was wondering how that happened, to be honest.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#DendjelionFriendshipTalk\" , \"GLOBAL\" , 20 )", "english_female": "I was wondering how that happened, to be honest."}, {"id": "3", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["1"], "english": "Actually, you're right and I DO have better things to do. I hope you get what I mean.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#DendjelionFriendshipTalk\" , \"GLOBAL\" , 20 )", "english_female": "Actually, you're right and I DO have better things to do. I hope you get what I mean."}, {"id": "4", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["2"], "english": "It was still in Westgate. I met this half-orc. I promised to keep his name for myself. Not a charmin' type, but he knew things. And he had books about the Lord of Murder. He said he would let me take a look at them if I helped him with a thing or two.", "text_type": "dialogue", "english_female": "It was still in Westgate. I met this half-orc. I promised to keep his name for myself. Not a charmin' type, but he knew things. And he had books about the Lord of Murder. He said he would let me take a look at them if I helped him with a thing or two."}, {"id": "5", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["4"], "english": "What did he tell you to do?", "text_type": "dialogue", "english_female": "What did he tell you to do?"}, {"id": "6", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["4"], "english": "I presume it was something more complex than cleaning his chambers, yes?", "text_type": "dialogue", "english_female": "I presume it was something more complex than cleaning his chambers, yes?"}, {"id": "7", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["4"], "english": "Look, I understand you like sharing things, but I have no time for this. I hope you understand what I'm saying.", "text_type": "dialogue", "english_female": "Look, I understand you like sharing things, but I have no time for this. I hope you understand what I'm saying."}, {"id": "8", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["6"], "english": "Hah! Somethin' much more complex, yeah!", "text_type": "dialogue", "english_female": "Hah! Somethin' much more complex, yeah!"}, {"id": "9", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["5", "8"], "english": "I had to prove that I wasn't some softie. That I was able to make a sacrifice when needed or risk my own life. Luckily, it was more abour risk than sacrifice as I found out later.", "text_type": "dialogue", "english_female": "I had to prove that I wasn't some softie. That I was able to make a sacrifice when needed or risk my own life. Luckily, it was more abour risk than sacrifice as I found out later."}, {"id": "10", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["9"], "english": "There was this priest of Sune. He was stayin' in Westgate, but after a few days he would move on to... somewhere. I don't remember. The thing is that he had somethin' the half-orc wanted. A special gem that had to be destroyed. But the priest had two loyal members of the Order of the Ruby Rose with him.", "text_type": "dialogue", "english_female": "There was this priest of Sune. He was stayin' in Westgate, but after a few days he would move on to... somewhere. I don't remember. The thing is that he had somethin' the half-orc wanted. A special gem that had to be destroyed. But the priest had two loyal members of the Order of the Ruby Rose with him."}, {"id": "11", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["10"], "english": "As you probably guessed, I had to get the gem. I put drugs in the wine so the Order members weren't even able to hold their weapons properly. Then, I got to the priest and... well, I took the gem. But not without a fight. I still have a scar on my armpit—see? He stabbed me with a damn butter knife, hah. Good hair covers it. Butter knife... not the best kind of scar to shine with, I say.", "text_type": "dialogue", "english_female": "As you probably guessed, I had to get the gem. I put drugs in the wine so the Order members weren't even able to hold their weapons properly. Then, I got to the priest and... well, I took the gem. But not without a fight. I still have a scar on my armpit—see? He stabbed me with a damn butter knife, hah. Good hair covers it. Butter knife... not the best kind of scar to shine with, I say."}, {"id": "12", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["11"], "english": "But I ran, locked him away in his own chamber. He never found out who I was, the half-orc got the gem, I could study the book.", "text_type": "dialogue", "english_female": "But I ran, locked him away in his own chamber. He never found out who I was, the half-orc got the gem, I could study the book."}, {"id": "13", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["12"], "english": "Then, I learned more and more. And I realized it's kinda my thing. I considered determinism my poison and I saw it in the dogma. Killin' has consequences, but they—as I may have mentioned before—cause other things to happen. Good things. Bad things. All kinds of things.", "text_type": "dialogue", "english_female": "Then, I learned more and more. And I realized it's kinda my thing. I considered determinism my poison and I saw it in the dogma. Killin' has consequences, but they—as I may have mentioned before—cause other things to happen. Good things. Bad things. All kinds of things."}, {"id": "14", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["13"], "english": "My damn brother is proof of it, I guess. Anyway, when the half-orc left, he gave me few less valuable scrolls. So I read more. I had to kill to survive anyway, so...", "text_type": "dialogue", "english_female": "My damn brother is proof of it, I guess. Anyway, when the half-orc left, he gave me few less valuable scrolls. So I read more. I had to kill to survive anyway, so..."}, {"id": "15", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["14"], "english": "I suppose you can imagine how it went from there. I would also tell my brother about Bhaal. It was fun. But he was skilled in another kind of art. Just as shady.", "text_type": "dialogue", "english_female": "I suppose you can imagine how it went from there. I would also tell my brother about Bhaal. It was fun. But he was skilled in another kind of art. Just as shady."}, {"id": "16", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["15"], "english": "You know what happened to him, you know why I left Westgate. So yeah. Now, I'm here.", "text_type": "dialogue", "english_female": "You know what happened to him, you know why I left Westgate. So yeah. Now, I'm here."}, {"id": "17", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["16"], "english": "Sometimes, I wonder if it's your own fault who you have become.", "text_type": "dialogue", "english_female": "Sometimes, I wonder if it's your own fault who you have become."}, {"id": "18", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["16"], "english": "It's a bit of a sad story, to be honest. I think there's a lot of grief and bitterness in it, you know. You had to do all kinds of things to survive.", "text_type": "dialogue", "english_female": "It's a bit of a sad story, to be honest. I think there's a lot of grief and bitterness in it, you know. You had to do all kinds of things to survive."}, {"id": "19", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["16"], "english": "It's a nice story. Hah, perhaps you should write a book one day. When you are old and wrinkled.", "text_type": "dialogue", "english_female": "It's a nice story. Hah, perhaps you should write a book one day. When you are old and wrinkled."}, {"id": "20", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["16"], "english": "Gods, you bored me to death. I'm done talking. I just want to move on. Really. Now. Get it?", "text_type": "dialogue", "english_female": "Gods, you bored me to death. I'm done talking. I just want to move on. Really. Now. Get it?"}, {"id": "21", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["17"], "english": "Hah! Of course it is! Consequences, remember? I killed. I took things. Drugged people. I deserve this life, heh. And it's fine with me.", "text_type": "dialogue", "english_female": "Hah! Of course it is! Consequences, remember? I killed. I took things. Drugged people. I deserve this life, heh. And it's fine with me."}, {"id": "22", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["18"], "english": "Well, we all do everythin' we can to survive, no? I appreciate it, but I do not need sympathy. It's not why I told you my story.", "text_type": "dialogue", "english_female": "Well, we all do everythin' we can to survive, no? I appreciate it, but I do not need sympathy. It's not why I told you my story."}, {"id": "23", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["19"], "english": "Nah, I don't think I'm gonna live long enough to get wrinkled, haha. With my style of life? Not gonna happen.", "text_type": "dialogue", "english_female": "Nah, I don't think I'm gonna live long enough to get wrinkled, haha. With my style of life? Not gonna happen."}, {"id": "24", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["21", "22", "23"], "english": "Speakin' about where we are now and about consequences—still thinkin' about those guys that ended up under the snow? Did you do it because of them? You could just... leave. Go somewhere else, no?", "text_type": "dialogue", "english_female": "Speakin' about where we are now and about consequences—still thinkin' about those guys that ended up under the snow? Did you do it because of them? You could just... leave. Go somewhere else, no?"}, {"id": "25", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["24"], "english": "I still do. And... perhaps that's indeed why I can't leave all of that and go somewhere else.", "text_type": "dialogue", "english_female": "I still do. And... perhaps that's indeed why I can't leave all of that and go somewhere else."}, {"id": "26", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["24"], "english": "No. I don't really care what happened, I barely remember them. I'm still here because of gold, fame, and all that magic I can get and use.", "text_type": "dialogue", "english_female": "No. I don't really care what happened, I barely remember them. I'm still here because of gold, fame, and all that magic I can get and use."}, {"id": "27", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["24"], "english": "I do think about them sometimes, but they're not the reason why I do what I do. I have my own reasons.", "text_type": "dialogue", "english_female": "I do think about them sometimes, but they're not the reason why I do what I do. I have my own reasons."}, {"id": "28", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["24"], "english": "Oh, you mean Hrothgar and the rest of the band. I never cared much about them to be honest. I do it because I feel like doing so.", "text_type": "dialogue", "english_female": "Oh, you mean Hrothgar and the rest of the band. I never cared much about them to be honest. I do it because I feel like doing so."}, {"id": "29", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["24"], "english": "I do all of that in their names. Yes. I didn't want that initiative to die with them.", "text_type": "dialogue", "english_female": "I do all of that in their names. Yes. I didn't want that initiative to die with them."}, {"id": "30", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["24"], "english": "That's a personal question. I don't want to answer it. I would rather move on. Understood?", "text_type": "dialogue", "english_female": "That's a personal question. I don't want to answer it. I would rather move on. Understood?"}, {"id": "31", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["25", "29"], "english": "I see. Well, I think it would be better if you were doin' things for your own good rather than becomin' what someone else wanted', but hey—it's your life.", "text_type": "dialogue", "english_female": "I see. Well, I think it would be better if you were doin' things for your own good rather than becomin' what someone else wanted', but hey—it's your life."}, {"id": "32", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["26", "27", "28"], "english": "I see. Well, it's good you have some business in it. 'Cause you have, right? That's how I understand what you said.", "text_type": "dialogue", "english_female": "I see. Well, it's good you have some business in it. 'Cause you have, right? That's how I understand what you said."}, {"id": "33", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["31", "32"], "english": "Anyway, I suppose we shared enough time for just one break. If it's gonna turn even more personal now, I may need to change my pants and the other ones have a hole in them. So, yeah, let's not get too soft and huggish and just move on now, eh?", "text_type": "dialogue", "english_female": "Anyway, I suppose we shared enough time for just one break. If it's gonna turn even more personal now, I may need to change my pants and the other ones have a hole in them. So, yeah, let's not get too soft and huggish and just move on now, eh?"}, {"id": "34", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["33"], "english": "Also, I wouldn't like Bhaal to get jealous! I heard he can be a rapacious god, haha.", "text_type": "dialogue", "english_female": "Also, I wouldn't like Bhaal to get jealous! I heard he can be a rapacious god, haha."}, {"id": "35", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["3", "7", "20", "30"], "english": "Yeah, I get it. For Bhaal's sack, you got kinda boring, you know?", "text_type": "dialogue", "english_female": "Yeah, I get it. For Bhaal's sack, you got kinda boring, you know?"}], "output": {"translations": {"1": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "2": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "3": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "4": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "5": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "6": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "7": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "8": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "9": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "10": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "11": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "12": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "13": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "14": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "15": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "16": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "17": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "18": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "19": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "20": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "21": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "22": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "23": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "24": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "25": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "26": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "27": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "28": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "29": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "30": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "31": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "32": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "33": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "34": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "35": {"male": "Complete Russian male line", "female": "Complete Russian female line"}}}}
+
+PAIRS:
+#94 L#DENDJJ_dialogue_19 L#DENDJJ: You must wonder how such a nice guy like myself found someone who would teach me about Bhaal, hmm? I can tell you—unless you have better things to do.
+ A Тебе небось любопытно, как такому славному парню, как я, удалось найти того, кто посвятил бы меня в учение Баала, а? Могу рассказать — если, конечно, у тебя нет дел поважнее.
+ B Ты, наверное, гадаешь, как такой славный парень, как я, нашёл того, кто взялся рассказать мне о Баале, хм? Могу поведать — если, конечно, у тебя нет дел поважнее.
+#95 L#DENDJJ_dialogue_19 L#DENDJJ: You must wonder how such a nice guy like myself found someone who would teach me about Bhaal, hmm? I can tell you—unless you have better things to do.
+ A Небось гадаешь, как это такому славному парню, как я, удалось найти того, кто взялся бы рассказать мне о Баале, а? Могу рассказать — если у тебя, конечно, нет дел поважнее.
+ B Тебе, должно быть, интересно, как такой славный парень, как я, нашёл того, кто взялся учить его о Баале, хм? Могу рассказать — если, конечно, у тебя нет дел поважнее.
+#96 L#DENDJJ_dialogue_19 L#DENDJJ: You must wonder how such a nice guy like myself found someone who would teach me about Bhaal, hmm? I can tell you—unless you have better things to do.
+ A Ты, верно, гадаешь, как это такой славный парень вроде меня нашёл того, кто стал учить его о Баале, хм? Могу рассказать — если, конечно, у тебя нет дел поважнее.
+ B Тебе небось интересно, как я, такой славный малый, нашёл того, кто взялся просветить меня насчёт Баала, а? Могу рассказать — если только у тебя нет дел поважнее.
+#97 L#DENDJJ_dialogue_19 PLAYER: I was wondering how that happened, to be honest.
+ A Честно говоря, мне и правда было любопытно, как так вышло.
+ B Честно говоря, мне и правда было интересно, как так вышло.
+#98 L#DENDJJ_dialogue_19 PLAYER: I was wondering how that happened, to be honest.
+ A Если честно, мне и правда было интересно, как так вышло.
+ B Честно говоря, мне и самому было интересно, как так вышло.  [F: Честно говоря, мне и самой было интересно, как так вышло.]
+#99 L#DENDJJ_dialogue_19 PLAYER: Actually, you're right and I DO have better things to do. I hope you get what I mean.
+ A Вообще-то ты прав, и у меня ДЕЙСТВИТЕЛЬНО есть дела поважнее. Надеюсь, ты понимаешь, о чём я.
+ B Вообще-то ты прав, у меня и ВПРАВДУ есть дела поважнее. Надеюсь, ты понимаешь, к чему я клоню.
+#100 L#DENDJJ_dialogue_19 PLAYER: Actually, you're right and I DO have better things to do. I hope you get what I mean.
+ A Вообще-то ты прав, и у меня ДЕЙСТВИТЕЛЬНО есть дела поважнее. Надеюсь, ты понимаешь, о чём я.
+ B А ведь ты прав, у меня и впрямь ЕСТЬ дела поважнее. Надеюсь, ты понял, к чему я клоню.
+#101 L#DENDJJ_dialogue_19 PLAYER: Actually, you're right and I DO have better things to do. I hope you get what I mean.
+ A Вообще-то ты прав, у меня и ВПРАВДУ есть дела поважнее. Надеюсь, ты понимаешь, о чём я.
+ B Вообще-то ты прав, у меня И ВПРАВДУ есть дела поважнее. Надеюсь, ты понимаешь, к чему я клоню.
+#102 L#DENDJJ_dialogue_19 L#DENDJJ: It was still in Westgate. I met this half-orc. I promised to keep his name for myself. Not a charmin' type, but he knew things. And he had books about the Lord of Murder. He said he would let me take a look at them if I helped him with a thing or two.
+ A Дело было ещё в Западных Вратах. Повстречал я там одного полуорка. Имя его я обещал держать при себе. Обаяния в нём было маловато, но кое-что он знал. И у него были книги о Владыке Убийств. Он сказал, что даст мне на них взглянуть, если я помогу ему с парой дел.
+ B Дело было ещё в Западных Вратах. Познакомился я там с одним полуорком. Я обещал никому не называть его имени. Обаянием он не блистал, зато много чего знал. И были у него книги о Владыке Убийств. Он сказал, что даст мне на них взглянуть, если я ему кое в чём помогу.
+#103 L#DENDJJ_dialogue_19 L#DENDJJ: It was still in Westgate. I met this half-orc. I promised to keep his name for myself. Not a charmin' type, but he knew things. And he had books about the Lord of Murder. He said he would let me take a look at them if I helped him with a thing or two.
+ A Дело было ещё в Западных Вратах. Познакомился я там с одним полуорком. Имя его я обещал никому не называть. Обаянием он не блистал, но кое-что знал. А ещё у него были книги о Владыке Убийств. Он сказал, что даст мне на них взглянуть, если я помогу ему с парочкой дел.
+ B Это было ещё в Западных Вратах. Встретил я одного полуорка. Я обещал никому не называть его имени. Не душка, конечно, но кое-что знал. И у него были книги о Владыке Убийств. Он сказал, что даст мне в них заглянуть, если я помогу ему с парой дел.
+#104 L#DENDJJ_dialogue_19 L#DENDJJ: It was still in Westgate. I met this half-orc. I promised to keep his name for myself. Not a charmin' type, but he knew things. And he had books about the Lord of Murder. He said he would let me take a look at them if I helped him with a thing or two.
+ A Было это ещё в Западных Вратах. Повстречал я одного полуорка. Имя его я обещал держать при себе. Обаяшкой его не назовёшь, но кое-что он знал. И были у него книги о Владыке Убийств. Он сказал, что даст мне на них взглянуть, если я помогу ему с парой дел.
+ B Дело было ещё в Западных Вратах. Познакомился я там с одним полуорком. Имя его я обещал никому не называть. Обаянием он не блистал, зато знал немало. И были у него книги о Владыке Убийств. Он сказал, что даст мне на них взглянуть, если я помогу ему с парой дел.
+#105 L#DENDJJ_dialogue_19 PLAYER: I presume it was something more complex than cleaning his chambers, yes?
+ A Полагаю, дело было посложнее, чем прибраться у него в покоях, да?
+ B Полагаю, это было что-то посложнее уборки в его покоях, да?
+#106 L#DENDJJ_dialogue_19 PLAYER: I presume it was something more complex than cleaning his chambers, yes?
+ A Полагаю, речь шла о чём-то посложнее уборки в его покоях, да?
+ B Полагаю, это было что-то посложнее уборки в его покоях, да?
+#107 L#DENDJJ_dialogue_19 PLAYER: I presume it was something more complex than cleaning his chambers, yes?
+ A Надо полагать, он поручил тебе кое-что посложнее, чем прибраться у него в покоях, да?
+ B Полагаю, это было что-то посложнее уборки в его покоях, да?
+#108 L#DENDJJ_dialogue_19 PLAYER: Look, I understand you like sharing things, but I have no time for this. I hope you understand what I'm saying.
+ A Послушай, я понимаю, что ты любишь рассказывать о себе, но у меня на это нет времени. Надеюсь, ты понимаешь, о чём я.
+ B Слушай, я понимаю, что ты любишь делиться историями, но у меня нет на это времени. Надеюсь, ты понимаешь, о чём я говорю.
+#109 L#DENDJJ_dialogue_19 PLAYER: Look, I understand you like sharing things, but I have no time for this. I hope you understand what I'm saying.
+ A Слушай, я понимаю, что ты любишь делиться историями, но у меня нет на это времени. Надеюсь, ты понимаешь, что я хочу сказать.
+ B Слушай, я понимаю, что ты любишь делиться тем, что у тебя на душе, но у меня на это нет времени. Надеюсь, ты понимаешь, о чём я.
+#110 L#DENDJJ_dialogue_19 PLAYER: Look, I understand you like sharing things, but I have no time for this. I hope you understand what I'm saying.
+ A Слушай, я понимаю, что ты любишь делиться историями, но у меня нет на это времени. Надеюсь, ты понимаешь, о чём я говорю.
+ B Слушай, я понимаю, что ты любишь делиться тем, что у тебя на душе, но у меня на это нет времени. Надеюсь, ты понимаешь, о чём я.
+#111 L#DENDJJ_dialogue_19 L#DENDJJ: Hah! Somethin' much more complex, yeah!
+ A Ха! Кое о чём куда посложнее, ага!
+ B Ха! Ага, куда как посложнее!
+#112 L#DENDJJ_dialogue_19 L#DENDJJ: Hah! Somethin' much more complex, yeah!
+ A Ха! Ага, куда как посложнее!
+ B Ха! Куда сложнее, ага!
+#113 L#DENDJJ_dialogue_19 L#DENDJJ: I had to prove that I wasn't some softie. That I was able to make a sacrifice when needed or risk my own life. Luckily, it was more abour risk than sacrifice as I found out later.
+ A Мне надо было доказать, что я не какой-то там слюнтяй. Что я способен принести жертву, когда нужно, или рискнуть собственной жизнью. К счастью, как я потом выяснил, речь шла скорее о риске, чем о жертве.
+ B Мне надо было доказать, что я не какой-нибудь там слабак. Что, если понадобится, я сумею пойти на жертву или рискнуть собственной жизнью. К счастью, как потом выяснилось, речь шла скорее о риске, чем о жертвах.
+#114 L#DENDJJ_dialogue_19 L#DENDJJ: I had to prove that I wasn't some softie. That I was able to make a sacrifice when needed or risk my own life. Luckily, it was more abour risk than sacrifice as I found out later.
+ A Мне надо было доказать, что я не какой-нибудь слюнтяй. Что я способен принести жертву, когда нужно, или рискнуть собственной жизнью. К счастью, как выяснилось потом, речь шла скорее о риске, чем о жертве.
+ B Мне надо было доказать, что я не какой-нибудь там размазня. Что, если понадобится, я сумею пойти на жертву или рискнуть собственной шкурой. К счастью, как потом выяснилось, речь шла больше о риске, чем о жертвах.
+#115 L#DENDJJ_dialogue_19 L#DENDJJ: I had to prove that I wasn't some softie. That I was able to make a sacrifice when needed or risk my own life. Luckily, it was more abour risk than sacrifice as I found out later.
+ A Мне надо было доказать, что я не какой-нибудь слюнтяй. Что я способен принести жертву, когда нужно, или рискнуть собственной жизнью. К счастью, как я потом выяснил, речь шла скорее о риске, чем о жертве.
+ B Мне надо было доказать, что я не какой-нибудь там слабак. Что, если понадобится, я смогу пойти на жертву или рискнуть собственной шкурой. К счастью, как я потом выяснил, речь шла больше о риске, чем о жертве.
+#116 L#DENDJJ_dialogue_19 L#DENDJJ: There was this priest of Sune. He was stayin' in Westgate, but after a few days he would move on to... somewhere. I don't remember. The thing is that he had somethin' the half-orc wanted. A special gem that had to be destroyed. But the priest had two loyal members of the Order of the Ruby Rose with him.
+ A Был там один жрец Суны. Он остановился в Западных Вратах, но через несколько дней собирался двинуться дальше, в... куда-то. Не помню. Суть в том, что у него было кое-что нужное полуорку. Особый самоцвет, который следовало уничтожить. Вот только при жреце состояли двое верных членов Ордена Рубиновой Розы.
+ B Был там один жрец Суны. Он остановился в Западных Вратах, а через несколько дней собирался двинуть дальше... куда-то. Уж не помню куда. Так вот, у него было кое-что, что полуорк хотел заполучить. Особый самоцвет, который нужно было уничтожить. Но со жрецом были двое верных ему членов Ордена Рубиновой Розы.
+#117 L#DENDJJ_dialogue_19 L#DENDJJ: There was this priest of Sune. He was stayin' in Westgate, but after a few days he would move on to... somewhere. I don't remember. The thing is that he had somethin' the half-orc wanted. A special gem that had to be destroyed. But the priest had two loyal members of the Order of the Ruby Rose with him.
+ A Был там один жрец Суны. Он остановился в Западных Вратах, но через несколько дней собирался двинуться дальше, в... куда-то там. Не помню. Штука в том, что у него было кое-что нужное полуорку. Особый самоцвет, который следовало уничтожить. Но при жреце были двое верных членов Ордена Рубиновой Розы.
+ B Был там один жрец Суны. Он остановился в Западных Вратах, а через несколько дней собирался отправиться дальше... куда-то. Не помню. Суть в том, что у него было кое-что, что полуорку хотелось заполучить. Особый драгоценный камень, который надо было уничтожить. Вот только со жрецом были двое верных членов Ордена Рубиновой Розы.
+#118 L#DENDJJ_dialogue_19 L#DENDJJ: There was this priest of Sune. He was stayin' in Westgate, but after a few days he would move on to... somewhere. I don't remember. The thing is that he had somethin' the half-orc wanted. A special gem that had to be destroyed. But the priest had two loyal members of the Order of the Ruby Rose with him.
+ A Был там один жрец Суны. Он остановился в Западных Вратах, а через несколько дней собирался ехать дальше... куда-то там. Не помню. Суть в том, что у него было кое-что, на что полуорк положил глаз. Один особенный самоцвет, который надо было уничтожить. Вот только жреца сопровождали двое преданных ему членов Ордена Рубиновой Розы.
+ B Был там один жрец Суны. Он остановился в Западных Вратах, но через несколько дней собирался двинуться дальше, в... куда-то. Не помню. Штука в том, что у него было кое-что, нужное полуорку. Особый самоцвет, который следовало уничтожить. Но при жреце были двое верных членов Ордена Рубиновой Розы.
+#119 L#DENDJJ_dialogue_19 L#DENDJJ: As you probably guessed, I had to get the gem. I put drugs in the wine so the Order members weren't even able to hold their weapons properly. Then, I got to the priest and... well, I took the gem. But not without a fight. I still have a scar on my armpit—see? He stabbed me with a damn butter knife, hah. Good hair covers it. Butter knife... not the best kind of scar to shine with, I say.
+ A Как ты, наверно, уже догадался, мне надо было раздобыть этот самоцвет. Я подмешал в вино дурману, так что эти двое из ордена даже оружие толком держать не могли. Потом я добрался до жреца и... ну, забрал самоцвет. Но без драки не обошлось. У меня до сих пор под мышкой шрам — видишь? Он меня пырнул, чтоб его, ножом для масла, ха. Хорошо ещё, что под волосами шрама не видать. Нож для масла... По мне, таким шрамом особо не похвастаешься.  [F: Как ты, наверно, уже догадалась, мне надо было раздобыть этот самоцвет. Я подмешал в вино дурману, так что эти двое из ордена даже оружие толком держать не могли. Потом я добрался до жреца и... ну, забрал самоцвет. Но без драки не обошлось. У меня до сих пор под мышкой шрам — видишь? Он меня пырнул, чтоб его, ножом для масла, ха. Хорошо ещё, что под волосами шрама не видать. Нож для масла... По мне, таким шрамом особо не похвастаешься.]
+ B Как ты, наверное, понимаешь, мне надо было добыть этот самоцвет. Я подсыпал в вино дурмана, так что эти, из Ордена, даже оружие толком держать не могли. Потом я добрался до жреца и... в общем, забрал самоцвет. Но не без драки. У меня до сих пор шрам под мышкой — видишь? Он пырнул меня паршивым ножом для масла, ха. Хорошо хоть, волосы прикрывают. Нож для масла... не тот шрам, которым можно блеснуть, скажу я тебе.
+#120 L#DENDJJ_dialogue_19 L#DENDJJ: As you probably guessed, I had to get the gem. I put drugs in the wine so the Order members weren't even able to hold their weapons properly. Then, I got to the priest and... well, I took the gem. But not without a fight. I still have a scar on my armpit—see? He stabbed me with a damn butter knife, hah. Good hair covers it. Butter knife... not the best kind of scar to shine with, I say.
+ A Как ты, небось, уже догадался, мне надо было раздобыть самоцвет. Я подмешал в вино дурману, так что эти двое из Ордена даже оружие в руках толком держать не могли. Потом я добрался до жреца и... ну, забрал самоцвет. Но без драки не обошлось. У меня до сих пор под мышкой шрам — видишь? Он меня, чтоб его, ножом для масла пырнул, ха! Хорошо ещё, за волосами не видно. Нож для масла... таким шрамом, я тебе скажу, особо не похвастаешься.  [F: Как ты, небось, уже догадалась, мне надо было раздобыть самоцвет. Я подмешал в вино дурману, так что эти двое из Ордена даже оружие в руках толком держать не могли. Потом я добрался до жреца и... ну, забрал самоцвет. Но без драки не обошлось. У меня до сих пор под мышкой шрам — видишь? Он меня, чтоб его, ножом для масла пырнул, ха! Хорошо ещё, за волосами не видно. Нож для масла... таким шрамом, я тебе скажу, особо не похвастаешься.]
+ B Как ты, наверное, догадываешься, мне надо было добыть этот самоцвет. Я подмешал в вино дурман, так что орденцы даже оружие толком держать не могли. Потом я добрался до жреца и... ну, забрал самоцвет. Но не без драки. У меня до сих пор шрам под мышкой — видишь? Он пырнул меня паршивым ножом для масла, ха. Хорошо, волосы прикрывают. Нож для масла... не тот шрам, которым стоит щеголять, скажу я тебе.
+#121 L#DENDJJ_dialogue_19 L#DENDJJ: As you probably guessed, I had to get the gem. I put drugs in the wine so the Order members weren't even able to hold their weapons properly. Then, I got to the priest and... well, I took the gem. But not without a fight. I still have a scar on my armpit—see? He stabbed me with a damn butter knife, hah. Good hair covers it. Butter knife... not the best kind of scar to shine with, I say.
+ A Как ты, наверное, уже догадался, добыть камень предстояло мне. Я подмешал в вино дурману, так что эти двое из Ордена даже оружие в руках толком держать не могли. Потом я добрался до жреца и... ну, забрал камень. Правда, не без драки. У меня до сих пор шрам под мышкой — видишь? Он меня пырнул треклятым ножом для масла, ха. Хорошо ещё, что за волосами шрама не видно. Нож для масла... таким шрамом, я тебе скажу, особо не похвастаешься.  [F: Как ты, наверное, уже догадалась, добыть камень предстояло мне. Я подмешал в вино дурману, так что эти двое из Ордена даже оружие в руках толком держать не могли. Потом я добрался до жреца и... ну, забрал камень. Правда, не без драки. У меня до сих пор шрам под мышкой — видишь? Он меня пырнул треклятым ножом для масла, ха. Хорошо ещё, что за волосами шрама не видно. Нож для масла... таким шрамом, я тебе скажу, особо не похвастаешься.]
+ B Как ты, наверное, уже понимаешь, мне надо было добыть этот самоцвет. Я подмешал в вино дурман, так что ребята из Ордена даже оружие толком удержать не могли. Потом я добрался до жреца и... ну, забрал камень. Но не без драки. У меня до сих пор шрам под мышкой — видишь? Он пырнул меня проклятым ножом для масла, ха. Хорошо, что волосы его прикрывают. Нож для масла... не тот шрам, которым стоит щеголять, скажу я тебе.
+#122 L#DENDJJ_dialogue_19 L#DENDJJ: But I ran, locked him away in his own chamber. He never found out who I was, the half-orc got the gem, I could study the book.
+ A Но я сбежал, а его запер в его же собственных покоях. Он так и не узнал, кто я такой, полуорк получил самоцвет, а я смог изучать книгу.
+ B Но я удрал, заперев его в собственных покоях. Он так и не узнал, кто я такой, полуорк получил самоцвет, а я смог засесть за изучение книги.
+#123 L#DENDJJ_dialogue_19 L#DENDJJ: But I ran, locked him away in his own chamber. He never found out who I was, the half-orc got the gem, I could study the book.
+ A Но я выскочил за дверь и запер его в его же покоях. Он так и не узнал, кто я такой, полуорк получил самоцвет, а я смог засесть за изучение книги.
+ B Но я сбежал, а его запер в его же покоях. Он так и не узнал, кто я такой, полуорк получил самоцвет, а я смог изучать книгу.
+#124 L#DENDJJ_dialogue_19 L#DENDJJ: But I ran, locked him away in his own chamber. He never found out who I was, the half-orc got the gem, I could study the book.
+ A Но я дал дёру, заперев его в его же покоях. Он так и не узнал, кто я такой, полуорк получил камень, а я смог изучить книгу.
+ B Но я сбежал, а его запер в его же покоях. Он так и не узнал, кто я такой, полуорк получил самоцвет, а я смог изучать книгу.
+#125 L#DENDJJ_dialogue_19 L#DENDJJ: Then, I learned more and more. And I realized it's kinda my thing. I considered determinism my poison and I saw it in the dogma. Killin' has consequences, but they—as I may have mentioned before—cause other things to happen. Good things. Bad things. All kinds of things.
+ A Потом я узнавал всё больше и больше. И понял, что это вроде как моё. Я считал детерминизм своей отравой — и увидел его в этом учении. У убийства есть последствия, но они — я, кажется, уже об этом упоминал — влекут за собой другие события. Хорошие. Плохие. Всякие.
+ B А потом я узнавал всё больше и больше. И понял, что это, пожалуй, как раз по мне. Мне пришёлся по вкусу детерминизм, и я разглядел его в самом учении. Убийство имеет последствия, а те, в свою очередь, — я об этом, кажется, уже говорил — влекут за собой другие события. Хорошие. Плохие. Всякие.
+#126 L#DENDJJ_dialogue_19 L#DENDJJ: Then, I learned more and more. And I realized it's kinda my thing. I considered determinism my poison and I saw it in the dogma. Killin' has consequences, but they—as I may have mentioned before—cause other things to happen. Good things. Bad things. All kinds of things.
+ A Дальше я узнавал всё больше и больше. И понял, что это вроде как по мне. Я считал детерминизм своей слабостью и тут разглядел его в самих догматах веры. У убийства есть последствия, а они — я об этом, кажется, уже говорил — влекут за собой другие события. Хорошие. Плохие. Самые разные.
+ B Дальше я узнавал всё больше и больше. И понял, что это вроде как моё. Детерминизм я считал своей отравой, и в этом учении я его разглядел. У убийств есть последствия, но они — я, кажется, уже об этом упоминал — влекут за собой другие события. Хорошие. Плохие. Самые разные.
+#127 L#DENDJJ_dialogue_19 L#DENDJJ: Then, I learned more and more. And I realized it's kinda my thing. I considered determinism my poison and I saw it in the dogma. Killin' has consequences, but they—as I may have mentioned before—cause other things to happen. Good things. Bad things. All kinds of things.
+ A А дальше я узнавал всё больше и больше. И понял, что это вроде как моё. Я питал слабость к детерминизму и разглядел его в самом учении. У убийства есть последствия, но они-то — я, может, уже говорил об этом — влекут за собой другие события. Хорошие. Плохие. Всякие.
+ B Потом я узнавал всё больше и больше. И понял, что это вроде как моё. Я считал детерминизм своим ядом — и увидел его в этом учении. У убийства есть последствия, а они — я, кажется, уже об этом говорил — влекут за собой другие события. Хорошие. Плохие. Самые разные.
+#128 L#DENDJJ_dialogue_19 L#DENDJJ: My damn brother is proof of it, I guess. Anyway, when the half-orc left, he gave me few less valuable scrolls. So I read more. I had to kill to survive anyway, so...
+ A Мой проклятый братец, пожалуй, тому доказательство. В общем, уезжая, полуорк подарил мне несколько свитков из тех, что попроще и подешевле. Вот я ещё и почитал. А убивать, чтобы выжить, мне и так приходилось, так что...
+ B Мой проклятый братец — тому доказательство, пожалуй. В общем, когда полуорк уезжал, он отдал мне несколько свитков попроще. Так что я читал дальше. Мне всё равно приходилось убивать, чтобы выжить, так что...
+#129 L#DENDJJ_dialogue_19 L#DENDJJ: My damn brother is proof of it, I guess. Anyway, when the half-orc left, he gave me few less valuable scrolls. So I read more. I had to kill to survive anyway, so...
+ A Мой проклятый братец — тому доказательство, пожалуй. В общем, когда полуорк уезжал, он отдал мне несколько свитков, из тех, что поменьше ценились. Так что я читал дальше. Мне всё равно приходилось убивать, чтобы выжить, так что...
+ B Мой проклятый братец, пожалуй, тому доказательство. В общем, когда полуорк уезжал, он оставил мне несколько свитков из тех, что подешевле. Так что я ещё почитал. Чтобы выжить, мне и так приходилось убивать, так что...
+#130 L#DENDJJ_dialogue_19 L#DENDJJ: My damn brother is proof of it, I guess. Anyway, when the half-orc left, he gave me few less valuable scrolls. So I read more. I had to kill to survive anyway, so...
+ A Мой проклятый братец — тому доказательство, наверное. В общем, когда полуорк уезжал, он отдал мне несколько свитков, из тех, что поменьше ценились. Так что я читал дальше. Убивать, чтобы выжить, мне всё равно приходилось, так что...
+ B Мой проклятый братец, пожалуй, тому доказательство. В общем, уходя, полуорк дал мне несколько свитков из тех, что подешевле. Так что я ещё почитал. А убивать, чтобы выжить, мне и так приходилось, так что...
+#131 L#DENDJJ_dialogue_19 L#DENDJJ: I suppose you can imagine how it went from there. I would also tell my brother about Bhaal. It was fun. But he was skilled in another kind of art. Just as shady.
+ A Думаю, ты и сам можешь представить, как дело пошло дальше. Я и брату, бывало, рассказывал о Баале. Весело было. Но он поднаторел в другом ремесле. Столь же тёмном.  [F: Думаю, ты и сама можешь представить, как дело пошло дальше. Я и брату, бывало, рассказывал о Баале. Весело было. Но он поднаторел в другом ремесле. Столь же тёмном.]
+ B Думаю, ты можешь представить, как оно пошло дальше. Я и брату рассказывал о Баале. Весело было. Но он был мастером в искусстве иного рода. Таком же тёмном.
+#132 L#DENDJJ_dialogue_19 L#DENDJJ: I suppose you can imagine how it went from there. I would also tell my brother about Bhaal. It was fun. But he was skilled in another kind of art. Just as shady.
+ A Думаю, ты можешь себе представить, как оно пошло дальше. Я и брату рассказывал о Баале. Весело было. Но он был мастером в искусстве иного рода. Таком же тёмном.
+ B Думаю, ты и сам можешь представить, как дальше пошло дело. Я и брату, бывало, рассказывал о Баале. Весело было. Но он был мастером совсем другого ремесла. Столь же тёмного.  [F: Думаю, ты и сама можешь представить, как дальше пошло дело. Я и брату, бывало, рассказывал о Баале. Весело было. Но он был мастером совсем другого ремесла. Столь же тёмного.]
+#133 L#DENDJJ_dialogue_19 L#DENDJJ: I suppose you can imagine how it went from there. I would also tell my brother about Bhaal. It was fun. But he was skilled in another kind of art. Just as shady.
+ A Думаю, ты представляешь, как оно пошло дальше. Я и брату рассказывал о Баале. Весело было. Но он был мастером в искусстве иного рода. Таком же тёмном.
+ B Думаю, ты и так представляешь, как дело пошло дальше. Брату я тоже, бывало, рассказывал о Баале. Весело было. Только он был мастак по части другого ремесла. Такого же тёмного.
+#134 L#DENDJJ_dialogue_19 L#DENDJJ: You know what happened to him, you know why I left Westgate. So yeah. Now, I'm here.
+ A Ты знаешь, что с ним стряслось, знаешь, почему я покинул Западные Врата. Вот такие дела. Теперь я здесь.
+ B Что с ним стало, ты знаешь, почему я покинул Западные Врата — тоже. Так что да. Теперь я здесь.
+#135 L#DENDJJ_dialogue_19 L#DENDJJ: You know what happened to him, you know why I left Westgate. So yeah. Now, I'm here.
+ A Ты знаешь, что с ним сталось, знаешь, почему я покинул Западные Врата. Вот так. Теперь я здесь.
+ B Что с ним стало, ты знаешь, почему я покинул Западные Врата — тоже. Так что да. Теперь я здесь.
+#136 L#DENDJJ_dialogue_19 L#DENDJJ: You know what happened to him, you know why I left Westgate. So yeah. Now, I'm here.
+ A Что с ним случилось, ты знаешь, почему я покинул Западные Врата — тоже. Так что да. Теперь я здесь.
+ B Ты знаешь, что с ним стряслось, знаешь, почему я покинул Западные Врата. Вот такие дела. Теперь я здесь.
+#137 L#DENDJJ_dialogue_19 PLAYER: Sometimes, I wonder if it's your own fault who you have become.
+ A Иногда я задумываюсь, сам ли ты виноват в том, что стал таким.
+ B Иногда я думаю: не сам ли ты виноват в том, кем стал?
+#138 L#DENDJJ_dialogue_19 PLAYER: Sometimes, I wonder if it's your own fault who you have become.
+ A Иногда я задумываюсь, не сам ли ты виноват в том, кем стал.
+ B Иногда я задумываюсь, сам ли ты виноват в том, что стал таким.
+#139 L#DENDJJ_dialogue_19 PLAYER: It's a bit of a sad story, to be honest. I think there's a lot of grief and bitterness in it, you know. You had to do all kinds of things to survive.
+ A Честно говоря, история немного грустная. Мне кажется, в ней много горя и горечи, знаешь ли. Тебе приходилось делать всякое, чтобы выжить.
+ B Грустноватая история, если честно. Знаешь, мне кажется, в ней много горя и горечи. На что тебе только не приходилось идти, чтобы выжить.
+#140 L#DENDJJ_dialogue_19 PLAYER: It's a bit of a sad story, to be honest. I think there's a lot of grief and bitterness in it, you know. You had to do all kinds of things to survive.
+ A Честно говоря, история немного грустная. По-моему, в ней много горя и горечи, знаешь ли. Тебе приходилось делать всякое, чтобы выжить.
+ B Грустноватая история, если честно. Знаешь, по-моему, в ней много горя и горечи. На что тебе только не приходилось идти, чтобы выжить.
+#141 L#DENDJJ_dialogue_19 PLAYER: It's a bit of a sad story, to be honest. I think there's a lot of grief and bitterness in it, you know. You had to do all kinds of things to survive.
+ A Если честно, история довольно грустная. Знаешь, по-моему, в ней много горя и горечи. Чего только тебе не приходилось делать, чтобы выжить.
+ B Честно говоря, история немного грустная. Мне кажется, в ней много горя и горечи, понимаешь. Тебе пришлось делать всякое, чтобы выжить.
+#142 L#DENDJJ_dialogue_19 PLAYER: It's a nice story. Hah, perhaps you should write a book one day. When you are old and wrinkled.
+ A Славная история. Ха, может, тебе стоит однажды написать книгу. Когда будешь старым и морщинистым.
+ B Хорошая история. Ха, может, тебе стоит как-нибудь написать книгу. Когда состаришься и весь покроешься морщинами.
+#143 L#DENDJJ_dialogue_19 PLAYER: It's a nice story. Hah, perhaps you should write a book one day. When you are old and wrinkled.
+ A Хорошая история. Ха, может, тебе стоит как-нибудь написать книгу. Когда состаришься и весь покроешься морщинами.
+ B Славная история. Ха, может, тебе стоит однажды написать книгу. Когда станешь старым и морщинистым.
+#144 L#DENDJJ_dialogue_19 PLAYER: Gods, you bored me to death. I'm done talking. I just want to move on. Really. Now. Get it?
+ A О боги, ты утомил меня до смерти. Хватит с меня разговоров. Я просто хочу идти дальше. Правда. Сейчас же. Ясно?
+ B О боги, ты меня до смерти утомил своей болтовнёй. С меня хватит разговоров. Я просто хочу идти дальше. Серьёзно. Сейчас же. Понял?
+#145 L#DENDJJ_dialogue_19 PLAYER: Gods, you bored me to death. I'm done talking. I just want to move on. Really. Now. Get it?
+ A Боги, я с тобой чуть не помер со скуки. Всё, с меня хватит разговоров. Я просто хочу идти дальше. Серьёзно. Сейчас же. Понял?  [F: Боги, я с тобой чуть не померла со скуки. Всё, с меня хватит разговоров. Я просто хочу идти дальше. Серьёзно. Сейчас же. Понял?]
+ B Боги, ты утомил меня до смерти. Хватит разговоров. Я просто хочу двигаться дальше. Правда. Сейчас же. Ясно?
+#146 L#DENDJJ_dialogue_19 PLAYER: Gods, you bored me to death. I'm done talking. I just want to move on. Really. Now. Get it?
+ A О боги, я с тобой чуть не умер со скуки. С меня хватит разговоров. Я просто хочу идти дальше. Серьёзно. Сейчас же. Понял?  [F: О боги, я с тобой чуть не умерла со скуки. С меня хватит разговоров. Я просто хочу идти дальше. Серьёзно. Сейчас же. Понял?]
+ B Боги, я чуть не умер от скуки. Хватит с меня разговоров. Я просто хочу идти дальше. Правда. Сейчас же. Ясно?  [F: Боги, я чуть не умерла от скуки. Хватит с меня разговоров. Я просто хочу идти дальше. Правда. Сейчас же. Ясно?]
+#147 L#DENDJJ_dialogue_19 L#DENDJJ: Hah! Of course it is! Consequences, remember? I killed. I took things. Drugged people. I deserve this life, heh. And it's fine with me.
+ A Ха! Конечно, сам! Последствия, помнишь? Я убивал. Брал чужое. Опаивал других дурманом. Я такую жизнь заслужил, хе. И меня она вполне устраивает.
+ B Ха! Конечно, сам! Последствия, помнишь? Я убивал. Брал чужое. Опаивал других дурманом. Я заслужил такую жизнь, хе. И меня это устраивает.
+#148 L#DENDJJ_dialogue_19 L#DENDJJ: Hah! Of course it is! Consequences, remember? I killed. I took things. Drugged people. I deserve this life, heh. And it's fine with me.
+ A Ха! Ещё как сам! Последствия, помнишь? Я убивал. Брал чужое. Подмешивал другим дурман в питьё. Я такую жизнь заслужил, хе. И она меня вполне устраивает.
+ B Ха! Конечно, сам! Последствия, помнишь? Я убивал. Брал чужое. Опаивал дурманом. Я заслужил такую жизнь, хех. И меня это устраивает.
+#149 L#DENDJJ_dialogue_19 L#DENDJJ: Hah! Of course it is! Consequences, remember? I killed. I took things. Drugged people. I deserve this life, heh. And it's fine with me.
+ A Ха! Ещё бы, конечно, сам! Последствия, помнишь? Я убивал. Брал чужое. Опаивал дурманом. Я заслужил такую жизнь, хех. И меня это устраивает.
+ B Ха! Ну конечно, сам! Последствия, помнишь? Я убивал. Брал чужое. Опаивал других дурманом. Я такую жизнь заслужил, хе. И меня она вполне устраивает.
+#150 L#DENDJJ_dialogue_19 L#DENDJJ: Well, we all do everythin' we can to survive, no? I appreciate it, but I do not need sympathy. It's not why I told you my story.
+ A Ну, все мы делаем всё, что можем, лишь бы выжить, нет? Я это ценю, но сочувствие мне не нужно. Не для того я рассказал тебе свою историю.
+ B Ну, мы все делаем что можем, чтобы выжить, разве нет? Спасибо, конечно, но мне сочувствие ни к чему. Я не за этим рассказал тебе свою историю.
+#151 L#DENDJJ_dialogue_19 L#DENDJJ: Well, we all do everythin' we can to survive, no? I appreciate it, but I do not need sympathy. It's not why I told you my story.
+ A Ну, мы все делаем всё, что в наших силах, чтобы выжить, разве нет? Спасибо, конечно, но в сочувствии я не нуждаюсь. Я не за тем рассказал тебе свою историю.
+ B Ну, все мы делаем всё, что можем, лишь бы выжить, разве нет? Я это ценю, но сочувствие мне ни к чему. Не для того я рассказал тебе свою историю.
+#152 L#DENDJJ_dialogue_19 L#DENDJJ: Well, we all do everythin' we can to survive, no? I appreciate it, but I do not need sympathy. It's not why I told you my story.
+ A Ну, все мы делаем что можем, чтобы выжить, нет? Я это ценю, но сочувствие мне не нужно. Я не для того рассказал тебе свою историю.
+ B Ну, все мы делаем всё, что в наших силах, чтобы выжить, верно? Спасибо, конечно, но сочувствия мне не надо. Я не за этим рассказал тебе свою историю.
+#153 L#DENDJJ_dialogue_19 L#DENDJJ: Nah, I don't think I'm gonna live long enough to get wrinkled, haha. With my style of life? Not gonna happen.
+ A Не-а, вряд ли я проживу так долго, чтобы покрыться морщинами, ха-ха. С моим-то образом жизни? Не бывать этому.
+ B Да не, вряд ли я до морщин доживу, ха-ха. С моим-то образом жизни? Ни за что.
+#154 L#DENDJJ_dialogue_19 L#DENDJJ: Nah, I don't think I'm gonna live long enough to get wrinkled, haha. With my style of life? Not gonna happen.
+ A Да не, вряд ли я до морщин доживу, ха-ха. С моей-то жизнью? И не надейся.
+ B Не, вряд ли я доживу до морщин, ха-ха. С моим-то образом жизни? Не бывать этому.
+#155 L#DENDJJ_dialogue_19 L#DENDJJ: Nah, I don't think I'm gonna live long enough to get wrinkled, haha. With my style of life? Not gonna happen.
+ A Не-а, вряд ли я проживу так долго, чтобы покрыться морщинами, ха-ха. С моим-то образом жизни? Не бывать этому.
+ B Не, вряд ли я доживу до морщин, ха-ха. При моём-то образе жизни? Да ни за что.
+#156 L#DENDJJ_dialogue_19 L#DENDJJ: Speakin' about where we are now and about consequences—still thinkin' about those guys that ended up under the snow? Did you do it because of them? You could just... leave. Go somewhere else, no?
+ A Кстати о том, где мы сейчас, и о последствиях — всё ещё думаешь о тех ребятах, что остались под снегом? Ты из-за них за всё это взялся? Ты ведь мог просто... уйти. Податься куда-нибудь ещё, нет?  [F: Кстати о том, где мы сейчас, и о последствиях — всё ещё думаешь о тех ребятах, что остались под снегом? Ты из-за них за всё это взялась? Ты ведь могла просто... уйти. Податься куда-нибудь ещё, нет?]
+ B Кстати, о том, куда мы с тобой попали, и о последствиях — ты всё ещё думаешь о тех ребятах, которых завалило снегом? Ты из-за них так поступил? Ты же мог просто... уйти. Отправиться куда-нибудь ещё, разве нет?  [F: Кстати, о том, куда мы с тобой попали, и о последствиях — ты всё ещё думаешь о тех ребятах, которых завалило снегом? Ты из-за них так поступила? Ты же могла просто... уйти. Отправиться куда-нибудь ещё, разве нет?]
+#157 L#DENDJJ_dialogue_19 L#DENDJJ: Speakin' about where we are now and about consequences—still thinkin' about those guys that ended up under the snow? Did you do it because of them? You could just... leave. Go somewhere else, no?
+ A Кстати, раз уж речь зашла о том, где мы сейчас, и о последствиях — ты всё ещё думаешь о тех ребятах, что остались под снегом? Ты всё это сделал ради них? Ты же мог просто... уйти. Податься куда-нибудь ещё, а?  [F: Кстати, раз уж речь зашла о том, где мы сейчас, и о последствиях — ты всё ещё думаешь о тех ребятах, что остались под снегом? Ты всё это сделала ради них? Ты же могла просто... уйти. Податься куда-нибудь ещё, а?]
+ B Кстати о том, где мы сейчас, и о последствиях — всё ещё думаешь о тех ребятах, что остались под снегом? Ты всё это из-за них? Ты ведь можешь просто... уйти. Податься куда-нибудь ещё, нет?
+#158 L#DENDJJ_dialogue_19 L#DENDJJ: Speakin' about where we are now and about consequences—still thinkin' about those guys that ended up under the snow? Did you do it because of them? You could just... leave. Go somewhere else, no?
+ A Кстати, о том, где мы сейчас, и о последствиях — ты всё ещё думаешь о тех ребятах, что остались под снегом? Ты из-за них всё это затеял? Мог ведь просто... уйти. Отправиться куда-нибудь ещё, нет?  [F: Кстати, о том, где мы сейчас, и о последствиях — ты всё ещё думаешь о тех ребятах, что остались под снегом? Ты из-за них всё это затеяла? Могла ведь просто... уйти. Отправиться куда-нибудь ещё, нет?]
+ B Кстати, о том, где мы сейчас, и о последствиях — всё ещё думаешь о тех ребятах, что остались под снегом? Ты из-за них за это взялся? Ты ведь мог просто... уйти. Податься куда-нибудь ещё, нет?  [F: Кстати, о том, где мы сейчас, и о последствиях — всё ещё думаешь о тех ребятах, что остались под снегом? Ты из-за них за это взялась? Ты ведь могла просто... уйти. Податься куда-нибудь ещё, нет?]
+#159 L#DENDJJ_dialogue_19 PLAYER: I still do. And... perhaps that's indeed why I can't leave all of that and go somewhere else.
+ A Всё ещё думаю. И... возможно, как раз поэтому я и не могу бросить всё это и уйти куда-нибудь ещё.
+ B Всё ещё думаю. И... может, именно поэтому я и не могу всё это бросить и уйти куда-нибудь ещё.
+#160 L#DENDJJ_dialogue_19 PLAYER: I still do. And... perhaps that's indeed why I can't leave all of that and go somewhere else.
+ A Всё ещё думаю. И... возможно, именно поэтому я и не могу бросить всё это и уйти куда-нибудь ещё.
+ B Да, всё ещё думаю. И... может, именно поэтому я и не могу всё это бросить и уйти куда-нибудь ещё.
+#161 L#DENDJJ_dialogue_19 PLAYER: I still do. And... perhaps that's indeed why I can't leave all of that and go somewhere else.
+ A Да, всё ещё думаю. И... может, именно поэтому я и не могу всё это бросить и уйти куда-нибудь ещё.
+ B Всё ещё думаю. И... возможно, именно поэтому я и не могу бросить всё это и отправиться куда-нибудь ещё.
+#162 L#DENDJJ_dialogue_19 PLAYER: No. I don't really care what happened, I barely remember them. I'm still here because of gold, fame, and all that magic I can get and use.
+ A Нет. Мне, в общем-то, всё равно, что там случилось, я их едва помню. Я до сих пор здесь ради золота, славы и всей той магии, которую могу заполучить и пустить в ход.
+ B Нет. Мне, в общем-то, всё равно, что произошло, я их едва помню. Я всё ещё здесь ради золота, славы и всей той магии, которую могу заполучить и пустить в ход.
+#163 L#DENDJJ_dialogue_19 PLAYER: No. I don't really care what happened, I barely remember them. I'm still here because of gold, fame, and all that magic I can get and use.
+ A Нет. Мне, по правде говоря, всё равно, что тогда случилось, я их едва помню. Я всё ещё здесь ради золота, славы и всей той магии, которую могу заполучить и пустить в ход.
+ B Нет. Мне, в общем-то, всё равно, что случилось, я их едва помню. Я всё ещё здесь ради золота, славы и всей той магии, которую могу добыть и пустить в ход.
+#164 L#DENDJJ_dialogue_19 PLAYER: No. I don't really care what happened, I barely remember them. I'm still here because of gold, fame, and all that magic I can get and use.
+ A Нет. Мне, в общем-то, всё равно, что случилось, я их едва помню. Я всё ещё здесь ради золота, славы и всей той магии, которую смогу добыть и использовать.
+ B Нет. Мне, в общем-то, всё равно, что случилось, я их едва помню. Я всё ещё здесь ради золота, славы и всей той магии, которую могу заполучить и пустить в ход.
+#165 L#DENDJJ_dialogue_19 PLAYER: I do think about them sometimes, but they're not the reason why I do what I do. I have my own reasons.
+ A Иногда я и правда о них думаю, но не они причина того, что я делаю. У меня есть свои причины.
+ B Иногда я и правда о них думаю, но всё это я делаю не ради них. У меня свои причины.
+#166 L#DENDJJ_dialogue_19 PLAYER: I do think about them sometimes, but they're not the reason why I do what I do. I have my own reasons.
+ A Иногда я и правда о них думаю, но я делаю то, что делаю, не из-за них. У меня свои причины.
+ B Иногда я и правда о них думаю, но всё, что я делаю, я делаю не ради них. У меня на то свои причины.
+#167 L#DENDJJ_dialogue_19 PLAYER: I do think about them sometimes, but they're not the reason why I do what I do. I have my own reasons.
+ A Иногда я и правда о них думаю, но всё это я делаю не из-за них. У меня свои причины.
+ B Иногда я и правда о них думаю, но я делаю то, что делаю, не из-за них. У меня свои причины.
+#168 L#DENDJJ_dialogue_19 PLAYER: Oh, you mean Hrothgar and the rest of the band. I never cared much about them to be honest. I do it because I feel like doing so.
+ A А, ты про Хротгара и остальной отряд. Честно говоря, мне никогда не было до них особого дела. Я делаю это потому, что мне так хочется.
+ B А, ты про Хротгара и остальных из его отряда. Если честно, мне до них никогда особо и дела не было. Я делаю это потому, что мне так хочется.
+#169 L#DENDJJ_dialogue_19 PLAYER: Oh, you mean Hrothgar and the rest of the band. I never cared much about them to be honest. I do it because I feel like doing so.
+ A А, ты про Хротгара и остальной отряд. Честно говоря, мне никогда не было до них особого дела. Я занимаюсь этим, потому что мне так хочется.
+ B А, ты про Хротгара и остальных из его отряда. Честно говоря, мне до них никогда особо дела не было. Я делаю это потому, что мне так хочется.
+#170 L#DENDJJ_dialogue_19 PLAYER: Oh, you mean Hrothgar and the rest of the band. I never cared much about them to be honest. I do it because I feel like doing so.
+ A А, ты о Хротгаре и остальных из его отряда. Если честно, мне до них никогда особо не было дела. Я это делаю, потому что мне так хочется.
+ B А, ты про Хротгара и остальной отряд. Честно говоря, мне никогда не было до них особого дела. Я занимаюсь этим, потому что мне так хочется.
+#171 L#DENDJJ_dialogue_19 PLAYER: I do all of that in their names. Yes. I didn't want that initiative to die with them.
+ A Я делаю всё это в их честь. Да. Я не хотел, чтобы их начинание умерло вместе с ними.  [F: Я делаю всё это в их честь. Да. Я не хотела, чтобы их начинание умерло вместе с ними.]
+ B Всё это я делаю в память о них. Да. Я не хотел, чтобы их начинание погибло вместе с ними.  [F: Всё это я делаю в память о них. Да. Я не хотела, чтобы их начинание погибло вместе с ними.]
+#172 L#DENDJJ_dialogue_19 PLAYER: I do all of that in their names. Yes. I didn't want that initiative to die with them.
+ A Я делаю всё это во имя них. Да. Я не хотел, чтобы это начинание умерло вместе с ними.  [F: Я делаю всё это во имя них. Да. Я не хотела, чтобы это начинание умерло вместе с ними.]
+ B Я всё это делаю во имя их памяти. Да. Я не хотел, чтобы их начинание погибло вместе с ними.  [F: Я всё это делаю во имя их памяти. Да. Я не хотела, чтобы их начинание погибло вместе с ними.]
+#173 L#DENDJJ_dialogue_19 PLAYER: I do all of that in their names. Yes. I didn't want that initiative to die with them.
+ A Я всё это делаю в память о них. Да. Я не хотел, чтобы их начинание погибло вместе с ними.  [F: Я всё это делаю в память о них. Да. Я не хотела, чтобы их начинание погибло вместе с ними.]
+ B Всё это я делаю во имя них. Да. Я не хотел, чтобы это начинание умерло вместе с ними.  [F: Всё это я делаю во имя них. Да. Я не хотела, чтобы это начинание умерло вместе с ними.]
+#174 L#DENDJJ_dialogue_19 PLAYER: That's a personal question. I don't want to answer it. I would rather move on. Understood?
+ A Это личный вопрос. Я не хочу на него отвечать. Лучше пойдём дальше. Понял?
+ B Это личный вопрос. Я не хочу на него отвечать. Я бы предпочёл двинуться дальше. Понятно?  [F: Это личный вопрос. Я не хочу на него отвечать. Я бы предпочла двинуться дальше. Понятно?]
+#175 L#DENDJJ_dialogue_19 PLAYER: That's a personal question. I don't want to answer it. I would rather move on. Understood?
+ A Это личный вопрос. Я не хочу на него отвечать. Лучше пойдём дальше. Понятно?
+ B Это личное. Я не хочу отвечать на этот вопрос. Давай лучше пойдём дальше. Понял?
+#176 L#DENDJJ_dialogue_19 PLAYER: That's a personal question. I don't want to answer it. I would rather move on. Understood?
+ A Это личный вопрос. Я не хочу на него отвечать. Лучше пойдём дальше. Понятно?
+ B Это личный вопрос. Я не хочу на него отвечать. Лучше пойдём дальше. Понял?
+#177 L#DENDJJ_dialogue_19 L#DENDJJ: I see. Well, I think it would be better if you were doin' things for your own good rather than becomin' what someone else wanted', but hey—it's your life.
+ A Понятно. Ну, по мне, лучше бы ты делал всё ради собственного блага, а не становился тем, кого хотел видеть кто-то другой, но эй — это твоя жизнь.  [F: Понятно. Ну, по мне, лучше бы ты делала всё ради собственного блага, а не становилась той, кого хотел видеть кто-то другой, но эй — это твоя жизнь.]
+ B Понятно. Ну, по мне, лучше бы ты действовал в своих интересах, а не становился тем, кем тебя хотел видеть кто-то другой, но что ж — жизнь твоя.  [F: Понятно. Ну, по мне, лучше бы ты действовала в своих интересах, а не становилась той, кем тебя хотел видеть кто-то другой, но что ж — жизнь твоя.]
+#178 L#DENDJJ_dialogue_19 L#DENDJJ: I see. Well, I think it would be better if you were doin' things for your own good rather than becomin' what someone else wanted', but hey—it's your life.
+ A Понятно. Ну, по мне, лучше бы ты действовал ради собственного блага, а не становился таким, каким тебя хотел видеть кто-то другой, да ладно — жизнь-то твоя.  [F: Понятно. Ну, по мне, лучше бы ты действовала ради собственного блага, а не становилась такой, какой тебя хотел видеть кто-то другой, да ладно — жизнь-то твоя.]
+ B Понимаю. Ну, по мне, лучше бы ты делал всё ради собственного блага, а не становился тем, кем тебя хотел видеть кто-то другой, но эй — это твоя жизнь.  [F: Понимаю. Ну, по мне, лучше бы ты делала всё ради собственного блага, а не становилась той, кем тебя хотел видеть кто-то другой, но эй — это твоя жизнь.]
+#179 L#DENDJJ_dialogue_19 L#DENDJJ: I see. Well, I think it would be better if you were doin' things for your own good rather than becomin' what someone else wanted', but hey—it's your life.
+ A Ясно. Ну, по мне, лучше бы ты действовал в своих интересах, а не становился тем, кем тебя хотел видеть кто-то другой, но что уж там — жизнь твоя.  [F: Ясно. Ну, по мне, лучше бы ты действовала в своих интересах, а не становилась той, кем тебя хотел видеть кто-то другой, но что уж там — жизнь твоя.]
+ B Понятно. Ну, по мне, лучше бы ты делал всё ради собственного блага, а не становился тем, кем тебя хотел видеть кто-то другой, но эй — это твоя жизнь.  [F: Понятно. Ну, по мне, лучше бы ты делала всё ради собственного блага, а не становилась той, кем тебя хотел видеть кто-то другой, но эй — это твоя жизнь.]
+#180 L#DENDJJ_dialogue_19 L#DENDJJ: I see. Well, it's good you have some business in it. 'Cause you have, right? That's how I understand what you said.
+ A Ясно. Ну, хорошо, что у тебя в этом деле есть свой интерес. Ведь есть же, да? Я, во всяком случае, так понял твои слова.
+ B Понятно. Ну, хорошо, что у тебя тут есть свой интерес. Он ведь есть, верно? Я так понял твои слова.
+#181 L#DENDJJ_dialogue_19 L#DENDJJ: I see. Well, it's good you have some business in it. 'Cause you have, right? That's how I understand what you said.
+ A Понятно. Ну, хорошо, что у тебя тут есть свой интерес. Он ведь есть, верно? Я так понял из твоих слов.
+ B Понятно. Ну, хорошо, что у тебя в этом деле свой интерес. Есть ведь, а? Я так понял с твоих слов.
+#182 L#DENDJJ_dialogue_19 L#DENDJJ: I see. Well, it's good you have some business in it. 'Cause you have, right? That's how I understand what you said.
+ A Понимаю. Что ж, хорошо, что у тебя в этом есть свой интерес. Есть ведь, да? Я так понял из твоих слов.
+ B Понятно. Ну, хорошо, что у тебя тут есть свой интерес. Он ведь есть, да? Я так понял из твоих слов.
+#183 L#DENDJJ_dialogue_19 L#DENDJJ: Anyway, I suppose we shared enough time for just one break. If it's gonna turn even more personal now, I may need to change my pants and the other ones have a hole in them. So, yeah, let's not get too soft and huggish and just move on now, eh?
+ A В общем, думаю, для одного привала мы с тобой и так уже достаточно времени провели вместе. Если разговор зайдёт о чём-нибудь ещё более личном, мне, глядишь, придётся сменить штаны, а в запасных дырка. Так что давай обойдёмся без лишних нежностей и обнимашек и просто двинем дальше, а?
+ B В общем, думаю, для одного привала мы пооткровенничали достаточно. Если сейчас пойдёт что-то ещё более личное, мне, глядишь, придётся менять штаны, а запасные у меня с дырой. Так что да, давай не будем слишком раскисать и лезть обниматься, а просто двинем дальше, а?
+#184 L#DENDJJ_dialogue_19 L#DENDJJ: Anyway, I suppose we shared enough time for just one break. If it's gonna turn even more personal now, I may need to change my pants and the other ones have a hole in them. So, yeah, let's not get too soft and huggish and just move on now, eh?
+ A В общем, думаю, для одного привала мы пообщались достаточно. Если разговор станет ещё более личным, мне, чего доброго, придётся сменить штаны, а на запасных дыра. Так что да, давай не будем раскисать и лезть обниматься, а просто двинемся дальше, а?
+ B Ладно, думаю, для одного привала мы и так достаточно времени провели вместе. Если разговор зайдёт о чём-то ещё более личном, мне, глядишь, придётся сменить штаны, а запасные у меня с дыркой. Так что давай-ка обойдёмся без лишних нежностей и обнимашек и просто двинем дальше, а?
+#185 L#DENDJJ_dialogue_19 L#DENDJJ: Anyway, I suppose we shared enough time for just one break. If it's gonna turn even more personal now, I may need to change my pants and the other ones have a hole in them. So, yeah, let's not get too soft and huggish and just move on now, eh?
+ A В общем, думаю, для одного привала мы пооткровенничали достаточно. Если сейчас пойдёт ещё более личное, мне, чего доброго, придётся менять штаны, а запасные у меня с дыркой. Так что, ага, давай не будем раскисать и лезть обниматься, а просто двинем дальше, а?
+ B В общем, думаю, для одного привала мы с тобой и так провели вместе достаточно времени. Если разговор пойдёт ещё откровеннее, мне, глядишь, придётся штаны менять, а запасные-то с дыркой. Так что давай уж не будем тут разводить нежности да обниматься, а просто пойдём дальше, а?
+#186 L#DENDJJ_dialogue_19 L#DENDJJ: Also, I wouldn't like Bhaal to get jealous! I heard he can be a rapacious god, haha.
+ A К тому же не хотелось бы, чтобы Баал приревновал! Я слышал, он бывает весьма алчным богом, ха-ха.
+ B А ещё мне бы не хотелось, чтобы Баал приревновал! Слыхал я, этот бог бывает ох как жаден, ха-ха.
+#187 L#DENDJJ_dialogue_19 L#DENDJJ: Also, I wouldn't like Bhaal to get jealous! I heard he can be a rapacious god, haha.
+ A К тому же не хотелось бы, чтобы Баал приревновал! Я слыхал, он бывает весьма алчным богом, ха-ха.
+ B Да и не хотелось бы мне, чтобы Баал приревновал! Слыхал, этот бог бывает ой до чего алчен, ха-ха.
+#188 L#DENDJJ_dialogue_19 L#DENDJJ: Also, I wouldn't like Bhaal to get jealous! I heard he can be a rapacious god, haha.
+ A Да и не хотелось бы мне, чтобы Баал приревновал! Слыхал, этот бог бывает ох каким ненасытным, ха-ха.
+ B К тому же не хотелось бы, чтобы Баал заревновал! Я слыхал, он бывает весьма алчным богом, ха-ха.
+#189 L#DENDJJ_dialogue_19 L#DENDJJ: Yeah, I get it. For Bhaal's sack, you got kinda boring, you know?
+ A Да понял я. Клянусь яйцами Баала, скучноват ты стал, знаешь?  [F: Да понял я. Клянусь яйцами Баала, скучновата ты стала, знаешь?]
+ B Ага, понял. Клянусь мошонкой Баала, скучный ты какой-то стал, знаешь?  [F: Ага, понял. Клянусь мошонкой Баала, скучная ты какая-то стала, знаешь?]
+#190 L#DENDJJ_dialogue_19 L#DENDJJ: Yeah, I get it. For Bhaal's sack, you got kinda boring, you know?
+ A Ага, понял. Клянусь мошонкой Баала, с тобой стало как-то скучно, знаешь ли?
+ B Ага, понял. Клянусь яйцами Баала, ты стал каким-то скучным, знаешь?  [F: Ага, понял. Клянусь яйцами Баала, ты стала какой-то скучной, знаешь?]
+#191 L#DENDJJ_dialogue_19 L#DENDJJ: Yeah, I get it. For Bhaal's sack, you got kinda boring, you know?
+ A Ага, понял. Ради Баала, какой-то ты стал скучный, знаешь?  [F: Ага, понял. Ради Баала, какая-то ты стала скучная, знаешь?]
+ B Да понял я. Клянусь яйцами Баала, скучноват ты стал, знаешь?  [F: Да понял я. Клянусь яйцами Баала, скучновата ты стала, знаешь?]

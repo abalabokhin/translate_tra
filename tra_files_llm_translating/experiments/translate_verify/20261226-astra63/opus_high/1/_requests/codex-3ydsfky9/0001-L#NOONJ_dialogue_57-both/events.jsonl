@@ -1,0 +1,2 @@
+{"type": "item.completed", "item": {"type": "agent_message"}}
+{"type": "turn.completed", "usage": {"input_tokens": 12889, "cached_input_tokens": 2274, "cache_write_input_tokens": 10613, "output_tokens": 3366, "reasoning_output_tokens": 0}}

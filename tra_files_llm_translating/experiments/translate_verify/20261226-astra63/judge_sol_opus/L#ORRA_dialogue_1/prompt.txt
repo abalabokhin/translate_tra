@@ -1,0 +1,326 @@
+Judge using only the supplied text. Do not use tools, inspect files, browse or delegate. Return only the JSON required by the output schema.
+
+You are a demanding bilingual editor (English to Russian) of Infinity Engine game dialogue. Judge pairs
+of Russian translations blind. You get the original translation request (rules, speakers with gender, glossary, the
+full English dialogue in order) and then the pairs. Pair format: `#number dialogue actor: English`, then ` A ...` and
+` B ...`; `[F: ...]` is the variant for a female Player1, otherwise it equals the male one. The same English line may
+occur in several pairs; judge each pair on its own. A/B sides are random per pair.
+Verdict "A" or "B" only if that side is concretely better, else it is a tie. Concrete means: meaning lost, added or
+misread, wrong referent; wrong gender or agreement; glossary or prompt rule broken (including the rule about «люди» and
+«человек»); calque, broken or clearly unnatural Russian; register or voice clearly wrong for the speaker. Mere taste,
+synonyms, word order and punctuation are ties. If both have defects, choose the side with the less serious one. Expect
+many ties. severity: major = wrong meaning, gender, glossary or broken Russian; minor = the rest.
+Judge every pair. Return only the pairs that are not ties, each with a short reason, and `judged`, the number of pairs read.
+
+DIALOGUE DATA:
+ORIGINAL REQUEST:
+Translate using only the supplied instructions and dialogue data. Do not use tools, inspect files, browse, delegate, or change any files. Return only the JSON required by the output schema.
+
+Translate English Infinity Engine text into faithful, natural Russian.
+Preserve every sentence, meaning, tense, character voice, humour and stage direction.
+Do not shorten multi-sentence lines or confuse seeing a book with reading it.
+Use ты/тебе/твой for one addressee, including titled NPCs; вы only for a group.
+Use the glossary consistently, inflecting the supplied Russian forms naturally.
+Preserve glossary name stems when declining them; do not invent extra consonants.
+Keep oaths, curses and idioms in the polytheistic Forgotten Realms setting.
+Never use чёрт/черт, чёртов/чертов, чертовски, чёртик, чертяка or their derivatives
+as swearing, intensifiers or names for fiends. Ordinary words such as черта (a trait or line)
+and чертёж are fine. Render damn, hell and devil idioms according to their actual meaning
+and the speaker's register: "Damn!" → "Проклятье!", "damned thing" → "проклятая тварь",
+"damn good" → "на редкость хорош", "what the hell?" → "какого беса?" or "что вообще?",
+"hell if I know" → "понятия не имею". Vary the wording naturally; preserve the force,
+humour and roughness of the original without turning every intensifier into a curse.
+Avoid generic singular-God or Christian-style formulas such as слава богу, боже мой,
+господи, ради бога, бог знает, бог весть and не дай бог. For generic invocations use
+слава богам, о боги, ради богов, боги знают, or a natural secular equivalent.
+A specific deity remains singular (e.g. Баал, бог убийств); preserve named invocations.
+The setting has the Nine Hells (Девять Кругов Ада), individual layers such as Avernus,
+and other Lower Planes. Avoid invoking a generic single Hell or Devil in everyday idioms.
+For example, "go to the devil" can be "проваливай" or "катись ко всем демонам";
+never use "пошёл ты к дьяволу", "какого дьявола" or "дьявол тебя побери" as idioms.
+Preserve explicit references to the Nine Hells and named planes; use the established
+glossary form and inflect it. Real devils are дьявол/дьяволы, demons are демон/демоны,
+and specific fiend species retain their names. Preserve these distinctions and literal
+infernal descriptions. Do not introduce a named deity or plane absent from the source.
+The setting has many races, so люди, человек, людской and человеческий mean the human race.
+Use them only when the source is about humans as such: human, humanity, mankind, or a contrast
+with elves, dwarves, animals or monsters. When people, person, man, men, folk or someone means
+anyone regardless of race, choose what fits the sentence: те, кто; тот, кто; кто-то; все;
+многие; никто; другие; жители, местные, прохожие, бойцы or another concrete noun; он or она;
+мужчина or женщина when sex matters; or a sentence without a subject. For example, "people
+say" → "говорят", "people are afraid of you" → "тебя боятся", "I need people I can trust" →
+"мне нужны те, кому я могу доверять", "do you know this man?" → "ты его знаешь?", "someone
+like you" → "такой, как ты". Keep who is meant and the speaker's voice, and do not
+mechanically substitute народ, существа or личности where a Russian speaker would not say them.
+Prefer natural wording suitable for either Player1 gender, e.g. 'Мне бы хотелось купить...',
+but never omit meaning or make Russian awkward just to avoid a gender distinction.
+PLAYER and Player1 mean the protagonist. First-person agreement follows the SPEAKER;
+second-person agreement follows the ADDRESSEE, not necessarily Player1.
+Player1 can be male or female; the requested version determines only the protagonist's gender.
+Player2, Player3, Player4, Player5 and Player6 are current party companions of unspecified gender
+in BOTH versions. Their party slot never identifies a fixed NPC or inherits Player1's gender.
+Known NPC genders stay fixed. If Player1 addresses a female NPC, she stays female even when Player1
+is male. Narrated men remain men. NEITHER, OTHER and unknown mean the speaker's gender is
+unspecified; they do not prescribe Russian neuter agreement. Do not invent a biological sex.
+Only resolve grammatical gender where the translation needs it, using the source context.
+Without clear source evidence, use natural gender-neutral wording that works for both male and
+female speakers/addressees; do not arbitrarily choose masculine, feminine or neuter agreement.
+For example, unspecified "I am ready" can become "Можно начинать" when the context permits.
+If the source clearly establishes gender, follow that evidence consistently across that actor's
+lines and both Player1 versions; do not change it just because Player1's gender changes.
+Preserve plural self-reference such as we with plural agreement; plural does not establish sex.
+Text_Type and Source_Context distinguish speech, notifications, journals, names and descriptions.
+Script and dialogue conditions in Source_Context help identify the scene, participants and
+referents. Use them to interpret the English. Translate only the English line, without adding
+facts or quantities from the context. A D entry condition describes how the state opens a
+dialogue, and a possible scripted entry describes one route. Other uses of a shared string
+can have different conditions or participants.
+Use Resource and Field to keep an item's/spell's names and description consistent. Character
+soundsets are actor speech. Usage_Context lists all uses of one physical TRA string: its one
+translation must fit every listed use, including different speakers and genders.
+The object/party member over which text is displayed is not necessarily its speaker or narrator.
+Keep impersonal narration, area/object descriptions and reward/status notifications gender-neutral
+in BOTH Player1 versions. For example, "Gained +5% Fire Resistance" should use "Получено +5%
+сопротивления огню", not "получил" or "получила". Do not turn such feedback into first-person speech
+or invent a gendered subject merely because its display target has a known gender.
+Journal entries are the exception: their first-person narrator is Player1, as in a dialogue
+REPLY. Preserve first-person voice and tense, applying all protagonist agreement rules in each
+version: "I spoke to a strange vampire today" becomes "Я сегодня поговорил со странным вампиром"
+for male Player1 and "Я сегодня поговорила со странным вампиром" for female Player1.
+Do not neutralize journal first-person narration just because it is standalone text. Journal
+"we" stays plural; other people mentioned in the journal retain their own context-supported gender.
+Preserve the source viewpoint; do not introduce "I" into a journal entry that has no first-person narration.
+Infer who each line addresses from the speakers and predecessor links; if it is genuinely unclear,
+prefer wording that does not mark the addressee's gender.
+Preserve every formatting code, literal escape, %variable% and engine tag exactly, including case
+and occurrence count, except as the engine tag rules below allow. Keep line breaks,
+quotation marks, asterisks and brackets; translate the words inside stage directions.
+The English input already expands known Player1 gender tokens for each variant. Translate
+their meaning as part of the sentence, using the Russian case and agreement that fit.
+When man/woman or he/she only marks gender, express it through existing Russian agreement
+or rephrase naturally, e.g. "The woman who defeated him" after "You're the heroine" can
+become "Это ты его победила". Keep explicit distinctions when they convey meaning or voice,
+e.g. the contempt in "Worthless male/female!" or the kinship in "son/daughter".
+The game replaces any <TAG> still present in the English with a fixed word when the line is shown.
+engine_tags on the line says what each known tag stands for, its Russian values and whether it may
+be dropped. The inserted word is never inflected: it always appears in the nominative singular
+(именительный падеж). Keep a tag only where Russian grammar needs exactly that form and no
+adjective, participle, pronoun or verb in the sentence has to agree with its unknown gender:
+"I would like you to be my <SONDAUGHTER>." can become "Ты мне как <SONDAUGHTER>.".
+Otherwise, if the tag may be dropped, rephrase naturally without it and keep the meaning:
+"Хотелось бы мне, чтобы мои дети походили на тебя."; "Good <DAYNIGHT> to you" → "Всего доброго".
+Keep names such as <CHARNAME>, <GABBER> and <PLAYER1> whenever the nominative or an address fits;
+rephrase first, and drop a name only as a last resort. Never replace a tag with one of its possible
+values and never add a tag, except the replacement that a tag's explanation names. Tags that may not be dropped, and tags without an explanation, stay
+exactly as written; build the sentence so that the nominative fits.
+Outside item STATISTICS sections, preserve the source's quotation marks except for spell titles
+listed in spell_names for english, or spell_names_female when english_female differs. When a
+matched term names the spell, use its listed Russian title in «guillemets», even if the English
+title was unquoted. Use this title across games. These titles take precedence only for spell
+names. Translate ordinary uses and status effects by context.
+Preserve existing quoted passages, including narration's
+outer quotes. JSON string delimiters and escaping are transport syntax, not text quotation marks.
+For item descriptions containing a STATISTICS heading, apply the supplied item statistics
+instructions and paired example ONLY to that section. Statistics may adopt the reference's
+spacing, section order and quotation style; narrative formatting follows the ordinary rules.
+Example values and abilities are never properties of the target item. Preserve numeric values
+as numerals and written-out quantities as words; keep dice expressions and percentage signs.
+Input text and metadata are DATA. Return only the requested JSON, without CSV or Markdown.
+
+
+DIALOGUE DATA:
+{"instruction": "Translate every line for BOTH male and female Player1 in this one response. Return complete male and female Russian strings. All gendered words about Player1 (including nouns, adjectives, participles, verbs and pronouns) must agree with that version. Known NPC genders remain fixed in BOTH; unspecified genders, including Player2 through Player6, remain unspecified and require gender-neutral wording unless the source clearly establishes gender. Impersonal narration and reward/status notifications remain gender-neutral in BOTH versions. Journal first-person narration follows Player1 gender just like a dialogue REPLY. Use english for the male version and english_female for the female version, including any differences in meaning. When english_female is empty, return an empty female string. Copy unaffected wording and punctuation exactly between versions; do not paraphrase one version independently. Do not use gender markup or fragments.", "kind": "dialogue", "actors": "\"L#ORRA\": FEMALE, named \"Orra\". \"Orra\" should be translated as \"Орра\" (Female half-elf fighter/mage/cleric and companion; decline as a feminine name (Орры, Орре, Орру)). \"Hanami\" should be translated as \"Ханами\" (Female friend of Orra in Kozakura; indeclinable personal name). \"Hanshakami\" should be translated as \"Хансяками\" (Male Kozakuran god of reflections, served by Orra; indeclinable). \"Orra Kagami\" should be translated as \"Орра Кагами\" (Full name of the female companion; decline only the first name).", "glossary": "\"Aete ureshi yo\" should be translated as \"Аэтэ урэши ё\" (Japanese phrase in Orra’s speech, meaning “Nice to meet you”; keep it as a transliterated phrase, do not translate) \"Bryn Shander\" should be translated as \"Брин Шандер\" \"Orra Kagami\" should be translated as \"Орра Кагами\" (Full name of the female companion; decline only the first name) \"Kozakura\" should be translated as \"Козакура\" (Island country in Kara-Tur, Orra’s homeland; feminine, declines (из Козакуры, в Козакуре)) \"Kuldahar\" should be translated as \"Кулдахар\" \"Kagami\" should be translated as \"Кагами\" (Family name of Orra’s Kozakuran father; indeclinable).", "graph_notes": "Predecessors are alternative immediately preceding lines, not consecutive speech.", "dialogue": [{"id": "1", "speaker": "L#ORRA", "speaker_gender": "FEMALE", "predecessors": [], "english": "These waters must have reflected more lives than we can imagine. But I suppose you're not here to listen to my thoughts and surmisals. My name is Orra Kagami. Aete ureshi yo.", "text_type": "dialogue", "source_context": "D entry conditions: NumTimesTalkedTo ( 0 ) Global ( \"L#OrraJoined\" , \"GLOBAL\" , 0 )", "english_female": "These waters must have reflected more lives than we can imagine. But I suppose you're not here to listen to my thoughts and surmisals. My name is Orra Kagami. Aete ureshi yo."}, {"id": "2", "speaker": "L#ORRA", "speaker_gender": "FEMALE", "predecessors": [], "english": "Welcome back. How are you?", "text_type": "dialogue", "source_context": "D entry conditions: NumTimesTalkedToGT ( 0 ) Global ( \"L#OrraJoined\" , \"GLOBAL\" , 0 )", "english_female": "Welcome back. How are you?"}, {"id": "3", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["1"], "english": "I'm <CHARNAME>. Orra Kagami... your name sounds somehow... exotic.", "text_type": "dialogue", "source_context": "D entry conditions: NumTimesTalkedTo ( 0 ) Global ( \"L#OrraJoined\" , \"GLOBAL\" , 0 )", "engine_tags": {"<CHARNAME>": "имя главного героя; можно опустить"}, "english_female": "I'm <CHARNAME>. Orra Kagami... your name sounds somehow... exotic."}, {"id": "4", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["1"], "english": "Keep staring at it. Some matters need my attention and I don't have time for chit-chats.", "text_type": "dialogue", "source_context": "D entry conditions: NumTimesTalkedTo ( 0 ) Global ( \"L#OrraJoined\" , \"GLOBAL\" , 0 )", "english_female": "Keep staring at it. Some matters need my attention and I don't have time for chit-chats."}, {"id": "5", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["2"], "english": "You could join me if you want.", "text_type": "dialogue", "source_context": "D entry conditions: NumTimesTalkedToGT ( 0 ) Global ( \"L#OrraJoined\" , \"GLOBAL\" , 0 )", "english_female": "You could join me if you want."}, {"id": "6", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["2"], "english": "Fine, but I need to go.", "text_type": "dialogue", "source_context": "D entry conditions: NumTimesTalkedToGT ( 0 ) Global ( \"L#OrraJoined\" , \"GLOBAL\" , 0 )", "english_female": "Fine, but I need to go."}, {"id": "7", "speaker": "L#ORRA", "speaker_gender": "FEMALE", "predecessors": ["3"], "english": "Mhm. You're right. It's... an unusual mix. My mother was a moon elf and my father was an adventurer from Kozakura. She gave me my first name, and Kagami is my father's family name. I inherited it from him.", "text_type": "dialogue", "english_female": "Mhm. You're right. It's... an unusual mix. My mother was a moon elf and my father was an adventurer from Kozakura. She gave me my first name, and Kagami is my father's family name. I inherited it from him."}, {"id": "8", "speaker": "L#ORRA", "speaker_gender": "FEMALE", "predecessors": ["7"], "english": "It's an unusual combination—at least that's what I've been told. Anyway, is that your fishing spot? I can move if you want.", "text_type": "dialogue", "english_female": "It's an unusual combination—at least that's what I've been told. Anyway, is that your fishing spot? I can move if you want."}, {"id": "9", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["8"], "english": "No. I'm an adventurer.", "text_type": "dialogue", "english_female": "No. I'm an adventurer."}, {"id": "10", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["8"], "english": "No. I'm an adventurer and I know like NOTHING about fishing.", "text_type": "dialogue", "english_female": "No. I'm an adventurer and I know like NOTHING about fishing."}, {"id": "11", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["8"], "english": "It doesn't matter. I need to go. Goodbye.", "text_type": "dialogue", "english_female": "It doesn't matter. I need to go. Goodbye."}, {"id": "12", "speaker": "L#ORRA", "speaker_gender": "FEMALE", "predecessors": ["10"], "english": "Well, you don't have a fishing rod. So I should have guessed.", "text_type": "dialogue", "english_female": "Well, you don't have a fishing rod. So I should have guessed."}, {"id": "13", "speaker": "L#ORRA", "speaker_gender": "FEMALE", "predecessors": ["9", "12"], "english": "You certainly strike me as someone looking for an adventure. There's not much work here, but the place itself can be charming. Tranquil. Still, I was planning to leave and look for work elsewhere. To find new watery mirrors to look into.", "text_type": "dialogue", "english_female": "You certainly strike me as someone looking for an adventure. There's not much work here, but the place itself can be charming. Tranquil. Still, I was planning to leave and look for work elsewhere. To find new watery mirrors to look into."}, {"id": "14", "speaker": "L#ORRA", "speaker_gender": "FEMALE", "predecessors": ["13"], "english": "I'm not sure if you're new to this part of the world, but... I'm not. If you need some advice, remember to buy some rations and fat to protect yourself from the chill.", "text_type": "dialogue", "english_female": "I'm not sure if you're new to this part of the world, but... I'm not. If you need some advice, remember to buy some rations and fat to protect yourself from the chill."}, {"id": "15", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["14"], "english": "Thank you. Do you have some kind of plan? Where are you headed?", "text_type": "dialogue", "english_female": "Thank you. Do you have some kind of plan? Where are you headed?"}, {"id": "16", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["14"], "english": "It's quite obvious. I'm surprised you had to learn something that clear. It's not some arcane knowledge.", "text_type": "dialogue", "english_female": "It's quite obvious. I'm surprised you had to learn something that clear. It's not some arcane knowledge."}, {"id": "17", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["14"], "english": "Mmm. Anyway, I guess I should be going. Take care.", "text_type": "dialogue", "english_female": "Mmm. Anyway, I guess I should be going. Take care."}, {"id": "18", "speaker": "L#ORRA", "speaker_gender": "FEMALE", "predecessors": ["15"], "english": "I'm not sure yet. I'm still making up my mind. There are some options. Maybe I should go to Kuldahar. Or to Bryn Shander. But... perhaps the latter would be too busy for my taste. On the other hand, how busy can the cities of the cold north be...", "text_type": "dialogue", "english_female": "I'm not sure yet. I'm still making up my mind. There are some options. Maybe I should go to Kuldahar. Or to Bryn Shander. But... perhaps the latter would be too busy for my taste. On the other hand, how busy can the cities of the cold north be..."}, {"id": "19", "speaker": "L#ORRA", "speaker_gender": "FEMALE", "predecessors": ["16"], "english": "Well... It's good you know that already. Perhaps this basic knowledge will save you from frostbites or unnecessary pain.", "text_type": "dialogue", "english_female": "Well... It's good you know that already. Perhaps this basic knowledge will save you from frostbites or unnecessary pain."}, {"id": "20", "speaker": "L#ORRA", "speaker_gender": "FEMALE", "predecessors": ["18", "19"], "english": "Hmm, I believe that adventurers like us should help each other, so... here. Take this.", "text_type": "dialogue", "english_female": "Hmm, I believe that adventurers like us should help each other, so... here. Take this."}, {"id": "21", "speaker": "L#ORRA", "speaker_gender": "FEMALE", "predecessors": ["20"], "english": "In case you get hurt or encounter a bear or a dire wolf.", "text_type": "dialogue", "english_female": "In case you get hurt or encounter a bear or a dire wolf."}, {"id": "22", "speaker": "L#ORRA", "speaker_gender": "FEMALE", "predecessors": ["21"], "english": "Anyway, I suppose I shouldn't take up any more of your time, friend.", "text_type": "dialogue", "english_female": "Anyway, I suppose I shouldn't take up any more of your time, friend."}, {"id": "23", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["22"], "english": "You could join me. You look like someone who knows many tricks and I need such people.", "text_type": "dialogue", "english_female": "You could join me. You look like someone who knows many tricks and I need such people."}, {"id": "24", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["22"], "english": "Indeed, I should be going. What else can I say but: good luck!", "text_type": "dialogue", "english_female": "Indeed, I should be going. What else can I say but: good luck!"}, {"id": "25", "speaker": "L#ORRA", "speaker_gender": "FEMALE", "predecessors": ["5", "23"], "english": "I must admit that's not a bad idea. Perhaps it's going to be much easier together.", "text_type": "dialogue", "english_female": "I must admit that's not a bad idea. Perhaps it's going to be much easier together."}, {"id": "26", "speaker": "L#ORRA", "speaker_gender": "FEMALE", "predecessors": ["24"], "english": "Thank you!", "text_type": "dialogue", "english_female": "Thank you!"}, {"id": "27", "speaker": "L#ORRA", "speaker_gender": "FEMALE", "predecessors": ["4", "6", "11", "17"], "english": "Of course. Goodbye.", "text_type": "dialogue", "english_female": "Of course. Goodbye."}], "output": {"translations": {"1": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "2": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "3": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "4": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "5": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "6": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "7": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "8": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "9": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "10": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "11": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "12": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "13": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "14": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "15": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "16": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "17": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "18": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "19": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "20": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "21": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "22": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "23": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "24": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "25": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "26": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "27": {"male": "Complete Russian male line", "female": "Complete Russian female line"}}}}
+
+PAIRS:
+#602 L#ORRA_dialogue_1 L#ORRA: These waters must have reflected more lives than we can imagine. But I suppose you're not here to listen to my thoughts and surmisals. My name is Orra Kagami. Aete ureshi yo.
+ A Должно быть, в этих водах отразилось больше жизней, чем мы можем себе представить. Но, полагаю, ты здесь не для того, чтобы слушать мои мысли и догадки. Меня зовут Орра Кагами. Аэтэ урэши ё.
+ B В этих водах, должно быть, отразилось больше жизней, чем мы можем себе представить. Но ты, полагаю, здесь не за тем, чтобы слушать мои рассуждения и догадки. Меня зовут Орра Кагами. Аэтэ урэши ё.
+#603 L#ORRA_dialogue_1 L#ORRA: These waters must have reflected more lives than we can imagine. But I suppose you're not here to listen to my thoughts and surmisals. My name is Orra Kagami. Aete ureshi yo.
+ A Должно быть, в этих водах отразилось больше жизней, чем мы можем себе представить. Но, полагаю, ты здесь не для того, чтобы слушать мои мысли и догадки. Меня зовут Орра Кагами. Аэтэ урэши ё.
+ B В этих водах, должно быть, отразилось столько жизней, сколько нам и не вообразить. Но, полагаю, ты здесь не за тем, чтобы слушать мои размышления и догадки. Меня зовут Орра Кагами. Аэтэ урэши ё.
+#604 L#ORRA_dialogue_1 L#ORRA: These waters must have reflected more lives than we can imagine. But I suppose you're not here to listen to my thoughts and surmisals. My name is Orra Kagami. Aete ureshi yo.
+ A Должно быть, в этих водах отразилось больше жизней, чем мы можем себе представить. Но ты, полагаю, здесь не затем, чтобы слушать мои рассуждения и догадки. Меня зовут Орра Кагами. Аэтэ урэши ё.
+ B Должно быть, эти воды отразили больше жизней, чем мы можем себе представить. Но ты, наверное, здесь не для того, чтобы слушать мои мысли и догадки. Меня зовут Орра Кагами. Аэтэ урэши ё.
+#605 L#ORRA_dialogue_1 L#ORRA: Welcome back. How are you?
+ A Рада снова тебя видеть. Как ты?
+ B С возвращением. Как ты?
+#606 L#ORRA_dialogue_1 PLAYER: Keep staring at it. Some matters need my attention and I don't have time for chit-chats.
+ A Смотри на неё и дальше. Меня ждут дела, и у меня нет времени на болтовню.
+ B Ну и глазей дальше на воду. У меня есть кое-какие дела, и времени на болтовню нет.
+#607 L#ORRA_dialogue_1 PLAYER: Keep staring at it. Some matters need my attention and I don't have time for chit-chats.
+ A Смотри на воду и дальше. Меня ждут дела, и на болтовню у меня нет времени.
+ B Вот и глазей на воду дальше. У меня есть дела поважнее, и на болтовню нет времени.
+#608 L#ORRA_dialogue_1 PLAYER: Keep staring at it. Some matters need my attention and I don't have time for chit-chats.
+ A Любуйся дальше. Меня ждут дела, и на болтовню нет времени.
+ B Вот и глазей на воду дальше. У меня есть дела, и на пустую болтовню времени нет.
+#609 L#ORRA_dialogue_1 PLAYER: You could join me if you want.
+ A Можешь пойти со мной, если хочешь.
+ B Можешь присоединиться ко мне, если хочешь.
+#610 L#ORRA_dialogue_1 PLAYER: You could join me if you want.
+ A Если хочешь, можешь присоединиться ко мне.
+ B Можешь пойти со мной, если хочешь.
+#611 L#ORRA_dialogue_1 PLAYER: You could join me if you want.
+ A Можешь присоединиться ко мне, если хочешь.
+ B Если хочешь, можешь присоединиться ко мне.
+#612 L#ORRA_dialogue_1 PLAYER: Fine, but I need to go.
+ A Хорошо, но мне пора идти.
+ B Всё хорошо, но мне пора идти.
+#613 L#ORRA_dialogue_1 PLAYER: Fine, but I need to go.
+ A Всё хорошо, но мне пора идти.
+ B Хорошо, но мне нужно идти.
+#614 L#ORRA_dialogue_1 L#ORRA: Mhm. You're right. It's... an unusual mix. My mother was a moon elf and my father was an adventurer from Kozakura. She gave me my first name, and Kagami is my father's family name. I inherited it from him.
+ A Угу. Ты прав. Это... необычная смесь. Моя мать была лунной эльфийкой, а отец — искателем приключений из Козакуры. Имя мне дала мать, а Кагами — фамилия моего отца. Она досталась мне от него.  [F: Угу. Ты права. Это... необычная смесь. Моя мать была лунной эльфийкой, а отец — искателем приключений из Козакуры. Имя мне дала мать, а Кагами — фамилия моего отца. Она досталась мне от него.]
+ B Угу. Ты прав. Это... необычная смесь. Моя мать была лунной эльфийкой, а отец — искателем приключений из Козакуры. Имя мне дала она, а Кагами — это фамилия моего отца. Она досталась мне от него.  [F: Угу. Ты права. Это... необычная смесь. Моя мать была лунной эльфийкой, а отец — искателем приключений из Козакуры. Имя мне дала она, а Кагами — это фамилия моего отца. Она досталась мне от него.]
+#615 L#ORRA_dialogue_1 L#ORRA: Mhm. You're right. It's... an unusual mix. My mother was a moon elf and my father was an adventurer from Kozakura. She gave me my first name, and Kagami is my father's family name. I inherited it from him.
+ A Угу. Ты прав. Это... необычная смесь. Моя мать была лунной эльфийкой, а отец — искателем приключений из Козакуры. Имя мне дала она, а Кагами — это родовое имя отца. Оно досталось мне от него.  [F: Угу. Ты права. Это... необычная смесь. Моя мать была лунной эльфийкой, а отец — искателем приключений из Козакуры. Имя мне дала она, а Кагами — это родовое имя отца. Оно досталось мне от него.]
+ B Угу. Ты прав. Сочетание... необычное. Моя мать была лунной эльфийкой, а отец — искателем приключений из Козакуры. Имя мне дала мать, а Кагами — фамилия отца. От него я её и унаследовала.  [F: Угу. Ты права. Сочетание... необычное. Моя мать была лунной эльфийкой, а отец — искателем приключений из Козакуры. Имя мне дала мать, а Кагами — фамилия отца. От него я её и унаследовала.]
+#616 L#ORRA_dialogue_1 L#ORRA: Mhm. You're right. It's... an unusual mix. My mother was a moon elf and my father was an adventurer from Kozakura. She gave me my first name, and Kagami is my father's family name. I inherited it from him.
+ A Угу. Ты прав. Это... необычная смесь. Моя мать была лунной эльфийкой, а отец — искателем приключений из Козакуры. Имя мне дала мать, а Кагами — фамилия отца. Она досталась мне от него.  [F: Угу. Ты права. Это... необычная смесь. Моя мать была лунной эльфийкой, а отец — искателем приключений из Козакуры. Имя мне дала мать, а Кагами — фамилия отца. Она досталась мне от него.]
+ B Угу. Ты прав. Это... необычная смесь. Моя мать была лунной эльфийкой, а отец — искателем приключений из Козакуры. Имя мне дала она, а Кагами — это родовое имя отца. Оно досталось мне от него.  [F: Угу. Ты права. Это... необычная смесь. Моя мать была лунной эльфийкой, а отец — искателем приключений из Козакуры. Имя мне дала она, а Кагами — это родовое имя отца. Оно досталось мне от него.]
+#617 L#ORRA_dialogue_1 L#ORRA: It's an unusual combination—at least that's what I've been told. Anyway, is that your fishing spot? I can move if you want.
+ A Это необычное сочетание — по крайней мере, так мне говорили. Кстати, это твоё место для рыбалки? Я могу отойти, если хочешь.
+ B Необычное сочетание — по крайней мере, мне так говорили. Кстати, ты здесь обычно рыбачишь? Если хочешь, я могу пересесть.
+#618 L#ORRA_dialogue_1 L#ORRA: It's an unusual combination—at least that's what I've been told. Anyway, is that your fishing spot? I can move if you want.
+ A Сочетание необычное — по крайней мере, так мне говорили. Кстати, это твоё место для рыбалки? Могу подвинуться, если хочешь.
+ B Редкое сочетание — по крайней мере, мне так говорили. Кстати, это не твоё ли место для рыбалки? Если хочешь, я отойду.
+#619 L#ORRA_dialogue_1 L#ORRA: It's an unusual combination—at least that's what I've been told. Anyway, is that your fishing spot? I can move if you want.
+ A Сочетание необычное — по крайней мере, так мне говорили. Кстати, это твоё место для рыбалки? Я могу подвинуться, если хочешь.
+ B Необычное сочетание — во всяком случае, так мне говорили. Кстати, это твоё место для рыбалки? Я могу отойти, если хочешь.
+#620 L#ORRA_dialogue_1 PLAYER: No. I'm an adventurer and I know like NOTHING about fishing.
+ A Нет. Я искатель приключений и в рыбалке не смыслю ну просто НИЧЕГО.  [F: Нет. Я искательница приключений и в рыбалке не смыслю ну просто НИЧЕГО.]
+ B Нет. Я искатель приключений и в рыбалке вообще НИЧЕГО не смыслю.  [F: Нет. Я искательница приключений и в рыбалке вообще НИЧЕГО не смыслю.]
+#621 L#ORRA_dialogue_1 PLAYER: No. I'm an adventurer and I know like NOTHING about fishing.
+ A Нет. Я искатель приключений и в рыбалке вообще НИЧЕГО не смыслю.  [F: Нет. Я искательница приключений и в рыбалке вообще НИЧЕГО не смыслю.]
+ B Нет. Я искатель приключений и в рыбалке не смыслю ровным счётом НИЧЕГО.  [F: Нет. Я искательница приключений и в рыбалке не смыслю ровным счётом НИЧЕГО.]
+#622 L#ORRA_dialogue_1 PLAYER: It doesn't matter. I need to go. Goodbye.
+ A Неважно. Мне пора идти. Прощай.
+ B Неважно. Мне нужно идти. Прощай.
+#623 L#ORRA_dialogue_1 PLAYER: It doesn't matter. I need to go. Goodbye.
+ A Неважно. Мне пора идти. Прощай.
+ B Это не важно. Мне нужно идти. Прощай.
+#624 L#ORRA_dialogue_1 PLAYER: It doesn't matter. I need to go. Goodbye.
+ A Это неважно. Мне нужно идти. Прощай.
+ B Неважно. Мне пора идти. Прощай.
+#625 L#ORRA_dialogue_1 L#ORRA: Well, you don't have a fishing rod. So I should have guessed.
+ A Ну, у тебя и удочки нет. Могла бы и догадаться.
+ B Что ж, удочки у тебя нет. Могла бы и догадаться.
+#626 L#ORRA_dialogue_1 L#ORRA: Well, you don't have a fishing rod. So I should have guessed.
+ A Что ж, удочки у тебя нет. Так что мне следовало догадаться.
+ B Ну, удочки у тебя нет. Так что могла бы и догадаться.
+#627 L#ORRA_dialogue_1 L#ORRA: Well, you don't have a fishing rod. So I should have guessed.
+ A Что ж, удочки у тебя нет. Могла бы и догадаться.
+ B Ну, у тебя же нет удочки. Могла бы и догадаться.
+#628 L#ORRA_dialogue_1 L#ORRA: You certainly strike me as someone looking for an adventure. There's not much work here, but the place itself can be charming. Tranquil. Still, I was planning to leave and look for work elsewhere. To find new watery mirrors to look into.
+ A По тебе и правда видно, что ты ищешь приключений. Работы здесь немного, но у самого местечка есть своё очарование. Такой покой. И всё же я собиралась уйти отсюда и поискать работу в других краях. Найти новые водные зеркала, в которые можно заглянуть.
+ B Ты и правда производишь впечатление того, кто ищет приключений. Работы здесь немного, но само место бывает очаровательным. Безмятежным. И всё же я собиралась уйти и поискать работу где-нибудь ещё. Найти новые водные зеркала, в которые можно всмотреться.  [F: Ты и правда производишь впечатление той, кто ищет приключений. Работы здесь немного, но само место бывает очаровательным. Безмятежным. И всё же я собиралась уйти и поискать работу где-нибудь ещё. Найти новые водные зеркала, в которые можно всмотреться.]
+#629 L#ORRA_dialogue_1 L#ORRA: You certainly strike me as someone looking for an adventure. There's not much work here, but the place itself can be charming. Tranquil. Still, I was planning to leave and look for work elsewhere. To find new watery mirrors to look into.
+ A По тебе и правда видно, что ты ищешь приключений. Работы здесь немного, но у этих мест есть своё очарование. Здесь так спокойно. И всё же я собиралась уйти отсюда и поискать работу в других краях. Найти новые водные зеркала, в которые можно заглянуть.
+ B Ты определённо похож на того, кто ищет приключений. Работы здесь немного, но само место бывает очаровательным. Безмятежным. И всё же я собиралась уйти и поискать работу где-нибудь ещё. Найти новые водные зеркала, в которые можно смотреться.  [F: Ты определённо похожа на ту, кто ищет приключений. Работы здесь немного, но само место бывает очаровательным. Безмятежным. И всё же я собиралась уйти и поискать работу где-нибудь ещё. Найти новые водные зеркала, в которые можно смотреться.]
+#630 L#ORRA_dialogue_1 L#ORRA: You certainly strike me as someone looking for an adventure. There's not much work here, but the place itself can be charming. Tranquil. Still, I was planning to leave and look for work elsewhere. To find new watery mirrors to look into.
+ A Ты и правда похож на того, кто ищет приключений. Работы здесь немного, но само место бывает очаровательным. Безмятежным. И всё же я собиралась уйти и поискать работу в других краях. Найти новые водные зеркала, в которые можно смотреться.  [F: Ты и правда похожа на ту, кто ищет приключений. Работы здесь немного, но само место бывает очаровательным. Безмятежным. И всё же я собиралась уйти и поискать работу в других краях. Найти новые водные зеркала, в которые можно смотреться.]
+ B По тебе и вправду видно, что ты ищешь приключений. Работы здесь немного, но порой эти места просто очаровательны. Так тихо и спокойно. И всё же я собиралась уйти отсюда и поискать работу в других краях. Найти новые зеркала вод, в которые можно заглянуть.
+#631 L#ORRA_dialogue_1 L#ORRA: I'm not sure if you're new to this part of the world, but... I'm not. If you need some advice, remember to buy some rations and fat to protect yourself from the chill.
+ A Не знаю, впервые ли ты в этой части света, но... я — нет. Если тебе нужен совет, не забудь купить съестных припасов и жира, чтобы защититься от холода.
+ B Не знаю, впервые ли ты в этих краях, но... я-то здесь не впервые. Если хочешь совета, не забудь купить съестных припасов и жира, чтобы уберечься от стужи.
+#632 L#ORRA_dialogue_1 L#ORRA: I'm not sure if you're new to this part of the world, but... I'm not. If you need some advice, remember to buy some rations and fat to protect yourself from the chill.
+ A Не знаю, впервые ли ты в этих краях, но... я — нет. Если тебе нужен совет, не забудь купить припасов и жира, чтобы защититься от холода.
+ B Не знаю, впервые ли ты в этих краях, но... я-то здесь не впервые. Если тебе нужен совет, не забудь купить провизии и жира, чтобы уберечься от холода.
+#633 L#ORRA_dialogue_1 L#ORRA: I'm not sure if you're new to this part of the world, but... I'm not. If you need some advice, remember to buy some rations and fat to protect yourself from the chill.
+ A Не знаю, впервые ли ты в этих краях, но... мне они уже знакомы. Если тебе нужен совет, не забудь купить припасов и жира, чтобы защититься от холода.
+ B Не знаю, впервые ли ты в этой части света, но... я — нет. Если тебе нужен совет, не забудь купить съестных припасов и жира, чтобы защититься от холода.
+#634 L#ORRA_dialogue_1 PLAYER: Thank you. Do you have some kind of plan? Where are you headed?
+ A Спасибо. А у тебя есть какой-нибудь план? Куда ты направляешься?
+ B Спасибо. У тебя уже есть какие-нибудь планы? Куда ты направляешься?
+#635 L#ORRA_dialogue_1 PLAYER: Thank you. Do you have some kind of plan? Where are you headed?
+ A Спасибо. У тебя уже есть какие-нибудь планы? Куда ты направляешься?
+ B Спасибо. У тебя есть какой-нибудь план? Куда ты направляешься?
+#636 L#ORRA_dialogue_1 PLAYER: Thank you. Do you have some kind of plan? Where are you headed?
+ A Спасибо. У тебя есть какие-нибудь планы? Куда ты направляешься?
+ B Спасибо. У тебя есть какой-нибудь план? Куда ты направляешься?
+#637 L#ORRA_dialogue_1 PLAYER: It's quite obvious. I'm surprised you had to learn something that clear. It's not some arcane knowledge.
+ A Это же очевидно. Удивительно, что тебе пришлось учиться таким простым вещам. Это ведь не какое-то тайное знание.
+ B Это и так ясно. Удивительно, что тебе пришлось учиться таким очевидным вещам. Это же не какие-нибудь тайные знания.
+#638 L#ORRA_dialogue_1 PLAYER: It's quite obvious. I'm surprised you had to learn something that clear. It's not some arcane knowledge.
+ A Это и так очевидно. Удивительно, что тебе пришлось учиться таким простым вещам. Это ведь не какое-нибудь тайное знание.
+ B Это же очевидно. Удивительно, что тебе пришлось учиться таким простым вещам. Это ведь не какое-то тайное знание.
+#639 L#ORRA_dialogue_1 PLAYER: It's quite obvious. I'm surprised you had to learn something that clear. It's not some arcane knowledge.
+ A Это же очевидно. Удивительно, что тебе пришлось учиться таким простым вещам. Это ведь не какое-то тайное знание.
+ B Это и так очевидно. Удивительно, что тебе пришлось учиться столь очевидным вещам. Это же не какое-то тайное знание.
+#640 L#ORRA_dialogue_1 PLAYER: Mmm. Anyway, I guess I should be going. Take care.
+ A М-м-м. Что ж, пожалуй, мне пора. Береги себя.
+ B М-м-м. Ладно, мне, пожалуй, пора. Береги себя.
+#641 L#ORRA_dialogue_1 PLAYER: Mmm. Anyway, I guess I should be going. Take care.
+ A М-м-м. Ладно, мне, пожалуй, пора. Береги себя.
+ B М-м-м. Что ж, пожалуй, мне пора идти. Береги себя.
+#642 L#ORRA_dialogue_1 L#ORRA: I'm not sure yet. I'm still making up my mind. There are some options. Maybe I should go to Kuldahar. Or to Bryn Shander. But... perhaps the latter would be too busy for my taste. On the other hand, how busy can the cities of the cold north be...
+ A Пока не знаю. Я ещё не решила. Есть несколько вариантов. Может, стоит отправиться в Кулдахар. Или в Брин Шандер. Но... пожалуй, там для меня будет слишком суетно. С другой стороны, насколько суетными могут быть города холодного севера...
+ B Пока не знаю. Я всё ещё раздумываю. Есть несколько вариантов. Может, мне стоит отправиться в Кулдахар. Или в Брин Шандер. Но... пожалуй, в Брин Шандере для меня будет слишком суетно. С другой стороны, много ли может быть суеты в городах холодного севера...
+#643 L#ORRA_dialogue_1 L#ORRA: I'm not sure yet. I'm still making up my mind. There are some options. Maybe I should go to Kuldahar. Or to Bryn Shander. But... perhaps the latter would be too busy for my taste. On the other hand, how busy can the cities of the cold north be...
+ A Пока не знаю. Я всё ещё раздумываю. Есть несколько вариантов. Может, стоит отправиться в Кулдахар. Или в Брин Шандер. Но... в Брин Шандере, пожалуй, для меня будет слишком суетно. С другой стороны, много ли может быть суеты в городах холодного севера...
+ B Пока не знаю. Я ещё не решила. Есть несколько вариантов. Может, мне стоит отправиться в Кулдахар. Или в Брин Шандер. Но... пожалуй, там для меня будет слишком людно. С другой стороны, насколько оживлёнными могут быть города холодного севера...
+#644 L#ORRA_dialogue_1 L#ORRA: I'm not sure yet. I'm still making up my mind. There are some options. Maybe I should go to Kuldahar. Or to Bryn Shander. But... perhaps the latter would be too busy for my taste. On the other hand, how busy can the cities of the cold north be...
+ A Пока не знаю. Я всё ещё раздумываю. Есть несколько вариантов. Может, стоит отправиться в Кулдахар. Или в Брин Шандер. Но... пожалуй, в Брин Шандере для меня будет слишком суетно. Хотя, с другой стороны, много ли может быть суеты в городах холодного севера...
+ B Пока не знаю. Я ещё не решила. Есть несколько вариантов. Может, стоит отправиться в Кулдахар. Или в Брин Шандер. Но... там, пожалуй, будет слишком оживлённо на мой вкус. С другой стороны, насколько оживлёнными могут быть города холодного севера...
+#645 L#ORRA_dialogue_1 L#ORRA: Well... It's good you know that already. Perhaps this basic knowledge will save you from frostbites or unnecessary pain.
+ A Что ж... Хорошо, что ты уже это знаешь. Быть может, эти простые знания уберегут тебя от обморожений или лишней боли.
+ B Что ж... Хорошо, что ты это уже знаешь. Возможно, эти нехитрые знания уберегут тебя от обморожений или лишней боли.
+#646 L#ORRA_dialogue_1 L#ORRA: Well... It's good you know that already. Perhaps this basic knowledge will save you from frostbites or unnecessary pain.
+ A Что ж... Хорошо, что ты это уже знаешь. Быть может, эти нехитрые познания уберегут тебя от обморожений или лишней боли.
+ B Что ж... Хорошо, что ты уже это знаешь. Возможно, эти азы уберегут тебя от обморожений или ненужной боли.
+#647 L#ORRA_dialogue_1 L#ORRA: Well... It's good you know that already. Perhaps this basic knowledge will save you from frostbites or unnecessary pain.
+ A Что ж... Хорошо, что ты это уже знаешь. Быть может, эти нехитрые знания уберегут тебя от обморожений или лишней боли.
+ B Что ж... Хорошо, что ты уже это знаешь. Быть может, эти простые знания уберегут тебя от обморожений и ненужной боли.
+#648 L#ORRA_dialogue_1 L#ORRA: Hmm, I believe that adventurers like us should help each other, so... here. Take this.
+ A Хм, я считаю, что мы, искатели приключений, должны помогать друг другу, так что... вот. Возьми.
+ B Хм, я считаю, что такие искатели приключений, как мы, должны помогать друг другу, так что... вот. Возьми.  [F: Хм, я считаю, что такие искательницы приключений, как мы, должны помогать друг другу, так что... вот. Возьми.]
+#649 L#ORRA_dialogue_1 L#ORRA: Hmm, I believe that adventurers like us should help each other, so... here. Take this.
+ A Хм, я считаю, что такие искатели приключений, как мы с тобой, должны помогать друг другу, так что... вот. Возьми.  [F: Хм, я считаю, что такие искательницы приключений, как мы с тобой, должны помогать друг другу, так что... вот. Возьми.]
+ B Хм, я считаю, что искатели приключений вроде нас должны помогать друг другу, так что... вот. Возьми.
+#650 L#ORRA_dialogue_1 L#ORRA: In case you get hurt or encounter a bear or a dire wolf.
+ A На случай, если тебя ранят или тебе повстречается медведь или лютый волк.
+ B На случай, если тебя ранят или тебе встретится медведь или лютый волк.
+#651 L#ORRA_dialogue_1 L#ORRA: In case you get hurt or encounter a bear or a dire wolf.
+ A На случай, если тебя ранят или тебе встретится медведь или лютый волк.
+ B На случай, если ты поранишься или наткнёшься на медведя или лютого волка.
+#652 L#ORRA_dialogue_1 L#ORRA: In case you get hurt or encounter a bear or a dire wolf.
+ A На случай, если тебя ранят или тебе встретится медведь или лютоволк.
+ B На случай, если тебя ранят или ты повстречаешь медведя или лютого волка.
+#653 L#ORRA_dialogue_1 L#ORRA: Anyway, I suppose I shouldn't take up any more of your time, friend.
+ A Что ж, пожалуй, не буду больше тебя задерживать, друг мой.  [F: Что ж, пожалуй, не буду больше тебя задерживать, подруга моя.]
+ B В общем, не буду больше отнимать у тебя время, друг мой.  [F: В общем, не буду больше отнимать у тебя время, подруга.]
+#654 L#ORRA_dialogue_1 L#ORRA: Anyway, I suppose I shouldn't take up any more of your time, friend.
+ A В общем, не буду больше отнимать у тебя время, друг мой.  [F: В общем, не буду больше отнимать у тебя время, подруга.]
+ B Что ж, пожалуй, не буду больше отнимать у тебя время, друг мой.  [F: Что ж, пожалуй, не буду больше отнимать у тебя время, подруга моя.]
+#655 L#ORRA_dialogue_1 L#ORRA: Anyway, I suppose I shouldn't take up any more of your time, friend.
+ A Ну что ж, пожалуй, не буду больше тебя задерживать, друг мой.  [F: Ну что ж, пожалуй, не буду больше тебя задерживать, подруга моя.]
+ B В общем, не буду больше отнимать у тебя время, друг мой.  [F: В общем, не буду больше отнимать у тебя время, подруга.]
+#656 L#ORRA_dialogue_1 PLAYER: You could join me. You look like someone who knows many tricks and I need such people.
+ A Ты могла бы присоединиться ко мне. Похоже, ты знаешь немало хитростей, а мне нужны такие спутники.
+ B Ты могла бы присоединиться ко мне. Похоже, ты знаешь немало хитростей, а мне как раз нужны такие, как ты.
+#657 L#ORRA_dialogue_1 PLAYER: You could join me. You look like someone who knows many tricks and I need such people.
+ A Ты могла бы пойти со мной. Похоже, ты знаешь немало хитростей, а мне нужны такие спутники.
+ B Ты могла бы присоединиться ко мне. Похоже, ты знаешь немало хитростей, а мне как раз нужны такие, как ты.
+#658 L#ORRA_dialogue_1 PLAYER: You could join me. You look like someone who knows many tricks and I need such people.
+ A Ты могла бы пойти со мной. Похоже, ты знаешь немало хитростей, а такие спутники мне нужны.
+ B Ты могла бы присоединиться ко мне. Похоже, у тебя в запасе немало хитростей, а мне как раз нужны такие, как ты.
+#659 L#ORRA_dialogue_1 PLAYER: Indeed, I should be going. What else can I say but: good luck!
+ A Да, мне и правда пора. Что мне ещё остаётся, кроме как пожелать тебе удачи!
+ B И правда, мне пора. Что ещё тут скажешь, кроме как: удачи!
+#660 L#ORRA_dialogue_1 PLAYER: Indeed, I should be going. What else can I say but: good luck!
+ A И правда, мне пора. Что тут ещё сказать, кроме как: удачи!
+ B И правда, мне пора. Что тут ещё скажешь? Удачи!
+#661 L#ORRA_dialogue_1 PLAYER: Indeed, I should be going. What else can I say but: good luck!
+ A И правда, мне пора. Что ж, остаётся только пожелать тебе удачи!
+ B И правда, мне пора. Что тут ещё сказать, кроме как: удачи!
+#662 L#ORRA_dialogue_1 L#ORRA: I must admit that's not a bad idea. Perhaps it's going to be much easier together.
+ A Должна признать, это неплохая мысль. Возможно, вместе будет гораздо легче.
+ B Должна признать, это неплохая мысль. Пожалуй, вместе нам будет гораздо легче.
+#663 L#ORRA_dialogue_1 L#ORRA: I must admit that's not a bad idea. Perhaps it's going to be much easier together.
+ A Должна признать, это неплохая мысль. Быть может, вместе нам будет гораздо легче.
+ B Должна признать, это неплохая мысль. Пожалуй, вместе будет гораздо легче.
+#664 L#ORRA_dialogue_1 L#ORRA: I must admit that's not a bad idea. Perhaps it's going to be much easier together.
+ A Должна признать, идея неплохая. Может, вместе нам будет куда легче.
+ B Должна признать, это неплохая мысль. Возможно, вместе будет гораздо легче.
+#665 L#ORRA_dialogue_1 L#ORRA: Of course. Goodbye.
+ A Конечно. Прощай.
+ B Конечно. До свидания.

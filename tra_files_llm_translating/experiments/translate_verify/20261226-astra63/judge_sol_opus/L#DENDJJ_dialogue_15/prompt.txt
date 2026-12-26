@@ -1,0 +1,413 @@
+Judge using only the supplied text. Do not use tools, inspect files, browse or delegate. Return only the JSON required by the output schema.
+
+You are a demanding bilingual editor (English to Russian) of Infinity Engine game dialogue. Judge pairs
+of Russian translations blind. You get the original translation request (rules, speakers with gender, glossary, the
+full English dialogue in order) and then the pairs. Pair format: `#number dialogue actor: English`, then ` A ...` and
+` B ...`; `[F: ...]` is the variant for a female Player1, otherwise it equals the male one. The same English line may
+occur in several pairs; judge each pair on its own. A/B sides are random per pair.
+Verdict "A" or "B" only if that side is concretely better, else it is a tie. Concrete means: meaning lost, added or
+misread, wrong referent; wrong gender or agreement; glossary or prompt rule broken (including the rule about «люди» and
+«человек»); calque, broken or clearly unnatural Russian; register or voice clearly wrong for the speaker. Mere taste,
+synonyms, word order and punctuation are ties. If both have defects, choose the side with the less serious one. Expect
+many ties. severity: major = wrong meaning, gender, glossary or broken Russian; minor = the rest.
+Judge every pair. Return only the pairs that are not ties, each with a short reason, and `judged`, the number of pairs read.
+
+DIALOGUE DATA:
+ORIGINAL REQUEST:
+Translate using only the supplied instructions and dialogue data. Do not use tools, inspect files, browse, delegate, or change any files. Return only the JSON required by the output schema.
+
+Translate English Infinity Engine text into faithful, natural Russian.
+Preserve every sentence, meaning, tense, character voice, humour and stage direction.
+Do not shorten multi-sentence lines or confuse seeing a book with reading it.
+Use ты/тебе/твой for one addressee, including titled NPCs; вы only for a group.
+Use the glossary consistently, inflecting the supplied Russian forms naturally.
+Preserve glossary name stems when declining them; do not invent extra consonants.
+Keep oaths, curses and idioms in the polytheistic Forgotten Realms setting.
+Never use чёрт/черт, чёртов/чертов, чертовски, чёртик, чертяка or their derivatives
+as swearing, intensifiers or names for fiends. Ordinary words such as черта (a trait or line)
+and чертёж are fine. Render damn, hell and devil idioms according to their actual meaning
+and the speaker's register: "Damn!" → "Проклятье!", "damned thing" → "проклятая тварь",
+"damn good" → "на редкость хорош", "what the hell?" → "какого беса?" or "что вообще?",
+"hell if I know" → "понятия не имею". Vary the wording naturally; preserve the force,
+humour and roughness of the original without turning every intensifier into a curse.
+Avoid generic singular-God or Christian-style formulas such as слава богу, боже мой,
+господи, ради бога, бог знает, бог весть and не дай бог. For generic invocations use
+слава богам, о боги, ради богов, боги знают, or a natural secular equivalent.
+A specific deity remains singular (e.g. Баал, бог убийств); preserve named invocations.
+The setting has the Nine Hells (Девять Кругов Ада), individual layers such as Avernus,
+and other Lower Planes. Avoid invoking a generic single Hell or Devil in everyday idioms.
+For example, "go to the devil" can be "проваливай" or "катись ко всем демонам";
+never use "пошёл ты к дьяволу", "какого дьявола" or "дьявол тебя побери" as idioms.
+Preserve explicit references to the Nine Hells and named planes; use the established
+glossary form and inflect it. Real devils are дьявол/дьяволы, demons are демон/демоны,
+and specific fiend species retain their names. Preserve these distinctions and literal
+infernal descriptions. Do not introduce a named deity or plane absent from the source.
+The setting has many races, so люди, человек, людской and человеческий mean the human race.
+Use them only when the source is about humans as such: human, humanity, mankind, or a contrast
+with elves, dwarves, animals or monsters. When people, person, man, men, folk or someone means
+anyone regardless of race, choose what fits the sentence: те, кто; тот, кто; кто-то; все;
+многие; никто; другие; жители, местные, прохожие, бойцы or another concrete noun; он or она;
+мужчина or женщина when sex matters; or a sentence without a subject. For example, "people
+say" → "говорят", "people are afraid of you" → "тебя боятся", "I need people I can trust" →
+"мне нужны те, кому я могу доверять", "do you know this man?" → "ты его знаешь?", "someone
+like you" → "такой, как ты". Keep who is meant and the speaker's voice, and do not
+mechanically substitute народ, существа or личности where a Russian speaker would not say them.
+Prefer natural wording suitable for either Player1 gender, e.g. 'Мне бы хотелось купить...',
+but never omit meaning or make Russian awkward just to avoid a gender distinction.
+PLAYER and Player1 mean the protagonist. First-person agreement follows the SPEAKER;
+second-person agreement follows the ADDRESSEE, not necessarily Player1.
+Player1 can be male or female; the requested version determines only the protagonist's gender.
+Player2, Player3, Player4, Player5 and Player6 are current party companions of unspecified gender
+in BOTH versions. Their party slot never identifies a fixed NPC or inherits Player1's gender.
+Known NPC genders stay fixed. If Player1 addresses a female NPC, she stays female even when Player1
+is male. Narrated men remain men. NEITHER, OTHER and unknown mean the speaker's gender is
+unspecified; they do not prescribe Russian neuter agreement. Do not invent a biological sex.
+Only resolve grammatical gender where the translation needs it, using the source context.
+Without clear source evidence, use natural gender-neutral wording that works for both male and
+female speakers/addressees; do not arbitrarily choose masculine, feminine or neuter agreement.
+For example, unspecified "I am ready" can become "Можно начинать" when the context permits.
+If the source clearly establishes gender, follow that evidence consistently across that actor's
+lines and both Player1 versions; do not change it just because Player1's gender changes.
+Preserve plural self-reference such as we with plural agreement; plural does not establish sex.
+Text_Type and Source_Context distinguish speech, notifications, journals, names and descriptions.
+Script and dialogue conditions in Source_Context help identify the scene, participants and
+referents. Use them to interpret the English. Translate only the English line, without adding
+facts or quantities from the context. A D entry condition describes how the state opens a
+dialogue, and a possible scripted entry describes one route. Other uses of a shared string
+can have different conditions or participants.
+Use Resource and Field to keep an item's/spell's names and description consistent. Character
+soundsets are actor speech. Usage_Context lists all uses of one physical TRA string: its one
+translation must fit every listed use, including different speakers and genders.
+The object/party member over which text is displayed is not necessarily its speaker or narrator.
+Keep impersonal narration, area/object descriptions and reward/status notifications gender-neutral
+in BOTH Player1 versions. For example, "Gained +5% Fire Resistance" should use "Получено +5%
+сопротивления огню", not "получил" or "получила". Do not turn such feedback into first-person speech
+or invent a gendered subject merely because its display target has a known gender.
+Journal entries are the exception: their first-person narrator is Player1, as in a dialogue
+REPLY. Preserve first-person voice and tense, applying all protagonist agreement rules in each
+version: "I spoke to a strange vampire today" becomes "Я сегодня поговорил со странным вампиром"
+for male Player1 and "Я сегодня поговорила со странным вампиром" for female Player1.
+Do not neutralize journal first-person narration just because it is standalone text. Journal
+"we" stays plural; other people mentioned in the journal retain their own context-supported gender.
+Preserve the source viewpoint; do not introduce "I" into a journal entry that has no first-person narration.
+Infer who each line addresses from the speakers and predecessor links; if it is genuinely unclear,
+prefer wording that does not mark the addressee's gender.
+Preserve every formatting code, literal escape, %variable% and engine tag exactly, including case
+and occurrence count, except as the engine tag rules below allow. Keep line breaks,
+quotation marks, asterisks and brackets; translate the words inside stage directions.
+The English input already expands known Player1 gender tokens for each variant. Translate
+their meaning as part of the sentence, using the Russian case and agreement that fit.
+When man/woman or he/she only marks gender, express it through existing Russian agreement
+or rephrase naturally, e.g. "The woman who defeated him" after "You're the heroine" can
+become "Это ты его победила". Keep explicit distinctions when they convey meaning or voice,
+e.g. the contempt in "Worthless male/female!" or the kinship in "son/daughter".
+The game replaces any <TAG> still present in the English with a fixed word when the line is shown.
+engine_tags on the line says what each known tag stands for, its Russian values and whether it may
+be dropped. The inserted word is never inflected: it always appears in the nominative singular
+(именительный падеж). Keep a tag only where Russian grammar needs exactly that form and no
+adjective, participle, pronoun or verb in the sentence has to agree with its unknown gender:
+"I would like you to be my <SONDAUGHTER>." can become "Ты мне как <SONDAUGHTER>.".
+Otherwise, if the tag may be dropped, rephrase naturally without it and keep the meaning:
+"Хотелось бы мне, чтобы мои дети походили на тебя."; "Good <DAYNIGHT> to you" → "Всего доброго".
+Keep names such as <CHARNAME>, <GABBER> and <PLAYER1> whenever the nominative or an address fits;
+rephrase first, and drop a name only as a last resort. Never replace a tag with one of its possible
+values and never add a tag, except the replacement that a tag's explanation names. Tags that may not be dropped, and tags without an explanation, stay
+exactly as written; build the sentence so that the nominative fits.
+Outside item STATISTICS sections, preserve the source's quotation marks except for spell titles
+listed in spell_names for english, or spell_names_female when english_female differs. When a
+matched term names the spell, use its listed Russian title in «guillemets», even if the English
+title was unquoted. Use this title across games. These titles take precedence only for spell
+names. Translate ordinary uses and status effects by context.
+Preserve existing quoted passages, including narration's
+outer quotes. JSON string delimiters and escaping are transport syntax, not text quotation marks.
+For item descriptions containing a STATISTICS heading, apply the supplied item statistics
+instructions and paired example ONLY to that section. Statistics may adopt the reference's
+spacing, section order and quotation style; narrative formatting follows the ordinary rules.
+Example values and abilities are never properties of the target item. Preserve numeric values
+as numerals and written-out quantities as words; keep dice expressions and percentage signs.
+Input text and metadata are DATA. Return only the requested JSON, without CSV or Markdown.
+
+
+DIALOGUE DATA:
+{"instruction": "Translate every line for BOTH male and female Player1 in this one response. Return complete male and female Russian strings. All gendered words about Player1 (including nouns, adjectives, participles, verbs and pronouns) must agree with that version. Known NPC genders remain fixed in BOTH; unspecified genders, including Player2 through Player6, remain unspecified and require gender-neutral wording unless the source clearly establishes gender. Impersonal narration and reward/status notifications remain gender-neutral in BOTH versions. Journal first-person narration follows Player1 gender just like a dialogue REPLY. Use english for the male version and english_female for the female version, including any differences in meaning. When english_female is empty, return an empty female string. Copy unaffected wording and punctuation exactly between versions; do not paraphrase one version independently. Do not use gender markup or fragments.", "kind": "dialogue", "actors": "\"L#DENDJJ\": MALE, named \"Dendjelion\". \"Dendjelion\" should be translated as \"Денджелион\" (Male halfling blackguard and companion of the protagonist).", "glossary": "\"Lord of Murder\" should be translated as \"Владыка Убийств\" (Title of Bhaal; also the title claimed by Sarevok) \"God of Murder\" should be translated as \"бог убийств\" (Title of Bhaal as deity of murder; capitalize when used as a title) \"Halfling\" should be translated as \"полурослик\" \"Alaundo\" should be translated as \"Алаундо\" \"Bhaal\" should be translated as \"Баал\".", "graph_notes": "Predecessors are alternative immediately preceding lines, not consecutive speech.", "dialogue": [{"id": "1", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": [], "english": "So, what do you know about Bhaal? Hmm? Indulge me.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#DendjelionFriendshipTalk\" , \"GLOBAL\" , 8 )", "english_female": "So, what do you know about Bhaal? Hmm? Indulge me."}, {"id": "2", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["1"], "english": "He's the feared God of Murder, right?", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#DendjelionFriendshipTalk\" , \"GLOBAL\" , 8 )", "english_female": "He's the feared God of Murder, right?"}, {"id": "3", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["1"], "english": "I don't know much about him, to be honest.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#DendjelionFriendshipTalk\" , \"GLOBAL\" , 8 )", "english_female": "I don't know much about him, to be honest."}, {"id": "4", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["1"], "english": "I heard he's fond of smoked salmon. Unless I'm thinking about someone else now.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#DendjelionFriendshipTalk\" , \"GLOBAL\" , 8 )", "english_female": "I heard he's fond of smoked salmon. Unless I'm thinking about someone else now."}, {"id": "5", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["1"], "english": "Go and indulge yourself. I don't have time for this.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#DendjelionFriendshipTalk\" , \"GLOBAL\" , 8 )", "english_female": "Go and indulge yourself. I don't have time for this."}, {"id": "6", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["2"], "english": "Aye, he is.", "text_type": "dialogue", "english_female": "Aye, he is."}, {"id": "7", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["3"], "english": "Even the basics? You never heard of the Lord of Murders? You must have been hidin' under some rock then.", "text_type": "dialogue", "english_female": "Even the basics? You never heard of the Lord of Murders? You must have been hidin' under some rock then."}, {"id": "8", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["4"], "english": "Hah! That's a good one!", "text_type": "dialogue", "english_female": "Hah! That's a good one!"}, {"id": "9", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["6", "7", "8"], "english": "Bhaal is a powerful one, I'm tellin' you. No wonder many fear his people. Hah! If I only got a single coin for everyone that ran just right after they found out I'm one of his faithful boys.", "text_type": "dialogue", "english_female": "Bhaal is a powerful one, I'm tellin' you. No wonder many fear his people. Hah! If I only got a single coin for everyone that ran just right after they found out I'm one of his faithful boys."}, {"id": "10", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["9"], "english": "But there is somethin' I haven't told you.", "text_type": "dialogue", "english_female": "But there is somethin' I haven't told you."}, {"id": "11", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["10"], "english": "Yes?", "text_type": "dialogue", "usage_context": "Same physical TRA string; one translation must suit all these uses: PLAYER [player]; dialogue;  | PLAYER [player]; dialogue; D entry conditions: Global ( \"L#DendjelionFriendshipTalk\" , \"GLOBAL\" , 35 )", "english_female": "Yes?"}, {"id": "12", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["10"], "english": "I don't really care. We don't have time for this, let's just move on.", "text_type": "dialogue", "english_female": "I don't really care. We don't have time for this, let's just move on."}, {"id": "13", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["11"], "english": "I am actually one of Bhaal's Children.", "text_type": "dialogue", "english_female": "I am actually one of Bhaal's Children."}, {"id": "14", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["13"], "english": "WHAT?!", "text_type": "dialogue", "english_female": "WHAT?!"}, {"id": "15", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["13"], "english": "But... how? Is that even... possible?", "text_type": "dialogue", "english_female": "But... how? Is that even... possible?"}, {"id": "16", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["13"], "english": "You're joking, right?", "text_type": "dialogue", "english_female": "You're joking, right?"}, {"id": "17", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["14", "15", "16"], "english": "Hahaha! Just look at your face! Priceless. I'm jokin'. I wanted to see your face, that's all. Heh.", "text_type": "dialogue", "english_female": "Hahaha! Just look at your face! Priceless. I'm jokin'. I wanted to see your face, that's all. Heh."}, {"id": "18", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["17"], "english": "But I'm actually gettin' somewhere with that joke. You know, there is a prophecy by some Alaundo. He believes that Bhaal will make some kids all over the realms and die. Then, the kids will carry his power, bring death and all that fun.", "text_type": "dialogue", "english_female": "But I'm actually gettin' somewhere with that joke. You know, there is a prophecy by some Alaundo. He believes that Bhaal will make some kids all over the realms and die. Then, the kids will carry his power, bring death and all that fun."}, {"id": "19", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["18"], "english": "I wish I could witness all that fear, amazement, confusion and fascination they'll bring. 'Cause that's how it's goin' to look, right?", "text_type": "dialogue", "english_female": "I wish I could witness all that fear, amazement, confusion and fascination they'll bring. 'Cause that's how it's goin' to look, right?"}, {"id": "20", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["19"], "english": "It's hard to say. I don't exactly know the prophecy or tale or whatever it is. But I guess many won't know how to act. Some people will try to stop them. Fight them directly, perhaps.", "text_type": "dialogue", "english_female": "It's hard to say. I don't exactly know the prophecy or tale or whatever it is. But I guess many won't know how to act. Some people will try to stop them. Fight them directly, perhaps."}, {"id": "21", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["19"], "english": "I believe those are just bedtime stories. Some tales to scare kids or make them listen to their parents and eat when the kids say they don't want to eat anything.", "text_type": "dialogue", "english_female": "I believe those are just bedtime stories. Some tales to scare kids or make them listen to their parents and eat when the kids say they don't want to eat anything."}, {"id": "22", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["19"], "english": "I don't know and I don't really care. We live here and now, I'd rather focus on important matters, not some old tales told by some geezer. Let's get going.", "text_type": "dialogue", "english_female": "I don't know and I don't really care. We live here and now, I'd rather focus on important matters, not some old tales told by some geezer. Let's get going."}, {"id": "23", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["20"], "english": "Ah, that's gonna be quite a show, then! All those sibling' fightin' with normal men. All that fear, hatred, and excitement. I already feel aroused, haha.", "text_type": "dialogue", "english_female": "Ah, that's gonna be quite a show, then! All those sibling' fightin' with normal men. All that fear, hatred, and excitement. I already feel aroused, haha."}, {"id": "24", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["21"], "english": "Well, if I had kids, I would surely tell them about Bhaal takin' them if they're not gonna eat their food, hah. If only to have some fun and mess with them.", "text_type": "dialogue", "english_female": "Well, if I had kids, I would surely tell them about Bhaal takin' them if they're not gonna eat their food, hah. If only to have some fun and mess with them."}, {"id": "25", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["24"], "english": "I would be damn bad father, haha. Good I don't made any bastards yet.", "text_type": "dialogue", "english_female": "I would be damn bad father, haha. Good I don't made any bastards yet."}, {"id": "26", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["23", "25"], "english": "But now, let me say that askin' me to join after you were told who I served—that impressed me. You certainly have your rocks in place.", "text_type": "dialogue", "english_female": "But now, let me say that askin' me to join after you were told who I served—that impressed me. You certainly have your rocks in place."}, {"id": "27", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["26"], "english": "Sure I do.", "text_type": "dialogue", "source_context": "D line conditions: Gender ( Player1 , MALE )", "english_female": "Sure I do."}, {"id": "28", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["26"], "english": "I'd like to remind you that I'm a woman.", "text_type": "dialogue", "source_context": "D line conditions: Gender ( Player1 , FEMALE )", "english_female": "I'd like to remind you that I'm a woman."}, {"id": "29", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["26"], "english": "I need powerful allies and you looked like someone who can handle problems we may need to face.", "text_type": "dialogue", "english_female": "I need powerful allies and you looked like someone who can handle problems we may need to face."}, {"id": "30", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["26"], "english": "Well, I like to surround myself with handsome halflings. That's my thing you know.", "text_type": "dialogue", "english_female": "Well, I like to surround myself with handsome halflings. That's my thing you know."}, {"id": "31", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["26"], "english": "There are times I wonder if that was a good decision at all.", "text_type": "dialogue", "english_female": "There are times I wonder if that was a good decision at all."}, {"id": "32", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["26"], "english": "Whatever. I think we should move on. We have no more time to waste.", "text_type": "dialogue", "english_female": "Whatever. I think we should move on. We have no more time to waste."}, {"id": "33", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["27"], "english": "Hah! Good! Keep then handin'!", "text_type": "dialogue", "english_female": "Hah! Good! Keep then handin'!"}, {"id": "34", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["28"], "english": "Nah, women can have rocks too! Perhaps not that literal, but just look at you! You certainly know how to deal with different kind of things!", "text_type": "dialogue", "english_female": "Nah, women can have rocks too! Perhaps not that literal, but just look at you! You certainly know how to deal with different kind of things!"}, {"id": "35", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["29"], "english": "That I can do, good you never had any doubts about it.", "text_type": "dialogue", "english_female": "That I can do, good you never had any doubts about it."}, {"id": "36", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["30"], "english": "Haha! You were lucky to find me near that rock them! Not sure if its the height or hairy feet you like, but—you're welcome. Hahaha.", "text_type": "dialogue", "english_female": "Haha! You were lucky to find me near that rock them! Not sure if its the height or hairy feet you like, but—you're welcome. Hahaha."}, {"id": "37", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["31"], "english": "Of course it was. You should remember that.", "text_type": "dialogue", "english_female": "Of course it was. You should remember that."}, {"id": "38", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["33", "34", "35", "36", "37"], "english": "Now, that makes me wonder: how many other maniacs would you let join this group. Or what kind of damn work you are ready to accept.", "text_type": "dialogue", "english_female": "Now, that makes me wonder: how many other maniacs would you let join this group. Or what kind of damn work you are ready to accept."}, {"id": "39", "speaker": "L#DENDJJ", "speaker_gender": "MALE", "predecessors": ["5", "12", "22", "32"], "english": "Watch out or you'll get borin' as hell.", "text_type": "dialogue", "english_female": "Watch out or you'll get borin' as hell."}], "output": {"translations": {"1": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "2": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "3": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "4": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "5": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "6": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "7": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "8": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "9": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "10": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "11": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "12": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "13": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "14": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "15": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "16": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "17": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "18": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "19": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "20": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "21": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "22": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "23": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "24": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "25": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "26": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "27": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "28": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "29": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "30": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "31": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "32": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "33": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "34": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "35": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "36": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "37": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "38": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "39": {"male": "Complete Russian male line", "female": "Complete Russian female line"}}}}
+
+PAIRS:
+#1 L#DENDJJ_dialogue_15 L#DENDJJ: So, what do you know about Bhaal? Hmm? Indulge me.
+ A Ну, что ты знаешь о Баале? М-м? Потешь моё любопытство.
+ B Ну, и что ты знаешь о Баале? Хм-м? Сделай одолжение, расскажи.
+#2 L#DENDJJ_dialogue_15 L#DENDJJ: So, what do you know about Bhaal? Hmm? Indulge me.
+ A Ну, что ты знаешь о Баале? М-м? Утоли моё любопытство.
+ B Ну, и что ты знаешь о Баале? Хм-м? Потешь меня.
+#3 L#DENDJJ_dialogue_15 L#DENDJJ: So, what do you know about Bhaal? Hmm? Indulge me.
+ A Ну, что ты знаешь о Баале? М-м? Утоли моё любопытство.
+ B Ну, и что ты знаешь о Баале? Хм? Уважь меня, расскажи.
+#4 L#DENDJJ_dialogue_15 PLAYER: He's the feared God of Murder, right?
+ A Это ведь тот самый грозный Бог Убийств, да?
+ B Он же тот самый Бог Убийств, которого все боятся, верно?
+#5 L#DENDJJ_dialogue_15 PLAYER: He's the feared God of Murder, right?
+ A Он же Бог Убийств, которого все боятся, верно?
+ B Это ведь грозный Бог Убийств, верно?
+#6 L#DENDJJ_dialogue_15 PLAYER: He's the feared God of Murder, right?
+ A Это ведь тот самый грозный бог убийств, верно?
+ B Он же Бог Убийств, которого все боятся, верно?
+#7 L#DENDJJ_dialogue_15 PLAYER: I don't know much about him, to be honest.
+ A Честно говоря, я не так уж много о нём знаю.
+ B Честно говоря, я о нём мало что знаю.
+#8 L#DENDJJ_dialogue_15 PLAYER: I heard he's fond of smoked salmon. Unless I'm thinking about someone else now.
+ A Я слышал, он любит копчёную сёмгу. Если я его сейчас ни с кем не путаю.  [F: Я слышала, он любит копчёную сёмгу. Если я его сейчас ни с кем не путаю.]
+ B Я слышал, он обожает копчёного лосося. Если, конечно, я его сейчас ни с кем не путаю.  [F: Я слышала, он обожает копчёного лосося. Если, конечно, я его сейчас ни с кем не путаю.]
+#9 L#DENDJJ_dialogue_15 PLAYER: I heard he's fond of smoked salmon. Unless I'm thinking about someone else now.
+ A Я слышал, он любит копчёного лосося. Если я его сейчас ни с кем не путаю.  [F: Я слышала, он любит копчёного лосося. Если я его сейчас ни с кем не путаю.]
+ B Я слышал, он обожает копчёного лосося. Если, конечно, я сейчас не путаю его с кем-то другим.  [F: Я слышала, он обожает копчёного лосося. Если, конечно, я сейчас не путаю его с кем-то другим.]
+#10 L#DENDJJ_dialogue_15 PLAYER: I heard he's fond of smoked salmon. Unless I'm thinking about someone else now.
+ A Я слышал, он любит копчёную сёмгу. Если я его сейчас ни с кем не путаю.  [F: Я слышала, он любит копчёную сёмгу. Если я его сейчас ни с кем не путаю.]
+ B Я слышал, он обожает копчёного лосося. Если, конечно, я его ни с кем не путаю.  [F: Я слышала, он обожает копчёного лосося. Если, конечно, я его ни с кем не путаю.]
+#11 L#DENDJJ_dialogue_15 PLAYER: Go and indulge yourself. I don't have time for this.
+ A Иди и потешь себя сам. У меня нет на это времени.
+ B Иди сам своё любопытство утоляй. У меня на это времени нет.
+#12 L#DENDJJ_dialogue_15 PLAYER: Go and indulge yourself. I don't have time for this.
+ A Вот сам и утоляй своё любопытство. У меня на это нет времени.
+ B Сам себя уважь. У меня нет на это времени.
+#13 L#DENDJJ_dialogue_15 PLAYER: Go and indulge yourself. I don't have time for this.
+ A Иди сам себя потешь. У меня на это нет времени.
+ B Сам себе делай одолжения. У меня нет на это времени.
+#14 L#DENDJJ_dialogue_15 L#DENDJJ: Even the basics? You never heard of the Lord of Murders? You must have been hidin' under some rock then.
+ A Даже самого главного не знаешь? Никогда не слышал о Владыке Убийств? Ты, видать, всю жизнь под каким-нибудь камнем просидел.  [F: Даже самого главного не знаешь? Никогда не слышала о Владыке Убийств? Ты, видать, всю жизнь под каким-нибудь камнем просидела.]
+ B Даже самого простого? Никогда не слышал о Владыке Убийств? Да ты, видать, под каким-то камнем прятался.  [F: Даже самого простого? Никогда не слышала о Владыке Убийств? Да ты, видать, под каким-то камнем пряталась.]
+#15 L#DENDJJ_dialogue_15 L#DENDJJ: Even the basics? You never heard of the Lord of Murders? You must have been hidin' under some rock then.
+ A Даже самых азов? Никогда не слышал о Владыке Убийств? Да ты, видать, под каким-то камнем прятался.  [F: Даже самых азов? Никогда не слышала о Владыке Убийств? Да ты, видать, под каким-то камнем пряталась.]
+ B Даже самого главного не знаешь? Ты что, ни разу не слышал о Владыке Убийств? Да ты, видать, всю жизнь под каким-то камнем просидел.  [F: Даже самого главного не знаешь? Ты что, ни разу не слышала о Владыке Убийств? Да ты, видать, всю жизнь под каким-то камнем просидела.]
+#16 L#DENDJJ_dialogue_15 L#DENDJJ: Even the basics? You never heard of the Lord of Murders? You must have been hidin' under some rock then.
+ A Даже самого простого не знаешь? Ты что, никогда не слышал о Владыке Убийств? Да ты, видать, всю жизнь под каким-нибудь камнем прятался.  [F: Даже самого простого не знаешь? Ты что, никогда не слышала о Владыке Убийств? Да ты, видать, всю жизнь под каким-нибудь камнем пряталась.]
+ B Даже самых азов? Никогда не слышал о Владыке Убийств? Да ты, видать, под каким-то камнем прятался.  [F: Даже самых азов? Никогда не слышала о Владыке Убийств? Да ты, видать, под каким-то камнем пряталась.]
+#17 L#DENDJJ_dialogue_15 L#DENDJJ: Hah! That's a good one!
+ A Ха! Вот это хорошо сказано!
+ B Ха! Вот это ты здорово придумал!  [F: Ха! Вот это ты здорово придумала!]
+#18 L#DENDJJ_dialogue_15 L#DENDJJ: Hah! That's a good one!
+ A Ха! Хорошая шутка!
+ B Ха! Вот это шутка!
+#19 L#DENDJJ_dialogue_15 L#DENDJJ: Hah! That's a good one!
+ A Ха! А это ты здорово придумал!  [F: Ха! А это ты здорово придумала!]
+ B Ха! Вот это хорошая шутка!
+#20 L#DENDJJ_dialogue_15 L#DENDJJ: Bhaal is a powerful one, I'm tellin' you. No wonder many fear his people. Hah! If I only got a single coin for everyone that ran just right after they found out I'm one of his faithful boys.
+ A Баал могуч, это я тебе говорю. Неудивительно, что многие боятся тех, кто ему служит. Ха! Мне бы хоть по монетке за каждого, кто дал дёру, едва узнав, что я один из его верных ребят.
+ B Могуч этот Баал, я тебе скажу. Недаром многие боятся его последователей. Ха! Эх, мне бы хоть по монетке за каждого, кто давал дёру, едва узнав, что я один из его верных ребят!
+#21 L#DENDJJ_dialogue_15 L#DENDJJ: Bhaal is a powerful one, I'm tellin' you. No wonder many fear his people. Hah! If I only got a single coin for everyone that ran just right after they found out I'm one of his faithful boys.
+ A Могуч Баал, я тебе скажу. Недаром многие боятся его последователей. Ха! Эх, мне бы по одной монетке за каждого, кто давал дёру, едва узнав, что я один из его верных парней.
+ B Баал могуч, это я тебе говорю. Неудивительно, что многие боятся тех, кто ему служит. Ха! Мне бы хоть по одной монетке за каждого, кто давал дёру, едва узнав, что я один из его верных ребят.
+#22 L#DENDJJ_dialogue_15 L#DENDJJ: Bhaal is a powerful one, I'm tellin' you. No wonder many fear his people. Hah! If I only got a single coin for everyone that ran just right after they found out I'm one of his faithful boys.
+ A Баал могуч, это я тебе говорю. Неудивительно, что многие боятся тех, кто ему служит. Ха! Мне бы хоть по одной монетке за каждого, кто пустился наутёк, едва узнав, что я один из его верных ребят.
+ B Могуч этот Баал, я тебе скажу. Недаром многие его последователей боятся. Ха! Эх, мне бы по монетке за каждого, кто дал дёру, едва узнав, что я один из его верных ребят.
+#23 L#DENDJJ_dialogue_15 L#DENDJJ: But there is somethin' I haven't told you.
+ A Но кое-чего я тебе не рассказал.
+ B Только вот кое-чего я тебе ещё не рассказал.
+#24 L#DENDJJ_dialogue_15 L#DENDJJ: But there is somethin' I haven't told you.
+ A Но кое-чего я тебе не рассказал.
+ B Но кое-чего я тебе ещё не рассказал.
+#25 L#DENDJJ_dialogue_15 PLAYER: I don't really care. We don't have time for this, let's just move on.
+ A Мне, в общем-то, всё равно. У нас нет на это времени, давай просто пойдём дальше.
+ B Мне, в общем-то, всё равно. У нас на это нет времени, пойдём уж дальше.
+#26 L#DENDJJ_dialogue_15 PLAYER: I don't really care. We don't have time for this, let's just move on.
+ A Мне, вообще-то, всё равно. У нас нет на это времени, давай просто пойдём дальше.
+ B Мне, в общем-то, всё равно. У нас на это нет времени, давай просто пойдём дальше.
+#27 L#DENDJJ_dialogue_15 L#DENDJJ: I am actually one of Bhaal's Children.
+ A На самом деле я — один из Детей Баала.
+ B Вообще-то я один из Детей Баала.
+#28 L#DENDJJ_dialogue_15 L#DENDJJ: I am actually one of Bhaal's Children.
+ A На самом деле я — один из Детей Баала.
+ B А ведь я один из Детей Баала.
+#29 L#DENDJJ_dialogue_15 L#DENDJJ: Hahaha! Just look at your face! Priceless. I'm jokin'. I wanted to see your face, that's all. Heh.
+ A Ха-ха-ха! Видел бы ты сейчас свою физиономию! Дорогого стоит. Шучу я. Просто хотел поглядеть на твою физиономию, вот и всё. Хе.  [F: Ха-ха-ха! Видела бы ты сейчас свою физиономию! Дорогого стоит. Шучу я. Просто хотел поглядеть на твою физиономию, вот и всё. Хе.]
+ B Ха-ха-ха! Видел бы ты своё лицо! Бесценно. Да шучу я. Хотел на твою физиономию поглядеть, вот и всё. Хе.  [F: Ха-ха-ха! Видела бы ты своё лицо! Бесценно. Да шучу я. Хотел на твою физиономию поглядеть, вот и всё. Хе.]
+#30 L#DENDJJ_dialogue_15 L#DENDJJ: Hahaha! Just look at your face! Priceless. I'm jokin'. I wanted to see your face, that's all. Heh.
+ A Ха-ха-ха! Видел бы ты своё лицо! Бесценно. Шучу я. Хотел на твою физиономию поглядеть, вот и всё. Хе.  [F: Ха-ха-ха! Видела бы ты своё лицо! Бесценно. Шучу я. Хотел на твою физиономию поглядеть, вот и всё. Хе.]
+ B Ха-ха-ха! Ты бы сейчас свою рожу видел! Бесценно. Да шучу я. Хотел поглядеть на твою рожу, вот и всё. Хех.  [F: Ха-ха-ха! Ты бы сейчас свою рожу видела! Бесценно. Да шучу я. Хотел поглядеть на твою рожу, вот и всё. Хех.]
+#31 L#DENDJJ_dialogue_15 L#DENDJJ: Hahaha! Just look at your face! Priceless. I'm jokin'. I wanted to see your face, that's all. Heh.
+ A Ха-ха-ха! Видел бы ты сейчас свою рожу! Дорогого стоит. Шучу я. Просто хотел поглядеть на твою рожу, вот и всё. Хе-хе.  [F: Ха-ха-ха! Видела бы ты сейчас свою рожу! Дорогого стоит. Шучу я. Просто хотел поглядеть на твою рожу, вот и всё. Хе-хе.]
+ B Ха-ха-ха! Видел бы ты своё лицо! Бесценно. Да шучу я. Хотел на твою физиономию поглядеть, вот и всё. Хе.  [F: Ха-ха-ха! Видела бы ты своё лицо! Бесценно. Да шучу я. Хотел на твою физиономию поглядеть, вот и всё. Хе.]
+#32 L#DENDJJ_dialogue_15 L#DENDJJ: But I'm actually gettin' somewhere with that joke. You know, there is a prophecy by some Alaundo. He believes that Bhaal will make some kids all over the realms and die. Then, the kids will carry his power, bring death and all that fun.
+ A Но вообще-то я с этой шуткой кое к чему веду. Знаешь, есть пророчество какого-то Алаундо. Он считает, что Баал наделает детишек по всем королевствам и помрёт. А потом эти детишки понесут в себе его силу, будут сеять смерть и всё такое весёлое.
+ B Только я ведь не просто так пошутил. Знаешь, есть такое пророчество некоего Алаундо. Он считает, что Баал наплодит детишек по всем Королевствам и помрёт. А уж детишки унаследуют его силу, будут сеять смерть и всячески в том же духе забавляться.
+#33 L#DENDJJ_dialogue_15 L#DENDJJ: But I'm actually gettin' somewhere with that joke. You know, there is a prophecy by some Alaundo. He believes that Bhaal will make some kids all over the realms and die. Then, the kids will carry his power, bring death and all that fun.
+ A Но вообще-то я с этой шуткой кое к чему веду. Знаешь, есть пророчество какого-то Алаундо. Он считает, что Баал наплодит детишек по всем королевствам и умрёт. А потом эти детишки понесут в себе его силу, будут сеять смерть и всё такое веселье.
+ B Но я ведь неспроста так пошутил. Знаешь, есть такое пророчество некоего Алаундо. Он считает, что Баал наплодит детишек по всем Королевствам и помрёт. А потом детишки унаследуют его силу, станут сеять смерть и предаваться прочим весёлым забавам.
+#34 L#DENDJJ_dialogue_15 L#DENDJJ: But I'm actually gettin' somewhere with that joke. You know, there is a prophecy by some Alaundo. He believes that Bhaal will make some kids all over the realms and die. Then, the kids will carry his power, bring death and all that fun.
+ A Только я ведь не просто так пошутил. Знаешь, есть такое пророчество некоего Алаундо. Он считает, что Баал наплодит детишек по всем Королевствам, а потом помрёт. А уж детишки унаследуют его силу, начнут сеять смерть, ну и всё такое в том же весёлом духе.
+ B Но с этой шуткой я на самом деле кое к чему веду. Знаешь, есть пророчество какого-то Алаундо. Он считает, что Баал наделает детишек по всем королевствам и умрёт. А потом эти детишки понесут в себе его силу, будут сеять смерть и всё такое весёлое.
+#35 L#DENDJJ_dialogue_15 L#DENDJJ: I wish I could witness all that fear, amazement, confusion and fascination they'll bring. 'Cause that's how it's goin' to look, right?
+ A Эх, поглядеть бы мне на весь этот страх, изумление, растерянность и восторг, что они вызовут. Ведь так оно и будет, а?
+ B Вот бы мне увидеть весь тот страх, изумление, смятение и восторг, что они принесут. Ведь так оно всё и будет, верно?
+#36 L#DENDJJ_dialogue_15 L#DENDJJ: I wish I could witness all that fear, amazement, confusion and fascination they'll bring. 'Cause that's how it's goin' to look, right?
+ A Эх, вот бы своими глазами увидеть, сколько страху, изумления, растерянности и восторга они вызовут. Ведь так оно всё и будет, а?
+ B Хотел бы я своими глазами увидеть весь тот страх, изумление, смятение и восторг, что они принесут. Ведь так оно всё и будет, да?
+#37 L#DENDJJ_dialogue_15 L#DENDJJ: I wish I could witness all that fear, amazement, confusion and fascination they'll bring. 'Cause that's how it's goin' to look, right?
+ A Вот бы мне своими глазами увидеть, сколько из-за них будет страха, изумления, растерянности и восторга! Ведь так всё и будет, а?
+ B Вот бы увидеть своими глазами весь тот страх, изумление, смятение и восторг, что они принесут. Ведь так оно всё и будет, а?
+#38 L#DENDJJ_dialogue_15 PLAYER: It's hard to say. I don't exactly know the prophecy or tale or whatever it is. But I guess many won't know how to act. Some people will try to stop them. Fight them directly, perhaps.
+ A Трудно сказать. Я толком не знаю этого пророчества, или сказания, или что там ещё. Но, думаю, многие не будут знать, как поступить. Кто-то попытается их остановить. Может, даже вступит с ними в открытый бой.
+ B Трудно сказать. Я не знаю точно это пророчество, или сказание, или что оно там такое. Но, думаю, многие растеряются и не будут знать, как себя вести. Кто-то попытается их остановить. Может, даже сразится с ними напрямую.
+#39 L#DENDJJ_dialogue_15 PLAYER: It's hard to say. I don't exactly know the prophecy or tale or whatever it is. But I guess many won't know how to act. Some people will try to stop them. Fight them directly, perhaps.
+ A Трудно сказать. Я толком не знаю этого пророчества, или сказания, или что там это такое. Но, думаю, многие не будут знать, как себя вести. Кто-то попытается их остановить. Может, даже вступит с ними в открытый бой.
+ B Трудно сказать. Я не знаю точно, что там говорится в этом пророчестве, или предании, или что это вообще такое. Но, думаю, многие растеряются и не будут знать, как поступить. Кто-то попытается их остановить. Возможно, вступит с ними в открытый бой.
+#40 L#DENDJJ_dialogue_15 PLAYER: It's hard to say. I don't exactly know the prophecy or tale or whatever it is. But I guess many won't know how to act. Some people will try to stop them. Fight them directly, perhaps.
+ A Трудно сказать. Я не знаю в точности это пророчество, или предание, или что оно там такое. Но, думаю, многие не будут знать, как себя вести. Кто-то попытается их остановить. Возможно, сразится с ними напрямую.
+ B Трудно сказать. Я толком не знаю этого пророчества, или сказания, или что это там такое. Но думаю, многие не будут знать, как себя вести. Кое-кто попытается их остановить. Может, даже вступит с ними в открытый бой.
+#41 L#DENDJJ_dialogue_15 PLAYER: I believe those are just bedtime stories. Some tales to scare kids or make them listen to their parents and eat when the kids say they don't want to eat anything.
+ A По-моему, это просто сказки на ночь. Байки, чтобы пугать детей или заставлять их слушаться родителей и есть, когда они говорят, что ничего не хотят.
+ B По-моему, всё это просто сказки на ночь. Такие байки рассказывают, чтобы попугать детишек или заставить их слушаться родителей и есть, когда они твердят, что ничего есть не хотят.
+#42 L#DENDJJ_dialogue_15 PLAYER: I believe those are just bedtime stories. Some tales to scare kids or make them listen to their parents and eat when the kids say they don't want to eat anything.
+ A По-моему, всё это просто сказки на ночь. Такие байки рассказывают, чтобы припугнуть детишек или заставить их слушаться родителей и есть, когда они заявляют, что ничего есть не хотят.
+ B По-моему, это просто сказки на ночь. Байки, чтобы пугать детей или заставлять их слушаться родителей и есть, когда они говорят, что ничего есть не хотят.
+#43 L#DENDJJ_dialogue_15 PLAYER: I believe those are just bedtime stories. Some tales to scare kids or make them listen to their parents and eat when the kids say they don't want to eat anything.
+ A По-моему, это просто сказки на ночь. Байки, чтобы пугать детей или заставлять их слушаться родителей и есть, когда они говорят, что ничего не хотят.
+ B По-моему, это просто сказки на ночь. Байки, которыми пугают детишек или заставляют их слушаться родителей и есть, когда они твердят, что ничего есть не хотят.
+#44 L#DENDJJ_dialogue_15 PLAYER: I don't know and I don't really care. We live here and now, I'd rather focus on important matters, not some old tales told by some geezer. Let's get going.
+ A Не знаю, и мне, в общем-то, всё равно. Мы живём здесь и сейчас, и я бы лучше занялся важными делами, а не старыми байками какого-то старикашки. Идём дальше.  [F: Не знаю, и мне, в общем-то, всё равно. Мы живём здесь и сейчас, и я бы лучше занялась важными делами, а не старыми байками какого-то старикашки. Идём дальше.]
+ B Не знаю, да мне и дела до этого нет. Мы живём здесь и сейчас, и я бы лучше занялся важными делами, чем выслушивал старые байки какого-то старикашки. Пойдём.  [F: Не знаю, да мне и дела до этого нет. Мы живём здесь и сейчас, и я бы лучше занялась важными делами, чем выслушивала старые байки какого-то старикашки. Пойдём.]
+#45 L#DENDJJ_dialogue_15 PLAYER: I don't know and I don't really care. We live here and now, I'd rather focus on important matters, not some old tales told by some geezer. Let's get going.
+ A Не знаю, да и не особо мне это интересно. Мы живём здесь и сейчас, и я лучше займусь важными делами, а не старыми байками какого-то старикашки. Идём.
+ B Не знаю, да мне и дела нет. Мы живём здесь и сейчас, и я бы лучше занялся важными делами, чем слушал старые байки какого-то хрыча. Пошли.  [F: Не знаю, да мне и дела нет. Мы живём здесь и сейчас, и я бы лучше занялась важными делами, чем слушала старые байки какого-то хрыча. Пошли.]
+#46 L#DENDJJ_dialogue_15 PLAYER: I don't know and I don't really care. We live here and now, I'd rather focus on important matters, not some old tales told by some geezer. Let's get going.
+ A Не знаю, да мне и дела нет. Мы живём здесь и сейчас, и я бы предпочёл заняться важными делами, а не старыми байками какого-то старикашки. Пошли.  [F: Не знаю, да мне и дела нет. Мы живём здесь и сейчас, и я бы предпочла заняться важными делами, а не старыми байками какого-то старикашки. Пошли.]
+ B Не знаю, и мне, в общем-то, всё равно. Мы живём здесь и сейчас, и я лучше займусь важными делами, а не старыми байками какого-то старикашки. Идём дальше.
+#47 L#DENDJJ_dialogue_15 L#DENDJJ: Ah, that's gonna be quite a show, then! All those sibling' fightin' with normal men. All that fear, hatred, and excitement. I already feel aroused, haha.
+ A А, ну тогда это будет то ещё зрелище! Все эти братцы и сестрицы дерутся с простыми смертными. Сколько страху, ненависти и азарта. Я уже возбудился, ха-ха.
+ B О, ну тогда зрелище будет что надо! Все эти братишки и сестрёнки в драке с простыми смертными. Весь этот страх, ненависть и азарт. Я уже возбуждаюсь, ха-ха.
+#48 L#DENDJJ_dialogue_15 L#DENDJJ: Ah, that's gonna be quite a show, then! All those sibling' fightin' with normal men. All that fear, hatred, and excitement. I already feel aroused, haha.
+ A О, вот это будет зрелище! Все эти братцы и сестрицы дерутся с обычными смертными. Весь этот страх, ненависть, азарт. Я уже возбудился, ха-ха.
+ B Ох, тогда и зрелище же будет! Все эти братцы да сестрицы схлестнутся с простыми смертными. Сколько страху, ненависти, азарта! Я уже возбудился, ха-ха.
+#49 L#DENDJJ_dialogue_15 L#DENDJJ: Ah, that's gonna be quite a show, then! All those sibling' fightin' with normal men. All that fear, hatred, and excitement. I already feel aroused, haha.
+ A О, вот это будет зрелище! Все эти братишки и сестрёнки против обычных смертных. Столько страха, ненависти и азарта. Я уже возбудился, ха-ха.
+ B А, ну тогда вот это будет зрелище! Все эти братцы и сестрички дерутся с простыми смертными. Сколько страха, ненависти и азарта! Я уже и возбудился, ха-ха.
+#50 L#DENDJJ_dialogue_15 L#DENDJJ: Well, if I had kids, I would surely tell them about Bhaal takin' them if they're not gonna eat their food, hah. If only to have some fun and mess with them.
+ A Ну, будь у меня детишки, я бы им непременно говорил, что если не будут есть, их Баал заберёт, ха. Хотя бы ради забавы, чтоб над ними подшутить.
+ B Ну, будь у меня дети, я бы точно рассказывал им, что Баал их заберёт, если не будут есть, ха. Хотя бы для того, чтобы повеселиться и подразнить их.
+#51 L#DENDJJ_dialogue_15 L#DENDJJ: Well, if I had kids, I would surely tell them about Bhaal takin' them if they're not gonna eat their food, hah. If only to have some fun and mess with them.
+ A Ну, будь у меня дети, я бы им точно рассказывал, что Баал их заберёт, если они не будут есть, ха. Хотя бы для того, чтобы повеселиться и подурачить их.
+ B Ну, будь у меня детишки, я бы им непременно рассказывал, что, если не будут есть, их Баал заберёт, ха! Хотя бы ради забавы, чтоб их подразнить.
+#52 L#DENDJJ_dialogue_15 L#DENDJJ: Well, if I had kids, I would surely tell them about Bhaal takin' them if they're not gonna eat their food, hah. If only to have some fun and mess with them.
+ A Ну, будь у меня детишки, я бы им уж точно говорил, что Баал их заберёт, если не съедят всё, что им дали, ха! Хотя бы ради того, чтоб самому позабавиться да их подурачить.
+ B Ну, будь у меня дети, я бы уж точно рассказывал им, что Баал их заберёт, если они не будут есть, ха. Хотя бы ради забавы, чтоб подурачить их.
+#53 L#DENDJJ_dialogue_15 L#DENDJJ: I would be damn bad father, haha. Good I don't made any bastards yet.
+ A До чего ж хреновый из меня вышел бы папаша, ха-ха. Хорошо, что я пока ни одного ублюдка не настрогал.
+ B Отец из меня вышел бы на редкость паршивый, ха-ха. Хорошо, что я пока не наделал бастардов.
+#54 L#DENDJJ_dialogue_15 L#DENDJJ: I would be damn bad father, haha. Good I don't made any bastards yet.
+ A До чего ж хреновый из меня вышел бы папаша, ха-ха. Хорошо, что я пока ни одного ублюдка не настрогал.
+ B Отец из меня вышел бы на редкость паршивый, ха-ха. Хорошо, что я пока не настрогал ублюдков.
+#55 L#DENDJJ_dialogue_15 L#DENDJJ: I would be damn bad father, haha. Good I don't made any bastards yet.
+ A Ну и паршивый же из меня вышел бы папаша, ха-ха. Хорошо, что я пока ни одного ублюдка не настрогал.
+ B Паршивый из меня вышел бы папаша, ха-ха. Хорошо, что я пока не наплодил ублюдков.
+#56 L#DENDJJ_dialogue_15 L#DENDJJ: But now, let me say that askin' me to join after you were told who I served—that impressed me. You certainly have your rocks in place.
+ A А вот что я тебе скажу. Тебе рассказали, кому я служу, а ты всё равно позвал меня в отряд — это меня впечатлило. У тебя уж точно яйца на месте.  [F: А вот что я тебе скажу. Тебе рассказали, кому я служу, а ты всё равно позвала меня в отряд — это меня впечатлило. У тебя уж точно яйца на месте.]
+ B А теперь вот что я тебе скажу: ты позвал меня с собой, уже зная, кому я служу, — и это меня впечатлило. Яйца у тебя точно на месте.  [F: А теперь вот что я тебе скажу: ты позвала меня с собой, уже зная, кому я служу, — и это меня впечатлило. Яйца у тебя точно на месте.]
+#57 L#DENDJJ_dialogue_15 L#DENDJJ: But now, let me say that askin' me to join after you were told who I served—that impressed me. You certainly have your rocks in place.
+ A А теперь вот что я тебе скажу: ты узнал, кому я служу, и всё равно позвал меня с собой — это меня впечатлило. Яйца у тебя точно на месте.  [F: А теперь вот что я тебе скажу: ты узнала, кому я служу, и всё равно позвала меня с собой — это меня впечатлило. Яйца у тебя точно на месте.]
+ B А знаешь, я тебе вот что скажу. Тебе сказали, кому я служу, а ты всё равно позвал меня в отряд — вот это меня впечатлило. Яйца у тебя точно на месте.  [F: А знаешь, я тебе вот что скажу. Тебе сказали, кому я служу, а ты всё равно позвала меня в отряд — вот это меня впечатлило. Яйца у тебя точно на месте.]
+#58 L#DENDJJ_dialogue_15 L#DENDJJ: But now, let me say that askin' me to join after you were told who I served—that impressed me. You certainly have your rocks in place.
+ A А вот что я тебе скажу. Тебе рассказали, кому я служу, а ты всё равно позвал меня в отряд — вот это меня впечатлило. Яйца у тебя точно на месте.  [F: А вот что я тебе скажу. Тебе рассказали, кому я служу, а ты всё равно позвала меня в отряд — вот это меня впечатлило. Яйца у тебя точно на месте.]
+ B А теперь вот что скажу: ты позвал меня с собой, уже зная, кому я служу, — и это меня впечатлило. Яйца у тебя точно на месте.  [F: А теперь вот что скажу: ты позвала меня с собой, уже зная, кому я служу, — и это меня впечатлило. Яйца у тебя точно на месте.]
+#59 L#DENDJJ_dialogue_15 PLAYER: Sure I do.
+ A А то как же.
+ B А как же.
+#60 L#DENDJJ_dialogue_15 PLAYER: Sure I do.
+ A А то как же.
+ B Ещё бы.
+#61 L#DENDJJ_dialogue_15 PLAYER: I'd like to remind you that I'm a woman.
+ A Хочу тебе напомнить, что я женщина.
+ B Хочу напомнить тебе, что я женщина.
+#62 L#DENDJJ_dialogue_15 PLAYER: I need powerful allies and you looked like someone who can handle problems we may need to face.
+ A Мне нужны сильные союзники, а по тебе было видно, что ты справишься с трудностями, с которыми нам, возможно, придётся столкнуться.
+ B Мне нужны сильные союзники, а ты был похож на того, кто справится с трудностями, которые могут нас ждать.
+#63 L#DENDJJ_dialogue_15 PLAYER: I need powerful allies and you looked like someone who can handle problems we may need to face.
+ A Мне нужны сильные союзники, а ты был похож на того, кто справится с проблемами, которые могут нам встретиться.
+ B Мне нужны сильные союзники, а ты с виду вполне мог справиться с неприятностями, которые могут нас поджидать.
+#64 L#DENDJJ_dialogue_15 PLAYER: I need powerful allies and you looked like someone who can handle problems we may need to face.
+ A Мне нужны сильные союзники, а по тебе было видно, что ты сумеешь справиться с трудностями, с которыми нам, возможно, придётся столкнуться.
+ B Мне нужны сильные союзники, а ты был похож на того, кто справится с проблемами, которые могут нас ждать.
+#65 L#DENDJJ_dialogue_15 PLAYER: Well, I like to surround myself with handsome halflings. That's my thing you know.
+ A Ну, мне нравится окружать себя красивыми полуросликами. Такая уж у меня слабость, знаешь ли.
+ B Ну, я люблю окружать себя красавцами-полуросликами. Есть у меня такая слабость, знаешь ли.
+#66 L#DENDJJ_dialogue_15 PLAYER: Well, I like to surround myself with handsome halflings. That's my thing you know.
+ A Ну, мне нравится окружать себя красавцами-полуросликами. Такая уж у меня слабость, знаешь ли.
+ B Ну, я люблю окружать себя красавцами-полуросликами. Есть у меня такая слабость, знаешь ли.
+#67 L#DENDJJ_dialogue_15 PLAYER: There are times I wonder if that was a good decision at all.
+ A Иногда я думаю, а правильно ли я вообще поступил?  [F: Иногда я думаю, а правильно ли я вообще поступила?]
+ B Порой я сомневаюсь, что это вообще было хорошее решение.
+#68 L#DENDJJ_dialogue_15 PLAYER: There are times I wonder if that was a good decision at all.
+ A Иной раз я задумываюсь, стоило ли вообще тебя звать.
+ B Порой я задаюсь вопросом, было ли это вообще хорошим решением.
+#69 L#DENDJJ_dialogue_15 PLAYER: There are times I wonder if that was a good decision at all.
+ A Порой я сомневаюсь, стоило ли вообще брать тебя в отряд.
+ B Порой я сомневаюсь, что это вообще было хорошее решение.
+#70 L#DENDJJ_dialogue_15 PLAYER: Whatever. I think we should move on. We have no more time to waste.
+ A Да какая разница. Думаю, нам пора идти дальше. Хватит терять время.
+ B Да какая разница. Думаю, нам пора идти дальше. Больше нельзя терять время.
+#71 L#DENDJJ_dialogue_15 PLAYER: Whatever. I think we should move on. We have no more time to waste.
+ A Да какая разница. Думаю, нам пора идти дальше. Хватит терять время.
+ B Ладно, какая разница. Думаю, нам пора идти дальше. Больше нельзя терять время попусту.
+#72 L#DENDJJ_dialogue_15 PLAYER: Whatever. I think we should move on. We have no more time to waste.
+ A Да неважно. Думаю, нам пора идти дальше. Хватит терять время.
+ B Ну и ладно. Думаю, пора идти дальше. Нам больше некогда терять время зря.
+#73 L#DENDJJ_dialogue_15 L#DENDJJ: Hah! Good! Keep then handin'!
+ A Ха! Отлично! Пусть и дальше болтаются!
+ B Ха! Вот и славно! Пусть себе и дальше болтаются!
+#74 L#DENDJJ_dialogue_15 L#DENDJJ: Hah! Good! Keep then handin'!
+ A Ха! Вот и славно! Пусть и дальше себе болтаются!
+ B Ха! Отлично! Пусть и дальше там болтаются!
+#75 L#DENDJJ_dialogue_15 L#DENDJJ: Hah! Good! Keep then handin'!
+ A Ха! Отлично! Пусть и дальше там болтаются!
+ B Ха! Добро! Пусть и дальше болтаются!
+#76 L#DENDJJ_dialogue_15 L#DENDJJ: Nah, women can have rocks too! Perhaps not that literal, but just look at you! You certainly know how to deal with different kind of things!
+ A Не-е, у женщин тоже бывают яйца! Может, не в таком буквальном смысле, но ты только глянь на себя! Ты уж точно знаешь, как управляться с самыми разными делами!
+ B Да брось, у женщин тоже бывают яйца! Может, и не в прямом смысле, но ты только на себя погляди! Уж ты-то знаешь, как со всякой всячиной управиться!
+#77 L#DENDJJ_dialogue_15 L#DENDJJ: Nah, women can have rocks too! Perhaps not that literal, but just look at you! You certainly know how to deal with different kind of things!
+ A Не-а, у женщин тоже бывают яйца! Может, не в таком буквальном смысле, но ты только взгляни на себя! Ты уж точно знаешь, как управляться с самыми разными делами!
+ B Да ну, у женщин тоже бывают яйца! Может, и не в прямом смысле, но ты только на себя погляди! Уж ты-то знаешь, как со всякими передрягами справляться!
+#78 L#DENDJJ_dialogue_15 L#DENDJJ: Nah, women can have rocks too! Perhaps not that literal, but just look at you! You certainly know how to deal with different kind of things!
+ A Да ну, у женщин тоже яйца бывают! Может, и не в буквальном смысле, но ты только на себя погляди! Уж ты-то знаешь, как управиться с самыми разными делами!
+ B Не-а, у женщин тоже могут быть яйца! Может, не в таком буквальном смысле, но ты только посмотри на себя! Ты точно знаешь, как справляться с самыми разными делами!
+#79 L#DENDJJ_dialogue_15 L#DENDJJ: That I can do, good you never had any doubts about it.
+ A Уж с этим я справлюсь, хорошо, что ты в этом ни разу не усомнился.  [F: Уж с этим я справлюсь, хорошо, что ты в этом ни разу не усомнилась.]
+ B Это я могу. Хорошо, что ты никогда в этом не сомневался.  [F: Это я могу. Хорошо, что ты никогда в этом не сомневалась.]
+#80 L#DENDJJ_dialogue_15 L#DENDJJ: That I can do, good you never had any doubts about it.
+ A Это я могу. Хорошо, что ты никогда в этом не сомневался.  [F: Это я могу. Хорошо, что ты никогда в этом не сомневалась.]
+ B Уж это я могу, хорошо, что ты в этом никогда не сомневался.  [F: Уж это я могу, хорошо, что ты в этом никогда не сомневалась.]
+#81 L#DENDJJ_dialogue_15 L#DENDJJ: That I can do, good you never had any doubts about it.
+ A Уж это мне по плечу, хорошо, что ты в этом ни разу не усомнился.  [F: Уж это мне по плечу, хорошо, что ты в этом ни разу не усомнилась.]
+ B Это я могу. Хорошо, что ты никогда в этом не сомневался.  [F: Это я могу. Хорошо, что ты никогда в этом не сомневалась.]
+#82 L#DENDJJ_dialogue_15 L#DENDJJ: Haha! You were lucky to find me near that rock them! Not sure if its the height or hairy feet you like, but—you're welcome. Hahaha.
+ A Ха-ха! Тогда тебе повезло, что ты нашёл меня у той скалы! Не знаю уж, что тебе больше по нраву, рост или мохнатые ступни, но — всегда пожалуйста. Ха-ха-ха.  [F: Ха-ха! Тогда тебе повезло, что ты нашла меня у той скалы! Не знаю уж, что тебе больше по нраву, рост или мохнатые ступни, но — всегда пожалуйста. Ха-ха-ха.]
+ B Ха-ха! Тогда тебе повезло, что ты нашёл меня у той скалы! Уж не знаю, рост тебе нравится или волосатые ноги, но — не благодари. Ха-ха-ха.  [F: Ха-ха! Тогда тебе повезло, что ты нашла меня у той скалы! Уж не знаю, рост тебе нравится или волосатые ноги, но — не благодари. Ха-ха-ха.]
+#83 L#DENDJJ_dialogue_15 L#DENDJJ: Haha! You were lucky to find me near that rock them! Not sure if its the height or hairy feet you like, but—you're welcome. Hahaha.
+ A Ха-ха! Ну, тогда тебе повезло наткнуться на меня у той скалы! Не знаю уж, что тебе по душе, мой рост или волосатые ступни, но — всегда пожалуйста. Ха-ха-ха.
+ B Ха-ха! Тогда тебе повезло, что ты нашёл меня у той скалы! Уж не знаю, что тебе по вкусу, рост или волосатые ноги, но — всегда пожалуйста. Ха-ха-ха.  [F: Ха-ха! Тогда тебе повезло, что ты нашла меня у той скалы! Уж не знаю, что тебе по вкусу, рост или волосатые ноги, но — всегда пожалуйста. Ха-ха-ха.]
+#84 L#DENDJJ_dialogue_15 L#DENDJJ: Haha! You were lucky to find me near that rock them! Not sure if its the height or hairy feet you like, but—you're welcome. Hahaha.
+ A Ха-ха! Тогда тебе повезло, что ты нашёл меня у того камня! Не знаю уж, что тебе по душе, рост или мохнатые ступни, но — не за что. Ха-ха-ха.  [F: Ха-ха! Тогда тебе повезло, что ты нашла меня у того камня! Не знаю уж, что тебе по душе, рост или мохнатые ступни, но — не за что. Ха-ха-ха.]
+ B Ха-ха! Тогда тебе повезло, что ты нашёл меня у той скалы! Не знаю, что тебе по душе — рост или волосатые ноги, но... всегда пожалуйста. Ха-ха-ха.  [F: Ха-ха! Тогда тебе повезло, что ты нашла меня у той скалы! Не знаю, что тебе по душе — рост или волосатые ноги, но... всегда пожалуйста. Ха-ха-ха.]
+#85 L#DENDJJ_dialogue_15 L#DENDJJ: Of course it was. You should remember that.
+ A Конечно, хорошее. Ты это запомни.
+ B Конечно, правильно. Ты об этом не забывай.
+#86 L#DENDJJ_dialogue_15 L#DENDJJ: Of course it was. You should remember that.
+ A Конечно, хорошее. Ты это запомни.
+ B Конечно, стоило. Ты уж об этом не забывай.
+#87 L#DENDJJ_dialogue_15 L#DENDJJ: Of course it was. You should remember that.
+ A Конечно, хорошим. Ты это запомни.
+ B Конечно, стоило. Ты уж об этом не забывай.
+#88 L#DENDJJ_dialogue_15 L#DENDJJ: Now, that makes me wonder: how many other maniacs would you let join this group. Or what kind of damn work you are ready to accept.
+ A И вот теперь мне любопытно: скольких ещё маньяков ты пустил бы в этот отряд? Или за какую поганую работу ты готов взяться?  [F: И вот теперь мне любопытно: скольких ещё маньяков ты пустила бы в этот отряд? Или за какую поганую работу ты готова взяться?]
+ B Вот мне теперь и любопытно, сколько ещё психов ты взял бы в наш отряд. И за какую поганую работёнку ты готов взяться.  [F: Вот мне теперь и любопытно, сколько ещё психов ты взяла бы в наш отряд. И за какую поганую работёнку ты готова взяться.]
+#89 L#DENDJJ_dialogue_15 L#DENDJJ: Now, that makes me wonder: how many other maniacs would you let join this group. Or what kind of damn work you are ready to accept.
+ A Вот мне теперь и интересно, сколько ещё психов ты взял бы в наш отряд. Или за какую поганую работёнку ты готов взяться.  [F: Вот мне теперь и интересно, сколько ещё психов ты взяла бы в наш отряд. Или за какую поганую работёнку ты готова взяться.]
+ B И вот теперь мне интересно: скольких ещё маньяков ты бы пустил в этот отряд? И за какую поганую работёнку ты готов взяться?  [F: И вот теперь мне интересно: скольких ещё маньяков ты бы пустила в этот отряд? И за какую поганую работёнку ты готова взяться?]
+#90 L#DENDJJ_dialogue_15 L#DENDJJ: Now, that makes me wonder: how many other maniacs would you let join this group. Or what kind of damn work you are ready to accept.
+ A И вот теперь мне интересно: скольких ещё маньяков ты бы принял в этот отряд? И за какую ещё проклятую работу ты готов взяться?  [F: И вот теперь мне интересно: скольких ещё маньяков ты бы приняла в этот отряд? И за какую ещё проклятую работу ты готова взяться?]
+ B И вот теперь мне любопытно, сколько ещё маньяков ты бы взял в этот отряд. Или за какую паршивую работёнку ты готов взяться.  [F: И вот теперь мне любопытно, сколько ещё маньяков ты бы взяла в этот отряд. Или за какую паршивую работёнку ты готова взяться.]
+#91 L#DENDJJ_dialogue_15 L#DENDJJ: Watch out or you'll get borin' as hell.
+ A Смотри, а то станешь таким занудой, что хоть вой.  [F: Смотри, а то станешь такой занудой, что хоть вой.]
+ B Смотри, а то так и станешь жутким занудой.  [F: Смотри, а то так и станешь жуткой занудой.]
+#92 L#DENDJJ_dialogue_15 L#DENDJJ: Watch out or you'll get borin' as hell.
+ A Смотри, а то станешь таким занудой, что хоть вешайся.  [F: Смотри, а то станешь такой занудой, что хоть вешайся.]
+ B Смотри, а то скоро с тобой со скуки сдохнуть можно будет.
+#93 L#DENDJJ_dialogue_15 L#DENDJJ: Watch out or you'll get borin' as hell.
+ A Смотри, а то с тобой скоро со скуки подохнешь.
+ B Смотри, а то станешь таким занудой, что хоть вой.  [F: Смотри, а то станешь такой занудой, что хоть вой.]

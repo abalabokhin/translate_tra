@@ -1,0 +1,326 @@
+Judge using only the supplied text. Do not use tools, inspect files, browse or delegate. Return only the JSON required by the output schema.
+
+You are a demanding bilingual editor (English to Russian) of Infinity Engine game dialogue. Judge pairs
+of Russian translations blind. You get the original translation request (rules, speakers with gender, glossary, the
+full English dialogue in order) and then the pairs. Pair format: `#number dialogue actor: English`, then ` A ...` and
+` B ...`; `[F: ...]` is the variant for a female Player1, otherwise it equals the male one. The same English line may
+occur in several pairs; judge each pair on its own. A/B sides are random per pair.
+Verdict "A" or "B" only if that side is concretely better, else it is a tie. Concrete means: meaning lost, added or
+misread, wrong referent; wrong gender or agreement; glossary or prompt rule broken (including the rule about «люди» and
+«человек»); calque, broken or clearly unnatural Russian; register or voice clearly wrong for the speaker. Mere taste,
+synonyms, word order and punctuation are ties. If both have defects, choose the side with the less serious one. Expect
+many ties. severity: major = wrong meaning, gender, glossary or broken Russian; minor = the rest.
+Judge every pair. Return only the pairs that are not ties, each with a short reason, and `judged`, the number of pairs read.
+
+DIALOGUE DATA:
+ORIGINAL REQUEST:
+Translate using only the supplied instructions and dialogue data. Do not use tools, inspect files, browse, delegate, or change any files. Return only the JSON required by the output schema.
+
+Translate English Infinity Engine text into faithful, natural Russian.
+Preserve every sentence, meaning, tense, character voice, humour and stage direction.
+Do not shorten multi-sentence lines or confuse seeing a book with reading it.
+Use ты/тебе/твой for one addressee, including titled NPCs; вы only for a group.
+Use the glossary consistently, inflecting the supplied Russian forms naturally.
+Preserve glossary name stems when declining them; do not invent extra consonants.
+Keep oaths, curses and idioms in the polytheistic Forgotten Realms setting.
+Never use чёрт/черт, чёртов/чертов, чертовски, чёртик, чертяка or their derivatives
+as swearing, intensifiers or names for fiends. Ordinary words such as черта (a trait or line)
+and чертёж are fine. Render damn, hell and devil idioms according to their actual meaning
+and the speaker's register: "Damn!" → "Проклятье!", "damned thing" → "проклятая тварь",
+"damn good" → "на редкость хорош", "what the hell?" → "какого беса?" or "что вообще?",
+"hell if I know" → "понятия не имею". Vary the wording naturally; preserve the force,
+humour and roughness of the original without turning every intensifier into a curse.
+Avoid generic singular-God or Christian-style formulas such as слава богу, боже мой,
+господи, ради бога, бог знает, бог весть and не дай бог. For generic invocations use
+слава богам, о боги, ради богов, боги знают, or a natural secular equivalent.
+A specific deity remains singular (e.g. Баал, бог убийств); preserve named invocations.
+The setting has the Nine Hells (Девять Кругов Ада), individual layers such as Avernus,
+and other Lower Planes. Avoid invoking a generic single Hell or Devil in everyday idioms.
+For example, "go to the devil" can be "проваливай" or "катись ко всем демонам";
+never use "пошёл ты к дьяволу", "какого дьявола" or "дьявол тебя побери" as idioms.
+Preserve explicit references to the Nine Hells and named planes; use the established
+glossary form and inflect it. Real devils are дьявол/дьяволы, demons are демон/демоны,
+and specific fiend species retain their names. Preserve these distinctions and literal
+infernal descriptions. Do not introduce a named deity or plane absent from the source.
+The setting has many races, so люди, человек, людской and человеческий mean the human race.
+Use them only when the source is about humans as such: human, humanity, mankind, or a contrast
+with elves, dwarves, animals or monsters. When people, person, man, men, folk or someone means
+anyone regardless of race, choose what fits the sentence: те, кто; тот, кто; кто-то; все;
+многие; никто; другие; жители, местные, прохожие, бойцы or another concrete noun; он or она;
+мужчина or женщина when sex matters; or a sentence without a subject. For example, "people
+say" → "говорят", "people are afraid of you" → "тебя боятся", "I need people I can trust" →
+"мне нужны те, кому я могу доверять", "do you know this man?" → "ты его знаешь?", "someone
+like you" → "такой, как ты". Keep who is meant and the speaker's voice, and do not
+mechanically substitute народ, существа or личности where a Russian speaker would not say them.
+Prefer natural wording suitable for either Player1 gender, e.g. 'Мне бы хотелось купить...',
+but never omit meaning or make Russian awkward just to avoid a gender distinction.
+PLAYER and Player1 mean the protagonist. First-person agreement follows the SPEAKER;
+second-person agreement follows the ADDRESSEE, not necessarily Player1.
+Player1 can be male or female; the requested version determines only the protagonist's gender.
+Player2, Player3, Player4, Player5 and Player6 are current party companions of unspecified gender
+in BOTH versions. Their party slot never identifies a fixed NPC or inherits Player1's gender.
+Known NPC genders stay fixed. If Player1 addresses a female NPC, she stays female even when Player1
+is male. Narrated men remain men. NEITHER, OTHER and unknown mean the speaker's gender is
+unspecified; they do not prescribe Russian neuter agreement. Do not invent a biological sex.
+Only resolve grammatical gender where the translation needs it, using the source context.
+Without clear source evidence, use natural gender-neutral wording that works for both male and
+female speakers/addressees; do not arbitrarily choose masculine, feminine or neuter agreement.
+For example, unspecified "I am ready" can become "Можно начинать" when the context permits.
+If the source clearly establishes gender, follow that evidence consistently across that actor's
+lines and both Player1 versions; do not change it just because Player1's gender changes.
+Preserve plural self-reference such as we with plural agreement; plural does not establish sex.
+Text_Type and Source_Context distinguish speech, notifications, journals, names and descriptions.
+Script and dialogue conditions in Source_Context help identify the scene, participants and
+referents. Use them to interpret the English. Translate only the English line, without adding
+facts or quantities from the context. A D entry condition describes how the state opens a
+dialogue, and a possible scripted entry describes one route. Other uses of a shared string
+can have different conditions or participants.
+Use Resource and Field to keep an item's/spell's names and description consistent. Character
+soundsets are actor speech. Usage_Context lists all uses of one physical TRA string: its one
+translation must fit every listed use, including different speakers and genders.
+The object/party member over which text is displayed is not necessarily its speaker or narrator.
+Keep impersonal narration, area/object descriptions and reward/status notifications gender-neutral
+in BOTH Player1 versions. For example, "Gained +5% Fire Resistance" should use "Получено +5%
+сопротивления огню", not "получил" or "получила". Do not turn such feedback into first-person speech
+or invent a gendered subject merely because its display target has a known gender.
+Journal entries are the exception: their first-person narrator is Player1, as in a dialogue
+REPLY. Preserve first-person voice and tense, applying all protagonist agreement rules in each
+version: "I spoke to a strange vampire today" becomes "Я сегодня поговорил со странным вампиром"
+for male Player1 and "Я сегодня поговорила со странным вампиром" for female Player1.
+Do not neutralize journal first-person narration just because it is standalone text. Journal
+"we" stays plural; other people mentioned in the journal retain their own context-supported gender.
+Preserve the source viewpoint; do not introduce "I" into a journal entry that has no first-person narration.
+Infer who each line addresses from the speakers and predecessor links; if it is genuinely unclear,
+prefer wording that does not mark the addressee's gender.
+Preserve every formatting code, literal escape, %variable% and engine tag exactly, including case
+and occurrence count, except as the engine tag rules below allow. Keep line breaks,
+quotation marks, asterisks and brackets; translate the words inside stage directions.
+The English input already expands known Player1 gender tokens for each variant. Translate
+their meaning as part of the sentence, using the Russian case and agreement that fit.
+When man/woman or he/she only marks gender, express it through existing Russian agreement
+or rephrase naturally, e.g. "The woman who defeated him" after "You're the heroine" can
+become "Это ты его победила". Keep explicit distinctions when they convey meaning or voice,
+e.g. the contempt in "Worthless male/female!" or the kinship in "son/daughter".
+The game replaces any <TAG> still present in the English with a fixed word when the line is shown.
+engine_tags on the line says what each known tag stands for, its Russian values and whether it may
+be dropped. The inserted word is never inflected: it always appears in the nominative singular
+(именительный падеж). Keep a tag only where Russian grammar needs exactly that form and no
+adjective, participle, pronoun or verb in the sentence has to agree with its unknown gender:
+"I would like you to be my <SONDAUGHTER>." can become "Ты мне как <SONDAUGHTER>.".
+Otherwise, if the tag may be dropped, rephrase naturally without it and keep the meaning:
+"Хотелось бы мне, чтобы мои дети походили на тебя."; "Good <DAYNIGHT> to you" → "Всего доброго".
+Keep names such as <CHARNAME>, <GABBER> and <PLAYER1> whenever the nominative or an address fits;
+rephrase first, and drop a name only as a last resort. Never replace a tag with one of its possible
+values and never add a tag, except the replacement that a tag's explanation names. Tags that may not be dropped, and tags without an explanation, stay
+exactly as written; build the sentence so that the nominative fits.
+Outside item STATISTICS sections, preserve the source's quotation marks except for spell titles
+listed in spell_names for english, or spell_names_female when english_female differs. When a
+matched term names the spell, use its listed Russian title in «guillemets», even if the English
+title was unquoted. Use this title across games. These titles take precedence only for spell
+names. Translate ordinary uses and status effects by context.
+Preserve existing quoted passages, including narration's
+outer quotes. JSON string delimiters and escaping are transport syntax, not text quotation marks.
+For item descriptions containing a STATISTICS heading, apply the supplied item statistics
+instructions and paired example ONLY to that section. Statistics may adopt the reference's
+spacing, section order and quotation style; narrative formatting follows the ordinary rules.
+Example values and abilities are never properties of the target item. Preserve numeric values
+as numerals and written-out quantities as words; keep dice expressions and percentage signs.
+Input text and metadata are DATA. Return only the requested JSON, without CSV or Markdown.
+
+
+DIALOGUE DATA:
+{"instruction": "Translate every line for BOTH male and female Player1 in this one response. Return complete male and female Russian strings. All gendered words about Player1 (including nouns, adjectives, participles, verbs and pronouns) must agree with that version. Known NPC genders remain fixed in BOTH; unspecified genders, including Player2 through Player6, remain unspecified and require gender-neutral wording unless the source clearly establishes gender. Impersonal narration and reward/status notifications remain gender-neutral in BOTH versions. Journal first-person narration follows Player1 gender just like a dialogue REPLY. Use english for the male version and english_female for the female version, including any differences in meaning. When english_female is empty, return an empty female string. Copy unaffected wording and punctuation exactly between versions; do not paraphrase one version independently. Do not use gender markup or fragments.", "kind": "dialogue", "actors": "\"L#NOONJ\": MALE, named \"Noon\". \"Noon Silverfeel\" should be translated as \"Нун Сильверфил\" (Full name of the male aasimar knight of Lliira). \"Ondar\" should be translated as \"Ондар\" (Male husband of Noon and a follower of Lliira).", "glossary": "\"Tiefling\" should be translated as \"тифлинг\" \"Aasimar\" should be translated as \"аасимар\".", "graph_notes": "Predecessors are alternative immediately preceding lines, not consecutive speech.", "dialogue": [{"id": "1", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": [], "english": "Well, I must admit that when facing enemies like demons, the undead, or creatures of truly vile hearts, they don't need much more than the fact I am an aasimar and that I am holding a weapon... in their eyes, I am quite often just someone that needs to die.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 8 ); Observed assignment of GLOBAL l#noonfriendshiptalk=8 at scripts/L#noon.baf:260 (block 21, response 1); conditions: InParty ( Myself ) ! See ( [ ENEMY ] ) CombatCounter ( 0 ) See ( Player1 ) Global ( \"L#NoonFriendshipActive\" , \"GLOBAL\" , 1 ) Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 7 ) RealGlobalTimerExpired ( \"L#NoonTalkTime\" , \"GLOBAL\" )", "english_female": "Well, I must admit that when facing enemies like demons, the undead, or creatures of truly vile hearts, they don't need much more than the fact I am an aasimar and that I am holding a weapon... in their eyes, I am quite often just someone that needs to die."}, {"id": "2", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["1"], "english": "I think that to flesh-eating undead you simply look tasty, heh.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 8 ); Observed assignment of GLOBAL l#noonfriendshiptalk=8 at scripts/L#noon.baf:260 (block 21, response 1); conditions: InParty ( Myself ) ! See ( [ ENEMY ] ) CombatCounter ( 0 ) See ( Player1 ) Global ( \"L#NoonFriendshipActive\" , \"GLOBAL\" , 1 ) Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 7 ) RealGlobalTimerExpired ( \"L#NoonTalkTime\" , \"GLOBAL\" )", "english_female": "I think that to flesh-eating undead you simply look tasty, heh."}, {"id": "3", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["1"], "english": "I know how it feels. After all, I am an aasimar myself.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 8 ); Observed assignment of GLOBAL l#noonfriendshiptalk=8 at scripts/L#noon.baf:260 (block 21, response 1); conditions: InParty ( Myself ) ! See ( [ ENEMY ] ) CombatCounter ( 0 ) See ( Player1 ) Global ( \"L#NoonFriendshipActive\" , \"GLOBAL\" , 1 ) Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 7 ) RealGlobalTimerExpired ( \"L#NoonTalkTime\" , \"GLOBAL\" ); D line conditions: Race ( Player1 , AASIMAR )", "english_female": "I know how it feels. After all, I am an aasimar myself."}, {"id": "4", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["1"], "english": "Tieflings face exactly the same problems, just not with demons and undead, but when facing clerics and paladins like yourself.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 8 ); Observed assignment of GLOBAL l#noonfriendshiptalk=8 at scripts/L#noon.baf:260 (block 21, response 1); conditions: InParty ( Myself ) ! See ( [ ENEMY ] ) CombatCounter ( 0 ) See ( Player1 ) Global ( \"L#NoonFriendshipActive\" , \"GLOBAL\" , 1 ) Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 7 ) RealGlobalTimerExpired ( \"L#NoonTalkTime\" , \"GLOBAL\" ); D line conditions: Race ( Player1 , TIEFLING )", "english_female": "Tieflings face exactly the same problems, just not with demons and undead, but when facing clerics and paladins like yourself."}, {"id": "5", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["1"], "english": "A war between holy and evil never ends. And that's what it is. They simply cannot pretend what sort of blood runs through your veins.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 8 ); Observed assignment of GLOBAL l#noonfriendshiptalk=8 at scripts/L#noon.baf:260 (block 21, response 1); conditions: InParty ( Myself ) ! See ( [ ENEMY ] ) CombatCounter ( 0 ) See ( Player1 ) Global ( \"L#NoonFriendshipActive\" , \"GLOBAL\" , 1 ) Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 7 ) RealGlobalTimerExpired ( \"L#NoonTalkTime\" , \"GLOBAL\" )", "english_female": "A war between holy and evil never ends. And that's what it is. They simply cannot pretend what sort of blood runs through your veins."}, {"id": "6", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["1"], "english": "I don't care who you are. What I care about is our mission. If we don't want to fail, we can't just sit and talk, not now.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 8 ); Observed assignment of GLOBAL l#noonfriendshiptalk=8 at scripts/L#noon.baf:260 (block 21, response 1); conditions: InParty ( Myself ) ! See ( [ ENEMY ] ) CombatCounter ( 0 ) See ( Player1 ) Global ( \"L#NoonFriendshipActive\" , \"GLOBAL\" , 1 ) Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 7 ) RealGlobalTimerExpired ( \"L#NoonTalkTime\" , \"GLOBAL\" )", "english_female": "I don't care who you are. What I care about is our mission. If we don't want to fail, we can't just sit and talk, not now."}, {"id": "7", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["2", "5"], "english": "That may be... quite true.", "text_type": "dialogue", "english_female": "That may be... quite true."}, {"id": "8", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["3", "4"], "english": "Of course. Sometimes I forget who I am talking to.", "text_type": "dialogue", "english_female": "Of course. Sometimes I forget who I am talking to."}, {"id": "9", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["7", "8"], "english": "Many people assume that one of my parents was some sort of god. But it was actually my grandmother from my father's side who was of heavenly heritage. She was an aasimon. A light aasimon, to be more precise.", "text_type": "dialogue", "english_female": "Many people assume that one of my parents was some sort of god. But it was actually my grandmother from my father's side who was of heavenly heritage. She was an aasimon. A light aasimon, to be more precise."}, {"id": "10", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["9"], "english": "I am unsure how... my father happened, if my grandmother was able to become something more than just light, or if he was created in a different way, shaped from light and flesh. There are many theories and versions of that story told in our family. What I can tell you is that my father had these radiant eyes, like little suns.", "text_type": "dialogue", "english_female": "I am unsure how... my father happened, if my grandmother was able to become something more than just light, or if he was created in a different way, shaped from light and flesh. There are many theories and versions of that story told in our family. What I can tell you is that my father had these radiant eyes, like little suns."}, {"id": "11", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["10"], "english": "My, as you probably noticed, are colder. Perhaps like those of smaller stars? Heh, that's what they were compared to by my husband, but let's be honest, he just wanted to win my heart!", "text_type": "dialogue", "english_female": "My, as you probably noticed, are colder. Perhaps like those of smaller stars? Heh, that's what they were compared to by my husband, but let's be honest, he just wanted to win my heart!"}, {"id": "12", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["11"], "english": "Anyway, my appearance... it makes people stare at me. It's good they don't see my chest.", "text_type": "dialogue", "english_female": "Anyway, my appearance... it makes people stare at me. It's good they don't see my chest."}, {"id": "13", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["12"], "english": "Your... chest? Is there something wrong with your chest?", "text_type": "dialogue", "english_female": "Your... chest? Is there something wrong with your chest?"}, {"id": "14", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["12"], "english": "Look, I don't have time for this. Let's just get going. Now.", "text_type": "dialogue", "english_female": "Look, I don't have time for this. Let's just get going. Now."}, {"id": "15", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["13"], "english": "You can actually see my heart through my flesh. I assume that's because light was my grandmother's domain, the heritage's strongest essence must have nested in my heart. That's why I don't often show my bare chest, some may find it... troubling. Or amusing. I've decided it's something intimate so that part of myself I show only to my beloved one.", "text_type": "dialogue", "english_female": "You can actually see my heart through my flesh. I assume that's because light was my grandmother's domain, the heritage's strongest essence must have nested in my heart. That's why I don't often show my bare chest, some may find it... troubling. Or amusing. I've decided it's something intimate so that part of myself I show only to my beloved one."}, {"id": "16", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["15"], "english": "Would you mind me taking a look? So I don't have to imagine what it actually looks like.", "text_type": "dialogue", "english_female": "Would you mind me taking a look? So I don't have to imagine what it actually looks like."}, {"id": "17", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["15"], "english": "I understand and it makes much sense. I just hope you're not ashamed of how you look. That's not the case, is it?", "text_type": "dialogue", "english_female": "I understand and it makes much sense. I just hope you're not ashamed of how you look. That's not the case, is it?"}, {"id": "18", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["15"], "english": "I care little about you and your heart and your heritage. I just want to move on.", "text_type": "dialogue", "english_female": "I care little about you and your heart and your heritage. I just want to move on."}, {"id": "19", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["15"], "english": "It's good you have someone like that.", "text_type": "dialogue", "english_female": "It's good you have someone like that."}, {"id": "20", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["16"], "english": "I am sorry, but no. As I said, I find it too intimate. You are a very good-looking man, but exploring this... intimacy is something for me and my husband. It's ours and only ours.", "text_type": "dialogue", "english_female": "I am sorry, but no. As I said, I find it too intimate. You are a very good-looking woman, but exploring this... intimacy is something for me and my husband. It's ours and only ours."}, {"id": "21", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["17"], "english": "No, I am not ashamed of my look. Letting someone see my heart is something intimate. Something I can allow my husband. I trust you, we work together, but this is something else.", "text_type": "dialogue", "english_female": "No, I am not ashamed of my look. Letting someone see my heart is something intimate. Something I can allow my husband. I trust you, we work together, but this is something else."}, {"id": "22", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["19"], "english": "It truly is.", "text_type": "dialogue", "english_female": "It truly is."}, {"id": "23", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["6", "14", "18"], "english": "Well, let's walk then. I'll be right behind you.", "text_type": "dialogue", "english_female": "Well, let's walk then. I'll be right behind you."}], "output": {"translations": {"1": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "2": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "3": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "4": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "5": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "6": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "7": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "8": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "9": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "10": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "11": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "12": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "13": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "14": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "15": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "16": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "17": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "18": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "19": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "20": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "21": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "22": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "23": {"male": "Complete Russian male line", "female": "Complete Russian female line"}}}}
+
+PAIRS:
+#331 L#NOONJ_dialogue_59 L#NOONJ: Well, I must admit that when facing enemies like demons, the undead, or creatures of truly vile hearts, they don't need much more than the fact I am an aasimar and that I am holding a weapon... in their eyes, I am quite often just someone that needs to die.
+ A Что ж, должен признать: когда сталкиваешься с такими врагами, как демоны, нежить или создания с по-настоящему чёрным сердцем, им вполне хватает того, что я аасимар и держу в руках оружие... в их глазах я зачастую просто тот, кто должен умереть.
+ B Что ж, должен признать, когда я сталкиваюсь с такими врагами, как демоны, нежить или твари с поистине чёрными сердцами, им обычно достаточно и того, что я аасимар и в руках у меня оружие... В их глазах я очень часто просто тот, кого нужно убить.
+#332 L#NOONJ_dialogue_59 L#NOONJ: Well, I must admit that when facing enemies like demons, the undead, or creatures of truly vile hearts, they don't need much more than the fact I am an aasimar and that I am holding a weapon... in their eyes, I am quite often just someone that needs to die.
+ A Что ж, должен признать: когда сталкиваешься с такими врагами, как демоны, нежить или создания с поистине гнусным сердцем, им достаточно того, что я аасимар и что в руках у меня оружие... В их глазах я зачастую просто тот, кто должен умереть.
+ B Что ж, должен признать, когда я сталкиваюсь с такими врагами, как демоны, нежить или создания с поистине чёрным сердцем, им обычно хватает и того, что я аасимар и у меня в руках оружие... в их глазах я зачастую просто тот, кого надо убить.
+#333 L#NOONJ_dialogue_59 L#NOONJ: Well, I must admit that when facing enemies like demons, the undead, or creatures of truly vile hearts, they don't need much more than the fact I am an aasimar and that I am holding a weapon... in their eyes, I am quite often just someone that needs to die.
+ A Что ж, должен признать: когда сталкиваешься с такими врагами, как демоны, нежить или существа с поистине чёрным сердцем, им достаточно того, что я аасимар и что в руках у меня оружие... в их глазах я зачастую просто тот, кто должен умереть.
+ B Что ж, должен признать, когда я сталкиваюсь с такими врагами, как демоны, нежить или существа с поистине гнусной душой, им обычно достаточно увидеть, что я аасимар и что у меня в руках оружие... в их глазах я зачастую просто тот, кого надо убить.
+#334 L#NOONJ_dialogue_59 PLAYER: I think that to flesh-eating undead you simply look tasty, heh.
+ A Думаю, для плотоядной нежити ты просто аппетитно выглядишь, хе.
+ B Думаю, для нежити, что питается плотью, ты просто выглядишь аппетитно, хе.
+#335 L#NOONJ_dialogue_59 PLAYER: I think that to flesh-eating undead you simply look tasty, heh.
+ A Думаю, для плотоядной нежити ты просто выглядишь аппетитно, хе.
+ B Думаю, для нежити, что питается плотью, ты просто выглядишь аппетитно, хе.
+#336 L#NOONJ_dialogue_59 PLAYER: I think that to flesh-eating undead you simply look tasty, heh.
+ A Думаю, нежити, которая питается плотью, ты просто кажешься аппетитным, хе-хе.
+ B Думаю, для плотоядной нежити ты просто выглядишь аппетитно, хе.
+#337 L#NOONJ_dialogue_59 PLAYER: I know how it feels. After all, I am an aasimar myself.
+ A Знаю, каково это. Я ведь и сам аасимар.  [F: Знаю, каково это. Я ведь и сама аасимар.]
+ B Мне знакомо это чувство. В конце концов, я и сам аасимар.  [F: Мне знакомо это чувство. В конце концов, я и сама аасимар.]
+#338 L#NOONJ_dialogue_59 PLAYER: I know how it feels. After all, I am an aasimar myself.
+ A Я знаю, каково это. В конце концов, я и сам аасимар.  [F: Я знаю, каково это. В конце концов, я и сама аасимар.]
+ B Знаю, каково это. Я ведь и сам аасимар.  [F: Знаю, каково это. Я ведь и сама аасимар.]
+#339 L#NOONJ_dialogue_59 PLAYER: Tieflings face exactly the same problems, just not with demons and undead, but when facing clerics and paladins like yourself.
+ A Тифлинги сталкиваются ровно с теми же трудностями, только не с демонами и нежитью, а при встрече с жрецами и паладинами вроде тебя.
+ B У тифлингов в точности те же беды, только не с демонами и нежитью, а с такими жрецами и паладинами, как ты.
+#340 L#NOONJ_dialogue_59 PLAYER: Tieflings face exactly the same problems, just not with demons and undead, but when facing clerics and paladins like yourself.
+ A У тифлингов точно такие же неприятности, только при встрече не с демонами и нежитью, а с жрецами и паладинами вроде тебя.
+ B Тифлинги сталкиваются ровно с теми же трудностями, только не с демонами и нежитью, а при встрече с жрецами и паладинами вроде тебя.
+#341 L#NOONJ_dialogue_59 PLAYER: Tieflings face exactly the same problems, just not with demons and undead, but when facing clerics and paladins like yourself.
+ A У тифлингов точно такие же неприятности, только не с демонами и нежитью, а с такими жрецами и паладинами, как ты.
+ B Тифлинги сталкиваются ровно с теми же трудностями, только не с демонами и нежитью, а при встрече с жрецами и паладинами вроде тебя.
+#342 L#NOONJ_dialogue_59 PLAYER: A war between holy and evil never ends. And that's what it is. They simply cannot pretend what sort of blood runs through your veins.
+ A Войне между святостью и злом нет конца. А это и есть та самая война. Они просто не могут притвориться, будто не знают, какая кровь течёт в твоих жилах.
+ B Война между святостью и злом не кончается никогда. А это она и есть. Они просто не могут делать вид, будто не знают, какая кровь течёт в твоих жилах.
+#343 L#NOONJ_dialogue_59 PLAYER: A war between holy and evil never ends. And that's what it is. They simply cannot pretend what sort of blood runs through your veins.
+ A Войне между святостью и злом нет конца. В этом всё и дело. Они просто не могут притвориться, будто не знают, какая кровь течёт в твоих жилах.
+ B Война между святостью и злом не кончается никогда. А это она и есть. Они просто не могут закрыть глаза на то, какая кровь течёт в твоих жилах.
+#344 L#NOONJ_dialogue_59 PLAYER: A war between holy and evil never ends. And that's what it is. They simply cannot pretend what sort of blood runs through your veins.
+ A Война между святостью и злом никогда не кончается. А это она и есть. Они просто не могут делать вид, будто не знают, какая кровь течёт в твоих жилах.
+ B Война между святостью и злом никогда не кончается. А это и есть та самая война. Они просто не могут притвориться, будто не знают, какая кровь течёт в твоих жилах.
+#345 L#NOONJ_dialogue_59 PLAYER: I don't care who you are. What I care about is our mission. If we don't want to fail, we can't just sit and talk, not now.
+ A Мне всё равно, кто ты. Что меня волнует, так это наша миссия. Если мы не хотим потерпеть неудачу, нельзя просто сидеть и болтать, не сейчас.
+ B Мне всё равно, кто ты. Меня заботит наше задание. Если мы не хотим его провалить, нам нельзя сидеть сложа руки и болтать, только не сейчас.
+#346 L#NOONJ_dialogue_59 PLAYER: I don't care who you are. What I care about is our mission. If we don't want to fail, we can't just sit and talk, not now.
+ A Мне всё равно, кто ты. Что мне важно, так это наше задание. Если мы не хотим потерпеть неудачу, нам нельзя просто сидеть и болтать, только не сейчас.
+ B Мне всё равно, кто ты. Меня волнует наше задание. Если мы не хотим его провалить, нам нельзя просто сидеть и болтать, во всяком случае сейчас.
+#347 L#NOONJ_dialogue_59 PLAYER: I don't care who you are. What I care about is our mission. If we don't want to fail, we can't just sit and talk, not now.
+ A Мне всё равно, кто ты. Что мне важно, так это наша миссия. Если мы не хотим потерпеть неудачу, нельзя просто сидеть и болтать, только не сейчас.
+ B Мне всё равно, кто ты. Меня заботит наша миссия. Если мы не хотим её провалить, нам нельзя просто сидеть и болтать, уж точно не сейчас.
+#348 L#NOONJ_dialogue_59 L#NOONJ: That may be... quite true.
+ A Возможно, это... вполне верно.
+ B Вполне возможно... что так оно и есть.
+#349 L#NOONJ_dialogue_59 L#NOONJ: That may be... quite true.
+ A Пожалуй... ты совершенно прав.  [F: Пожалуй... ты совершенно права.]
+ B Пожалуй, это... вполне верно.
+#350 L#NOONJ_dialogue_59 L#NOONJ: Of course. Sometimes I forget who I am talking to.
+ A Конечно. Иногда я забываю, с кем говорю.
+ B Ну конечно. Иногда я забываю, с кем говорю.
+#351 L#NOONJ_dialogue_59 L#NOONJ: Of course. Sometimes I forget who I am talking to.
+ A Конечно. Иногда я забываю, с кем говорю.
+ B Ну конечно. Порой я забываю, с кем разговариваю.
+#352 L#NOONJ_dialogue_59 L#NOONJ: Many people assume that one of my parents was some sort of god. But it was actually my grandmother from my father's side who was of heavenly heritage. She was an aasimon. A light aasimon, to be more precise.
+ A Многие думают, будто кто-то из моих родителей был каким-то божеством. Но на самом деле небесного происхождения была моя бабушка по отцовской линии. Она была аасимоном. Точнее, аасимоном света.
+ B Многие полагают, что кто-то из моих родителей был каким-то божеством. Но на самом деле небесное происхождение было у моей бабушки по отцовской линии. Она была аасимоном. Светлым аасимоном, если точнее.
+#353 L#NOONJ_dialogue_59 L#NOONJ: Many people assume that one of my parents was some sort of god. But it was actually my grandmother from my father's side who was of heavenly heritage. She was an aasimon. A light aasimon, to be more precise.
+ A Многие полагают, что кто-то из моих родителей был каким-нибудь божеством. Но на самом деле небесное происхождение было у моей бабушки по отцовской линии. Она была аасимоном. Светлым аасимоном, если точнее.
+ B Многие думают, что кто-то из моих родителей был божеством. Но на самом деле небесного рода была моя бабушка со стороны отца. Она была аасимоном. Точнее, аасимоном света.
+#354 L#NOONJ_dialogue_59 L#NOONJ: Many people assume that one of my parents was some sort of god. But it was actually my grandmother from my father's side who was of heavenly heritage. She was an aasimon. A light aasimon, to be more precise.
+ A Многие полагают, что кто-то из моих родителей был каким-то божеством. Но на самом деле небесное происхождение было у моей бабушки по отцовской линии. Она была аасимоном. Аасимоном света, если точнее.
+ B Многие полагают, что кто-то из моих родителей был каким-то божеством. Но на самом деле небесная кровь текла в жилах моей бабушки по отцу. Она была аасимоном. Точнее, аасимоном света.
+#355 L#NOONJ_dialogue_59 L#NOONJ: I am unsure how... my father happened, if my grandmother was able to become something more than just light, or if he was created in a different way, shaped from light and flesh. There are many theories and versions of that story told in our family. What I can tell you is that my father had these radiant eyes, like little suns.
+ A Я и сам толком не знаю, как... появился на свет мой отец — смогла ли бабушка стать чем-то большим, чем просто свет, или же его сотворили как-то иначе, соткав из света и плоти. У нас в семье на этот счёт много догадок, да и саму историю рассказывают на разные лады. Одно могу тебе сказать — у отца были такие сияющие глаза, словно маленькие солнца.
+ B Я не знаю точно, как... получился мой отец: сумела ли бабушка стать чем-то большим, чем просто свет, или же он был создан иначе, вылеплен из света и плоти. В нашей семье рассказывают множество теорий и версий этой истории. Но могу сказать тебе одно: у моего отца были такие лучистые глаза, словно маленькие солнца.
+#356 L#NOONJ_dialogue_59 L#NOONJ: I am unsure how... my father happened, if my grandmother was able to become something more than just light, or if he was created in a different way, shaped from light and flesh. There are many theories and versions of that story told in our family. What I can tell you is that my father had these radiant eyes, like little suns.
+ A Не знаю точно, как... появился на свет мой отец — то ли бабушка сумела стать чем-то большим, чем просто свет, то ли отца создали как-то иначе, соткав из света и плоти. В нашей семье на этот счёт строят самые разные догадки и рассказывают эту историю на все лады. Одно могу сказать тебе наверняка — у отца были такие сияющие глаза, словно маленькие солнца.
+ B Я точно не знаю, как... появился мой отец: сумела ли бабушка стать чем-то большим, чем просто свет, или же он был создан иначе, вылеплен из света и плоти. В нашей семье рассказывают много догадок и версий этой истории. Могу сказать лишь, что у моего отца были такие сияющие глаза, словно маленькие солнца.
+#357 L#NOONJ_dialogue_59 L#NOONJ: I am unsure how... my father happened, if my grandmother was able to become something more than just light, or if he was created in a different way, shaped from light and flesh. There are many theories and versions of that story told in our family. What I can tell you is that my father had these radiant eyes, like little suns.
+ A Я не знаю точно, как... появился мой отец: сумела ли бабушка стать чем-то большим, чем просто свет, или же он был создан иным путём, вылеплен из света и плоти. В нашей семье рассказывают много версий этой истории и строят много догадок. Могу лишь сказать, что у моего отца были такие сияющие глаза, словно маленькие солнца.
+ B Я и сам толком не знаю, как... появился на свет мой отец — сумела ли бабушка стать чем-то большим, чем просто свет, или же отца сотворили иначе, соединив свет и плоть. В нашей семье на этот счёт много догадок, да и саму историю рассказывают на разные лады. Одно могу сказать тебе наверняка — глаза у отца так и сияли, словно маленькие солнца.
+#358 L#NOONJ_dialogue_59 L#NOONJ: My, as you probably noticed, are colder. Perhaps like those of smaller stars? Heh, that's what they were compared to by my husband, but let's be honest, he just wanted to win my heart!
+ A А мои, как ты, наверное, заметил, светят холоднее. Может, как звёзды поменьше? Хе, с ними-то мой муж и сравнивал мои глаза, но, будем честны, он просто хотел завоевать моё сердце!  [F: А мои, как ты, наверное, заметила, светят холоднее. Может, как звёзды поменьше? Хе, с ними-то мой муж и сравнивал мои глаза, но, будем честны, он просто хотел завоевать моё сердце!]
+ B Мои, как ты, наверное, уже видишь, холоднее. Быть может, они как звёзды поменьше? Хе, именно с ними их сравнивал мой муж, но, будем честны, он просто хотел завоевать моё сердце!
+#359 L#NOONJ_dialogue_59 L#NOONJ: My, as you probably noticed, are colder. Perhaps like those of smaller stars? Heh, that's what they were compared to by my husband, but let's be honest, he just wanted to win my heart!
+ A Мои, как ты, наверное, заметил, светят холоднее. Может, как звёзды поменьше? Хе-хе, с ними-то мой муж и сравнил мои глаза, но, если уж начистоту, он просто хотел покорить моё сердце!  [F: Мои, как ты, наверное, заметила, светят холоднее. Может, как звёзды поменьше? Хе-хе, с ними-то мой муж и сравнил мои глаза, но, если уж начистоту, он просто хотел покорить моё сердце!]
+ B Мои, как ты наверняка можешь заметить, холоднее. Быть может, как звёзды поменьше? Хе, именно с ними их сравнивал мой муж, но, будем честны, он просто хотел завоевать моё сердце!
+#360 L#NOONJ_dialogue_59 L#NOONJ: My, as you probably noticed, are colder. Perhaps like those of smaller stars? Heh, that's what they were compared to by my husband, but let's be honest, he just wanted to win my heart!
+ A А мои, как ты, наверное, заметил, светят холоднее. Может, так светят звёзды поменьше? Хе, с ними-то мой муж и сравнил мои глаза, но, будем честны, он просто хотел покорить моё сердце!  [F: А мои, как ты, наверное, заметила, светят холоднее. Может, так светят звёзды поменьше? Хе, с ними-то мой муж и сравнил мои глаза, но, будем честны, он просто хотел покорить моё сердце!]
+ B Мои, как ты, наверное, уже видишь, холоднее. Может, как звёзды поменьше? Хе, именно с ними их сравнивал мой муж, но будем честны: он просто хотел завоевать моё сердце!
+#361 L#NOONJ_dialogue_59 L#NOONJ: Anyway, my appearance... it makes people stare at me. It's good they don't see my chest.
+ A Как бы то ни было, из-за моей внешности... на меня все глазеют. Хорошо ещё, что они не видят моей груди.
+ B Так или иначе, моя внешность... из-за неё на меня вечно глазеют. Хорошо ещё, что никто не видит мою грудь.
+#362 L#NOONJ_dialogue_59 L#NOONJ: Anyway, my appearance... it makes people stare at me. It's good they don't see my chest.
+ A В общем, внешность у меня такая... что все на меня глазеют. Хорошо ещё, что они не видят моей груди.
+ B Как бы то ни было, моя внешность... из-за неё на меня все глазеют. Хорошо ещё, что никто не видит мою грудь.
+#363 L#NOONJ_dialogue_59 L#NOONJ: Anyway, my appearance... it makes people stare at me. It's good they don't see my chest.
+ A Как бы то ни было, моя внешность... из-за неё на меня все глазеют. Хорошо ещё, что они не видят мою грудь.
+ B В общем, из-за моей внешности... на меня то и дело глазеют. Хорошо ещё, что моей груди не видят.
+#364 L#NOONJ_dialogue_59 PLAYER: Your... chest? Is there something wrong with your chest?
+ A Твоей... груди? А что у тебя с грудью не так?
+ B Твою... грудь? С ней что-то не так?
+#365 L#NOONJ_dialogue_59 PLAYER: Your... chest? Is there something wrong with your chest?
+ A Твою... грудь? С ней что-то не так?
+ B Твоей... груди? А что, у тебя с грудью что-то не так?
+#366 L#NOONJ_dialogue_59 PLAYER: Look, I don't have time for this. Let's just get going. Now.
+ A Слушай, у меня нет на это времени. Давай просто пойдём дальше. Сейчас же.
+ B Послушай, у меня нет на это времени. Давай уже двинемся в путь. Сейчас же.
+#367 L#NOONJ_dialogue_59 PLAYER: Look, I don't have time for this. Let's just get going. Now.
+ A Послушай, у меня нет на это времени. Давай просто пойдём дальше. Сейчас же.
+ B Слушай, у меня нет на это времени. Давай просто пойдём дальше. Сейчас же.
+#368 L#NOONJ_dialogue_59 PLAYER: Look, I don't have time for this. Let's just get going. Now.
+ A Послушай, у меня на это нет времени. Давай просто пойдём дальше. Сейчас же.
+ B Слушай, у меня нет на это времени. Давай просто пойдём дальше. Сейчас же.
+#369 L#NOONJ_dialogue_59 L#NOONJ: You can actually see my heart through my flesh. I assume that's because light was my grandmother's domain, the heritage's strongest essence must have nested in my heart. That's why I don't often show my bare chest, some may find it... troubling. Or amusing. I've decided it's something intimate so that part of myself I show only to my beloved one.
+ A Сквозь мою плоть и правда можно увидеть сердце. Полагаю, дело в том, что стихией моей бабушки был свет, и самая сильная частица этого наследия, должно быть, поселилась в моём сердце. Поэтому я нечасто показываю обнажённую грудь: кого-то это может... встревожить. Или позабавить. Я решил, что это нечто сокровенное, и потому эту часть себя показываю только своему любимому.
+ B Моё сердце видно прямо сквозь плоть. Думаю, дело в том, что стихией моей бабушки был свет, и, должно быть, именно в моём сердце ярче всего проявилось то, что я от неё унаследовал. Потому я и редко обнажаю грудь — кое-кого это может... встревожить. Или позабавить. Я решил, что это нечто сокровенное, и потому эту часть себя я открываю лишь своему возлюбленному.
+#370 L#NOONJ_dialogue_59 L#NOONJ: You can actually see my heart through my flesh. I assume that's because light was my grandmother's domain, the heritage's strongest essence must have nested in my heart. That's why I don't often show my bare chest, some may find it... troubling. Or amusing. I've decided it's something intimate so that part of myself I show only to my beloved one.
+ A Сквозь мою плоть на самом деле видно сердце. Полагаю, это потому, что стихией моей бабушки был свет, и самая сильная частица этого наследия, должно быть, угнездилась в моём сердце. Вот почему я нечасто показываю обнажённую грудь: кого-то это может... встревожить. Или позабавить. Я решил, что это нечто сокровенное, и потому эту часть себя показываю только своему любимому.
+ B У меня сквозь плоть видно само сердце. Думаю, всё дело в том, что стихией моей бабушки был свет, и в моём сердце, должно быть, сосредоточилась вся сила этого наследия. Вот почему я редко обнажаю грудь — кое-кого такое зрелище может... встревожить. Или позабавить. Я решил, что это нечто сокровенное, и потому открываю эту часть себя лишь своему возлюбленному.
+#371 L#NOONJ_dialogue_59 L#NOONJ: You can actually see my heart through my flesh. I assume that's because light was my grandmother's domain, the heritage's strongest essence must have nested in my heart. That's why I don't often show my bare chest, some may find it... troubling. Or amusing. I've decided it's something intimate so that part of myself I show only to my beloved one.
+ A Сквозь мою плоть и впрямь видно сердце. Полагаю, это оттого, что стихией моей бабушки был свет, и вся мощь доставшегося мне от неё наследия, должно быть, сосредоточилась в моём сердце. Вот почему я редко показываюсь с обнажённой грудью — кое-кого это зрелище может... встревожить. Или позабавить. Я решил, что это нечто сокровенное, и потому эту часть себя я открываю только любимому.
+ B Сквозь мою плоть можно по-настоящему увидеть сердце. Полагаю, дело в том, что стихией моей бабушки был свет, и самая сильная частица этого наследия, должно быть, угнездилась в моём сердце. Поэтому я нечасто обнажаю грудь: кого-то это может... встревожить. Или позабавить. Я решил, что это нечто сокровенное, и потому эту часть себя показываю только своему любимому.
+#372 L#NOONJ_dialogue_59 PLAYER: Would you mind me taking a look? So I don't have to imagine what it actually looks like.
+ A Ты не против, если я взгляну? Чтобы мне не приходилось воображать, как это выглядит на самом деле.
+ B Ты не против, если я взгляну? Чтобы мне не пришлось воображать, как всё это выглядит на самом деле.
+#373 L#NOONJ_dialogue_59 PLAYER: Would you mind me taking a look? So I don't have to imagine what it actually looks like.
+ A Ты не против, если я взгляну? Чтобы мне не пришлось гадать, как это выглядит на самом деле.
+ B Не возражаешь, если я взгляну? Чтобы не пришлось воображать, как это выглядит на самом деле.
+#374 L#NOONJ_dialogue_59 PLAYER: Would you mind me taking a look? So I don't have to imagine what it actually looks like.
+ A Не возражаешь, если я взгляну? Чтобы мне не пришлось представлять себе, как это выглядит на самом деле.
+ B Ты не против, если я взгляну? Чтобы мне не пришлось воображать, как это выглядит на самом деле.
+#375 L#NOONJ_dialogue_59 PLAYER: I understand and it makes much sense. I just hope you're not ashamed of how you look. That's not the case, is it?
+ A Понимаю, это вполне разумно. Только надеюсь, ты не стыдишься своей внешности. Ведь не стыдишься, правда?
+ B Понимаю, и в этом есть большой смысл. Надеюсь только, что ты не стыдишься того, как выглядишь. Ведь дело не в этом, правда?
+#376 L#NOONJ_dialogue_59 PLAYER: I understand and it makes much sense. I just hope you're not ashamed of how you look. That's not the case, is it?
+ A Понимаю, и это вполне разумно. Надеюсь только, что ты не стыдишься своей внешности. Ты ведь её не стыдишься?
+ B Понимаю, и в этом есть большой смысл. Надеюсь только, что ты не стыдишься своей внешности. Дело ведь не в этом, правда?
+#377 L#NOONJ_dialogue_59 PLAYER: I understand and it makes much sense. I just hope you're not ashamed of how you look. That's not the case, is it?
+ A Понимаю, и в этом есть большой смысл. Надеюсь только, что ты не стыдишься своей внешности. Ведь дело не в этом, правда?
+ B Понимаю, и это вполне разумно. Надеюсь только, ты не стыдишься своей внешности. Ведь не стыдишься?
+#378 L#NOONJ_dialogue_59 PLAYER: I care little about you and your heart and your heritage. I just want to move on.
+ A Мне мало дела и до тебя, и до твоего сердца, и до твоего происхождения. Я просто хочу идти дальше.
+ B Мне мало дела до тебя, твоего сердца и твоего наследия. Я просто хочу двигаться дальше.
+#379 L#NOONJ_dialogue_59 PLAYER: I care little about you and your heart and your heritage. I just want to move on.
+ A Мне нет особого дела до тебя, твоего сердца и твоего происхождения. Я просто хочу идти дальше.
+ B Меня мало заботишь и ты, и твоё сердце, и твоё наследие. Я просто хочу идти дальше.
+#380 L#NOONJ_dialogue_59 PLAYER: I care little about you and your heart and your heritage. I just want to move on.
+ A Мне нет особого дела ни до тебя, ни до твоего сердца, ни до твоего происхождения. Я просто хочу идти дальше.
+ B Мне мало дела до тебя, до твоего сердца и до твоего происхождения. Я просто хочу идти дальше.
+#381 L#NOONJ_dialogue_59 PLAYER: It's good you have someone like that.
+ A Хорошо, что у тебя есть такой близкий.
+ B Хорошо, что у тебя есть кто-то настолько близкий.
+#382 L#NOONJ_dialogue_59 PLAYER: It's good you have someone like that.
+ A Хорошо, что у тебя есть такой близкий.
+ B Хорошо, что у тебя есть с кем разделить такое.
+#383 L#NOONJ_dialogue_59 PLAYER: It's good you have someone like that.
+ A Хорошо, что у тебя есть такой близкий спутник жизни.
+ B Хорошо, что у тебя есть кто-то настолько близкий.
+#384 L#NOONJ_dialogue_59 L#NOONJ: I am sorry, but no. As I said, I find it too intimate. You are a very good-looking <PRO_MANWOMAN>, but exploring this... intimacy is something for me and my husband. It's ours and only ours.
+ A Прости, но нет. Как я уже сказал, для меня это слишком сокровенно. Ты очень красивый мужчина, но познавать эту... близость мы с мужем хотим только вдвоём. Она наша и только наша.  [F: Прости, но нет. Как я уже сказал, для меня это слишком сокровенно. Ты очень красивая женщина, но познавать эту... близость мы с мужем хотим только вдвоём. Она наша и только наша.]
+ B Прости, но нет. Как я уже сказал, для меня это слишком сокровенно. Ты очень привлекательный мужчина, но познавать эту... близость можем лишь мы с мужем. Она наша и только наша.  [F: Прости, но нет. Как я уже сказал, для меня это слишком сокровенно. Ты очень привлекательная женщина, но познавать эту... близость можем лишь мы с мужем. Она наша и только наша.]
+#385 L#NOONJ_dialogue_59 L#NOONJ: I am sorry, but no. As I said, I find it too intimate. You are a very good-looking <PRO_MANWOMAN>, but exploring this... intimacy is something for me and my husband. It's ours and only ours.
+ A Прости, но нет. Как я уже сказал, для меня это слишком личное. Ты очень красивый мужчина, но познавать такую... близость я хочу только с мужем. Это наше и только наше.  [F: Прости, но нет. Как я уже сказал, для меня это слишком личное. Ты очень красивая женщина, но познавать такую... близость я хочу только с мужем. Это наше и только наше.]
+ B Прости, но нет. Как я и сказал, для меня это слишком сокровенно. Ты очень красивый мужчина, но познавать эту... близость можем лишь мы с мужем. Это наше, и только наше.  [F: Прости, но нет. Как я и сказал, для меня это слишком сокровенно. Ты очень красивая женщина, но познавать эту... близость можем лишь мы с мужем. Это наше, и только наше.]
+#386 L#NOONJ_dialogue_59 L#NOONJ: I am sorry, but no. As I said, I find it too intimate. You are a very good-looking <PRO_MANWOMAN>, but exploring this... intimacy is something for me and my husband. It's ours and only ours.
+ A Прости, но нет. Как я уже сказал, для меня это слишком сокровенно. Ты очень красивый мужчина, но познавать эту... близость можем только мы с мужем. Она наша и только наша.  [F: Прости, но нет. Как я уже сказал, для меня это слишком сокровенно. Ты очень красивая женщина, но познавать эту... близость можем только мы с мужем. Она наша и только наша.]
+ B Прости, но нет. Как я уже сказал, для меня это слишком интимно. Ты очень красивый мужчина, но познавать такую... близость я хочу только с мужем. Это наше и только наше.  [F: Прости, но нет. Как я уже сказал, для меня это слишком интимно. Ты очень красивая женщина, но познавать такую... близость я хочу только с мужем. Это наше и только наше.]
+#387 L#NOONJ_dialogue_59 L#NOONJ: No, I am not ashamed of my look. Letting someone see my heart is something intimate. Something I can allow my husband. I trust you, we work together, but this is something else.
+ A Нет, я не стыжусь своей внешности. Позволить кому-то увидеть моё сердце — для меня это нечто сокровенное. То, что я могу позволить своему мужу. Я доверяю тебе, мы с тобой делаем общее дело, но это совсем другое.
+ B Нет, я не стыжусь своей внешности. Позволить кому-то увидеть моё сердце — это нечто сокровенное. То, что я могу позволить своему мужу. Я доверяю тебе, мы делаем общее дело, но это совсем другое.
+#388 L#NOONJ_dialogue_59 L#NOONJ: No, I am not ashamed of my look. Letting someone see my heart is something intimate. Something I can allow my husband. I trust you, we work together, but this is something else.
+ A Нет, своей внешности я не стыжусь. Позволить кому-то увидеть моё сердце — для меня это нечто сокровенное. То, что я могу позволить своему мужу. Я тебе доверяю, мы с тобой делаем одно дело, но тут совсем другое.
+ B Нет, я не стыжусь своей внешности. Позволить кому-то увидеть моё сердце — это нечто сокровенное. То, что я могу позволить своему мужу. Я доверяю тебе, мы работаем вместе, но это совсем другое.
+#389 L#NOONJ_dialogue_59 L#NOONJ: No, I am not ashamed of my look. Letting someone see my heart is something intimate. Something I can allow my husband. I trust you, we work together, but this is something else.
+ A Нет, я не стыжусь своей внешности. Позволить кому-то увидеть моё сердце — для меня это нечто сокровенное. Такое я могу позволить своему мужу. Я доверяю тебе, мы вместе делаем общее дело, но тут совсем другое.
+ B Нет, я не стыжусь своей внешности. Позволить кому-то увидеть моё сердце — это нечто сокровенное. То, что я могу позволить своему мужу. Я доверяю тебе, мы делаем одно дело, но это — совсем другое.
+#390 L#NOONJ_dialogue_59 L#NOONJ: It truly is.
+ A Это и правда хорошо.
+ B И правда хорошо.
+#391 L#NOONJ_dialogue_59 L#NOONJ: It truly is.
+ A Да, и правда хорошо.
+ B Это и правда хорошо.
+#392 L#NOONJ_dialogue_59 L#NOONJ: Well, let's walk then. I'll be right behind you.
+ A Что ж, тогда пойдём. Я сразу за тобой.
+ B Что ж, тогда пойдём. Я буду прямо за тобой.
+#393 L#NOONJ_dialogue_59 L#NOONJ: Well, let's walk then. I'll be right behind you.
+ A Что ж, тогда пойдём. Я пойду следом за тобой.
+ B Что ж, тогда идём. Я буду прямо за тобой.
+#394 L#NOONJ_dialogue_59 L#NOONJ: Well, let's walk then. I'll be right behind you.
+ A Что ж, тогда идём. Я буду прямо за тобой.
+ B Что ж, тогда пойдём. Я сразу за тобой.

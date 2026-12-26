@@ -1,0 +1,48 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "judged",
+    "preferences"
+  ],
+  "properties": {
+    "judged": {
+      "type": "integer"
+    },
+    "preferences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "number",
+          "better",
+          "severity",
+          "why"
+        ],
+        "properties": {
+          "number": {
+            "type": "integer"
+          },
+          "better": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B"
+            ]
+          },
+          "severity": {
+            "type": "string",
+            "enum": [
+              "major",
+              "minor"
+            ]
+          },
+          "why": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

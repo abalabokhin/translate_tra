@@ -1,0 +1,38 @@
+{
+  "status": "completed",
+  "model": "claude-opus-5-6",
+  "reasoning_effort": "high",
+  "started_utc": "2026-12-26T13:48:03.429609+00:00",
+  "wall_seconds": 26.216,
+  "usage": {
+    "input_tokens": 14383,
+    "cached_input_tokens": 14044,
+    "cache_write_input_tokens": 337,
+    "output_tokens": 3753,
+    "reasoning_output_tokens": 0
+  },
+  "error": null,
+  "command": [
+    "/home/paladin/source/translate_tra/tra_files_llm_translating/experiments/translate_verify/20261226-astra63/claude_as_codex.py",
+    "exec",
+    "-c",
+    "model_reasoning_effort=\"high\"",
+    "--ignore-user-config",
+    "--ephemeral",
+    "--skip-git-repo-check",
+    "--sandbox",
+    "read-only",
+    "--model",
+    "claude-opus-5-6",
+    "--color",
+    "never",
+    "--json",
+    "--output-schema",
+    "/tmp/tra-codex-cpal9r6y/schema.json",
+    "--output-last-message",
+    "/tmp/tra-codex-cpal9r6y/response.txt",
+    "-"
+  ],
+  "returncode": 0,
+  "finished_utc": "2026-12-26T13:48:29.645623+00:00"
+}

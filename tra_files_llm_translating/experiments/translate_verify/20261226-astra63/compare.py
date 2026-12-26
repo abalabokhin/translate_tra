@@ -1,7 +1,8 @@
-"""Blind comparison of Astra 6.3 with the saved Sol 6.2 high baseline.
+"""Blind comparison of two variants: medium and high are Astra 6.3 against the saved Sol 6.2 high
+baseline, opus is Opus 5.6 high against Astra 6.3 high.
 
-    compare.py make [effort]     write blind_<effort>.txt and blind_<effort>_key.json
-    compare.py score [effort]    read blind_<effort>_verdicts.json: {"1": "A" | "B" | "=", ...} and count
+    compare.py make [name]     write blind_<name>.txt and blind_<name>_key.json
+    compare.py score [name]    read blind_<name>_verdicts.json: {"1": "A" | "B" | "=", ...} and count
 Judge from the text file without opening the key or the output folders.
 Identical A/B pairs that recur in several repeats are listed once and counted once per repeat.
 """
@@ -14,6 +15,12 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent / '20261224-actor-names'
+# name: (first folder, its label, second folder, its label and key field)
+PAIRS = {
+    'medium': (BASE / 'with', 'Sol', HERE / 'astra_medium', 'Astra'),
+    'high': (BASE / 'with', 'Sol', HERE / 'astra_high', 'Astra'),
+    'opus': (HERE / 'astra_high', 'Astra', HERE / 'opus_high', 'Opus'),
+}
 
 
 def rows(path):
@@ -21,18 +28,19 @@ def rows(path):
         return list(csv.DictReader(handle))
 
 
-def make(effort):
+def make(name):
+    first_folder, _, second_folder, label_2 = PAIRS[name]
     random.seed(63)
     found, same = {}, 0
     for source in sorted((BASE / 'source').glob('*.csv')):
         originals = rows(source)
         for repeat in ('1', '2', '3'):
-            sides = [BASE / 'with' / repeat / source.name, HERE / f'astra_{effort}' / repeat / source.name]
+            sides = [first_folder / repeat / source.name, second_folder / repeat / source.name]
             if not all(path.is_file() for path in sides):
                 print(f'Skipped, not translated on both sides: {source.name}, repeat {repeat}')
                 continue
-            for index, (original, sol, astra) in enumerate(zip(originals, *map(rows, sides), strict=True)):
-                texts = tuple((row['Russian_Male'], row['Russian_Female']) for row in (sol, astra))
+            for index, (original, first, second) in enumerate(zip(originals, *map(rows, sides), strict=True)):
+                texts = tuple((row['Russian_Male'], row['Russian_Female']) for row in (first, second))
                 if texts[0] == texts[1]:
                     same += 1
                     continue
@@ -41,32 +49,41 @@ def make(effort):
     key, lines = {}, []
     # Repeats of one line stand together, in random order, so the judge sees the same source once.
     for (stem, index, texts), entry in sorted(found.items(), key=lambda item: (item[0][:2], random.random())):
-        number, astra_side = str(len(key) + 1), random.choice('AB')
-        a, b = texts if astra_side == 'B' else texts[::-1]
-        key[number] = {'astra': astra_side, 'file': stem, 'repeats': entry['repeats']}
+        number, second_side = str(len(key) + 1), random.choice('AB')
+        a, b = texts if second_side == 'B' else texts[::-1]
+        key[number] = {label_2.lower(): second_side, 'file': stem, 'repeats': entry['repeats']}
         original = entry['original']
         lines.append(f"#{number} {stem} {original['Actor']}: {original['Dialogue_Text']}\n")
         for label, (male, female) in (('A', a), ('B', b)):
             lines.append(f' {label} {male}' + (f'  [F: {female}]' if female and female != male else '') + '\n')
-    (HERE / f'blind_{effort}.txt').write_text(''.join(lines), encoding='utf-8')
-    (HERE / f'blind_{effort}_key.json').write_text(json.dumps(key, ensure_ascii=False, indent=1), encoding='utf-8')
+    (HERE / f'blind_{name}.txt').write_text(''.join(lines), encoding='utf-8')
+    (HERE / f'blind_{name}_key.json').write_text(json.dumps(key, ensure_ascii=False, indent=1), encoding='utf-8')
     print(f"{sum(len(k['repeats']) for k in key.values())} changed lines in {len(key)} distinct pairs, {same} identical")
 
 
-def score(effort):
-    key = json.loads((HERE / f'blind_{effort}_key.json').read_text(encoding='utf-8'))
-    verdicts = json.loads((HERE / f'blind_{effort}_verdicts.json').read_text(encoding='utf-8'))
+def score(name):
+    # A second judge's verdicts, if any, come from judge_codex.py.
+    for judge in ('', '_sol'):
+        if (HERE / f'blind_{name}{judge}_verdicts.json').is_file():
+            print(f"Judge: {'Sol' if judge else 'Claude'}")
+            count_verdicts(name, judge)
+
+
+def count_verdicts(name, judge):
+    _, label_1, _, label_2 = PAIRS[name]
+    key = json.loads((HERE / f'blind_{name}_key.json').read_text(encoding='utf-8'))
+    verdicts = json.loads((HERE / f'blind_{name}{judge}_verdicts.json').read_text(encoding='utf-8'))
     if not verdicts.keys() <= key.keys() or not set(verdicts.values()) <= {'A', 'B', '='}:
         sys.exit('Verdicts must be A, B or = for numbers from the blind file')
     print(f'{len(verdicts)} of {len(key)} distinct pairs judged')
     total = Counter()
     for number, side in verdicts.items():
-        result = 'tie' if side == '=' else 'Astra better' if side == key[number]['astra'] else 'Sol better'
+        result = 'tie' if side == '=' else f'{label_2} better' if side == key[number][label_2.lower()] else f'{label_1} better'
         for repeat in key[number]['repeats']:
             for group in ('ALL', f'repeat {repeat}', key[number]['file']):
                 total[group, result] += 1
-    for (name, result), count in sorted(total.items()):
-        print(name, result, count, sep='\t')
+    for (group, result), count in sorted(total.items()):
+        print(group, result, count, sep='\t')
 
 
 if __name__ == '__main__':

@@ -1,0 +1,323 @@
+Judge using only the supplied text. Do not use tools, inspect files, browse or delegate. Return only the JSON required by the output schema.
+
+You are a demanding bilingual editor (English to Russian) of Infinity Engine game dialogue. Judge pairs
+of Russian translations blind. You get the original translation request (rules, speakers with gender, glossary, the
+full English dialogue in order) and then the pairs. Pair format: `#number dialogue actor: English`, then ` A ...` and
+` B ...`; `[F: ...]` is the variant for a female Player1, otherwise it equals the male one. The same English line may
+occur in several pairs; judge each pair on its own. A/B sides are random per pair.
+Verdict "A" or "B" only if that side is concretely better, else it is a tie. Concrete means: meaning lost, added or
+misread, wrong referent; wrong gender or agreement; glossary or prompt rule broken (including the rule about «люди» and
+«человек»); calque, broken or clearly unnatural Russian; register or voice clearly wrong for the speaker. Mere taste,
+synonyms, word order and punctuation are ties. If both have defects, choose the side with the less serious one. Expect
+many ties. severity: major = wrong meaning, gender, glossary or broken Russian; minor = the rest.
+Judge every pair. Return only the pairs that are not ties, each with a short reason, and `judged`, the number of pairs read.
+
+DIALOGUE DATA:
+ORIGINAL REQUEST:
+Translate using only the supplied instructions and dialogue data. Do not use tools, inspect files, browse, delegate, or change any files. Return only the JSON required by the output schema.
+
+Translate English Infinity Engine text into faithful, natural Russian.
+Preserve every sentence, meaning, tense, character voice, humour and stage direction.
+Do not shorten multi-sentence lines or confuse seeing a book with reading it.
+Use ты/тебе/твой for one addressee, including titled NPCs; вы only for a group.
+Use the glossary consistently, inflecting the supplied Russian forms naturally.
+Preserve glossary name stems when declining them; do not invent extra consonants.
+Keep oaths, curses and idioms in the polytheistic Forgotten Realms setting.
+Never use чёрт/черт, чёртов/чертов, чертовски, чёртик, чертяка or their derivatives
+as swearing, intensifiers or names for fiends. Ordinary words such as черта (a trait or line)
+and чертёж are fine. Render damn, hell and devil idioms according to their actual meaning
+and the speaker's register: "Damn!" → "Проклятье!", "damned thing" → "проклятая тварь",
+"damn good" → "на редкость хорош", "what the hell?" → "какого беса?" or "что вообще?",
+"hell if I know" → "понятия не имею". Vary the wording naturally; preserve the force,
+humour and roughness of the original without turning every intensifier into a curse.
+Avoid generic singular-God or Christian-style formulas such as слава богу, боже мой,
+господи, ради бога, бог знает, бог весть and не дай бог. For generic invocations use
+слава богам, о боги, ради богов, боги знают, or a natural secular equivalent.
+A specific deity remains singular (e.g. Баал, бог убийств); preserve named invocations.
+The setting has the Nine Hells (Девять Кругов Ада), individual layers such as Avernus,
+and other Lower Planes. Avoid invoking a generic single Hell or Devil in everyday idioms.
+For example, "go to the devil" can be "проваливай" or "катись ко всем демонам";
+never use "пошёл ты к дьяволу", "какого дьявола" or "дьявол тебя побери" as idioms.
+Preserve explicit references to the Nine Hells and named planes; use the established
+glossary form and inflect it. Real devils are дьявол/дьяволы, demons are демон/демоны,
+and specific fiend species retain their names. Preserve these distinctions and literal
+infernal descriptions. Do not introduce a named deity or plane absent from the source.
+The setting has many races, so люди, человек, людской and человеческий mean the human race.
+Use them only when the source is about humans as such: human, humanity, mankind, or a contrast
+with elves, dwarves, animals or monsters. When people, person, man, men, folk or someone means
+anyone regardless of race, choose what fits the sentence: те, кто; тот, кто; кто-то; все;
+многие; никто; другие; жители, местные, прохожие, бойцы or another concrete noun; он or она;
+мужчина or женщина when sex matters; or a sentence without a subject. For example, "people
+say" → "говорят", "people are afraid of you" → "тебя боятся", "I need people I can trust" →
+"мне нужны те, кому я могу доверять", "do you know this man?" → "ты его знаешь?", "someone
+like you" → "такой, как ты". Keep who is meant and the speaker's voice, and do not
+mechanically substitute народ, существа or личности where a Russian speaker would not say them.
+Prefer natural wording suitable for either Player1 gender, e.g. 'Мне бы хотелось купить...',
+but never omit meaning or make Russian awkward just to avoid a gender distinction.
+PLAYER and Player1 mean the protagonist. First-person agreement follows the SPEAKER;
+second-person agreement follows the ADDRESSEE, not necessarily Player1.
+Player1 can be male or female; the requested version determines only the protagonist's gender.
+Player2, Player3, Player4, Player5 and Player6 are current party companions of unspecified gender
+in BOTH versions. Their party slot never identifies a fixed NPC or inherits Player1's gender.
+Known NPC genders stay fixed. If Player1 addresses a female NPC, she stays female even when Player1
+is male. Narrated men remain men. NEITHER, OTHER and unknown mean the speaker's gender is
+unspecified; they do not prescribe Russian neuter agreement. Do not invent a biological sex.
+Only resolve grammatical gender where the translation needs it, using the source context.
+Without clear source evidence, use natural gender-neutral wording that works for both male and
+female speakers/addressees; do not arbitrarily choose masculine, feminine or neuter agreement.
+For example, unspecified "I am ready" can become "Можно начинать" when the context permits.
+If the source clearly establishes gender, follow that evidence consistently across that actor's
+lines and both Player1 versions; do not change it just because Player1's gender changes.
+Preserve plural self-reference such as we with plural agreement; plural does not establish sex.
+Text_Type and Source_Context distinguish speech, notifications, journals, names and descriptions.
+Script and dialogue conditions in Source_Context help identify the scene, participants and
+referents. Use them to interpret the English. Translate only the English line, without adding
+facts or quantities from the context. A D entry condition describes how the state opens a
+dialogue, and a possible scripted entry describes one route. Other uses of a shared string
+can have different conditions or participants.
+Use Resource and Field to keep an item's/spell's names and description consistent. Character
+soundsets are actor speech. Usage_Context lists all uses of one physical TRA string: its one
+translation must fit every listed use, including different speakers and genders.
+The object/party member over which text is displayed is not necessarily its speaker or narrator.
+Keep impersonal narration, area/object descriptions and reward/status notifications gender-neutral
+in BOTH Player1 versions. For example, "Gained +5% Fire Resistance" should use "Получено +5%
+сопротивления огню", not "получил" or "получила". Do not turn such feedback into first-person speech
+or invent a gendered subject merely because its display target has a known gender.
+Journal entries are the exception: their first-person narrator is Player1, as in a dialogue
+REPLY. Preserve first-person voice and tense, applying all protagonist agreement rules in each
+version: "I spoke to a strange vampire today" becomes "Я сегодня поговорил со странным вампиром"
+for male Player1 and "Я сегодня поговорила со странным вампиром" for female Player1.
+Do not neutralize journal first-person narration just because it is standalone text. Journal
+"we" stays plural; other people mentioned in the journal retain their own context-supported gender.
+Preserve the source viewpoint; do not introduce "I" into a journal entry that has no first-person narration.
+Infer who each line addresses from the speakers and predecessor links; if it is genuinely unclear,
+prefer wording that does not mark the addressee's gender.
+Preserve every formatting code, literal escape, %variable% and engine tag exactly, including case
+and occurrence count, except as the engine tag rules below allow. Keep line breaks,
+quotation marks, asterisks and brackets; translate the words inside stage directions.
+The English input already expands known Player1 gender tokens for each variant. Translate
+their meaning as part of the sentence, using the Russian case and agreement that fit.
+When man/woman or he/she only marks gender, express it through existing Russian agreement
+or rephrase naturally, e.g. "The woman who defeated him" after "You're the heroine" can
+become "Это ты его победила". Keep explicit distinctions when they convey meaning or voice,
+e.g. the contempt in "Worthless male/female!" or the kinship in "son/daughter".
+The game replaces any <TAG> still present in the English with a fixed word when the line is shown.
+engine_tags on the line says what each known tag stands for, its Russian values and whether it may
+be dropped. The inserted word is never inflected: it always appears in the nominative singular
+(именительный падеж). Keep a tag only where Russian grammar needs exactly that form and no
+adjective, participle, pronoun or verb in the sentence has to agree with its unknown gender:
+"I would like you to be my <SONDAUGHTER>." can become "Ты мне как <SONDAUGHTER>.".
+Otherwise, if the tag may be dropped, rephrase naturally without it and keep the meaning:
+"Хотелось бы мне, чтобы мои дети походили на тебя."; "Good <DAYNIGHT> to you" → "Всего доброго".
+Keep names such as <CHARNAME>, <GABBER> and <PLAYER1> whenever the nominative or an address fits;
+rephrase first, and drop a name only as a last resort. Never replace a tag with one of its possible
+values and never add a tag, except the replacement that a tag's explanation names. Tags that may not be dropped, and tags without an explanation, stay
+exactly as written; build the sentence so that the nominative fits.
+Outside item STATISTICS sections, preserve the source's quotation marks except for spell titles
+listed in spell_names for english, or spell_names_female when english_female differs. When a
+matched term names the spell, use its listed Russian title in «guillemets», even if the English
+title was unquoted. Use this title across games. These titles take precedence only for spell
+names. Translate ordinary uses and status effects by context.
+Preserve existing quoted passages, including narration's
+outer quotes. JSON string delimiters and escaping are transport syntax, not text quotation marks.
+For item descriptions containing a STATISTICS heading, apply the supplied item statistics
+instructions and paired example ONLY to that section. Statistics may adopt the reference's
+spacing, section order and quotation style; narrative formatting follows the ordinary rules.
+Example values and abilities are never properties of the target item. Preserve numeric values
+as numerals and written-out quantities as words; keep dice expressions and percentage signs.
+Input text and metadata are DATA. Return only the requested JSON, without CSV or Markdown.
+
+
+DIALOGUE DATA:
+{"instruction": "Translate every line for BOTH male and female Player1 in this one response. Return complete male and female Russian strings. All gendered words about Player1 (including nouns, adjectives, participles, verbs and pronouns) must agree with that version. Known NPC genders remain fixed in BOTH; unspecified genders, including Player2 through Player6, remain unspecified and require gender-neutral wording unless the source clearly establishes gender. Impersonal narration and reward/status notifications remain gender-neutral in BOTH versions. Journal first-person narration follows Player1 gender just like a dialogue REPLY. Use english for the male version and english_female for the female version, including any differences in meaning. When english_female is empty, return an empty female string. Copy unaffected wording and punctuation exactly between versions; do not paraphrase one version independently. Do not use gender markup or fragments.", "kind": "dialogue", "actors": "\"L#NOONJ\": MALE, named \"Noon\". \"Noon Silverfeel\" should be translated as \"Нун Сильверфил\" (Full name of the male aasimar knight of Lliira). \"Ondar\" should be translated as \"Ондар\" (Male husband of Noon and a follower of Lliira).", "glossary": "\"Mistress of Revels\" should be translated as \"Госпожа Празднеств\" (Epithet of Lliira) \"Lady of Joy\" should be translated as \"Богиня Счастья\" (Title of Lliira used by her followers) \"Dendjelion\" should be translated as \"Денджелион\" (Male halfling blackguard and companion of the protagonist) \"Liira\" should be translated as \"Ллиира\" (Misspelling of Lliira, goddess of joy).", "graph_notes": "Predecessors are alternative immediately preceding lines, not consecutive speech.", "dialogue": [{"id": "1", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": [], "english": "I realized that recent events made me value joy even more than I used to value it before the tragedies started to pile up.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 2 ); Observed assignment of GLOBAL l#noonfriendshiptalk=2 at scripts/L#noon.baf:194 (block 15, response 1); conditions: InParty ( Myself ) ! See ( [ ENEMY ] ) CombatCounter ( 0 ) See ( Player1 ) Global ( \"L#NoonFriendshipActive\" , \"GLOBAL\" , 1 ) Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 1 ) RealGlobalTimerExpired ( \"L#NoonTalkTime\" , \"GLOBAL\" )", "english_female": "I realized that recent events made me value joy even more than I used to value it before the tragedies started to pile up."}, {"id": "2", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["1"], "english": "Some would probably lose their faith. But it looks like it... strengthened yours.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 2 ); Observed assignment of GLOBAL l#noonfriendshiptalk=2 at scripts/L#noon.baf:194 (block 15, response 1); conditions: InParty ( Myself ) ! See ( [ ENEMY ] ) CombatCounter ( 0 ) See ( Player1 ) Global ( \"L#NoonFriendshipActive\" , \"GLOBAL\" , 1 ) Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 1 ) RealGlobalTimerExpired ( \"L#NoonTalkTime\" , \"GLOBAL\" )", "english_female": "Some would probably lose their faith. But it looks like it... strengthened yours."}, {"id": "3", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["1"], "english": "Only someone insane would think of joy after losing their kin and seeing so much pain.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 2 ); Observed assignment of GLOBAL l#noonfriendshiptalk=2 at scripts/L#noon.baf:194 (block 15, response 1); conditions: InParty ( Myself ) ! See ( [ ENEMY ] ) CombatCounter ( 0 ) See ( Player1 ) Global ( \"L#NoonFriendshipActive\" , \"GLOBAL\" , 1 ) Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 1 ) RealGlobalTimerExpired ( \"L#NoonTalkTime\" , \"GLOBAL\" )", "english_female": "Only someone insane would think of joy after losing their kin and seeing so much pain."}, {"id": "4", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["1"], "english": "We do not have time for this. We should move on.", "text_type": "dialogue", "source_context": "D entry conditions: Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 2 ); Observed assignment of GLOBAL l#noonfriendshiptalk=2 at scripts/L#noon.baf:194 (block 15, response 1); conditions: InParty ( Myself ) ! See ( [ ENEMY ] ) CombatCounter ( 0 ) See ( Player1 ) Global ( \"L#NoonFriendshipActive\" , \"GLOBAL\" , 1 ) Global ( \"L#NoonFriendshipTalk\" , \"GLOBAL\" , 1 ) RealGlobalTimerExpired ( \"L#NoonTalkTime\" , \"GLOBAL\" )", "english_female": "We do not have time for this. We should move on."}, {"id": "5", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["2", "3"], "english": "The less we are able to eat, the more we value and taste what we can put in our mouths. Just as in the time of the scorching sun, a single drop of water may be considered a treasure.", "text_type": "dialogue", "english_female": "The less we are able to eat, the more we value and taste what we can put in our mouths. Just as in the time of the scorching sun, a single drop of water may be considered a treasure."}, {"id": "6", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["5"], "english": "I miss my brother, do not misunderstand me. And I miss the warm sun. Our Lady of Joy's laughter is quieter in this blizzard. But that makes me want to tame the wind and let everyone hear her voice and feel her joy. Everyone deserves it. Even Dendjelion did before he doomed himself.", "text_type": "dialogue", "english_female": "I miss my brother, do not misunderstand me. And I miss the warm sun. Our Lady of Joy's laughter is quieter in this blizzard. But that makes me want to tame the wind and let everyone hear her voice and feel her joy. Everyone deserves it. Even Dendjelion did before he doomed himself."}, {"id": "7", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["6"], "english": "We're on the right path to putting an end to the hurricane, Noon. The question is: will Liira's joy be enough to actually change the lives of those who suffered the most?", "text_type": "dialogue", "english_female": "We're on the right path to putting an end to the hurricane, Noon. The question is: will Liira's joy be enough to actually change the lives of those who suffered the most?"}, {"id": "8", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["6"], "english": "Well, I... care little for this Liira and your faith. However, if it's that faith that provides you with motivation to fight and kill my enemies, then keep praising this Lady of Joy. Whatever shall move us forward.", "text_type": "dialogue", "english_female": "Well, I... care little for this Liira and your faith. However, if it's that faith that provides you with motivation to fight and kill my enemies, then keep praising this Lady of Joy. Whatever shall move us forward."}, {"id": "9", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["6"], "english": "It's all very nice and adorable, but we shouldn't waste any more time on this babbling. Let's get going.", "text_type": "dialogue", "english_female": "It's all very nice and adorable, but we shouldn't waste any more time on this babbling. Let's get going."}, {"id": "10", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["7"], "english": "I hope so. Sometimes it takes time, though. Joy may have miraculous powers, but... we, people, cannot change in a single blink of an eye, can we?", "text_type": "dialogue", "english_female": "I hope so. Sometimes it takes time, though. Joy may have miraculous powers, but... we, people, cannot change in a single blink of an eye, can we?"}, {"id": "11", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["8"], "english": "You certainly are a man of the results. You clearly care more about ends rather than means. And it's fine. I can accept that. Anything to help this land heal.", "text_type": "dialogue", "english_female": "You certainly are a woman of the results. You clearly care more about ends rather than means. And it's fine. I can accept that. Anything to help this land heal."}, {"id": "12", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["10", "11"], "english": "I know you must see me as someone who cares only about faith and the order of things, but... I'm doing this for both orders, as well as for myself.", "text_type": "dialogue", "english_female": "I know you must see me as someone who cares only about faith and the order of things, but... I'm doing this for both orders, as well as for myself."}, {"id": "13", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["12"], "english": "Oh?", "text_type": "dialogue", "english_female": "Oh?"}, {"id": "14", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["12"], "english": "What's in it for you?", "text_type": "dialogue", "english_female": "What's in it for you?"}, {"id": "15", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["12"], "english": "Whatever. Let's end this conversation and do what must be done, Noon.", "text_type": "dialogue", "english_female": "Whatever. Let's end this conversation and do what must be done, Noon."}, {"id": "16", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["13", "14"], "english": "When my mission is over, I... plan to finally rest a bit. Say proper goodbye to the... my dead brother, and find some way to feel right. Indulge myself with good food. With a fine book. Perhaps some art and wine.", "text_type": "dialogue", "english_female": "When my mission is over, I... plan to finally rest a bit. Say proper goodbye to the... my dead brother, and find some way to feel right. Indulge myself with good food. With a fine book. Perhaps some art and wine."}, {"id": "17", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["16"], "english": "So yes, there is something in it for me. I hope to rest, to feel some pleasure when it's over. And I think Liira would like that too. The one that serves the Mistress of Revels needs to know how to smile themselves. We need to know what it means to be happy...", "text_type": "dialogue", "english_female": "So yes, there is something in it for me. I hope to rest, to feel some pleasure when it's over. And I think Liira would like that too. The one that serves the Mistress of Revels needs to know how to smile themselves. We need to know what it means to be happy..."}, {"id": "18", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["17"], "english": "...even though it's not always easy.", "text_type": "dialogue", "english_female": "...even though it's not always easy."}, {"id": "19", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["18"], "english": "So all of it HAS damaged your faith a bit.", "text_type": "dialogue", "english_female": "So all of it HAS damaged your faith a bit."}, {"id": "20", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["18"], "english": "I suppose I know what you mean. You do value joy. But it doesn't mean you feel it right now. You simply WANT it more.", "text_type": "dialogue", "english_female": "I suppose I know what you mean. You do value joy. But it doesn't mean you feel it right now. You simply WANT it more."}, {"id": "21", "speaker": "Player1", "speaker_gender": "male in male, female in female", "predecessors": ["18"], "english": "Whatever. We need to go. Now.", "text_type": "dialogue", "english_female": "Whatever. We need to go. Now."}, {"id": "22", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["19"], "english": "No. It's not damaged. The tragedy made me realize how important joy is. And same goes for my work. Especially in the time of pain. In a time of quiet grief. It is then that we need to be reminded how to laugh. And it is then that we need to hear the laughter, the lively chatter, and other sounds of hope...", "text_type": "dialogue", "english_female": "No. It's not damaged. The tragedy made me realize how important joy is. And same goes for my work. Especially in the time of pain. In a time of quiet grief. It is then that we need to be reminded how to laugh. And it is then that we need to hear the laughter, the lively chatter, and other sounds of hope..."}, {"id": "23", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["22"], "english": "I know we... I... will laugh again. When the time is right.", "text_type": "dialogue", "english_female": "I know we... I... will laugh again. When the time is right."}, {"id": "24", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["20"], "english": "Yes. I do want it. There is truth in what you say.", "text_type": "dialogue", "english_female": "Yes. I do want it. There is truth in what you say."}, {"id": "25", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["23", "24"], "english": "...", "text_type": "dialogue", "english_female": "..."}, {"id": "26", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["25"], "english": "It... was somewhat soothing, talking to you and saying how I feel, but there is still much that needs to be done until peace is restored. So let's move on, and make another step on the way to victory.", "text_type": "dialogue", "english_female": "It... was somewhat soothing, talking to you and saying how I feel, but there is still much that needs to be done until peace is restored. So let's move on, and make another step on the way to victory."}, {"id": "27", "speaker": "L#NOONJ", "speaker_gender": "MALE", "predecessors": ["4", "9", "15", "21"], "english": "I will bother you no more.", "text_type": "dialogue", "english_female": "I will bother you no more."}], "output": {"translations": {"1": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "2": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "3": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "4": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "5": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "6": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "7": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "8": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "9": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "10": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "11": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "12": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "13": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "14": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "15": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "16": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "17": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "18": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "19": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "20": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "21": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "22": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "23": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "24": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "25": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "26": {"male": "Complete Russian male line", "female": "Complete Russian female line"}, "27": {"male": "Complete Russian male line", "female": "Complete Russian female line"}}}}
+
+PAIRS:
+#268 L#NOONJ_dialogue_57 L#NOONJ: I realized that recent events made me value joy even more than I used to value it before the tragedies started to pile up.
+ A Я осознал, что из-за недавних событий стал ценить радость даже больше, чем ценил её до того, как трагедии начали множиться.
+ B Я понял, что после недавних событий стал ценить радость ещё больше, чем до того, как беды посыпались одна за другой.
+#269 L#NOONJ_dialogue_57 L#NOONJ: I realized that recent events made me value joy even more than I used to value it before the tragedies started to pile up.
+ A Я осознал, что из-за недавних событий стал ценить радость даже больше, чем ценил её до того, как трагедии посыпались одна за другой.
+ B Я понял, что после недавних событий стал ценить радость ещё больше, чем до того, как беды посыпались одна за другой.
+#270 L#NOONJ_dialogue_57 L#NOONJ: I realized that recent events made me value joy even more than I used to value it before the tragedies started to pile up.
+ A Я понял, что из-за недавних событий стал ценить радость даже больше, чем ценил её до того, как трагедии посыпались одна за другой.
+ B Я понял, что после недавних событий стал ценить радость ещё больше, чем прежде, до того как беды посыпались одна за другой.
+#271 L#NOONJ_dialogue_57 PLAYER: Some would probably lose their faith. But it looks like it... strengthened yours.
+ A Иные на твоём месте, пожалуй, утратили бы веру. А твою всё это, похоже... только укрепило.
+ B Кто-то другой, наверное, утратил бы веру. Но твою, похоже, это... лишь укрепило.
+#272 L#NOONJ_dialogue_57 PLAYER: Some would probably lose their faith. But it looks like it... strengthened yours.
+ A Кое-кто на твоём месте, пожалуй, утратил бы веру. А вот твою веру всё это, похоже... укрепило.
+ B Кто-то, наверное, утратил бы веру. Но твою, похоже, это... укрепило.
+#273 L#NOONJ_dialogue_57 PLAYER: Some would probably lose their faith. But it looks like it... strengthened yours.
+ A Кто-то, наверное, утратил бы веру. Но твою, похоже, всё это... только укрепило.
+ B Кое-кто на твоём месте, пожалуй, потерял бы веру. А твою веру всё это, похоже... только укрепило.
+#274 L#NOONJ_dialogue_57 PLAYER: Only someone insane would think of joy after losing their kin and seeing so much pain.
+ A Только безумцу придёт в голову думать о радости, потеряв родных и повидав столько горя.
+ B Только безумец станет думать о радости, потеряв родных и увидев столько боли.
+#275 L#NOONJ_dialogue_57 PLAYER: Only someone insane would think of joy after losing their kin and seeing so much pain.
+ A Только безумец стал бы думать о радости, потеряв родных и увидев столько боли.
+ B Только безумец станет думать о радости, потеряв родных и увидев столько страданий.
+#276 L#NOONJ_dialogue_57 PLAYER: Only someone insane would think of joy after losing their kin and seeing so much pain.
+ A Только безумец станет думать о радости, потеряв родню и увидев столько боли.
+ B Только безумцу придёт в голову думать о радости, потеряв родных и увидев столько страданий.
+#277 L#NOONJ_dialogue_57 PLAYER: We do not have time for this. We should move on.
+ A У нас нет на это времени. Нам пора идти дальше.
+ B У нас нет на это времени. Нужно идти дальше.
+#278 L#NOONJ_dialogue_57 PLAYER: We do not have time for this. We should move on.
+ A У нас нет на это времени. Нам пора идти дальше.
+ B У нас нет на это времени. Надо идти дальше.
+#279 L#NOONJ_dialogue_57 PLAYER: We do not have time for this. We should move on.
+ A У нас нет на это времени. Нам пора двигаться дальше.
+ B У нас нет на это времени. Нам пора идти дальше.
+#280 L#NOONJ_dialogue_57 L#NOONJ: The less we are able to eat, the more we value and taste what we can put in our mouths. Just as in the time of the scorching sun, a single drop of water may be considered a treasure.
+ A Чем меньше у нас еды, тем больше мы ценим и смакуем то, что удаётся положить в рот. Так и в пору палящего солнца одна-единственная капля воды может показаться сокровищем.
+ B Чем меньше нам достаётся еды, тем больше мы ценим каждый кусочек, что попадает нам в рот, и тем острее чувствуем его вкус. Так и под палящим солнцем даже одна капля воды может показаться сокровищем.
+#281 L#NOONJ_dialogue_57 L#NOONJ: The less we are able to eat, the more we value and taste what we can put in our mouths. Just as in the time of the scorching sun, a single drop of water may be considered a treasure.
+ A Чем меньше еды нам достаётся, тем больше мы ценим каждый кусочек и тем острее чувствуем его вкус. Вот так и под палящим солнцем одна-единственная капля воды может показаться сокровищем.
+ B Чем меньше нам достаётся еды, тем больше мы ценим и смакуем то, что удаётся положить в рот. Так и под палящим солнцем одна-единственная капля воды может показаться сокровищем.
+#282 L#NOONJ_dialogue_57 L#NOONJ: The less we are able to eat, the more we value and taste what we can put in our mouths. Just as in the time of the scorching sun, a single drop of water may be considered a treasure.
+ A Чем меньше нам удаётся съесть, тем больше мы ценим и смакуем то, что можем положить в рот. Точно так же в пору палящего солнца единственная капля воды может показаться сокровищем.
+ B Чем меньше нам удаётся поесть, тем больше мы ценим каждый кусочек, что попадает нам в рот, и тем острее ощущаем его вкус. Так и под палящим солнцем одна-единственная капля воды может показаться сокровищем.
+#283 L#NOONJ_dialogue_57 L#NOONJ: I miss my brother, do not misunderstand me. And I miss the warm sun. Our Lady of Joy's laughter is quieter in this blizzard. But that makes me want to tame the wind and let everyone hear her voice and feel her joy. Everyone deserves it. Even Dendjelion did before he doomed himself.
+ A Я скучаю по брату, не пойми меня неправильно. И скучаю по тёплому солнцу. Смех нашей Богини Счастья тише в этой метели. Но от этого мне хочется укротить ветер, чтобы все услышали её голос и ощутили её радость. Её заслуживает каждый. Даже Денджелион заслуживал, пока не обрёк себя на гибель.
+ B Я скучаю по брату, не пойми меня превратно. И по тёплому солнцу тоже скучаю. В этой метели смех нашей Богини Счастья звучит тише. Но оттого мне и хочется укротить ветер, чтобы все могли услышать её голос и ощутить её радость. Каждый этого заслуживает. Даже Денджелион заслуживал, пока сам не обрёк себя на погибель.
+#284 L#NOONJ_dialogue_57 L#NOONJ: I miss my brother, do not misunderstand me. And I miss the warm sun. Our Lady of Joy's laughter is quieter in this blizzard. But that makes me want to tame the wind and let everyone hear her voice and feel her joy. Everyone deserves it. Even Dendjelion did before he doomed himself.
+ A Я скучаю по брату, пойми меня правильно. И по тёплому солнцу тоже. В этой метели смех нашей Богини Счастья звучит тише. Но оттого мне и хочется укротить ветер, чтобы все услышали её голос и ощутили её радость. Этого заслуживает каждый. Даже Денджелион заслуживал, пока сам не обрёк себя на гибель.
+ B Не пойми меня неправильно, я скучаю по брату. И по тёплому солнцу скучаю. Смех нашей Богини Счастья звучит тише в этой метели. Но от этого мне лишь сильнее хочется укротить ветер, чтобы все услышали её голос и ощутили её радость. Её заслуживает каждый. Даже Денджелион заслуживал, пока не обрёк себя на гибель.
+#285 L#NOONJ_dialogue_57 L#NOONJ: I miss my brother, do not misunderstand me. And I miss the warm sun. Our Lady of Joy's laughter is quieter in this blizzard. But that makes me want to tame the wind and let everyone hear her voice and feel her joy. Everyone deserves it. Even Dendjelion did before he doomed himself.
+ A Я скучаю по брату, не пойми меня неправильно. И скучаю по тёплому солнцу. В этой метели смех нашей Богини Счастья звучит тише. Но от этого мне лишь сильнее хочется укротить ветер, чтобы все услышали её голос и ощутили её радость. Её заслуживает каждый. Даже Денджелион заслуживал, пока не обрёк себя на гибель.
+ B Пойми меня правильно, я тоскую по брату. И по тёплому солнцу тоже. В эту метель смех нашей Богини Счастья звучит тише. Но оттого мне и хочется укротить ветер, чтобы все услышали её голос и ощутили её радость. Этого заслуживает каждый. Даже Денджелион заслуживал, пока сам не обрёк себя на погибель.
+#286 L#NOONJ_dialogue_57 PLAYER: We're on the right path to putting an end to the hurricane, Noon. The question is: will Liira's joy be enough to actually change the lives of those who suffered the most?
+ A Мы на верном пути к тому, чтобы покончить с ураганом, Нун. Вопрос в другом: хватит ли радости Ллииры, чтобы и вправду изменить жизнь тех, кто пострадал сильнее всего?
+ B Мы на верном пути к тому, чтобы унять ураган, Нун. Вот только хватит ли радости Ллииры, чтобы по-настоящему изменить жизнь тех, кто пострадал больше всех?
+#287 L#NOONJ_dialogue_57 PLAYER: We're on the right path to putting an end to the hurricane, Noon. The question is: will Liira's joy be enough to actually change the lives of those who suffered the most?
+ A Мы на верном пути к тому, чтобы покончить с ураганом, Нун. Вопрос в другом: хватит ли радости Ллииры, чтобы действительно изменить жизнь тех, кто пострадал больше всех?
+ B Мы на верном пути к тому, чтобы положить конец урагану, Нун. Вот только хватит ли радости Ллииры, чтобы по-настоящему изменить жизнь тех, кто пострадал больше всех?
+#288 L#NOONJ_dialogue_57 PLAYER: We're on the right path to putting an end to the hurricane, Noon. The question is: will Liira's joy be enough to actually change the lives of those who suffered the most?
+ A Мы на верном пути к тому, чтобы положить конец урагану, Нун. Вопрос в том, хватит ли радости Ллииры, чтобы по-настоящему изменить жизнь тех, кто пострадал больше всех?
+ B Мы на верном пути к тому, чтобы положить конец урагану, Нун. Вопрос в другом: хватит ли радости Ллииры, чтобы и вправду изменить жизнь тех, кто пострадал сильнее всего?
+#289 L#NOONJ_dialogue_57 PLAYER: Well, I... care little for this Liira and your faith. However, if it's that faith that provides you with motivation to fight and kill my enemies, then keep praising this Lady of Joy. Whatever shall move us forward.
+ A Ну, мне... мало дела до этой Ллииры и твоей веры. Впрочем, если именно вера побуждает тебя сражаться и убивать моих врагов, то продолжай восхвалять эту Богиню Счастья. Сгодится всё, что поможет нам продвинуться вперёд.
+ B Ну, мне... нет особого дела до этой Ллииры и твоей веры. Но если именно эта вера побуждает тебя сражаться и убивать моих врагов, то продолжай восхвалять свою Богиню Счастья. Сгодится всё, что поможет нам продвинуться вперёд.
+#290 L#NOONJ_dialogue_57 PLAYER: Well, I... care little for this Liira and your faith. However, if it's that faith that provides you with motivation to fight and kill my enemies, then keep praising this Lady of Joy. Whatever shall move us forward.
+ A Ну, мне... нет особого дела до этой Ллииры и твоей веры. Но если именно вера побуждает тебя сражаться и убивать моих врагов, то продолжай восхвалять эту Богиню Счастья. Годится всё, что поможет нам продвинуться вперёд.
+ B Ну, мне... мало дела до этой Ллииры и твоей веры. Впрочем, если именно вера побуждает тебя сражаться и убивать моих врагов, то продолжай славить эту Богиню Счастья. Лишь бы мы двигались вперёд.
+#291 L#NOONJ_dialogue_57 PLAYER: Well, I... care little for this Liira and your faith. However, if it's that faith that provides you with motivation to fight and kill my enemies, then keep praising this Lady of Joy. Whatever shall move us forward.
+ A Ну, мне... мало дела до этой Ллииры и до твоей веры. Впрочем, если именно вера побуждает тебя сражаться и убивать моих врагов, то продолжай восхвалять эту Богиню Счастья. Лишь бы это помогало нам двигаться вперёд.
+ B Ну, мне... нет особого дела до этой Ллииры и твоей веры. Но если именно эта вера даёт тебе стимул сражаться и убивать моих врагов, то и дальше восхваляй эту Богиню Счастья. Годится всё, что поможет нам продвинуться вперёд.
+#292 L#NOONJ_dialogue_57 PLAYER: It's all very nice and adorable, but we shouldn't waste any more time on this babbling. Let's get going.
+ A Всё это очень мило и трогательно, но не стоит больше тратить время на болтовню. Идём.
+ B Всё это очень мило и трогательно, но хватит уже тратить время на эту болтовню. Пойдём.
+#293 L#NOONJ_dialogue_57 PLAYER: It's all very nice and adorable, but we shouldn't waste any more time on this babbling. Let's get going.
+ A Всё это очень мило и трогательно, но хватит уже тратить время на эту болтовню. Пойдём.
+ B Всё это очень мило и трогательно, но не стоит больше тратить время на эту болтовню. Идём.
+#294 L#NOONJ_dialogue_57 L#NOONJ: I hope so. Sometimes it takes time, though. Joy may have miraculous powers, but... we, people, cannot change in a single blink of an eye, can we?
+ A Надеюсь, что да. Хотя иногда на это нужно время. Радость, может, и обладает чудесной силой, но... мы ведь не можем измениться в мгновение ока, правда?
+ B Надеюсь, что хватит. Правда, порой на это нужно время. Радость, быть может, и способна творить чудеса, но... разве нам под силу измениться в мгновение ока?
+#295 L#NOONJ_dialogue_57 L#NOONJ: I hope so. Sometimes it takes time, though. Joy may have miraculous powers, but... we, people, cannot change in a single blink of an eye, can we?
+ A Надеюсь, что хватит. Хотя порой на это нужно время. Радость, быть может, и способна творить чудеса, но... мы ведь не можем измениться в мгновение ока, верно?
+ B Надеюсь. Правда, иногда на это нужно время. Может, радость и обладает чудесной силой, но... никто из нас не способен измениться в мгновение ока, верно?
+#296 L#NOONJ_dialogue_57 L#NOONJ: I hope so. Sometimes it takes time, though. Joy may have miraculous powers, but... we, people, cannot change in a single blink of an eye, can we?
+ A Надеюсь, что хватит. Правда, порой на это нужно время. Радость, быть может, и способна творить чудеса, но... ведь никто из нас не может перемениться в мгновение ока, верно?
+ B Надеюсь на это. Хотя иногда нужно время. Радость, может, и обладает чудесной силой, но... никто из нас не способен измениться в мгновение ока, верно?
+#297 L#NOONJ_dialogue_57 L#NOONJ: You certainly are a <PRO_MANWOMAN> of the results. You clearly care more about ends rather than means. And it's fine. I can accept that. Anything to help this land heal.
+ A Ты определённо из тех мужчин, для кого главное — результат. Цель явно волнует тебя больше, чем средства. И это нормально. Я могу это принять. Что угодно, лишь бы помочь этой земле исцелиться.  [F: Ты определённо из тех женщин, для кого главное — результат. Цель явно волнует тебя больше, чем средства. И это нормально. Я могу это принять. Что угодно, лишь бы помочь этой земле исцелиться.]
+ B Ты и впрямь привык судить обо всём по результату. Тебе явно важнее, чего ты добьёшься, чем то, какими средствами. Что ж, пусть так. Я могу с этим смириться. Я на всё готов, лишь бы помочь этой земле залечить раны.  [F: Ты и впрямь привыкла судить обо всём по результату. Тебе явно важнее, чего ты добьёшься, чем то, какими средствами. Что ж, пусть так. Я могу с этим смириться. Я на всё готов, лишь бы помочь этой земле залечить раны.]
+#298 L#NOONJ_dialogue_57 L#NOONJ: You certainly are a <PRO_MANWOMAN> of the results. You clearly care more about ends rather than means. And it's fine. I can accept that. Anything to help this land heal.
+ A Ты определённо из тех мужчин, для кого главное — результат. Цель тебя явно заботит больше, чем средства. И это нормально. Я могу это принять. Что угодно, лишь бы помочь этой земле исцелиться.  [F: Ты определённо из тех женщин, для кого главное — результат. Цель тебя явно заботит больше, чем средства. И это нормально. Я могу это принять. Что угодно, лишь бы помочь этой земле исцелиться.]
+ B Ты и впрямь из тех, для кого главное — результат. Цель для тебя явно важнее средств. И ничего дурного в этом нет. Я могу с этим смириться. Лишь бы помочь этой земле исцелиться.
+#299 L#NOONJ_dialogue_57 L#NOONJ: You certainly are a <PRO_MANWOMAN> of the results. You clearly care more about ends rather than means. And it's fine. I can accept that. Anything to help this land heal.
+ A Ты определённо из тех мужчин, кому важен результат. Цель явно заботит тебя больше, чем средства. И это нормально. Я могу это принять. Что угодно, лишь бы помочь этой земле исцелиться.  [F: Ты определённо из тех женщин, кому важен результат. Цель явно заботит тебя больше, чем средства. И это нормально. Я могу это принять. Что угодно, лишь бы помочь этой земле исцелиться.]
+ B Ты и впрямь из тех, для кого главное — результат. Цель тебе явно важнее средств. И в этом нет ничего дурного. Я могу это принять. Лишь бы помочь этой земле залечить раны.
+#300 L#NOONJ_dialogue_57 L#NOONJ: I know you must see me as someone who cares only about faith and the order of things, but... I'm doing this for both orders, as well as for myself.
+ A Знаю, тебе наверняка кажется, что меня заботят лишь вера и заведённый порядок вещей, но... я делаю это и ради обоих орденов, и ради себя самого.
+ B Знаю, тебе наверняка кажется, что меня заботят только вера и порядок вещей, но... я делаю это ради обоих орденов, а ещё ради самого себя.
+#301 L#NOONJ_dialogue_57 L#NOONJ: I know you must see me as someone who cares only about faith and the order of things, but... I'm doing this for both orders, as well as for myself.
+ A Знаю, тебе наверняка кажется, что меня заботят лишь вера и порядок вещей, но... я делаю это и ради обоих орденов, и ради себя самого.
+ B Знаю, тебе наверняка кажется, что меня заботят лишь вера и порядок вещей, но... я делаю это ради обоих орденов, а ещё и ради себя самого.
+#302 L#NOONJ_dialogue_57 L#NOONJ: I know you must see me as someone who cares only about faith and the order of things, but... I'm doing this for both orders, as well as for myself.
+ A Знаю, тебе, должно быть, кажется, что меня заботят лишь вера и заведённый порядок вещей, но... я делаю это и ради обоих орденов, и ради себя самого.
+ B Знаю, тебе наверняка кажется, что меня заботят только вера и порядок вещей, но... я делаю это ради обоих орденов, а ещё и ради себя самого.
+#303 L#NOONJ_dialogue_57 PLAYER: Oh?
+ A Да?
+ B Вот как?
+#304 L#NOONJ_dialogue_57 PLAYER: What's in it for you?
+ A А тебе-то что это даст?
+ B И какая тебе от этого польза?
+#305 L#NOONJ_dialogue_57 PLAYER: Whatever. Let's end this conversation and do what must be done, Noon.
+ A Неважно. Давай закончим этот разговор и сделаем то, что должно быть сделано, Нун.
+ B Неважно. Давай закончим этот разговор и сделаем то, что должны, Нун.
+#306 L#NOONJ_dialogue_57 L#NOONJ: When my mission is over, I... plan to finally rest a bit. Say proper goodbye to the... my dead brother, and find some way to feel right. Indulge myself with good food. With a fine book. Perhaps some art and wine.
+ A Когда моя миссия будет окончена, я... собираюсь наконец немного отдохнуть. Как следует проститься с... с моим покойным братом и найти способ вернуть себе душевное равновесие. Побаловать себя вкусной едой. Хорошей книгой. Быть может, ещё и искусством да вином.
+ B Когда моя миссия завершится, я... собираюсь наконец немного отдохнуть. Как следует проститься с... моим погибшим братом и найти способ снова почувствовать себя хорошо. Побаловать себя вкусной едой. Хорошей книгой. Может быть, искусством и вином.
+#307 L#NOONJ_dialogue_57 L#NOONJ: When my mission is over, I... plan to finally rest a bit. Say proper goodbye to the... my dead brother, and find some way to feel right. Indulge myself with good food. With a fine book. Perhaps some art and wine.
+ A Когда моя миссия завершится, я... собираюсь наконец немного отдохнуть. Как следует проститься с... моим погибшим братом и найти способ снова прийти в себя. Побаловать себя вкусной едой. Хорошей книгой. Может быть, искусством и вином.
+ B Когда моя миссия завершится, я... намерен наконец немного отдохнуть. Как следует проститься с... с моим покойным братом и найти способ вернуть себе душевное равновесие. Побаловать себя вкусной едой. Хорошей книгой. Быть может, ещё и насладиться искусством и вином.
+#308 L#NOONJ_dialogue_57 L#NOONJ: When my mission is over, I... plan to finally rest a bit. Say proper goodbye to the... my dead brother, and find some way to feel right. Indulge myself with good food. With a fine book. Perhaps some art and wine.
+ A Когда моя миссия завершится, я... собираюсь наконец немного отдохнуть. Как следует проститься с... с моим покойным братом и найти способ вернуть себе душевный покой. Побаловать себя вкусной едой. Хорошей книгой. А может, и насладиться искусством за бокалом вина.
+ B Когда моя миссия завершится, я... собираюсь наконец немного отдохнуть. Как следует попрощаться с... моим погибшим братом и найти способ снова почувствовать себя хорошо. Побаловать себя вкусной едой. Хорошей книгой. Быть может, искусством и вином.
+#309 L#NOONJ_dialogue_57 L#NOONJ: So yes, there is something in it for me. I hope to rest, to feel some pleasure when it's over. And I think Liira would like that too. The one that serves the Mistress of Revels needs to know how to smile themselves. We need to know what it means to be happy...
+ A Так что да, мне с этого тоже кое-что причитается. Я надеюсь отдохнуть, ощутить хоть какое-то удовольствие, когда всё закончится. И думаю, Ллиире это тоже пришлось бы по душе. Тот, кто служит Госпоже Празднеств, должен и сам уметь улыбаться. Нам нужно знать, что значит быть счастливыми...
+ B Так что да, мне тоже кое-что с этого будет. Надеюсь, когда всё закончится, я смогу отдохнуть и получить хоть немного удовольствия. И думаю, Ллиира тоже была бы этому рада. Кто служит Госпоже Празднеств, тот и сам должен уметь улыбаться. Мы должны знать, что значит быть счастливыми...
+#310 L#NOONJ_dialogue_57 L#NOONJ: So yes, there is something in it for me. I hope to rest, to feel some pleasure when it's over. And I think Liira would like that too. The one that serves the Mistress of Revels needs to know how to smile themselves. We need to know what it means to be happy...
+ A Так что да, польза для меня в этом есть. Я надеюсь отдохнуть, получить немного удовольствия, когда всё закончится. И думаю, Ллиире это тоже пришлось бы по душе. Тот, кто служит Госпоже Празднеств, должен и сам уметь улыбаться. Нам нужно знать, что значит быть счастливыми...
+ B Так что да, мне это тоже кое-что сулит. Надеюсь, когда всё закончится, я смогу отдохнуть и получить хоть немного удовольствия. И думаю, Ллиире бы это тоже пришлось по душе. Кто служит Госпоже Празднеств, тот и сам должен уметь улыбаться. Мы должны знать, что значит быть счастливыми...
+#311 L#NOONJ_dialogue_57 L#NOONJ: So yes, there is something in it for me. I hope to rest, to feel some pleasure when it's over. And I think Liira would like that too. The one that serves the Mistress of Revels needs to know how to smile themselves. We need to know what it means to be happy...
+ A Так что да, мне и самому есть ради чего стараться. Надеюсь, когда всё закончится, я смогу отдохнуть и получить хоть немного удовольствия. И думаю, Ллиире это тоже пришлось бы по душе. Кто служит Госпоже Празднеств, должен и сам уметь улыбаться. Нам нужно знать, что значит быть счастливыми...
+ B Так что да, кое-что с этого будет и мне. Я надеюсь отдохнуть, испытать хоть немного удовольствия, когда всё закончится. И думаю, Ллиире это тоже пришлось бы по душе. Тот, кто служит Госпоже Празднеств, должен и сам уметь улыбаться. Нам нужно знать, что значит быть счастливыми...
+#312 L#NOONJ_dialogue_57 L#NOONJ: ...even though it's not always easy.
+ A ...пусть это и не всегда легко.
+ B ...хотя это не всегда легко.
+#313 L#NOONJ_dialogue_57 L#NOONJ: ...even though it's not always easy.
+ A ...пусть это и не всегда легко.
+ B ...хотя это и не всегда легко.
+#314 L#NOONJ_dialogue_57 PLAYER: So all of it HAS damaged your faith a bit.
+ A Значит, всё это ВСЁ-ТАКИ немного пошатнуло твою веру.
+ B Значит, случившееся ВСЁ-ТАКИ немного пошатнуло твою веру.
+#315 L#NOONJ_dialogue_57 PLAYER: I suppose I know what you mean. You do value joy. But it doesn't mean you feel it right now. You simply WANT it more.
+ A Кажется, я понимаю, о чём ты. Ты и правда ценишь радость. Но это ещё не значит, что ты испытываешь её сейчас. Ты просто ещё сильнее ХОЧЕШЬ её испытать.
+ B Кажется, я понимаю, о чём ты. Ты действительно ценишь радость. Но это не значит, что ты чувствуешь её сейчас. Ты просто сильнее её ХОЧЕШЬ.
+#316 L#NOONJ_dialogue_57 PLAYER: I suppose I know what you mean. You do value joy. But it doesn't mean you feel it right now. You simply WANT it more.
+ A Кажется, я понимаю, о чём ты. Ты и вправду ценишь радость. Но это ещё не значит, что ты испытываешь её сейчас. Просто теперь ты ещё сильнее ХОЧЕШЬ её ощутить.
+ B Кажется, я понимаю, о чём ты. Ты действительно ценишь радость. Но это не значит, что ты чувствуешь её прямо сейчас. Ты просто сильнее её ЖЕЛАЕШЬ.
+#317 L#NOONJ_dialogue_57 PLAYER: I suppose I know what you mean. You do value joy. But it doesn't mean you feel it right now. You simply WANT it more.
+ A Кажется, я понимаю, о чём ты. Ты действительно ценишь радость. Но это не значит, что ты чувствуешь её сейчас. Ты просто сильнее её ЖЕЛАЕШЬ.
+ B Кажется, я понимаю, о чём ты. Ты и правда ценишь радость. Но это ещё не значит, что ты испытываешь её сейчас. Просто теперь ты ещё сильнее ХОЧЕШЬ её испытать.
+#318 L#NOONJ_dialogue_57 PLAYER: Whatever. We need to go. Now.
+ A Неважно. Нам пора идти. Немедленно.
+ B Неважно. Нам пора идти. Сейчас же.
+#319 L#NOONJ_dialogue_57 PLAYER: Whatever. We need to go. Now.
+ A Неважно. Нам пора идти. Сейчас же.
+ B Неважно. Нам надо идти. Сейчас же.
+#320 L#NOONJ_dialogue_57 L#NOONJ: No. It's not damaged. The tragedy made me realize how important joy is. And same goes for my work. Especially in the time of pain. In a time of quiet grief. It is then that we need to be reminded how to laugh. And it is then that we need to hear the laughter, the lively chatter, and other sounds of hope...
+ A Нет. Моя вера не пошатнулась. Трагедия помогла мне понять, как важна радость. И как важно моё дело. Особенно в пору страданий. В пору тихой скорби. Именно тогда нам и нужно, чтобы кто-то напомнил нам, как смеяться. И именно тогда нам нужно слышать смех, оживлённую болтовню и другие звуки, вселяющие надежду...
+ B Нет. Она не пошатнулась. Трагедия помогла мне осознать, как важна радость. И то же самое касается моего дела. Особенно в пору боли. В пору тихой скорби. Именно тогда нам нужно напоминать, как смеяться. И именно тогда нам нужно слышать смех, оживлённую болтовню и другие звуки надежды...
+#321 L#NOONJ_dialogue_57 L#NOONJ: No. It's not damaged. The tragedy made me realize how important joy is. And same goes for my work. Especially in the time of pain. In a time of quiet grief. It is then that we need to be reminded how to laugh. And it is then that we need to hear the laughter, the lively chatter, and other sounds of hope...
+ A Нет. Моя вера не пошатнулась. Эта трагедия помогла мне понять, как важна радость. И как важно то, что я делаю. Особенно в пору страданий. В пору тихой скорби. Именно тогда нам так нужно, чтобы кто-нибудь напомнил нам, как смеяться. И именно тогда нам так нужно слышать смех, оживлённую болтовню и другие звуки, вселяющие надежду...
+ B Нет. Она не пошатнулась. Трагедия помогла мне осознать, насколько важна радость. И моё дело тоже. Особенно в пору боли. В пору тихой скорби. Именно тогда нам нужно напоминать, как смеяться. И именно тогда нам нужно слышать смех, оживлённую болтовню и другие звуки надежды...
+#322 L#NOONJ_dialogue_57 L#NOONJ: No. It's not damaged. The tragedy made me realize how important joy is. And same goes for my work. Especially in the time of pain. In a time of quiet grief. It is then that we need to be reminded how to laugh. And it is then that we need to hear the laughter, the lively chatter, and other sounds of hope...
+ A Нет. Она не пошатнулась. Эта трагедия помогла мне осознать, как важна радость. И как важен мой труд. Особенно во времена боли. Во времена тихой скорби. Именно тогда нам нужно напоминать, как смеяться. И именно тогда нам нужно слышать смех, оживлённую болтовню и другие звуки надежды...
+ B Нет. Моя вера не пошатнулась. Пережив эту трагедию, я понял, как важна радость. И как важно моё дело. Особенно в пору страданий. В пору тихой скорби. Именно тогда нам нужно, чтобы кто-то напомнил нам, как смеяться. И именно тогда нам нужно слышать смех, оживлённую болтовню и другие звуки, вселяющие надежду...
+#323 L#NOONJ_dialogue_57 L#NOONJ: I know we... I... will laugh again. When the time is right.
+ A Я знаю, мы... я... ещё буду смеяться. Когда придёт время.
+ B Я знаю, что мы... я... ещё буду смеяться. Когда придёт время.
+#324 L#NOONJ_dialogue_57 L#NOONJ: Yes. I do want it. There is truth in what you say.
+ A Да. Я и правда её желаю. В твоих словах есть истина.
+ B Да. Я и правда этого хочу. В твоих словах есть доля истины.
+#325 L#NOONJ_dialogue_57 L#NOONJ: Yes. I do want it. There is truth in what you say.
+ A Да. Я действительно её желаю. В твоих словах есть правда.
+ B Да. Мне и вправду хочется радости. В твоих словах есть доля правды.
+#326 L#NOONJ_dialogue_57 L#NOONJ: Yes. I do want it. There is truth in what you say.
+ A Да. Я и правда её хочу. В твоих словах есть истина.
+ B Да. Я и правда этого хочу. В твоих словах есть доля правды.
+#327 L#NOONJ_dialogue_57 L#NOONJ: It... was somewhat soothing, talking to you and saying how I feel, but there is still much that needs to be done until peace is restored. So let's move on, and make another step on the way to victory.
+ A Мне... стало немного спокойнее от того, что я поговорил с тобой и рассказал о своих чувствах, но нужно сделать ещё очень многое, прежде чем вернётся мир. Так что идём дальше и сделаем ещё один шаг на пути к победе.
+ B Мне... стало немного легче оттого, что я поговорил с тобой и рассказал, что чувствую, но нам ещё многое предстоит сделать, прежде чем вновь воцарится мир. Так пойдём же дальше и сделаем ещё один шаг на пути к победе.
+#328 L#NOONJ_dialogue_57 L#NOONJ: It... was somewhat soothing, talking to you and saying how I feel, but there is still much that needs to be done until peace is restored. So let's move on, and make another step on the way to victory.
+ A Мне... стало немного спокойнее оттого, что я поговорил с тобой и рассказал о своих чувствах, но нужно сделать ещё очень многое, прежде чем вернётся мир. Так что идём дальше и сделаем ещё один шаг на пути к победе.
+ B Мне... стало немного легче, когда я поговорил с тобой и рассказал, что у меня на душе, но нам ещё многое предстоит сделать, прежде чем вновь воцарится мир. Так пойдём же дальше и сделаем ещё один шаг к победе.
+#329 L#NOONJ_dialogue_57 L#NOONJ: It... was somewhat soothing, talking to you and saying how I feel, but there is still much that needs to be done until peace is restored. So let's move on, and make another step on the way to victory.
+ A Мне... стало немного легче оттого, что я поговорил с тобой и рассказал, что у меня на душе, но нам ещё многое предстоит сделать, прежде чем вновь воцарится мир. Так что пойдём дальше и сделаем ещё один шаг на пути к победе.
+ B Мне... стало немного легче от того, что я поговорил с тобой и рассказал о своих чувствах, но нужно ещё многое сделать, прежде чем воцарится мир. Так что идём дальше и сделаем ещё один шаг на пути к победе.
+#330 L#NOONJ_dialogue_57 L#NOONJ: I will bother you no more.
+ A Больше не буду тебя беспокоить.
+ B Больше я тебя не потревожу.

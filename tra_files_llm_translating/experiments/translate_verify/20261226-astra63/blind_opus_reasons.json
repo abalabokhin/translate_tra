@@ -1,0 +1,3327 @@
+{
+ "1": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "2": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "3": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "4": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "5": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "6": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "7": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "8": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "9": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "10": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "11": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "12": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "13": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "14": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "15": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "16": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "17": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "18": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "19": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "20": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "21": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "22": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "23": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "24": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "25": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "26": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "27": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "28": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "29": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "30": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "31": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "32": {
+  "v": "B",
+  "severity": "minor",
+  "why": "clumsy «всё такое весёлое/веселье» after «сеять смерть» on the other side"
+ },
+ "33": {
+  "v": "B",
+  "severity": "minor",
+  "why": "clumsy «всё такое весёлое/веселье» after «сеять смерть» on the other side"
+ },
+ "34": {
+  "v": "A",
+  "severity": "minor",
+  "why": "clumsy «всё такое весёлое/веселье» after «сеять смерть» on the other side"
+ },
+ "35": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "36": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "37": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "38": {
+  "v": "A",
+  "severity": "minor",
+  "why": "other side adds «растеряются» and has a clumsier «не знаю точно...» sentence"
+ },
+ "39": {
+  "v": "A",
+  "severity": "minor",
+  "why": "other side adds «растеряются» and has a clumsier «не знаю точно...» sentence"
+ },
+ "40": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "41": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "42": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "43": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "44": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "45": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "46": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "47": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "48": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "49": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "50": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "51": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "52": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "53": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "54": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "55": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "56": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "57": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "58": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "59": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "60": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "61": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "62": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "63": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B «с виду вполне мог справиться» is clumsy and shifts 'looked like someone who can'"
+ },
+ "64": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "65": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "66": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "67": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "68": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B «было ли это вообще хорошим решением» is a calque"
+ },
+ "69": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "70": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "71": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "72": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "73": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "74": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "75": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "76": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B «всякой всячиной» (odds and ends) is wrong for dealing with things/problems"
+ },
+ "77": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "78": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "79": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "80": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "81": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "82": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "83": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "84": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "85": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "86": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "87": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "88": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "89": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "90": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "91": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "92": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "93": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "94": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "95": {
+  "v": "A",
+  "severity": "major",
+  "why": "B: «учить его о Баале» — broken government, plus я→его shift"
+ },
+ "96": {
+  "v": "B",
+  "severity": "major",
+  "why": "A: «стал учить его о Баале» — broken government, plus я→его shift"
+ },
+ "97": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "98": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "99": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "100": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "101": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "102": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "103": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "104": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "105": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "106": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "107": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "108": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "109": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "110": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "111": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "112": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "113": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "114": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "115": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "116": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "117": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "118": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "119": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "120": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "121": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "122": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "123": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "124": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "125": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: literal «детерминизм своей отравой» reads as a bane; B conveys the liking"
+ },
+ "126": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: literal «детерминизм... своей отравой» misleads; A «слабостью» conveys the idiom"
+ },
+ "127": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: literal «детерминизм своим ядом» is opaque; A «питал слабость» conveys the idiom"
+ },
+ "128": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "129": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "130": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "131": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "132": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "133": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "134": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: tangled «знаешь, почему... — тоже» and calque «Так что да»"
+ },
+ "135": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: tangled «знаешь, почему... — тоже» and calque «Так что да»"
+ },
+ "136": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: tangled «знаешь, почему... — тоже» and calque «Так что да»"
+ },
+ "137": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "138": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "139": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "140": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "141": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "142": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "143": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "144": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "145": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "146": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "147": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "148": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "149": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "150": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "151": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "152": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "153": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "154": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "155": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "156": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "157": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "158": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "159": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "160": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "161": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "162": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "163": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "164": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "165": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "166": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "167": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "168": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "169": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "170": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "171": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "172": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "173": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "174": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "175": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "176": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "177": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: calque «но эй — это твоя жизнь»"
+ },
+ "178": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: calque «но эй — это твоя жизнь»"
+ },
+ "179": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: calque «но эй — это твоя жизнь»"
+ },
+ "180": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "181": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "182": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "183": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: clumsy «пойдёт что-то ещё более личное», calque «Так что да»"
+ },
+ "184": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "185": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: ungrammatical-sounding «Если сейчас пойдёт ещё более личное»"
+ },
+ "186": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "187": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "188": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "189": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "190": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "191": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: «Ради Баала» loses the sack joke and is a calque as an oath"
+ },
+ "192": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "193": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "194": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "195": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "196": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "197": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "198": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "199": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "200": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "201": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "202": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "203": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "204": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "205": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "206": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "207": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "208": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "209": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "210": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "211": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "212": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "213": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "214": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "215": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "216": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "217": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "218": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "219": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "220": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "221": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B «знает от тебя, что» is clumsy Russian"
+ },
+ "222": {
+  "v": "A",
+  "severity": "major",
+  "why": "other side's «мешок» loses the scrotum meaning, the insult/joke becomes opaque"
+ },
+ "223": {
+  "v": "B",
+  "severity": "major",
+  "why": "other side's «мешок» loses the scrotum meaning, the insult/joke becomes opaque"
+ },
+ "224": {
+  "v": "A",
+  "severity": "major",
+  "why": "other side's «мешок» loses the scrotum meaning, the insult/joke becomes opaque"
+ },
+ "225": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "226": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "227": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "228": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "229": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "230": {
+  "v": "A",
+  "severity": "major",
+  "why": "other side's «мешок» loses the scrotum meaning, the insult/joke becomes opaque"
+ },
+ "231": {
+  "v": "A",
+  "severity": "major",
+  "why": "other side's «мешок» loses the scrotum meaning, the insult/joke becomes opaque"
+ },
+ "232": {
+  "v": "A",
+  "severity": "major",
+  "why": "other side's «мешок» loses the scrotum meaning, the insult/joke becomes opaque"
+ },
+ "233": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "234": {
+  "v": "A",
+  "severity": "major",
+  "why": "B «и стоило бы, чтобы было» is broken Russian"
+ },
+ "235": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B «А должно бы, пожалуй» is unnatural and obscure"
+ },
+ "236": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "237": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "238": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B «если уж на то пошло» misreads 'in the long run'"
+ },
+ "239": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "240": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "241": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "242": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "243": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "244": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "245": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "246": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "247": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "248": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "249": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "250": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "251": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B «Ба!» is a false friend for 'Bah!' (surprise, not contempt)"
+ },
+ "252": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B «Ба!» is a false friend for 'Bah!' (surprise, not contempt)"
+ },
+ "253": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B «Ба!» is a false friend for 'Bah!' (surprise, not contempt)"
+ },
+ "254": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "255": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "256": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "257": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "258": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B turns 'blind' (vengeance) into acting without knowledge / blindly following"
+ },
+ "259": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B turns 'blind' (vengeance) into acting without knowledge / blindly following"
+ },
+ "260": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "261": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "262": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "263": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "264": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "265": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A «так хочешь играть» reads as 'want to play so much'"
+ },
+ "266": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "267": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "268": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "269": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "270": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "271": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "272": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "273": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "274": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "275": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "276": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "277": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "278": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "279": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "280": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "281": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "282": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A «то, что можем положить в рот» is a literal calque"
+ },
+ "283": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "284": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "285": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "286": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "287": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "288": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "289": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "290": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "291": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "292": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "293": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "294": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "295": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "296": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "297": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "298": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A «из тех мужчин/женщин, для кого» spells out gender against the prompt rule; «И это нормально» calque"
+ },
+ "299": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A «из тех мужчин/женщин, для кого» spells out gender against the prompt rule; «И это нормально» calque"
+ },
+ "300": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "301": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "302": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "303": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "304": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "305": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "306": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B «почувствовать себя хорошо» flattens 'feel right' into a physical state"
+ },
+ "307": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "308": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "309": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A «кое-что причитается» means something is owed to him, wrong shade"
+ },
+ "310": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "311": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "312": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "313": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "314": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "315": {
+  "v": "A",
+  "severity": "minor",
+  "why": "«сильнее её ХОЧЕШЬ/ЖЕЛАЕШЬ» on the other side is unnatural and ambiguous (her / than her)"
+ },
+ "316": {
+  "v": "A",
+  "severity": "minor",
+  "why": "«сильнее её ХОЧЕШЬ/ЖЕЛАЕШЬ» on the other side is unnatural and ambiguous (her / than her)"
+ },
+ "317": {
+  "v": "B",
+  "severity": "minor",
+  "why": "«сильнее её ХОЧЕШЬ/ЖЕЛАЕШЬ» on the other side is unnatural and ambiguous (her / than her)"
+ },
+ "318": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "319": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "320": {
+  "v": "A",
+  "severity": "minor",
+  "why": "other side's «нам нужно напоминать, как смеяться» reads as 'we must remind', not 'be reminded'"
+ },
+ "321": {
+  "v": "A",
+  "severity": "minor",
+  "why": "other side's «нам нужно напоминать, как смеяться» reads as 'we must remind', not 'be reminded'"
+ },
+ "322": {
+  "v": "B",
+  "severity": "minor",
+  "why": "other side's «нам нужно напоминать, как смеяться» reads as 'we must remind', not 'be reminded'"
+ },
+ "323": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "324": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A «её желаю/её хочу» sounds like desiring a woman, unnatural for joy"
+ },
+ "325": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A «её желаю/её хочу» sounds like desiring a woman, unnatural for joy"
+ },
+ "326": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A «её желаю/её хочу» sounds like desiring a woman, unnatural for joy"
+ },
+ "327": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "328": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "329": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "330": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "331": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "332": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "333": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "334": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "335": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "336": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "337": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "338": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "339": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: 'сталкиваются с трудностями, только не с демонами... а при встрече с' breaks the parallel construction; other side is clean"
+ },
+ "340": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: 'сталкиваются с трудностями, только не с демонами... а при встрече с' breaks the parallel construction; other side is clean"
+ },
+ "341": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: 'сталкиваются с трудностями, только не с демонами... а при встрече с' breaks the parallel construction; other side is clean"
+ },
+ "342": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "343": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "344": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "345": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "346": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: 'нам нельзя..., только не сейчас' is muddled and 'Что мне важно, так это' is a calque; B is clear"
+ },
+ "347": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: 'нельзя..., только не сейчас' is muddled and 'Что мне важно, так это' is a calque; B is clear"
+ },
+ "348": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "349": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "350": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "351": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "352": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: 'светлым аасимоном' reads as good/bright; the line is about light as her nature ('аасимон света')"
+ },
+ "353": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: 'светлым аасимоном' reads as good/bright; the line is about light as her nature ('аасимон света')"
+ },
+ "354": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "355": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: 'рассказывают множество теорий' is a wrong collocation"
+ },
+ "356": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: 'рассказывают много догадок' is a wrong collocation"
+ },
+ "357": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "358": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "359": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: 'как ты наверняка можешь заметить' is a calque and loses the past 'noticed'"
+ },
+ "360": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "361": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "362": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "363": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "364": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: 'А что у тебя с грудью не так?' presupposes a defect; the source asks whether there is one"
+ },
+ "365": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "366": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "367": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "368": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "369": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "370": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "371": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: 'можно по-настоящему увидеть сердце' misrenders 'actually', unnatural"
+ },
+ "372": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "373": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "374": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "375": {
+  "v": "A",
+  "severity": "minor",
+  "why": "other side has calque 'в этом есть большой смысл' and 'дело не в этом' shifts 'that's not the case' to 'that's not the reason'"
+ },
+ "376": {
+  "v": "A",
+  "severity": "minor",
+  "why": "other side has calque 'в этом есть большой смысл' and 'дело не в этом' shifts 'that's not the case' to 'that's not the reason'"
+ },
+ "377": {
+  "v": "B",
+  "severity": "minor",
+  "why": "other side has calque 'в этом есть большой смысл' and 'дело не в этом' shifts 'that's not the case' to 'that's not the reason'"
+ },
+ "378": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "379": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: 'Меня мало заботишь и ты, и твоё сердце' is clumsy agreement"
+ },
+ "380": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "381": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: 'у тебя есть такой близкий' is unnatural, noun missing"
+ },
+ "382": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: 'у тебя есть такой близкий' is unnatural, noun missing"
+ },
+ "383": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "384": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "385": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "386": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "387": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "388": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "389": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "390": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "391": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "392": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "393": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "394": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "395": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "396": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "397": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "398": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "399": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "400": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "401": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "402": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "403": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "404": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "405": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "406": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "407": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "408": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "409": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "410": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "411": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "412": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "413": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "414": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "415": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "416": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "417": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "418": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "419": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "420": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "421": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "422": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "423": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "424": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "425": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "426": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "427": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: 'моим собственным сердцу и разуму' is a clumsy calque"
+ },
+ "428": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "429": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "430": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "431": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "432": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "433": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "434": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "435": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "436": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "437": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "438": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "439": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "440": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "441": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "442": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "443": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: 'не имело настоящего значения' is a calque of 'truly mattered'"
+ },
+ "444": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: 'не имело настоящего значения' is a calque of 'truly mattered'"
+ },
+ "445": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "446": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "447": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "448": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "449": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "450": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "451": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "452": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "453": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "454": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "455": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "456": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: 'Будь он таким' has no antecedent after 'недоставало рассудительности и умения прощать'"
+ },
+ "457": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "458": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "459": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "460": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "461": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "462": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "463": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "464": {
+  "v": "B",
+  "severity": "minor",
+  "why": "other side leaves transitive 'развлекать, ободрять' without an object; this side supplies it naturally"
+ },
+ "465": {
+  "v": "A",
+  "severity": "minor",
+  "why": "other side leaves transitive 'развлекать, ободрять' without an object; this side supplies it naturally"
+ },
+ "466": {
+  "v": "B",
+  "severity": "minor",
+  "why": "other side leaves transitive 'развлекать, ободрять' without an object; this side supplies it naturally"
+ },
+ "467": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "468": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "469": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "470": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "471": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "472": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "473": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "474": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "475": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "476": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "477": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "478": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "479": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: 'Уж я-то стараюсь' implies a boastful contrast with others, wrong voice"
+ },
+ "480": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "481": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "482": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "483": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "484": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "485": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "486": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "487": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "488": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "489": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "490": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "491": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "492": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "493": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "494": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "495": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "496": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "497": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "498": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "499": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "500": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "501": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: 'Не физически, но его сердце, его разум' is a calque that does not agree with 'сильнее'"
+ },
+ "502": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "503": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "504": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "505": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "506": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "507": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "508": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "509": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "510": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "511": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "512": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "513": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "514": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "515": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "516": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "517": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "518": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "519": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "520": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "521": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "522": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "523": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "524": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "525": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "526": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "527": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "528": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "529": {
+  "v": "A",
+  "severity": "minor",
+  "why": "other side is incoherent: 'когда я держал меч' then 'просто взял меч'; this side has him raise the sword already in hand"
+ },
+ "530": {
+  "v": "B",
+  "severity": "minor",
+  "why": "other side is incoherent: 'когда я держал меч' then 'просто взял меч'; this side has him raise the sword already in hand"
+ },
+ "531": {
+  "v": "A",
+  "severity": "minor",
+  "why": "other side is incoherent: 'когда я держал меч' then 'просто взял меч'; this side has him raise the sword already in hand"
+ },
+ "532": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "533": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "534": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "535": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "536": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "537": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "538": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "539": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "540": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "541": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "542": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "543": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "544": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "545": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "546": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "547": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "548": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "549": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "550": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "551": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "552": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "553": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "554": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "555": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "556": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "557": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "558": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "559": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "560": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "561": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "562": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "563": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "564": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "565": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "566": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "567": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: broken syntax «Как и моё прошлое — это то, что я предпочёл бы...»"
+ },
+ "568": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "569": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: broken syntax «Так же, как и моё прошлое — это то, что...»"
+ },
+ "570": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "571": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "572": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "573": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: broken syntax «Как и моё прошлое — это то, что я предпочёл бы...»"
+ },
+ "574": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "575": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: broken syntax «Так же, как и моё прошлое — это то, что...»"
+ },
+ "576": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "577": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "578": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: stiff calque «не облегчает разговоров об этом»"
+ },
+ "579": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "580": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "581": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "582": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "583": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "584": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "585": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "586": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "587": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "588": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "589": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "590": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "591": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "592": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "593": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "594": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "595": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "596": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "597": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "598": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "599": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "600": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "601": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "602": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "603": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "604": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "605": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "606": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: «на неё» has no antecedent (the preceding line has plural «воды»)"
+ },
+ "607": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "608": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "609": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "610": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "611": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "612": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "613": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "614": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "615": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "616": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "617": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "618": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "619": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "620": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "621": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "622": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "623": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "624": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "625": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "626": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "627": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "628": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: calque «само место бывает очаровательным» (can be charming)"
+ },
+ "629": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: calque «само место бывает очаровательным» (can be charming)"
+ },
+ "630": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "631": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "632": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "633": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "634": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "635": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "636": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "637": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "638": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "639": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "640": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "641": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "642": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "643": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "644": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "645": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "646": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "647": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "648": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "649": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "650": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "651": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "652": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "653": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "654": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "655": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "656": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "657": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "658": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "659": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: clumsy calque «Что ещё тут скажешь, кроме как: удачи!»"
+ },
+ "660": {
+  "v": "B",
+  "severity": "minor",
+  "why": "A: clumsy calque «Что тут ещё сказать, кроме как: удачи!»"
+ },
+ "661": {
+  "v": "A",
+  "severity": "minor",
+  "why": "B: clumsy calque «Что тут ещё сказать, кроме как: удачи!»"
+ },
+ "662": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "663": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "664": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ },
+ "665": {
+  "v": "=",
+  "severity": "",
+  "why": ""
+ }
+}

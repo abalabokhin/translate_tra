@@ -1,7 +1,10 @@
-# Astra 6.3 medium and high against Sol 6.2 high
+# Astra 6.3 against Sol 6.2 high and Opus 5.6 high
 
 **Finished 2026-12-26. Astra `high` is better than Sol high on dialogue; Astra `medium` has a small,
-inconclusive lead.** Production defaults are unchanged.
+inconclusive lead. Opus 5.6 `high` is clearly weaker than Astra `high`.** Production defaults are
+unchanged.
+
+## Astra 6.3 medium and high against Sol 6.2 high
 
 | Against Sol 6.2 high | Astra medium | Astra high |
 | --- | ---: | ---: |
@@ -30,6 +33,34 @@ inconclusive lead.** Production defaults are unchanged.
 - One of Sol's major errors, a masculine male variant of "I'm a woman", is in a line only a female
   Player1 sees.
 
+## Opus 5.6 high against Astra 6.3 high
+
+| Blind judge | Astra better | Opus better | Equally good | Each source line once, Astra : Opus |
+| --- | ---: | ---: | ---: | ---: |
+| Claude (3 subagents) | 85 | 9 | 620 | 42 : 7 |
+| Sol 6.2 high (Codex) | 172 | 34 | 508 | 80 : 21 |
+
+- 123 line pairs are identical. Both judges prefer Astra in every repeat and every dialogue. Where both
+  have a preference they agree in 69 of 75 distinct pairs. A bias of the Claude judges towards Opus
+  would have pointed the other way.
+- Opus writes more calques: «учить его о Баале», «но эй — это твоя жизнь», «детерминизм своей отравой»,
+  «в этом есть большой смысл», "Bah!" as «Ба!». It lost the "sack" joke in all three repeats.
+- Same 24 prompts, sent by `claude_as_codex.py` through `claude -p` with no tools, settings or memory;
+  all valid on the first attempt. Opus chose to think in only 5 of 24 requests at `high`.
+- Opus was not compared with Sol directly.
+
+**Usage, Claude Team Standard seat.** The run took the five-hour limit from 13% to about 20% while the
+holiday offer (21 December to 3 January) doubled the limits. Repeats 2 and 3 were served from the prompt
+cache, so the figure below uses the uncached size of each request. Whole percents make it rough.
+
+| Requests like these per five-hour window | |
+| --- | ---: |
+| Opus 5.6 high, Team Standard, normal limits | about 100 (85-125) |
+| Same, during the 2x offer | about 200 (170-250) |
+| Astra 6.3 high, ChatGPT Plus | about 59 |
+
+A week is roughly six windows for both. Pro gives less than Team Standard; Anthropic does not say how much.
+
 ## Usage, ChatGPT Plus
 
 | 24 requests | Astra medium | Astra high | Sol high |
@@ -55,6 +86,6 @@ two mods, with no items, spells or scripts.
 
 ## Files
 
-`run_test.py [effort]` translates what is missing. `compare.py make|score [effort]` writes the blind
-sheet and counts verdicts. `blind_<effort>.txt`, `_key.json`, `_verdicts.json`, `_reasons.json` (why
-each side was preferred).
+`run_test.py [medium|high|opus]` translates what is missing. `compare.py make|score [medium|high|opus]`
+writes the blind sheet and counts verdicts. `judge_codex.py NAME` is the Sol judge. `blind_<name>.txt`,
+`_key.json`, `_verdicts.json`, `_reasons.json` (why each side was preferred); `_sol_` files are Sol's.
