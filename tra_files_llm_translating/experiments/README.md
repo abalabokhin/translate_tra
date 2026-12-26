@@ -1,3 +1,8 @@
+**2026-12-26 — Astra 6.3 against Sol 6.2 high.** In the
+[blind comparison](translate_verify/20261226-astra63/README.md) on 8 dialogues, Astra `high` is better
+(45 : 11, 569 ties) and Astra `medium` has an inconclusive lead (36 : 18, 566 ties). A Plus five-hour
+window fits about 59 such Astra high requests or 115 Sol high requests. No production change.
+
 **2026-12-24 — Speaker names in the prompt.** The
 [live test](translate_verify/20261224-actor-names/README.md) found no measurable difference
 between requests with and without the speakers' names and descriptions (18 : 20, 168 ties).

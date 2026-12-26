@@ -55,6 +55,11 @@ the matching glossary with each export.
   [live test](experiments/translate_verify/20261224-actor-names/README.md) found no measurable
   difference (18 : 20, 168 ties), so the drafts are not retranslated for it. The change
   stays for now; the user has not decided otherwise.
+- **Astra 6.3 as the default model (2026-12-26), undecided:** in a
+  [blind dialogue test](experiments/translate_verify/20261226-astra63/README.md) Astra `high` beat Sol
+  high 45 : 11 with 569 ties; Astra `medium` led 36 : 18. A Plus five-hour window fits about 59 such
+  requests with Astra high and 115 with Sol high. Items, spells and scripts are not tested yet; the
+  proposed check is the 2026-12-10 InkGallery rubric. Sol high stays the default until the user decides.
 - **Possible next test, postponed by the user (2026-12-24):** describe how a character speaks in
   their `dict.csv` comment (for example Dendjelion: crude, mocking, short street phrases). Start
   with Dendjelion and Noon only, on the same dialogues, with a copy of `dict.csv` (about 24 Codex

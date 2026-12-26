@@ -1,0 +1,6 @@
+Processing L#NOONJ_dialogue_80.csv...
+  Merged 1 reused TRA strings; retaining the full dialogue.
+  Translating both genders together (62 lines)...
+  Codex request evidence: /home/paladin/source/translate_tra/tra_files_llm_translating/experiments/translate_verify/20261226-astra63/astra_high/3/_requests/codex-0dtcu6kt
+  Saved /home/paladin/source/translate_tra/tra_files_llm_translating/experiments/translate_verify/20261226-astra63/astra_high/3/L#NOONJ_dialogue_80.csv (101.18s)
+Completed 1/1 files; 0 skipped; 0 failed; 0 not attempted.

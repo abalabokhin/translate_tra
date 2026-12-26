@@ -5,6 +5,9 @@ five-hour window, rather than asking for API-dollar pricing. The account is
 authenticated through ChatGPT; its specific subscription tier and remaining
 allowance have not been measured here.
 
+**Measured 2026-12-26 (Plus):** about 65 Astra 6.3 medium, 59 Astra 6.3 high or 115 Sol 6.2 high
+requests per window, see the [Astra test](translate_verify/20261226-astra63/README.md). The rest of this page is from October.
+
 ## Measured workload
 
 The [full comparison](codex_translation/20261031-full-comparison/SUMMARY.md)

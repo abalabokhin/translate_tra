@@ -1,0 +1,9 @@
+{
+  "started_utc": "2026-12-26T13:19:27.700583+00:00",
+  "backend": "codex",
+  "model": "gpt-6.3-astra",
+  "method": "both",
+  "reasoning_effort": "medium",
+  "source_folder": "/tmp/astra-source-98vg7h04",
+  "target_folder": "/home/paladin/source/translate_tra/tra_files_llm_translating/experiments/translate_verify/20261226-astra63/astra_medium/2"
+}
