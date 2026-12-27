@@ -76,6 +76,7 @@ Ahtkatla,Аткатла,,BG2EE-russian
 Aiel,Айел,,BG2EE-russian
 Aihonen,Айонен,,iwd2_rus
 Ainordec,Айнордек,,BG1RUS-EET
+Airard,Айрард,Seatower commander,BS_Baldurans_Seatower
 Aisath,Айсат,,BG2EE-russian
 Ajantis,Аджантис,,BG1RUS-EET
 Ak'azmhir,Ак'азмир,,IWDEE-russian
@@ -107,10 +108,12 @@ Alatis,Алатис,,NWNForBG
 Alatos,Алатос,,BG1RUS-EET
 Alaundalion,Алаундалион,,BG1NPC
 Alaundo,Алаундо,,BG1RUS-EET
+Alaza,Алаза,"Innkeeper's daughter, name label and dialogue use different spellings for the same girl",BS_Baldurans_Seatower
 Albert,Альберт,Personal name,BG1RUS-EET
 Albruin,Альбруин,,BG1RUS-EET
 Alcaman,Алькаман,,iwd2_rus
 Alchra,Алхра,,BG2EE-russian
+Aldabert,Альдаберт,Head of the Dlusker family,BS_Baldurans_Seatower
 Aldar,Альдар,,BG2EE-russian
 Aldario,Алдарио,,Kivan_and_Deheriana
 Aldaron,Алдарон,,BG2EE-russian
@@ -127,6 +130,7 @@ Alewyn,Алевин,,BG1NPC
 Alfons,Альфонс,,BG2EE-russian
 Algarond,Алгаронд,,BG1NPC
 Algor,Алгор,,BG2EE-russian
+Alguine,Альгуин,Mage known as the Mad,BS_Baldurans_Seatower
 Alhanna,Аланна,,BG2EE-russian
 Alhelor,Алхелор,,BG2EE-russian
 Alhoon,Алхун,,BG2EE-russian
@@ -141,6 +145,7 @@ Alkullok,Алкуллок,,sod_rus
 Allafif,Аллафиф,,BG2EE-russian
 Allana,Аллана,,BG1NPC
 Allendale,Аллендейл,,BG1RUS-EET
+Almiran,Алмиран,The mage whose scroll is sought,BS_Baldurans_Seatower
 Almur,Алмур,,sod_rus
 Aln,Альн,,BG2EE-russian
 Alnarow,Альнароу,,BG2EE-russian
@@ -189,6 +194,7 @@ Aminah,Амина,,BG2EE-russian
 Amkethran,Амкетран,,BG2EE-russian
 Amlaruil,Амларуиль,,NWNForBG
 Amlos,Амлос,,BG2EE-russian
+Ammarindar,Аммариндар,Dwarven realm mentioned in the weapon description,BS_Baldurans_Seatower
 Ammon,Аммон,,sod_rus
 Amn,Амн,,BG1RUS-EET
 Amnian,амнский,"From Amn, use a noun for an inhabitant when appropriate",BG1RUS-EET
@@ -401,6 +407,7 @@ Avia,Авия,,iwd2_rus
 Avista,Ависта,,NWNForBG
 Avrum,Аврум,,BG2EE-russian
 Axehand,Эксхенд,,BG1RUS-EET
+Azala,Алаза,"Innkeeper's daughter, name label and dialogue use different spellings for the same girl",BS_Baldurans_Seatower
 Azallah,Азалла,,NWNForBG
 Azamantes,Азамантис,,BG2EE-russian
 Azar,Азар,,BG1NPC
@@ -435,6 +442,8 @@ Baern,Баерн,,IWDEE-russian
 Baervan,Баэрван,,BG2EE-russian
 Bahamut,Бахамут,,BG1RUS-EET
 Baldemar,Бальдемар,,iwd2_rus
+Balduan,Балдуран,Source typo for Balduran in the line about his boots,BS_Baldurans_Seatower
+Balduin,Балдуин,Writer of love letters to Ivonne,BS_Baldurans_Seatower
 Baldur,Балдур,,BG1RUS-EET
 Baldur's Gate,Врата Балдура,,BG1RUS-EET
 Balduran,Балдуран,,BG1RUS-EET
@@ -474,6 +483,7 @@ Barkskin,Кожа-кора,,BG1RUS-EET
 Barl,Барл,,BG2EE-russian
 Barnal,Барнал,,BG2EE-russian
 Barnephas,Барнефас,,BG1NPC
+Barney,Барни,Male,BS_Baldurans_Seatower
 Barrityl,Барритил,,BG1RUS-EET
 Bartleby,Бартлби,,sod_rus
 Barud,Баруд,,iwd2_rus
@@ -649,6 +659,7 @@ Bloomwhiffler,Блумвайфлер,,SandrahEET
 Bluebeard,Синяя Борода,,sod_rus
 Bluefingers,Синепалый,,BG1RUS-EET
 Blugglugl,Благглагл,,sod_rus
+Blurt,Блюрт,Male beggar at the shrine,BS_Baldurans_Seatower
 Blushing Mermaid,Стыдливая Русалка,,BG1RUS-EET
 Blynnyk,Блинник,,BG2EE-russian
 Boalisk,Боалиск,,BG2EE-russian
@@ -669,6 +680,7 @@ Bonecutter,Косторез,,iwd2_rus
 Bonedancer,Костяной танцор,,IWDEE-russian
 Boneguard,Костяной страж,,iwd2_rus
 Boo,Бу,Minsc's hamster,BG1RUS-EET
+Book Of Planes,Книга Планов,Book describing the planes of existence,BS_Baldurans_Seatower
 Boola,Була,,SandrahRtF
 Boolerion,Булерион,,SandrahEET
 Boosenburry,Хмель-ягода,,iwd2_rus
@@ -729,11 +741,13 @@ Brogrob,Брогроб,,iwd2_rus
 Brohn,Брон,,iwd2_rus
 Broumenard,Бруменар,,SandrahEET
 Browswaithe,Бровсвайт,,BG2EE-russian
+Bruce,Брюс,Flaming Fist contact in the palace,BS_Baldurans_Seatower
 Bruenor,Бруенор,,sod_rus
 Brunos,Брунос,,BG1RUS-EET
 Bruns,Брунс,,NWNForBG
 Brus,Брюс,,BG2EE-russian
 Brutai,Брутай,,iwd2_rus
+Brydw,Брайдв,Chief winch operator,BS_Baldurans_Seatower
 Bryn Shander,Брин Шандер,,iwd2_rus
 Brynnlaw,Бриннлоу,,BG2EE-russian
 Buckler,баклер,,BG1RUS-EET
@@ -813,6 +827,7 @@ Cardaf,Кардаф,,iwd2_rus
 Carita,Карита,,iwd2_rus
 Carlig,Карлиг,,BG2EE-russian
 Carline,Карлайн,,sod_rus
+Carloan,Карлоан,Speaker who calls himself Carloan Noname,BS_Baldurans_Seatower
 Carradoon,Каррадун,,BG1NPC
 Carras,Каррас,,BG2EE-russian
 Carravis,Карравис,,BG2EE-russian
@@ -862,6 +877,7 @@ Certar,Кертар,,SandrahEET
 Cespenar,Цеспенар,,BG1RUS-EET
 Cevendil,Севендил,,Kivan_and_Deheriana
 Chahopek,Чахопек,,iwd2_rus
+Chain Tower,Башня Цепи,Tower by the great chain,BS_Baldurans_Seatower
 Chak,Чак,,BG2EE-russian
 Chalimandren,Калимандрен,,iwd2_rus
 Chalinthra,Чалинтра,,BG2EE-russian
@@ -912,6 +928,7 @@ Chumbra,Чумбра,,iwd2_rus
 Churin,Хурин,,iwd2_rus
 Chyil,Чийл,,BG2EE-russian
 Cidrick,Цидрик,,BG2EE-russian
+Cimmon,Симмон,Person replaced by a doppelganger,BS_Baldurans_Seatower
 Ciril,Сирил,,BG1RUS-EET
 Cirine,Сирин,,BG2EE-russian
 Cittern of War,Цистра войны,Item name; cittern (the instrument) = цистра; not цитра (zither) or кифара (kithara),iwd2_rus
@@ -956,6 +973,7 @@ Conlan,Конлан,,iwd2_rus
 Connoly,Конноли,,BG1RUS-EET
 Conster,Констер,,BG2EE-russian
 Conyberry,Кониберри,,NWNForBG
+Cookie,Повариха,"Female cook, used as a nickname",BS_Baldurans_Seatower
 Cooky,Круки,,Kivan_and_Deheriana
 Copernio,Копернио,,SandrahEET
 Copper Coronet,Медная корона,Inn in Athkatla,BG2EE-russian
@@ -1234,6 +1252,7 @@ Diagott,Диаготт,,BG2EE-russian
 Diala,Диала,,BG1NPC
 Diarmid,Диармид,,BG1RUS-EET
 Diaytha,Диайта,,BG2EE-russian
+Diddy,Дидди,Female castaway who lost her dagger,BS_Baldurans_Seatower
 DigDag,ДигДаг,,BG2EE-russian
 Digdeep,Дигдип,,sod_rus
 Diir,Диир,,BG2EE-russian
@@ -1268,6 +1287,7 @@ Diya,Дийя,,BG2EE-russian
 Diyab,Дийяб,,BG1RUS-EET
 Dizreth,Дизрет,,iwd2_rus
 Djinni,джинни,,BG1RUS-EET
+Dlusker,Дласкер,Patriar family of Lord Aldabert II,BS_Baldurans_Seatower
 Do'Urden,До'Урден,,BG1RUS-EET
 Docks District,квартал Доков,Port district,BG2EE-russian
 Dogar,Догар,,BG2EE-russian
@@ -1290,8 +1310,11 @@ Doppelganger,доппельгангер,,BG1RUS-EET
 Dorigen,Дориген,,Kivan_and_Deheriana
 Dorkus,Доркус,,BG2EE-russian
 Dormamus,Дормамус,,BG2EE-russian
+Dorna,Дорна,Mother of the children at the tower,BS_Baldurans_Seatower
 Dorotea,Доротея,,BG1RUS-EET
+Dorothea,Дороти,"Female, addressed as Miss Dorothea",BS_Baldurans_Seatower
 Dorsan,Дорсан,,BG2EE-russian
+Dorsay,Дорси,Captain held in the prison,BS_Baldurans_Seatower
 Dorwin,Дорвин,,sod_rus
 Dosan,Досан,,BG1RUS-EET
 Dosia,Дося,,sod_rus
@@ -1312,10 +1335,13 @@ Drafeel,Драфил,,BG2EE-russian
 Draglon,Драглон,,SandrahEET
 Dragolich,драколич,,SandrahEET
 Dragomir,Драгомир,,BG2EE-russian
+Dragon Tower,Башня Дракона,One of the towers of the fortress,BS_Baldurans_Seatower
+DragonTower,Башня Дракона,"Map label, joined spelling of Dragon Tower",BS_Baldurans_Seatower
 Dragonbane,Драконобойка,Sling: Arla’s Dragonbane; do not confuse with the separate weapon Dragon’s Bane = Драконья погибель in BG2EE,BG1RUS-EET
 Dragonclaw,Драконий Коготь,,iwd2_rus
 Dragonkin,Драконорожденный,,iwd2_rus
 Dragonmere,Драгонмир,,BG1NPC
+Dragonsmere,Драгонмир,"Source typo for Dragonmere, a lake in Cormyr",BG1NPC
 Dragonspear,Драконье Копьё,,sod_rus
 Dragonwall,Драконья Стена,Giant magical wall on the border of the Quoya Desert and Shou Lung,Orra
 Dragu,Драгу,,iwd2_rus
@@ -1372,6 +1398,7 @@ Dullcobble,Дулкобл,,iwd2_rus
 Dumal,Дюмаль,,NWNForBG
 Dumathoin,Думатоин,,sod_rus
 Dumok,Думок,,sod_rus
+Dungarth,Дунгарт,Captain of the Seatower guard,BS_Baldurans_Seatower
 Durdel,Дурдель,,iwd2_rus
 Durgin,Дургин,,BG1NPC
 Durkon,Дуркон,,BG2EE-russian
@@ -1405,6 +1432,7 @@ Ecktarr,Эктарр,,iwd2_rus
 Ed',Эд',Elvish language,BG1NPC
 Eddard,Эддард,,BG1RUS-EET
 Edegar,Эдегар,,NWNForBG
+Edgar,Эдгар,Smuggler working with Holger,BS_Baldurans_Seatower
 Edgeel,Эдгиль,,iwd2_rus
 Edificiant Library,Библиотека Назиданий,,BG1NPC
 Edion,Эдион,,iwd2_rus
@@ -1692,6 +1720,7 @@ Fhutma,Футма,,iwd2_rus
 Fibbert,Фибберт,,BG2EE-russian
 Fiddich,Фиддич,,BG2EE-russian
 Fiddlebender,Скрипкогиб,,iwd2_rus
+Fiendfizzler,Крошащий демонов,Named weapon forged by the dwarves of Ammarindar,BS_Baldurans_Seatower
 Fiendslayer,Убийца демонов,,iwd2_rus
 Filacturry,филактерия,,sod_rus
 Filbert,Филберт,,BG2EE-russian
@@ -1736,6 +1765,7 @@ Foehammer,Сокрушитель Врагов,Title of the god Tempus; BG2EE use
 Foekiller,Убийца Врагов,,BG2EE-russian
 Folt,Фолт,,BG2EE-russian
 Fomorian,Фоморский,,iwd2_rus
+Fomthard,Фомтард,Male castaway who opposes Hegomee,BS_Baldurans_Seatower
 Fontelbottom,Фонтлботтом,,NWNForBG
 Foolio,Фулио,,BG1RUS-EET
 Foolios,Фулио,,BG1RUS-EET
@@ -1749,6 +1779,7 @@ Frendan,Френдан,,SandrahEET
 Frennedan,Френнедан,,BG2EE-russian
 Friedling,Фридлинг,,NWNForBG
 Frixis,Фриксис,,sod_rus
+Frohxlto,Фрокслто,Sahuagin baron,BS_Baldurans_Seatower
 Frostbeard,Ледобрад,,IWDEE-russian
 Frostblade,Морозный клинок,,iwd2_rus
 Frostbrand,Печать холода,,iwd2_rus
@@ -1773,6 +1804,7 @@ Furnbottom,Бронезад,,BG2EE-russian
 Furnelaine,Фурнелайн,,BG1RUS-EET
 Furnellbol,Фурнеллбол,,BG1RUS-EET
 Furret,Фуррет,,BG1RUS-EET
+Future Memory Library,Библиотека Будущих Воспоминаний,Magical library,BS_Baldurans_Seatower
 Fynne,Финн,,iwd2_rus
 Fyrra,Фирра,,BG1NPC
 Fyrus,Файрус,,BG2EE-russian
@@ -1819,6 +1851,7 @@ Gantolandan,Гантоландан,,BG1RUS-EET
 Garachen,Гарачен,,sod_rus
 Garagos,Гарагос,,sod_rus
 Garalial,Гаралиал,,SandrahEET
+Garalt,Гаральт,Armorer at the Seatower,BS_Baldurans_Seatower
 Garan,Гаран,,BG1RUS-EET
 Garaq,Гарак,,BG1RUS-EET
 Garclax,Гарклакс,,BG1RUS-EET
@@ -1888,6 +1921,7 @@ Gerde,Герд,,BG1RUS-EET
 Gereth,Герет,,BG2EE-russian
 Gerg,Герг,,BG2EE-russian
 Gergas,Гергас,,BG2EE-russian
+Gerrit,Геррит,Brother of Muck and Fuller,BS_Baldurans_Seatower
 Gerrol,Геррол,,NWNForBG
 Gerrold,Геррольд,,BG2EE-russian
 Gerth,Герт,,iwd2_rus
@@ -1912,6 +1946,7 @@ Ghel,Гел,,sod_rus
 Gheldehar,Гелдехар,,BG1RUS-EET
 Ghell,Гелл,,BG2EE-russian
 Ghereg,Герег,,iwd2_rus
+Gherkin,Геркин,Nickname used as a creature name,BS_Baldurans_Seatower
 Ghille,Гилле,,iwd2_rus
 Ghlouralk,Глоуралк,,BG1RUS-EET
 Ghorak,Горак,,BG1RUS-EET
@@ -1920,6 +1955,7 @@ Ghostrant,Гострант,,sod_rus
 Ghotal,Готал,,SandrahEET
 Ghotrag,Гхотраг,,iwd2_rus
 Ghrenoir,Гренуар,,iwd2_rus
+Ghrumshrtl,Грумшртл,Sahuagin baron,BS_Baldurans_Seatower
 Giantkiller,Убийца Великанов,,BG1RUS-EET
 Gibberling,гибберлинг,,BG1RUS-EET
 Giddial,Гиддиал,,sod_rus
@@ -1934,6 +1970,7 @@ Ginafae,Джинафей,,iwd2_rus
 Ginia,Джиния,,BG2EE-russian
 Gioia,Джои,,SandrahEET
 Giran,Джиран,,BG2EE-russian
+Girdle of Doom,Пояс рока,Unique belt,BS_Baldurans_Seatower
 Giri,Джири,,SandrahRtF
 Girlalion,Гилалион,,SandrahEET
 Gisella,Гизелла,,BG1RUS-EET
@@ -1970,6 +2007,7 @@ Gohji,Гохджи,,iwd2_rus
 Gohoin,Гохоин,,iwd2_rus
 Goldander,Голдандер,,BG2EE-russian
 Goldbuckler,Голдбаклер,,sod_rus
+Golden Dragon Ale,Эль «Золотой дракон»,Named drink at the inn,BS_Baldurans_Seatower
 Goldenhand,Златорукий,,BG2EE-russian
 Goldenspires,Золотые Шпили,,IWDEE-russian
 Goldstone,Голдстоун,,BG1NPC
@@ -1979,6 +2017,7 @@ Golt,Голт,,sod_rus
 Gomph,Гомф,,BG2EE-russian
 Gond,Гонд,,BG1RUS-EET
 Gondegal,Гондегал,,BG1RUS-EET
+Gondolainy,Гондолэйни,Female prisoner,BS_Baldurans_Seatower
 Gonmir,Гонмир,,NWNForBG
 Gont,Гонт,,BG2EE-russian
 Gonthril,Гонтрил,,SandrahEET
@@ -2078,6 +2117,7 @@ Gulper,Проглот,Nickname of the kobold vampire Aba-Kamp; refers to gulping
 Gummo,Гуммо,,BG2EE-russian
 Gumph,Гамф,,iwd2_rus
 Guntharr,Гунтарр,,SandrahToT
+Guoremor,Гуоремор,Abbot of the monastery of Ilmater,BS_Baldurans_Seatower
 Gurak,Гурак,,NWNForBG
 Gurgen,Гурген,,BG2EE-russian
 Gurgh,Гург,,BG2EE-russian
@@ -2089,6 +2129,7 @@ Gurth,Гурт,,Kivan_and_Deheriana
 Gustaf,Густав,,SandrahToT
 Guthewulfe,Гютвульф,,iwd2_rus
 Guthma,Гутма,,iwd2_rus
+Guthmere Patriar,семья Гутмир,"Patriar family, name of the family on a tomb",BS_Baldurans_Seatower
 Guzud,Гузуд,,NWNForBG
 Gvidon,Гвидон,,BG1NPC
 Gwalhaudh,Гвалхауд,,SandrahEET
@@ -2132,10 +2173,13 @@ Haldorr,Халдорр,,BG2EE-russian
 Halduplac,Халдуплак,,BG1NPC
 Haletlatess,Халетлатесс,,BG2EE-russian
 Halfling,полурослик,,BG1RUS-EET
+Halfslinger,Полупращник,"Halfling craftsman, pun on halfling and sling",BS_Baldurans_Seatower
 Halimstad,Халимстад,,BG1RUS-EET
 Halion,Галион,,NWNForBG
 Haljal,Хальял,,NWNForBG
+Hall of Future Memories,Зал Будущих Воспоминаний,Magical hall in the library,BS_Baldurans_Seatower
 Hallaster,Халластер,,IWDEE-russian
+Halls of Future Memories,Залы Будущих Воспоминаний,"Magical location, also mentioned in reversed speech",BS_Baldurans_Seatower
 Hallucinator,Галлюцинатор,,sod_rus
 Halm,Халм,,SandrahRtF
 Halnur,Халнур,,BG2EE-russian
@@ -2168,6 +2212,7 @@ Haraan,Хараан,,BG2EE-russian
 Haralt,Харальт,,BG2EE-russian
 Harbash,Харбаш,,iwd2_rus
 Harben,Харбен,,NWNForBG
+Harbor Tower,Башня Гавани,Fortification by the harbor,BS_Baldurans_Seatower
 Haredown,Харедон,,BG2EE-russian
 Hareishan,Харейшан,,BG1RUS-EET
 Hargrove,Харгрув,,BG2EE-russian
@@ -2211,6 +2256,7 @@ Hectan,Хектан,,BG2EE-russian
 Heddrin,Хеддрин,,BG2EE-russian
 Hedron,Хедрон,,iwd2_rus
 Heggr,Хеггр,,iwd2_rus
+Hegomee,Хегоми,Leader of the castaways,BS_Baldurans_Seatower
 Helg,Хельг,,BG1NPC
 Hellgate Keep,Крепость Адских Врат,Fortress in the North,BG1RUS-EET
 Hellpick,Чертобоец,,iwd2_rus
@@ -2274,6 +2320,7 @@ Hogarl,Хогарл,,BG1RUS-EET
 Hojar,Годжар,,BG2EE-russian
 Hokkney,Хоккни,,BG2EE-russian
 Holga,Хольга,,NWNForBG
+Holger,Хольгер,Leader of the smuggling ring,BS_Baldurans_Seatower
 Holghorn,Холгорн,,SandrahEET
 Homen,Хомен,,BG1NPC
 Honglath,Хонглат,,sod_rus
@@ -2306,6 +2353,7 @@ I'ear,и'эар,Elvish language,BG1NPC
 I'lambe,И'ламбэ,Elvish language,Kivan_and_Deheriana
 I'narr,И'нарр,Elvish language,BG1NPC
 I'quelin,И'квелин,Elvish language,BG1NPC
+Iakhovas,Йаховас,Sacred tooth belonged to this former lover of Umberlee,BS_Baldurans_Seatower
 Ianulin,Янулин,,BG2EE-russian
 Ibarum,Ибарум,,NWNForBG
 Iblith,иблит,Drow language,BG1RUS-EET
@@ -2368,6 +2416,7 @@ Ilsensine,Илсенсина,,iwd2_rus
 Iltha,Ильта,,BG2EE-russian
 Iltheia,Илтейя,,BG2EE-russian
 Ilvastarr,Ильвастарр,,BG1RUS-EET
+Ilxigantl,Ильксигантл,Female sahuagin priestess,BS_Baldurans_Seatower
 Ilyamenie,Илуамениэ,Elvish language,BG1NPC
 Ilyich,Илич,,BG2EE-russian
 Ilythiiri,Илитиири,,BG2EE-russian
@@ -2391,6 +2440,7 @@ Impiltur,Импилтур,,BG1NPC
 Impresk Lake,озеро Слёз,,BG1NPC
 Imrae,Имрэ,,BG2EE-russian
 Incylia,Инцилия,,iwd2_rus
+Infinite Staircase,Бесконечная Лестница,Planar passage,BS_Baldurans_Seatower
 Infravision,инфравидение,,BG1RUS-EET
 Ingo,Инго,,NWNForBG
 Ingot,Ингот,,BG1RUS-EET
@@ -2446,6 +2496,7 @@ Itona,Итона,,BG2EE-russian
 Ivann,Иванн,,sod_rus
 Ivanne,Иванне,,BG1RUS-EET
 Ivette,Иветт,,BG1NPC
+Ivonne,Ивонна,Recipient and author of the love letters,BS_Baldurans_Seatower
 Ixil,Иксиль,,BG2EE-russian
 Ixilthetocal,Иксилтетокаль,,BG2EE-russian
 Ixthezzys,Иксфеззис,,BG2EE-russian
@@ -2469,6 +2520,7 @@ Jahaboam,Джахабоам,,BG2EE-russian
 Jahag,Йяхаг,,BG2EE-russian
 Jaheel,Джахиль,,NWNForBG
 Jaheira,Джахейра,,BG1RUS-EET
+Jai,Джай,Male tower guard,BS_Baldurans_Seatower
 Jaiger,Яйгер,,iwd2_rus
 Jakobar,Якобар,,BG2EE-russian
 Jalaal,Джалаал,,BG2EE-russian
@@ -2536,6 +2588,7 @@ Jet'Laya,Джет'лайа,,SandrahEET
 Jeth,Джет,,sod_rus
 Jevon,Джевон,,NWNForBG
 Jezabel,Изабель,,iwd2_rus
+Jhaamdathan,джаамдатский,Name of a pantheon,BS_Baldurans_Seatower
 Jhaeri,Джери,,BG2EE-russian
 Jhan,Ян,,sod_rus
 Jhareg,Джарег,,NWNForBG
@@ -2553,6 +2606,7 @@ Jinga,Джинга,,BG2EE-russian
 Jinna,Джинна,,Kivan_and_Deheriana
 Jinsen,Ян Инсен,,BG2EE-russian
 Jiscanan,Джисканан,,BG2EE-russian
+Joeffrey,Джоффри,Child who died of measles,BS_Baldurans_Seatower
 Joia,Джойя,,BG1RUS-EET
 Jojannsen,Джояннсен,,BG2EE-russian
 Joldenan,Жолденан,,BG1RUS-EET
@@ -2575,6 +2629,7 @@ Jorklar,Джорклар,,SandrahRtF
 Jorn,Йорн,,iwd2_rus
 Jorun,Йорун,,iwd2_rus
 Joruri,Жорари,,sod_rus
+Jose,Хосе,Male guard of the beacon,BS_Baldurans_Seatower
 Josey,Жози-Нози,,BG2EE-russian
 Jospil,Джоспил,,BG1RUS-EET
 Jossain,Джоссайн,,sod_rus
@@ -2585,6 +2640,7 @@ Joybringer,Дарующая радость,"Epithet of Lliira, goddess of joy",D
 Joydancers,Танцоры Радости,Members of the clergy of Lliira; use singular when referring to one member,Dendjelion
 Joye,Джой,,BG2EE-russian
 Jozzi,Джоззи,,BG1NPC
+Juan,Хуан,Smuggler,BS_Baldurans_Seatower
 Jula,Джула,,NWNForBG
 Julann,Джуланн,,sod_rus
 Jum,Джум,,BG2EE-russian
@@ -2762,6 +2818,7 @@ Kimyona,Кимёна,"Japanese phrase in Orra’s speech, meaning “Strange”;
 Kindail,Киндейл,,BG2EE-russian
 Kindrek,Киндрек,,SandrahEET
 Kindt,Киндт,,sod_rus
+Kings' Tears,Королевские Слёзы,"Name of a guild, one mention",BS_Baldurans_Seatower
 Kingsdale,Кингсдейл,,BG2EE-russian
 Kingslayer,Убийца Королей,,BG1NPC
 Kinslayer,Братоубийца,,BG1NPC
@@ -2783,6 +2840,7 @@ Kivan,Киван,,BG1RUS-EET
 Kiyone,Кийона,,SandrahEET
 Kjarvan,Кьярван,,sod_rus
 Klaatu,Клаату,,BG2EE-russian
+Klaus,Клаус,Boy at the Seatower,BS_Baldurans_Seatower
 Klauth,Клаут,,NWNForBG
 Klodg,Клодг,,BG2EE-russian
 Kneecapper,Подсекатель,,BG1RUS-EET
@@ -2800,6 +2858,7 @@ Kontik,Контик,,iwd2_rus
 Korax,Коракс,,BG1RUS-EET
 Korgan,Корган,,BG2EE-russian
 Korgy,Корги,,BG2EE-russian
+Korinn Archipelago,архипелаг Коринн,Islands near the Moonshaes,BS_Baldurans_Seatower
 Korkorran,Коркорран,,BG2EE-russian
 Korlasz,Корлаз,,sod_rus
 Koshi,Коши,,BG2EE-russian
@@ -2843,6 +2902,7 @@ Kryll,Крилл,,BG1RUS-EET
 Kryn,Крин,,sod_rus
 Kryptgarden,Криптгарден,,BG1NPC
 Krystin,Кристин,,BG1RUS-EET
+Kua Toan,куо-тоа,"Source variant of kuo-toa, a fishlike humanoid",BG1NPC
 Kul'gobussen,кул'гобуссен,Drow language,BG2EE-russian
 Kuldahar,Кулдахар,,BG2EE-russian
 Kuleera,Кулира,,SandrahEET
@@ -2912,6 +2972,7 @@ Larloch,Ларлох,,BG1RUS-EET
 Larnos,Ларнос,,BG1RUS-EET
 Larrel,Ларрел,,iwd2_rus
 Larriaz,Ларриаз,,BG1RUS-EET
+Lars,Ларс,Orphan boy who made the drawing,BS_Baldurans_Seatower
 Larswood,Ларсвуд,,BG1RUS-EET
 Laryssa,Ларисса,,BG1RUS-EET
 Larz,Ларц,,BG2EE-russian
@@ -2953,11 +3014,13 @@ Lellyn,Леллин,,BG2EE-russian
 Lemp,Лемп,,BG2EE-russian
 Lemure,лемур,,sod_rus
 Lemzenn,Лемзенн,,BG2EE-russian
+Lenard,Ленард,Tower guard involved in the missing monk quest,BS_Baldurans_Seatower
 Lendarn,Лендарн,,BG1RUS-EET
 Lendore,Лендоре,,SandrahEET
 Lennah,Ленна,,BG2EE-russian
 Lenton,Лентон,,NWNForBG
 Leokas,Леокас,,BG2EE-russian
+Leonhard,Леонхард,"Male slave trader, called the Fierce",BS_Baldurans_Seatower
 Leontisk,Леонтиск,,BG1NPC
 Leopas,Леопас,,sod_rus
 Ler,Лер,,BG2EE-russian
@@ -2984,7 +3047,9 @@ Liia,Лийя,,BG1RUS-EET
 Liira,Ллиира,"Misspelling of Lliira, goddess of joy",BG2EE-russian
 Lilarcor,Лиларкор,,BG2EE-russian
 Lilianna,Лилианна,,SandrahToT
+Lime,Лайм,Male beggar who receives alms,BS_Baldurans_Seatower
 Limha,Лима,,iwd2_rus
+Limmon,Лиммон,Female sergeant of the Flaming Fist,BS_Baldurans_Seatower
 Lindin,Линдин,,BG1RUS-EET
 Linu,Лину,,NWNForBG
 Linvail,Линвайл,,BG2EE-russian
@@ -3113,8 +3178,10 @@ Malakar,Малакар,,BG2EE-russian
 Malar,Малар,,BG1RUS-EET
 Malario,Маларио,,BG2EE-russian
 Malarite,маларит,,iwd2_rus
+Malastair,Маластер,Family name of Timothy and Lady Malastair,BS_Baldurans_Seatower
 Malau,Малау,,BG2EE-russian
 Malavon,Малавон,,iwd2_rus
+Malbolge,Малболг,Layer of the Nine Hells,BS_Baldurans_Seatower
 Malcanter,Малкантер,,sod_rus
 Malchor,Малькор,,BG2EE-russian
 Maldo,Малдо,,NWNForBG
@@ -3135,7 +3202,9 @@ Mammon,Маммон,,sod_rus
 Mandal,Мандал,,iwd2_rus
 Mandrigoma,Мандригома,,SandrahEET
 Maneira,Манейра,,BG1RUS-EET
+Manip,манип,Flaming Fist rank corresponding to sergeant,BS_Baldurans_Seatower
 Manka,Манка,,Kivan_and_Deheriana
+Mannuf,Маннуф,Male character at the Seatower,BS_Baldurans_Seatower
 Manos,Манос,,BG1NPC
 Manticore,мантикора,,iwd2_rus
 Maralee,Марали,,BG1RUS-EET
@@ -3147,6 +3216,7 @@ Mardus,Мардус,,BG2EE-russian
 Marduuk,Мардук,,BG2EE-russian
 Maretha,Марета,,BG1NPC
 Margl,Маргл,,sod_rus
+Margot,Марго,Woman mentioned in the handwritten note about the treasure,BS_Baldurans_Seatower
 Maribur,Марибур,,SandrahEET
 Marid,Марид,,iwd2_rus
 Marilith,марилит,,BG1RUS-EET
@@ -3160,11 +3230,14 @@ Marrok,Маррок,,NWNForBG
 Marsember,Марсемберский,,sod_rus
 Marthammor,Мартаммор,,sod_rus
 Marthur,Мартур,,BG1RUS-EET
+Martina,Мартина,Missing female monk of Ilmater,BS_Baldurans_Seatower
 Martur,Мартур,,BG2EE-russian
 Marynford,Маринфорд,,BG2EE-russian
 Masher,Измельчитель,,iwd2_rus
 Mastav,Мастав,,BG2EE-russian
+Master Usher,мастер Ашер,"Tailor, proper name on his shop",BS_Baldurans_Seatower
 Masterstroke,Шедевр,,BG2EE-russian
+Matha,Мата,Fletcher at the Seatower,BS_Baldurans_Seatower
 Mati,Мати,,BG1NPC
 Mattily,Маттили,,NWNForBG
 Mattroun,Мэттроун,,sod_rus
@@ -3172,6 +3245,7 @@ Maugrim,Маугрим,,NWNForBG
 Mauletar,Молетар,,BG1RUS-EET
 Maunu,Мауну,,BG2EE-russian
 Maurezhi,Мауреджи,,BG2EE-russian
+Mauseleum,Мавзолей,Source typo for Mausoleum in a map label,BS_Baldurans_Seatower
 Maxiel,Максиэль,,iwd2_rus
 Mayzom,Майзом,,iwd2_rus
 Mazewalker,Блуждающая в Лабиринте,,BG2EE-russian
@@ -3211,6 +3285,7 @@ Melicamp,Меликамп,,BG1RUS-EET
 Melissan,Мелиссан,,BG2EE-russian
 Melli,Мелли,,SandrahRtF
 Mellonamin,Меллонамин,Elvish language,BG1NPC
+Melly,Мэлли,Girl who lost her necklace,BS_Baldurans_Seatower
 Melvaunt,Мелваунт,,BG2EE-russian
 Mencar,Менкар,,BG2EE-russian
 Mendas,Мендас,,BG1RUS-EET
@@ -3218,6 +3293,7 @@ Menhir,менгир,,sod_rus
 Menold,Менолд,,BG2EE-russian
 Mensel,Мензель,,iwd2_rus
 Menzoberranzan,Мензоберранзан,,BG1RUS-EET
+Mephistar,Мефистар,City in the Nine Hells,BS_Baldurans_Seatower
 Mephit,мефит,,BG1RUS-EET
 Merana,Мерана,,BG2EE-russian
 Mercykiller,Убийц Милосердия,,BG2EE-russian
@@ -3288,11 +3364,15 @@ Moander,Моандер,,IWDEE-russian
 Mobley,Мобли,,NWNForBG
 Modron,модрон,,sod_rus
 Mogadish,Могадиш,,BG2EE-russian
+Moggy,Могги,Female cat at the monastery of Ilmater,BS_Baldurans_Seatower
+Moggy's Favor,Милость Могги,Reward from the monastery cat,BS_Baldurans_Seatower
+Moggy's Wrath,Гнев Могги,Effect caused by angering the monastery cat,BS_Baldurans_Seatower
 Mohad,Мохад,,sod_rus
 Mohrg,Мохрг,,NWNForBG
 Moirala,Мойрала,,BG2EE-russian
 Mokrul,Мокрул,,iwd2_rus
 Molkar,Молкар,,BG1RUS-EET
+Mollager,Моллагер,Male priest of Valkur stranded on the island,BS_Baldurans_Seatower
 Molzahn,Молзан,,BG2EE-russian
 Montaron,Монтарон,,BG1RUS-EET
 Monteelah,Монтила,,SandrahEET
@@ -3304,10 +3384,12 @@ Moonbar,Лунный луч,,BG1RUS-EET
 Moonblade,Лунный клинок,,BG1RUS-EET
 Moonbow,Лунная Радуга,,iwd2_rus
 Mooncalf,Лунный Телец,,iwd2_rus
+Moonfire,Лунный огонь,Enchanted ammunition dedicated to Selûne,BS_Baldurans_Seatower
 Moonmaiden,Лунная Дева,,BG1RUS-EET
 Moonrift,Лунный Разлом,"Shared surname of the Moon Sisters: Saviaa, Safima and Saba.",InkGallery
 Moonsea,Лунное Море,,BG1RUS-EET
 Moonshae,Муншаи,,BG1RUS-EET
+Moonshae Seas,Муншайское море,Waters around the Moonshae Isles,BS_Baldurans_Seatower
 Moorlock,Мурлок,,BG1RUS-EET
 Moradin,Морадин,,BG1RUS-EET
 Morag,Мораг,,NWNForBG
@@ -3342,6 +3424,7 @@ Mosela,Мозела,,sod_rus
 Mourninglord,Владыка Утрат,,BG2EE-russian
 Movanic Deva,мованическая дева,,BG2EE-russian
 Moxen,Моксен,,SandrahEET
+Muck,Мак,Brother of Fuller and Gerrit,BS_Baldurans_Seatower
 Muhan,Мухан,,BG2EE-russian
 Muharr,Мухарр,,BG2EE-russian
 Mulahey,Мулахей,,BG1RUS-EET
@@ -3362,6 +3445,7 @@ Murderous Carve,Смертоносный удар,Named offensive ability grante
 Murl,Марл,,iwd2_rus
 Murtlen,Муртлен,,BG2EE-russian
 Murundhi,Мурунди,,BG2EE-russian
+Muryial,Мюриэль,High priestess of Umberlee,BS_Baldurans_Seatower
 Mutamin,Мутамин,,BG1RUS-EET
 Mycohulk,Микоувалень,,iwd2_rus
 Myconid,миконид,,BG1RUS-EET
@@ -3432,6 +3516,7 @@ Natan,Натан,,BG1NPC
 Natas,Натас,,BG2EE-russian
 Natha,Ната,,BG2EE-russian
 Nathbaera,Назбаэра,,sod_rus
+Nathoriel,Наториэль,Male character in the seafaring district,BS_Baldurans_Seatower
 Natula,Натула,,BG2EE-russian
 Nax,Накс,,NWNForBG
 Nazger,Назгер,,NWNForBG
@@ -3503,6 +3588,7 @@ Night Masks,Ночные Маски,Thieves' organization in the smuggling plot,
 Nightal,Найтал,,BG1RUS-EET
 Nightmasks,Ночные Маски,,NWNForBG
 Nightmaster,Ночных Дел Мастер,,BG2EE-russian
+Nightshades,Ночные Тени,"False name for the Night Masks in a smuggler’s wordplay, preserve the distinction",BS_Baldurans_Seatower
 Nightsinger,Ночная Певица,,BG1RUS-EET
 Nightstep,Ночка,,iwd2_rus
 Nigtal,Найтал,,BG1NPC
@@ -3529,6 +3615,7 @@ Nizidramanii'yt,Низидраманий'ит,,BG2EE-russian
 Noba,Ноба,,NWNForBG
 Nomartyrinakor,Номартинакор,,SandrahEET
 Nomis,Номис,,BG2EE-russian
+Noname,Никто,Fictitious surname used in the liar's riddle,BS_Baldurans_Seatower
 Nonin,Нонин,,iwd2_rus
 Noober,Нубер,,BG1RUS-EET
 Noon Silverfeel,Нун Сильверфил,Full name of the male aasimar knight of Lliira,Dendjelion
@@ -3591,6 +3678,8 @@ Okies,Оки,,BG1NPC
 Olamn,Оламн,,BG1NPC
 Olap,Олап,,iwd2_rus
 Olben,Олбен,,BG2EE-russian
+Old Temple,Древний Храм,Ruined temple on Old Temple Island,BS_Baldurans_Seatower
+Old Temple Island,Остров Древнего Храма,Island where the castaways are stranded,BS_Baldurans_Seatower
 Oleff,Олефф,,NWNForBG
 Olehm,Олем,,BG2EE-russian
 Oleska,Олеска,,BG2EE-russian
@@ -3619,6 +3708,7 @@ Ophal,Офал,,BG2EE-russian
 Ophala,Офала,,NWNForBG
 Ophidius,Офидиус,,sod_rus
 Ophyllis,Офиллис,,sod_rus
+Oracle of the Moon,Оракул Луны,Rank in the church of Selûne,BS_Baldurans_Seatower
 Orannias,Оранниас,,sod_rus
 Orbbz,Орббз,,BG2EE-russian
 Orcslicer,Оркорез,,BG2EE-russian
@@ -3695,6 +3785,7 @@ Paritin,Паритин,,BG2EE-russian
 Partiglerios,Партиглериос,,SandrahEET
 Patoo,Пату,,BG2EE-russian
 Patrescus,Патреск,,sod_rus
+Patriar,аристократ,"Noble of Baldur's Gate, not a patriarch; Patriar family = аристократическая семья",BS_Baldurans_Seatower
 Pauden,Пауден,,BG2EE-russian
 Pazunian,пазунианский,Adjective from Pazunia; a layer of the Abyss,Vito
 Pazuzu,Пазузу,,Vito
@@ -3778,6 +3869,7 @@ Porley,Порли,,SandrahRtF
 Port Llast,Порт-Лласт,,NWNForBG
 Portalbendarwinden,Порталбендарвинден,,BG1RUS-EET
 Portpentyrch,Портпентирх,,SandrahEET
+Portyr,Портир,Patriar family of Baldur's Gate,BS_Baldurans_Seatower
 Potion of Clarity,Зелье ясности,Magic item,BG1RUS-EET
 Prebar,Пребар,,BG2EE-russian
 Prebek,Пребек,,BG2EE-russian
@@ -3800,7 +3892,9 @@ Pugney,Пагни,,BG2EE-russian
 Punkin,Панкин,,NWNForBG
 Pureblood,Чистокровный,,iwd2_rus
 Purple Dragon,Пурпурный Дракон,Symbol of Cormyr,BG1RUS-EET
+Purskal,Пурскал,Place mentioned when discussing bows and arrows,BS_Baldurans_Seatower
 Purskul,Пурскул,,BG2EE-russian
+Purug,Пуруг,Pet squirrel of the pirate mage,BS_Baldurans_Seatower
 Pusmug,Пасмуг,,iwd2_rus
 Pustule,Пустул,,iwd2_rus
 Pyrgam,Пиргам,,BG2EE-russian
@@ -3975,6 +4069,7 @@ Rilauvenians,рилувенцы,,iwd2_rus
 Rill,Рилл,,BG1RUS-EET
 Rillifane,Риллифейн,,sod_rus
 Rilloa,Риллоа,,BG2EE-russian
+Rillyn,Риллин,Patriar family of Baldur's Gate,BS_Baldurans_Seatower
 Rilmani,Рилмани,,BG2EE-russian
 Rilmi,Рилми,,BG2EE-russian
 Rilsa,Рилса,,BG1RUS-EET
@@ -4019,6 +4114,7 @@ Rooctal,Рукталь,,BG2EE-russian
 Roran,Роран,,BG2EE-russian
 Roranach,Роранаха,,BG2EE-russian
 Rorbath,Рорбат,,SandrahRtF
+Roryn,Рорин,Innkeeper of the Seatower Inn,BS_Baldurans_Seatower
 Rosena,Розена,,BG1RUS-EET
 Rotarran,Ротарран,,sod_rus
 Rothe,Ротхэ,,iwd2_rus
@@ -4057,6 +4153,7 @@ Saablic,Сааблик,,iwd2_rus
 Saadat,Саадат,,BG2EE-russian
 Sabbalan,Саббалан,,NWNForBG
 Sabrin,Сабрина,,iwd2_rus
+Sacred Tooth,Священный зуб,Alternate name of the Tooth of Iakhovas,BS_Baldurans_Seatower
 Saddith,Саддит,,BG2EE-russian
 Saemon,Саймон,,BG2EE-russian
 Saerileth,Сейрилет,,SandrahEET
@@ -4234,6 +4331,8 @@ Shareen,Шарин,,BG2EE-russian
 Sharess,Шаресс,,sod_rus
 Sharik,Шарик,,BG2EE-russian
 Sharindlar,Шариндлар,,BG2EE-russian
+Shark Father,Отец акул,Title of Sekolah,BS_Baldurans_Seatower
+Shark Lord,Владыка акул,Divine title used in the sahuagin story,BS_Baldurans_Seatower
 Sharkanf,Шарканф,Surname of the novelist Mintao Sharkanf; declines (Минтао Шарканфа),Vito
 Sharkta,Шаркта,,SandrahEET
 Sharlene,Шарлин,,SandrahEET
@@ -4244,6 +4343,7 @@ Sharra,Шарра,,iwd2_rus
 Sharran,Шарран,,sod_rus
 Sharrans,шарране,,BG2EE-russian
 Sharwyn,Шервин,,NWNForBG
+Shattershield Patriar,семья Шаттершилд,Patriar family named on a tomb,BS_Baldurans_Seatower
 Shauhana,Шаухана,,SandrahEET
 Shaundakul,Шаундакул,,BG2EE-russian
 Shaundral,Шундрал,,BG1NPC
@@ -4267,11 +4367,13 @@ Shikata,Шиката,,iwd2_rus
 Shilmista,Шилмиста,,sod_rus
 Shilo,Шило,,BG1RUS-EET
 Shistal,Шистал,,BG1RUS-EET
+Shizell,Шизелл,Mage and proprietor of the magic shop,BS_Baldurans_Seatower
 Shong,Шонг,,Kivan_and_Deheriana
 Shoogen,Шугенов,,sod_rus
 Shoon,Шун,,BG2EE-russian
 Shortbow,короткий лук,,BG1RUS-EET
 Shou Lung,Шоу Лунг,"Country in Kara-Tur. Inflect the last word, as in «из Шоу Лунга» and «в Шоу Лунге».",BG2EE-russian
+Shuck,Шак,Male tower guard,BS_Baldurans_Seatower
 Shur,Шур,,BG2EE-russian
 Shuruppak,Шуруппак,Male name; servant of the dead god Gilgeam; declines (Панцирь Шуруппака),BG2EE-russian
 Shvanana,Шванана,,BG2EE-russian
@@ -4291,6 +4393,9 @@ Sillara,Силлара,,SandrahEET
 Siltrin,Силтрин,,BG2EE-russian
 Silvanus,Сильванус,,BG2EE-russian
 Silver Chains,Серебряные цепи,Unidentified name of Noon’s armor,Dendjelion
+Silver Dart of Selûne,Серебряный дротик Селуны,Blessed weapon,BS_Baldurans_Seatower
+Silver Flail of Selûne,Серебряный цеп Селуны,Blessed weapon,BS_Baldurans_Seatower
+Silver Sphere Ioun Stone,Камень иоун «Серебряная сфера»,Magic stone,BS_Baldurans_Seatower
 Silverback,Серебряная спина,,NWNForBG
 Silverbeard,Сребробородый,,BG1NPC
 Silverblade,Сильверблейд,,BG2EE-russian
@@ -4302,6 +4407,7 @@ Silverstar,Серебряная Звезда,,iwd2_rus
 Silversword,Сильверсворд,,BG1NPC
 Silvertongue,Сладкоголосая,,iwd2_rus
 Silverymoon,Серебристая Луна,,BG1RUS-EET
+Silvia,Сильвия,Woman named in the family story,BS_Baldurans_Seatower
 Simbja,Симбжа,,BG2EE-russian
 Simbul,Симбул,,BG1NPC
 Sime,Сайм,,BG2EE-russian
@@ -4374,6 +4480,8 @@ Soulforger,Кузнец Душ,,BG1NPC
 Soulherder,Собиратель душ,,sod_rus
 Soulla,Соулла,,sod_rus
 Souseiji,Сосэйдзи,"Priest spell of the saishi kit creating a copy of the caster; spell name, use «guillemets» in running text",Orra
+Souter,Саутер,Surname of Mrs. Souter,BS_Baldurans_Seatower
+South Harbor Tower,Башня Южной Гавани,Fortification by the harbor,BS_Baldurans_Seatower
 Sovalidaas,Совалидаас,,BG2EE-russian
 Spanky,Шлёпка,,BG2EE-russian
 Spearbiter,Копьекус,,BG2EE-russian
@@ -4399,6 +4507,7 @@ Splitsteel,Расколотая Сталь,Dwarven clan,iwd2_rus
 Splurging Sturgeon,Игривый Осётр,,BG1RUS-EET
 Sprat,Спрат,,BG1RUS-EET
 Sprawg,Спрог,,iwd2_rus
+Springfall,Спрингфолл,Surname of the noblewoman,BS_Baldurans_Seatower
 Springsong,Веснопевец,,iwd2_rus
 Squip,Сквип,,BG2EE-russian
 Squisher,Давила,,BG2EE-russian
@@ -4463,6 +4572,7 @@ Stubbletoes,Шерстопал,,iwd2_rus
 Stubnok,Стабнок,,iwd2_rus
 Stumfel,Штумфель,,sod_rus
 Stupefier,Ошеломитель,,BG1RUS-EET
+Stygia,Стигия,Layer of the Nine Hells,BS_Baldurans_Seatower
 Stysich,Стайсич,,sod_rus
 Styx,Стикс,River of the Lower Planes,sod_rus
 Sukayna,Сакайна,,BG2EE-russian
@@ -4503,6 +4613,7 @@ Surtr,Граз,,BG2EE-russian
 Suryris,Суририс,,BG1RUS-EET
 Susret,Сусрет,,BG1RUS-EET
 Sut,Сут,,BG1NPC
+Suth,сутовая древесина,"Hardwood used for crafting weapons, lowercase in prose",BS_Baldurans_Seatower
 Suzail,Сюзейл,,BG1RUS-EET
 Suzanna,Сюзанна,,SandrahEET
 Svaltid,Свалтид,,iwd2_rus
@@ -4516,6 +4627,7 @@ Swiftclaw,Быстрый Коготь,,BG1NPC
 Swiftfootsdottir,Свифтфутсдоттир,,sod_rus
 Swizarnian Hammer of Lucerne,Швизцарский люцернский молот,,iwd2_rus
 Sword Coast,Побережье Меча,Place name; only the first word declines (на Побережье Меча),BG1RUS-EET
+Swords of the Lady,Мечи Леди,Order of the church of Selûne,BS_Baldurans_Seatower
 Sybarr,Сибарра,,BG1RUS-EET
 Syldritch Trea,Силдрич Триа,,BG1NPC
 Sylerim,Силерим,,SandrahEET
@@ -4548,6 +4660,7 @@ Taield,Тайелд,,sod_rus
 Taig,Тайг,,sod_rus
 Tailas,Тайлас,,BG1RUS-EET
 Takasi,Такаси,,NWNForBG
+Takhovas,Йаховас,Source typo for Iakhovas in the line about the sacred tooth,BS_Baldurans_Seatower
 Takiyah,Такийя,,BG1RUS-EET
 Takkok,Таккок,,BG1RUS-EET
 Takos,Такос,,sod_rus
@@ -4556,6 +4669,7 @@ Talassans,талосианцы,,BG2EE-russian
 Tale of Eight-Legged Strider,Сказание о восьминогом страннике,Journal alias of the book title Tale of the Eight-Legged Strider.,InkGallery
 Tale of the Dead Eye,Сказание о мёртвом глазе,Fixed book title.,InkGallery
 Tale of the Eight-Legged Strider,Сказание о восьминогом страннике,Fixed book title. Same as Tale of Eight-Legged Strider.,InkGallery
+Talfiric,талфирский,Name of a pantheon,BS_Baldurans_Seatower
 Talhund,Талхунд,,sod_rus
 Talira,Талира,,BG2EE-russian
 Tallow,Таллоу,,iwd2_rus
@@ -4646,7 +4760,9 @@ Telliax,Теллиакс,,BG1NPC
 Telma,Тельма,,NWNForBG
 Telman,Тельман,,BG1RUS-EET
 Telmen,Телмен,,iwd2_rus
+Telmov,Телмов,Sergeant in the guard,BS_Baldurans_Seatower
 Telwyn,Тельвин,,BG2EE-russian
+Temple Island,Остров Храма,Island of the ruined temple,BS_Baldurans_Seatower
 Tempos,Темпос,,iwd2_rus
 Tempus,Темпус,,BG1RUS-EET
 Ten Towns,Десять Городов,Settlement alliance in Icewind Dale,BG1RUS-EET
@@ -4707,12 +4823,14 @@ Thaymount,Гора Тэй,,SandrahRtF
 Thayvian,тэйский,,BG2EE-russian
 The Birth of the Fury,Рождение ярости,Fixed book title about the origin of Celestial Fury.,InkGallery
 The Blood Pages of Bhaal,Кровавые страницы Баала,Fixed book title for Paginae Sanguinariae Bhaalensis. Same as Bloody Pages of Bhaal.,InkGallery
+The Book Of Future Memories,Книга Будущих Воспоминаний,Book title associated with the library on the island,BS_Baldurans_Seatower
 The Dance of the Swords,Танец мечей,Fixed book title.,InkGallery
 The Deathly Groans,Могильные стоны,Fixed book title.,InkGallery
 The Grasp of the Glabrezu,В когтях глабрезу,Fixed book title.,InkGallery
 The Ink Gallery,Чернильная галерея,Name of the venue. Same as Ink Gallery.,InkGallery
 The Light in the Snow,Свет в снегу,Fixed book title.,InkGallery
 The Moon Sisters,Лунные сёстры,Name of the three celestial judges. Same as Moon Sisters.,InkGallery
+The One Who Swims With Sekolah,"Тот, Кто Плывёт с Секолахом",Title in the story of the sahuagin relic,BS_Baldurans_Seatower
 The Story of the Moon Sisters,История Лунных сестёр,Fixed book title incorporating the group name the Moon Sisters.,InkGallery
 The Three Thirsty Rascals,Трое жаждущих плутов,Fixed book title and nickname of the three kobold brothers. Same as Three Thirsty Rascals.,InkGallery
 The Vampire Slayers,Истребители вампиров,Name the adventuring party gives itself in the story.,InkGallery
@@ -4724,6 +4842,7 @@ Thelynn,Телинс,,BG2EE-russian
 Thenry,Тенри,,BG2EE-russian
 Theodon,Теодон,,BG1RUS-EET
 Theodosia,Феодосия,,sod_rus
+Theome,Теом,Old hermit on the island,BS_Baldurans_Seatower
 Therella,Терелла,,BG1RUS-EET
 Theren,Терен,,NWNForBG
 Therik,Терик,,iwd2_rus
@@ -4777,10 +4896,12 @@ Tiefling,тифлинг,,BG1RUS-EET
 Tiernon,Тиернон,,iwd2_rus
 Tiiro,Тииро,,BG2EE-russian
 Tildeberry,Тилдберри,,BG2EE-russian
+Tillerturn,Тиллертёрн,Patriar family of Baldur's Gate,BS_Baldurans_Seatower
 Tilzen,Тильзен,,iwd2_rus
 Time of Troubles,Смутное Время,Historical event on Toril,BG1RUS-EET
 Timestop,Остановка времени,,BG2EE-russian
 Timmoth,Тиммот,,BG2EE-russian
+Timothy,Тимоти,Young member of the Malastair family,BS_Baldurans_Seatower
 Tinbasher,Тинбашер,,sod_rus
 Tindul,Тиндул,,BG2EE-russian
 Tinuvil,Тинувиль,,BG1NPC
@@ -4839,6 +4960,7 @@ Tracea,Трацея,,BG1RUS-EET
 Trademeet,Трейдмит,,BG2EE-russian
 Traggor,Траггор,,BG2EE-russian
 Trailstone,Трейлстоун,,BG2EE-russian
+Traitor's Tower,Башня Предателя,One of the towers of the fortress,BS_Baldurans_Seatower
 Tralithan,Тралитан,,BG1RUS-EET
 Trancar,Транкар,,NWNForBG
 Tranion,Транион,,BG1RUS-EET
@@ -5013,6 +5135,7 @@ Vandree,Вандри,,SandrahToT
 Vanimaer,Ванимаэр,,Kivan_and_Deheriana
 Vanimle,Ванимлэ,,BG1NPC
 Vanstraaten,Ванстраатен,,BG2EE-russian
+Vanthampur,Вантампур,Patriar family of Baldur's Gate,BS_Baldurans_Seatower
 Vanya,ванья,Elvish language,BG1NPC
 Vaprak,Вапрак,,sod_rus
 Vara,Вара,,BG2EE-russian
@@ -5043,6 +5166,7 @@ Velen,Велен,Port mentioned in the account of Tethyr,BG1RUS-EET
 Velithuu,Велитуу,,BG2EE-russian
 Vellin,Веллин,,BG2EE-russian
 Velsharoon,Велшарун,,sod_rus
+Veltalar,Велталар,Capital of Aglarond as given in the library book,BS_Baldurans_Seatower
 Veluuthra,Велуутра,,Kivan_and_Deheriana
 Velvethearts,Бархатные Сердца,,BG1NPC
 Vend,Венд,,BG1RUS-EET
