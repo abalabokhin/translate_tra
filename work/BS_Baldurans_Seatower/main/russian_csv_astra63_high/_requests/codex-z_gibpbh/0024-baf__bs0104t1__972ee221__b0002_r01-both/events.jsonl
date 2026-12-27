@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b849-a580-74d3-aa75-2eb64c0e7184"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Портал разрушен.\",\"female\":\"Портал разрушен.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15411,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":33,"reasoning_output_tokens":0}}

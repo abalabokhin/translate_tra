@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b847-329e-7a71-b2fa-924d3eb60380"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"С такого расстояния тебе ничего не разобрать.\",\"female\":\"С такого расстояния тебе ничего не разобрать.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15409,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":72,"reasoning_output_tokens":29}}

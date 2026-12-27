@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b852-789e-7f10-bb09-cfd6d7dd422e"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Что ты загадал?\",\"female\":\"Что ты загадал?\"},\"2\":{\"male\":\"Рассказывать нельзя! Расскажешь — не повезёт.\",\"female\":\"Рассказывать нельзя! Расскажешь — не повезёт.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15842,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":96,"reasoning_output_tokens":27}}

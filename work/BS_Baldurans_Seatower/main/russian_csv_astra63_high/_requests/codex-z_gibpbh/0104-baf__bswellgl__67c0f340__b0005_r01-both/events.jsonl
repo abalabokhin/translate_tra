@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b852-908e-72e2-aa67-3e467d32b8ed"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Мам, а можно мы ещё монетку бросим?\",\"female\":\"Мам, а можно мы ещё монетку бросим?\"},\"2\":{\"male\":\"Нет, сладкая моя. Давай лучше купим на неё медовую коврижку, а?\",\"female\":\"Нет, сладкая моя. Давай лучше купим на неё медовую коврижку, а?\"},\"3\":{\"male\":\"Медовая коврижка! Хочу съесть кусочек.\",\"female\":\"Медовая коврижка! Хочу съесть кусочек.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16181,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":218,"reasoning_output_tokens":81}}

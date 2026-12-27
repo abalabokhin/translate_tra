@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84f-dd6c-7581-abb8-bc3756ed9553"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Неужто ещё одну страницу стащила?!\",\"female\":\"Неужто ещё одну страницу стащила?!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15412,"cached_input_tokens":11904,"cache_write_input_tokens":0,"output_tokens":184,"reasoning_output_tokens":139}}

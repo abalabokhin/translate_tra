@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b851-5b83-7f72-bbca-86c8a4a2a411"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Благодарю, солдат. Дальше я сам.\",\"female\":\"Благодарю, солдат. Дальше я сам.\"},\"2\":{\"male\":\"Есть, капитан!\",\"female\":\"Есть, капитан!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15873,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":67,"reasoning_output_tokens":0}}

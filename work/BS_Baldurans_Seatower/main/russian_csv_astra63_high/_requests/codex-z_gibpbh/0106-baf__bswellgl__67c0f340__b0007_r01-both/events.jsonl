@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b852-e95f-7170-9771-6b2fa8b99826"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"А привидение тоже купит на наши монетки медового хлеба?\",\"female\":\"А привидение тоже купит на наши монетки медового хлеба?\"},\"2\":{\"male\":\"Вряд ли, милый. Пойдём.\",\"female\":\"Вряд ли, милый. Пойдём.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15846,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":185,"reasoning_output_tokens":100}}

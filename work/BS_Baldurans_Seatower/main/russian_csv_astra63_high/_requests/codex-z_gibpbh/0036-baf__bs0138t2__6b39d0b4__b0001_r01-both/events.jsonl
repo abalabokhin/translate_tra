@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84b-007b-7152-a6cd-9c7d98ebd08f"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"А-а-ах!... У-у-ух—ух\",\"female\":\"А-а-ах!... У-у-ух—ух\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15376,"cached_input_tokens":11904,"cache_write_input_tokens":0,"output_tokens":118,"reasoning_output_tokens":70}}

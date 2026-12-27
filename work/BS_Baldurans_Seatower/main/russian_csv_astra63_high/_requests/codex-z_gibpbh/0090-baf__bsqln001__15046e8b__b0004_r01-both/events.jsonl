@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b851-191c-7bb0-88c7-0f3cc8969025"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Я нашёл её в одной из корзин на нижнем этаже Восточной башни. Она -\",\"female\":\"Я нашёл её в одной из корзин на нижнем этаже Восточной башни. Она -\"},\"2\":{\"male\":\"*вздох* Маму потеряла, я так понимаю.\",\"female\":\"*вздох* Маму потеряла, я так понимаю.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15900,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":144,"reasoning_output_tokens":42}}

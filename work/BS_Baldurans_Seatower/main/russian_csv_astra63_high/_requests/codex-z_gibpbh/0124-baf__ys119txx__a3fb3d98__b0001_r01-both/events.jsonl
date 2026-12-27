@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b855-773b-7af0-9067-d2878bc2381b"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"По твоей вине нарушен покой мёртвых!\",\"female\":\"По твоей вине нарушен покой мёртвых!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15313,"cached_input_tokens":9472,"cache_write_input_tokens":0,"output_tokens":140,"reasoning_output_tokens":88}}

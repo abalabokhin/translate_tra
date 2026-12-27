@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b848-d694-72c1-8080-9a437e74b648"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Благодаря улучшенному ночному зрению ты можешь разглядеть в темноте перед собой груду вещей, слегка присыпанную землёй.\",\"female\":\"Благодаря улучшенному ночному зрению ты можешь разглядеть в темноте перед собой груду вещей, слегка присыпанную землёй.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15561,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":168,"reasoning_output_tokens":77}}

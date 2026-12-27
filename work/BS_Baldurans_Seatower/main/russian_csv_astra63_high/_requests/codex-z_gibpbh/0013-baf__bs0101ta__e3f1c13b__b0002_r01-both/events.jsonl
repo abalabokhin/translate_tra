@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b848-22bf-7c93-95a6-91cbbcc87a80"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Здесь по-прежнему ничего нет.\",\"female\":\"Здесь по-прежнему ничего нет.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15418,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":39,"reasoning_output_tokens":0}}

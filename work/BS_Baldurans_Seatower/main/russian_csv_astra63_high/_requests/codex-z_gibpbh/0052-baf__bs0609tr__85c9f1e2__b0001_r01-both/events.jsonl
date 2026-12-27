@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84c-c452-7a52-b8e4-f58193a4d062"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Теперь, когда ты знаешь, где искать, ты замечаешь потайной выход в морскую пещеру.\",\"female\":\"Теперь, когда ты знаешь, где искать, ты замечаешь потайной выход в морскую пещеру.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15458,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":135,"reasoning_output_tokens":62}}

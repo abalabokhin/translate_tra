@@ -3,8 +3,8 @@
 Reads mod_terms.csv (first proposal) and writes mod_terms_final.csv (dict.csv format),
 reviewed_dictionary_final.csv (dict.csv + these terms, without a few false matches; use it for the translation)
 and, in reviews/BS_Baldurans_Seatower: dictionary_review_final.csv, to_check.csv and cblblp_against_bg1.csv.
-Put corrections in this file, not in the CSVs: every run rewrites them. Run it before the terms are merged into
-dict.csv; afterwards it stops, because the terms are already there.
+Put corrections in this file, not in the CSVs: every run rewrites them. Terms already merged into dict.csv are
+left out of the outputs: correct those in dict.csv, which decides.
 """
 import csv
 from pathlib import Path
@@ -36,6 +36,7 @@ HUMAN = {
     'Suth Spear': 'Копьё из сутовой древесины', 'Alaza': 'Алаза', 'Azala': 'Алаза', 'Harbor Tower': 'Башня Бухты',
     'Seatower Prison': 'темница Морской Башни', 'Telmov': 'Телмов',
     'Silver Sphere Ioun Stone': 'Камень иоун «Серебряная сфера»', 'Young Lord Dlusker': 'юный лорд Дласкер',
+    'Patriar': 'аристократический',
 }
 # Our wording that CblblP's text also uses.
 SAME = {
@@ -59,6 +60,7 @@ MODS = {  # English: (Russian, context or None to keep it, source column, basis)
     'Stygia': ('Стигия', None, 'IWD2EE', 'IWD2EE'),
     "Kings' Tears": ('Королевские Слёзы', 'Name of a guild, one mention', MOD, 'ours'),
     'Barney': ('Барни', None, 'HTaM', 'HTaM'),
+    'Patriar': ('аристократ', "Noble of Baldur's Gate, not a patriarch; Patriar family = аристократическая семья", MOD, 'CblblP'),
     # Context only. The Russian is ours: the 2024 branch of the mod is machine-translated and is not a source.
     'Jhaamdathan': ('джаамдатский', 'Name of a pantheon', MOD, 'ours'),
     'Talfiric': ('талфирский', 'Name of a pantheon', MOD, 'ours'),
@@ -128,7 +130,7 @@ for en, ru, context, source in old:
 for en, ru, context, source, basis, human in NEW:
     final.append([en, ru, context, source])
     review.append([en, ru, basis, context, human, '(new)'])
-assert not {r[0].casefold() for r in final} & known and len({r[0].casefold() for r in final}) == len(final)
+assert len({r[0].casefold() for r in final}) == len(final)
 
 # CONFLICTS: CblblP's wording that BG1 or dict.csv overrides, for the user and for CblblP.
 CONFLICTS = [  # no commas inside fields, so the file reads as plain comma-separated lines
@@ -161,6 +163,9 @@ REDUNDANT |= {
 assert REDUNDANT <= {r[0] for r in final}, REDUNDANT - {r[0] for r in final}
 final = [r for r in final if r[0] not in REDUNDANT]
 review = [r for r in review if r[0] not in REDUNDANT]
+# Merged terms: dict.csv has them, including any later corrections.
+final = [r for r in final if r[0].casefold() not in known]
+review = [r for r in review if r[0].casefold() not in known]
 order = lambda r: r[0].casefold()
 
 
@@ -169,16 +174,17 @@ def write(path, rows):
         csv.writer(handle, lineterminator='\n').writerows(rows)
 
 
-write(HERE / 'mod_terms_final.csv', sorted(final, key=order))
 # In this mod these shared entries only match ordinary English or nothing ("Er, boss?", "not familiar with").
 EXCLUDE = {'Er', 'Familiar', 'Wa'}
 # BG1 uses both words: оборотень in dialogue, ликантроп in item texts. dict.csv has only the second and no comment.
 base = [[*r[:2], 'In item descriptions; in dialogue use оборотень, as BG1 does', r[3]] if r[0] == 'Lycanthrope' else r for r in base]
 write(HERE / 'reviewed_dictionary_final.csv', sorted([r for r in base if r[0] not in EXCLUDE] + final, key=order))
-write(REVIEW, [['English', 'Russian', 'Basis', 'Context', "CblblP's wording", 'Proposal of 25 December, if changed']]
-      + sorted(review, key=order))
-write(REVIEW.with_name('cblblp_against_bg1.csv'), [['Оригинал', 'Сейчас', 'В играх / словаре', 'Источник', 'Строки']]
-      + [list(r) for r in CONFLICTS])
-write(REVIEW.with_name('to_check.csv'), [['English', 'Russian', 'Context']]
-      + [[r[0], r[1], r[3]] for r in sorted(review, key=order) if r[2] == 'ours'])
+if final:  # once every term is in dict.csv, keep the lists as they were reviewed
+    write(HERE / 'mod_terms_final.csv', sorted(final, key=order))
+    write(REVIEW, [['English', 'Russian', 'Basis', 'Context', "CblblP's wording", 'Proposal of 25 December, if changed']]
+          + sorted(review, key=order))
+    write(REVIEW.with_name('cblblp_against_bg1.csv'), [['Оригинал', 'Сейчас', 'В играх / словаре', 'Источник', 'Строки']]
+          + [list(r) for r in CONFLICTS])
+    write(REVIEW.with_name('to_check.csv'), [['English', 'Russian', 'Context']]
+          + [[r[0], r[1], r[3]] for r in sorted(review, key=order) if r[2] == 'ours'])
 print(len(final), 'terms;', sum(r[5] not in ('', '(new)') for r in review), 'changed;', len(NEW), 'new')

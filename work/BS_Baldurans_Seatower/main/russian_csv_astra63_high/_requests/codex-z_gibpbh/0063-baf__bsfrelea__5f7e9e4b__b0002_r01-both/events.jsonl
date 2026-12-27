@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84d-fc17-7ea1-a470-9943f9de073c"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Огненный элементаль вновь сливается с пламенем.\",\"female\":\"Огненный элементаль вновь сливается с пламенем.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15430,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":75,"reasoning_output_tokens":22}}

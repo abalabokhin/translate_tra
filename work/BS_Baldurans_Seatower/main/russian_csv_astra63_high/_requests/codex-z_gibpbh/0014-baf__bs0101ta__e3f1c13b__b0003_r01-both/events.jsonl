@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b848-3609-7b92-9bfe-268574b9a755"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Похоже, после сна постель так и не заправили. Кто бы здесь ни жил, уходили отсюда явно в спешке.\",\"female\":\"Похоже, после сна постель так и не заправили. Кто бы здесь ни жил, уходили отсюда явно в спешке.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15469,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":354,"reasoning_output_tokens":267}}

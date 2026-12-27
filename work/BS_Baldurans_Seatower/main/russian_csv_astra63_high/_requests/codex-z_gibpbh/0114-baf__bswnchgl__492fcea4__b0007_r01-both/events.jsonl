@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b853-ff1b-7fe1-a1e7-fa445b12dc68"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"А когда в следующий раз? Я бы так хотела на это посмотреть!\",\"female\":\"А когда в следующий раз? Я бы так хотела на это посмотреть!\"},\"2\":{\"male\":\"Увы, милая, ты чуть-чуть опоздала. Мы с помощником только что снова вытянули цепь из воды, вот откуда тут столько луж.\",\"female\":\"Увы, милая, ты чуть-чуть опоздала. Мы с помощником только что снова вытянули цепь из воды, вот откуда тут столько луж.\"},\"3\":{\"male\":\"Ну-у-у.\",\"female\":\"Ну-у-у.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16173,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":347,"reasoning_output_tokens":191}}

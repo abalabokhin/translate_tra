@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84d-541c-77a0-8f20-d9a1a05cefa4"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"На вид вода свежая и прозрачная. Можно набрать немного для дерева дриады.\",\"female\":\"На вид вода свежая и прозрачная. Можно набрать немного для дерева дриады.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15480,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":131,"reasoning_output_tokens":70}}

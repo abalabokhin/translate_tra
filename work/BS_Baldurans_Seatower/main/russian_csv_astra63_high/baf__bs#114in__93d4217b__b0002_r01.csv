@@ -1,0 +1,8 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+REGION:Trigger_heptagram,l1,,"Ancient runes in the middle of this heptagram read as follows:
+""Seven runes with six holy discs to find
+to be placed on the edges the seventh to bind""",@8204,TRA:bst_highlevel.tra:@8204,,,baf_dialogue,unknown,REGION:Trigger_heptagram,,,"bst_highlevel/scripts/bs#114in.baf:16; block 2, RESPONSE #100; conditions: Clicked ( [ ANYONE ] ) Range ( LastTrigger , 12 ) CheckStatGT ( LastTrigger , 25 , LORE ); action: DisplayString; actions: DisplayString",,,"Древние руны в центре этой гептаграммы гласят:
+""Семь рун и шесть священных дисков надобно сыскать
+И по краям разложить, дабы седьмую связать""","Древние руны в центре этой гептаграммы гласят:
+""Семь рун и шесть священных дисков надобно сыскать
+И по краям разложить, дабы седьмую связать"""

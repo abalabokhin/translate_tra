@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84e-cfa1-7bf3-9705-81f9a6f45b44"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"А правда, что с кораблей в открытом море видно этот огонь?\",\"female\":\"А правда, что с кораблей в открытом море видно этот огонь?\"},\"2\":{\"male\":\"Да, он как раз для этого и нужен. По нему моряки определяют, где город.\",\"female\":\"Да, он как раз для этого и нужен. По нему моряки определяют, где город.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15830,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":168,"reasoning_output_tokens":65}}

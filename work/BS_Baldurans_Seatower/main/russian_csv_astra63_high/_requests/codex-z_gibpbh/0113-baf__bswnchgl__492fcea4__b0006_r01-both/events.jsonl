@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b853-e33d-7fb2-a7f0-b079e970510f"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"А ты когда-нибудь вытаскивал лебёдкой дельфина?\",\"female\":\"А ты когда-нибудь вытаскивал лебёдкой дельфина?\"},\"2\":{\"male\":\"Э-э, нет.\",\"female\":\"Э-э, нет.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15810,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":130,"reasoning_output_tokens":51}}

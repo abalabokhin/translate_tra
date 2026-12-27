@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b847-b63c-7360-822c-e945eeb5f470"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Части стены за статуей с громким скрежетом раздвигаются, открывая проход.\",\"female\":\"Части стены за статуей с громким скрежетом раздвигаются, открывая проход.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15714,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":118,"reasoning_output_tokens":51}}

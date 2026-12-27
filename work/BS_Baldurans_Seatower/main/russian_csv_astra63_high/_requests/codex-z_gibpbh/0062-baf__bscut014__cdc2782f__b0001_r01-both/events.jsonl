@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84d-d921-7cb0-b6d3-dc7afc450b29"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Подожди меня! Подожди, мне надо поискать, где бы ещё спрятаться.\",\"female\":\"Подожди меня! Подожди, мне надо поискать, где бы ещё спрятаться.\"},\"2\":{\"male\":\"Ты был прав, Альберт — тут наверху слишком много суеты. Я спущусь обратно.\",\"female\":\"Ты был прав, Альберт — тут наверху слишком много суеты. Я спущусь обратно.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15700,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":270,"reasoning_output_tokens":154}}

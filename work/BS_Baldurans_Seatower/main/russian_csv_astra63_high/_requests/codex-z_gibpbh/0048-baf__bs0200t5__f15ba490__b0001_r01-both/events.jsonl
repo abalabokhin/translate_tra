@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84c-660f-7b53-9a0f-b7638eb384f9"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"На мелководье у края водоёма растёт необычайно крупный двустворчатый моллюск. Если хочешь, можешь поддеть створку и раскрыть раковину.\",\"female\":\"На мелководье у края водоёма растёт необычайно крупный двустворчатый моллюск. Если хочешь, можешь поддеть створку и раскрыть раковину.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15463,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":239,"reasoning_output_tokens":126}}

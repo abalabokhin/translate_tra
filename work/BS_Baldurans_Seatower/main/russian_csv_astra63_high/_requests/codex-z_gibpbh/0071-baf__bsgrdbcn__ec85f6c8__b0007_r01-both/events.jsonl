@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84f-0790-7001-8663-203dc1cd6754"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"А тебе со многими огненными элементалями пришлось сражаться?\",\"female\":\"А тебе со многими огненными элементалями пришлось сражаться?\"},\"2\":{\"male\":\"Ну и много же у тебя вопросов. Хм, сколько их за все эти годы набралось — 4, может, 5? Они и впрямь очень редко выходят из пламени.\",\"female\":\"Ну и много же у тебя вопросов. Хм, сколько их за все эти годы набралось — 4, может, 5? Они и впрямь очень редко выходят из пламени.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15426,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":279,"reasoning_output_tokens":128}}

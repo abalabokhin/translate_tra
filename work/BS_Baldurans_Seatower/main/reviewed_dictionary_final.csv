@@ -483,7 +483,7 @@ Barkskin,Кожа-кора,,BG1RUS-EET
 Barl,Барл,,BG2EE-russian
 Barnal,Барнал,,BG2EE-russian
 Barnephas,Барнефас,,BG1NPC
-Barney,Барни,Helps at the inn,HTaM
+Barney,Барни,Male,BS_Baldurans_Seatower
 Barrityl,Барритил,,BG1RUS-EET
 Bartleby,Бартлби,,sod_rus
 Barud,Баруд,,iwd2_rus
@@ -582,6 +582,7 @@ Berkref,Беркреф,,BG2EE-russian
 Berronar,Берронар,,IWDEE-russian
 Berrun,Беррун,,BG1RUS-EET
 Berserker,Берсерк,,BG1RUS-EET
+Berserker Lodge,клан берсерков,Rashemen warriors' lodge,BG2EE-russian
 Berthe,Берта,,BG1NPC
 Beruel,Беруэль,,BG1RUS-EET
 Berywel,Беривел,,iwd2_rus
@@ -2209,7 +2210,7 @@ Haraan,Хараан,,BG2EE-russian
 Haralt,Харальт,,BG2EE-russian
 Harbash,Харбаш,,iwd2_rus
 Harben,Харбен,,NWNForBG
-Harbor Tower,Башня Бухты,Fortification by the harbor,BS_Baldurans_Seatower
+Harbor Tower,Башня Гавани,Fortification by the harbor,BS_Baldurans_Seatower
 Haredown,Харедон,,BG2EE-russian
 Hareishan,Харейшан,,BG1RUS-EET
 Hargrove,Харгрув,,BG2EE-russian
@@ -2358,6 +2359,8 @@ Ibarum,Ибарум,,NWNForBG
 Iblith,иблит,Drow language,BG1RUS-EET
 Ibrandul,Ибрандул,,SandrahToT
 Icasaracht,Иказарахт,Female dragon in Icewind Dale: Heart of Winter,iwd2_rus
+Ice Dragon Berserker Lodge,клан берсерков Ледяного дракона,Minsc's lodge in Rashemen,BG2EE-russian
+Ice Dragon Lodge,клан Ледяного дракона,Minsc's lodge in Rashemen,sod_rus
 Icebear,Ледяной Медведь,,SandrahEET
 Icedawn,Ледяная Заря,,iwd2_rus
 Icedust,Ледяная пыль,,BG2EE-russian
@@ -2437,7 +2440,7 @@ Impiltur,Импилтур,,BG1NPC
 Impresk Lake,озеро Слёз,,BG1NPC
 Imrae,Имрэ,,BG2EE-russian
 Incylia,Инцилия,,iwd2_rus
-Infinite Staircase,Бесконечная Лестница,Planar passage,Call-of-the-Lost-Goddess
+Infinite Staircase,Бесконечная Лестница,Planar passage,BS_Baldurans_Seatower
 Infravision,инфравидение,,BG1RUS-EET
 Ingo,Инго,,NWNForBG
 Ingot,Ингот,,BG1RUS-EET
@@ -3785,7 +3788,7 @@ Paritin,Паритин,,BG2EE-russian
 Partiglerios,Партиглериос,,SandrahEET
 Patoo,Пату,,BG2EE-russian
 Patrescus,Патреск,,sod_rus
-Patriar,патриар,Member of an old noble family of Baldur's Gate,BS_Baldurans_Seatower
+Patriar,аристократ,"Noble of Baldur's Gate, not a patriarch; Patriar family = аристократическая семья",BS_Baldurans_Seatower
 Pauden,Пауден,,BG2EE-russian
 Pazunian,пазунианский,Adjective from Pazunia; a layer of the Abyss,Vito
 Pazuzu,Пазузу,,Vito
@@ -4574,7 +4577,7 @@ Stubbletoes,Шерстопал,,iwd2_rus
 Stubnok,Стабнок,,iwd2_rus
 Stumfel,Штумфель,,sod_rus
 Stupefier,Ошеломитель,,BG1RUS-EET
-Stygia,Стигия,Layer of the Nine Hells,IWD2EE
+Stygia,Стигия,Layer of the Nine Hells,BS_Baldurans_Seatower
 Stysich,Стайсич,,sod_rus
 Styx,Стикс,River of the Lower Planes,sod_rus
 Sukayna,Сакайна,,BG2EE-russian
@@ -4764,7 +4767,7 @@ Telman,Тельман,,BG1RUS-EET
 Telmen,Телмен,,iwd2_rus
 Telmov,Телмов,Sergeant in the guard,BS_Baldurans_Seatower
 Telwyn,Тельвин,,BG2EE-russian
-Temple Island,Храмовый остров,Island of the ruined temple,BS_Baldurans_Seatower
+Temple Island,Остров Храма,Island of the ruined temple,BS_Baldurans_Seatower
 Tempos,Темпос,,iwd2_rus
 Tempus,Темпус,,BG1RUS-EET
 Ten Towns,Десять Городов,Settlement alliance in Icewind Dale,BG1RUS-EET
@@ -4825,7 +4828,7 @@ Thaymount,Гора Тэй,,SandrahRtF
 Thayvian,тэйский,,BG2EE-russian
 The Birth of the Fury,Рождение ярости,Fixed book title about the origin of Celestial Fury.,InkGallery
 The Blood Pages of Bhaal,Кровавые страницы Баала,Fixed book title for Paginae Sanguinariae Bhaalensis. Same as Bloody Pages of Bhaal.,InkGallery
-The Book Of Future Memories,Книга будущих воспоминаний,Book title associated with the library on the island,BS_Baldurans_Seatower
+The Book Of Future Memories,Книга Будущих Воспоминаний,Book title associated with the library on the island,BS_Baldurans_Seatower
 The Dance of the Swords,Танец мечей,Fixed book title.,InkGallery
 The Deathly Groans,Могильные стоны,Fixed book title.,InkGallery
 The Grasp of the Glabrezu,В когтях глабрезу,Fixed book title.,InkGallery

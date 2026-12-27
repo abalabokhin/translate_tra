@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b851-faaf-7bb1-b74d-420162557e94"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Огромное тебе спасибо, сударь.\",\"female\":\"Огромное тебе спасибо, сударь.\"},\"2\":{\"male\":\"Ну же, идём!\",\"female\":\"Ну же, идём!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15735,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":100,"reasoning_output_tokens":37}}

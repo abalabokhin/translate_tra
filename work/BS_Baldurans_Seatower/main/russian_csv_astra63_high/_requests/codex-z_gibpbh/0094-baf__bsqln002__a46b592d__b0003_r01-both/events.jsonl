@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b851-8dce-7692-8cbf-8e84879c2c43"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Это казармы? Моя дочь здесь?\",\"female\":\"Это казармы? Моя дочь здесь?\"},\"2\":{\"male\":\"Мама! Мама!\",\"female\":\"Мама! Мама!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15755,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":62,"reasoning_output_tokens":0}}

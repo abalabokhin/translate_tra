@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84e-7eaf-73c1-ad5c-755cc6cc786f"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Пламя шевелилось! Клянусь!\",\"female\":\"Пламя шевелилось! Клянусь!\"},\"2\":{\"male\":\"Большие костры всегда привлекают огненных элементалей. А мы тут следим, чтобы они не выбирались из огня.\",\"female\":\"Большие костры всегда привлекают огненных элементалей. А мы тут следим, чтобы они не выбирались из огня.\"},\"3\":{\"male\":\"О-о-о.\",\"female\":\"О-о-о.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16114,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":293,"reasoning_output_tokens":159}}

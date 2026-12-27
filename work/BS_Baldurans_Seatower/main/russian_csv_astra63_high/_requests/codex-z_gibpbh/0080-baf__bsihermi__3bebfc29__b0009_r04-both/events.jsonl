@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b850-1791-74d0-a18e-755cf7a223f8"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"И где же кошка, когда она так нужна!\",\"female\":\"И где же кошка, когда она так нужна!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15414,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":122,"reasoning_output_tokens":76}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84f-8c46-7f42-9cea-9cbe36a2f5d6"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"*писк*\",\"female\":\"*писк*\"},\"2\":{\"male\":\"Вон! Вон она!\",\"female\":\"Вон! Вон она!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16246,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":79,"reasoning_output_tokens":24}}

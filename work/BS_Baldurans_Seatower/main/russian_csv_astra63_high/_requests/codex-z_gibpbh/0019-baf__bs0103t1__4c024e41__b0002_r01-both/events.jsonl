@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b848-f4ae-7e61-9c9a-5107b6efe6c9"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Здесь кромешная тьма. Не видно ровным счётом ничего. Попробуешь ощупать землю — только намочишь и испачкаешь пальцы.\",\"female\":\"Здесь кромешная тьма. Не видно ровным счётом ничего. Попробуешь ощупать землю — только намочишь и испачкаешь пальцы.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15565,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":190,"reasoning_output_tokens":87}}

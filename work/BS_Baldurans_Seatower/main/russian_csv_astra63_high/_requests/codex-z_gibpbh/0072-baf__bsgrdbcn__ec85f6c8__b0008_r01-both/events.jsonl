@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84f-37a2-7f63-a1ae-fa4c485694b1"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Юный господин, мы и так уже достаточно докучали этому солдату. Нам пора идти. Скажи спасибо доброму дяде.\",\"female\":\"Юный господин, мы и так уже достаточно докучали этому солдату. Нам пора идти. Скажи спасибо доброму дяде.\"},\"2\":{\"male\":\"Спасибо!\",\"female\":\"Спасибо!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15873,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":239,"reasoning_output_tokens":136}}

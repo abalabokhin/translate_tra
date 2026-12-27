@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b849-1daf-7c53-9c9c-c62abec4b3c2"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ты всем нутром чуешь опасность. Готовься к бою!\",\"female\":\"Ты всем нутром чуешь опасность. Готовься к бою!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15743,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":117,"reasoning_output_tokens":59}}

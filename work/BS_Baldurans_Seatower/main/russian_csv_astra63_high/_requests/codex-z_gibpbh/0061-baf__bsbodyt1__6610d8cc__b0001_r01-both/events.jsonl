@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84d-b277-75f0-bf8b-2e4c3f962fd8"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Осмотрев траву, ты видишь, что здесь не так давно выкопали яму и засыпали её. Обследовав это место, ты находишь останки молодого монаха, зарытые на глубине нескольких дюймов.\",\"female\":\"Осмотрев траву, ты видишь, что здесь не так давно выкопали яму и засыпали её. Обследовав это место, ты находишь останки молодого монаха, зарытые на глубине нескольких дюймов.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15486,"cached_input_tokens":11904,"cache_write_input_tokens":0,"output_tokens":260,"reasoning_output_tokens":133}}

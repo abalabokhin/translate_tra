@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b847-7767-73b0-a902-2440de88231d"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"На этой большой гептаграмме выгравированы таинственные руны, которые тебе не удаётся расшифровать.\",\"female\":\"На этой большой гептаграмме выгравированы таинственные руны, которые тебе не удаётся расшифровать.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15437,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":111,"reasoning_output_tokens":34}}

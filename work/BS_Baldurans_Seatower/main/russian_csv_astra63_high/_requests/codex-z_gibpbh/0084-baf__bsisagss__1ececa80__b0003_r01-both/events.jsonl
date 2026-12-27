@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b850-7469-7101-bc12-a6738b918744"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Они убили баронов!\",\"female\":\"Они убили баронов!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15429,"cached_input_tokens":11904,"cache_write_input_tokens":0,"output_tokens":36,"reasoning_output_tokens":0}}

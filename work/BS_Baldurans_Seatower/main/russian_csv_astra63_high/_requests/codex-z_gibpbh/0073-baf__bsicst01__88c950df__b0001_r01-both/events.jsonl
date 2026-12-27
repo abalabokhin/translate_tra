@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84f-5ca3-7f32-b593-9d48b4a25653"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Не позволю тебе нападать на всех подряд!\",\"female\":\"Не позволю тебе нападать на всех подряд!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15592,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":73,"reasoning_output_tokens":29}}

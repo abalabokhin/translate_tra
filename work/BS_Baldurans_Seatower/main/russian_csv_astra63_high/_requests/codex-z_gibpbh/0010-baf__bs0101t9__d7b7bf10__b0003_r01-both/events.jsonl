@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b847-cd32-7201-a967-658221dfb5ff"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Тебе больше не нужно двигать держатель для факела.\",\"female\":\"Тебе больше не нужно двигать держатель для факела.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15435,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":111,"reasoning_output_tokens":60}}

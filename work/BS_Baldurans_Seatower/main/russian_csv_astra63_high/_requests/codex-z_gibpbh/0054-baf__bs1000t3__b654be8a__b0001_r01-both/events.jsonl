@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84d-0244-7b13-9fd4-9de53a3438a6"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Сигнальный костёр с могучим рёвом пышет жаром.\",\"female\":\"Сигнальный костёр с могучим рёвом пышет жаром.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15422,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":147,"reasoning_output_tokens":86}}

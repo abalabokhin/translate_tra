@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84c-a0d3-7981-b56f-788a7e8b5bb7"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ты берёшь жемчужину и убираешь её в рюкзак.\",\"female\":\"Ты берёшь жемчужину и убираешь её в рюкзак.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15444,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":57,"reasoning_output_tokens":0}}

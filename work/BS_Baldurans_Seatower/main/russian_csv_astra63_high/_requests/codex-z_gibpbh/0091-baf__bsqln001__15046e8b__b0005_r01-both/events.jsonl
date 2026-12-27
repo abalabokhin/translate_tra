@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b851-3dc8-7b50-855b-387650cdc8cf"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Не плачь, ладно? Подождёшь здесь, пока мы не найдём твою маму.\",\"female\":\"Не плачь, ладно? Подождёшь здесь, пока мы не найдём твою маму.\"},\"2\":{\"male\":\"*шмыгает носом*\",\"female\":\"*шмыгает носом*\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15924,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":147,"reasoning_output_tokens":52}}

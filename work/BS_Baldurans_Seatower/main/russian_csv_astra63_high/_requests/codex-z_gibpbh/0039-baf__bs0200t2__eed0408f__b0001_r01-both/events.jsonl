@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84b-4aa7-73a0-9bdd-1d7353d81817"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Вода в бассейне прозрачная и тёмно-синяя. В глубине можно разглядеть слабое свечение.\",\"female\":\"Вода в бассейне прозрачная и тёмно-синяя. В глубине можно разглядеть слабое свечение.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15480,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":203,"reasoning_output_tokens":124}}

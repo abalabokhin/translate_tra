@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b854-fde5-78b1-8ee7-550c2e053858"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ты слышишь, как из склепа аристократической семьи Дласкеров доносятся очень, *очень* зловещие звуки.\",\"female\":\"Ты слышишь, как из склепа аристократической семьи Дласкеров доносятся очень, *очень* зловещие звуки.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15526,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":173,"reasoning_output_tokens":78}}

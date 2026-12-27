@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84e-ed78-7b31-9203-175d5b18c069"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"А правда, что огонь видно даже из Тетира?\",\"female\":\"А правда, что огонь видно даже из Тетира?\"},\"2\":{\"male\":\"Это... пожалуй, слишком далеко.\",\"female\":\"Это... пожалуй, слишком далеко.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15812,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":113,"reasoning_output_tokens":40}}

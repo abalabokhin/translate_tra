@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84c-e05a-7870-944a-ced647c81a7f"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ты окутал всю территорию башни парами порошка мимика, но больше ни одного доппельгангера найти не удалось. Похоже, ты уже всех их разоблачил.\",\"female\":\"Ты окутала всю территорию башни парами порошка мимика, но больше ни одного доппельгангера найти не удалось. Похоже, ты уже всех их разоблачила.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15457,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":255,"reasoning_output_tokens":146}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b847-8d4f-7f02-b2ac-7b5dc54b12cc"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ты кладёшь валун и замечаешь, что алтарь как будто сдвигается с места, словно под тяжестью камня он чуть оседает.\",\"female\":\"Ты кладёшь валун и замечаешь, что алтарь как будто сдвигается с места, словно под тяжестью камня он чуть оседает.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15467,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":331,"reasoning_output_tokens":234}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b851-cb2e-7190-94bb-ac60cf26fd87"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Вот ты где! О чём ты только думала, когда вот так убежала?\",\"female\":\"Вот ты где! О чём ты только думала, когда вот так убежала?\"},\"2\":{\"male\":\"Мамочка!\",\"female\":\"Мамочка!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15757,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":126,"reasoning_output_tokens":50}}

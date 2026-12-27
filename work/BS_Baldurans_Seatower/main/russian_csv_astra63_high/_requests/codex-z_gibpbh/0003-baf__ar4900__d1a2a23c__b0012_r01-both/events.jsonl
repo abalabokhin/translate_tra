@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b846-fcd4-7712-b199-b78ef243a13a"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Солнце уже взошло. Днём Ночные Маски не нападут.\",\"female\":\"Солнце уже взошло. Днём Ночные Маски не нападут.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15444,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":87,"reasoning_output_tokens":26}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b850-fb2a-7253-89f7-6baccf5e0e00"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Уа-а-а-а!\",\"female\":\"Уа-а-а-а!\"},\"2\":{\"male\":\"Ну-ну, кроха. Что случилось?\",\"female\":\"Ну-ну, кроха. Что случилось?\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15911,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":123,"reasoning_output_tokens":55}}

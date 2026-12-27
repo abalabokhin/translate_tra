@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b850-e65d-78b3-9cc9-787d44eb3d14"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Как же мне хотелось с кем-нибудь об этом поговорить!\",\"female\":\"Как же мне хотелось с кем-нибудь об этом поговорить!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15420,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":67,"reasoning_output_tokens":19}}

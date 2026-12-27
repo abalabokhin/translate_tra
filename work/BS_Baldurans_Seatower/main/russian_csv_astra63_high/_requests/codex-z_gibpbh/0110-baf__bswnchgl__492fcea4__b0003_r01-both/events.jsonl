@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b853-6757-7953-ae9d-425a4f2e399f"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Значит, цепь большую часть времени лежит на морском дне?\",\"female\":\"Значит, цепь большую часть времени лежит на морском дне?\"},\"2\":{\"male\":\"Так и есть. Лежит, можно сказать, наготове и ждёт своего часа.\",\"female\":\"Так и есть. Лежит, можно сказать, наготове и ждёт своего часа.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15836,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":194,"reasoning_output_tokens":89}}

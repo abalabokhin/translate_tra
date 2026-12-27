@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84a-2afa-7c91-9034-2e09f95d9637"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ты убираешь последнюю монету и, похоже, тем самым нарушаешь какую-то печать.\",\"female\":\"Ты убираешь последнюю монету и, похоже, тем самым нарушаешь какую-то печать.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15460,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":187,"reasoning_output_tokens":118}}

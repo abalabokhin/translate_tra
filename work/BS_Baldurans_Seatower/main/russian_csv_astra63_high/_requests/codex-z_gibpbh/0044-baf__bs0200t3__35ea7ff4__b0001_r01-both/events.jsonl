@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84b-f72d-7002-a64f-a2a9d467a914"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Выход загораживает довольно большой камень, но, похоже, он держится непрочно. Можно попробовать вытолкнуть его на ту сторону.\",\"female\":\"Выход загораживает довольно большой камень, но, похоже, он держится непрочно. Можно попробовать вытолкнуть его на ту сторону.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15489,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":153,"reasoning_output_tokens":64}}

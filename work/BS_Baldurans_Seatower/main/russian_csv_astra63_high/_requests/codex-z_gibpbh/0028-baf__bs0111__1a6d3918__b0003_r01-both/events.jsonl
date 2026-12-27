@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b84a-0856-7332-8903-fabdfab4f6a7"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Стоит только снять крышку, как из глубины поднимается едкая вонь.\",\"female\":\"Стоит только снять крышку, как из глубины поднимается едкая вонь.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15441,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":106,"reasoning_output_tokens":45}}
