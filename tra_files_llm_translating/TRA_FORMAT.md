@@ -42,6 +42,7 @@ Supported features and regression checks:
 | Sounds | Optional bracketed tokens, including empty sounds; preserved verbatim, outside text. |
 | Concatenation | `^` joins literal parts without inserting spaces; each gender can concatenate independently. |
 | Comments | Line and nested block comments between tokens, including before `=`, between parts/variants and before sounds. Fake entries inside comments are ignored. |
+| Leading `[comment]` | A note inside the string, such as `~[Alguine]Very well.~`. The parser keeps it; `parse_d_grammar.py` moves it to `Source_Context`, so it is not translated, and `update_tra_from_csv.py` exports the string without it. A string that is only a comment is left unchanged. |
 | Literal punctuation | Comment syntax, `@N`, brackets, engine tags and other delimiters inside a string remain literal content. Backslashes are not C-style escapes. |
 | Layout | LF, CRLF and CR line endings; adjacent entries; EOF comments; initial Unicode BOM. |
 | IDs | Signed decimal IDs and leading zeros; values normalize to Python integers. |

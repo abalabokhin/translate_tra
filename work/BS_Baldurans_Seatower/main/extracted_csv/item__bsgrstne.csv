@@ -8,11 +8,11 @@ STATISTICS:
 
 Special Abilities:
 This amulet confers the wearer protection against all charm, confusion, fear, domination, ESP, detect alignment, hold, stun, psionics, sleep and feeblemind. However the protection effect uses one charge each time it is used and will only last for 1 turn.",@642,TRA:bst_setup.tra:@642,,,item_description,unknown,,bst/items/bsgrstne.itm,IDENTIFIED_DESC,setup-bst.tp2:1019 SAY IDENTIFIED_DESC,,
-NARRATOR,4,,"[BG:EE #22139 adapted]This is a tattered Greenstone Amulet. The deep green stone at the center of the amulet has lost its shimmer, but it still hold powerful magics.
+NARRATOR,4,,"This is a tattered Greenstone Amulet. The deep green stone at the center of the amulet has lost its shimmer, but it still hold powerful magics.
 
 STATISTICS:
 
 Charge abilities:
 – This amulet confers the wearer protection against charm, confusion, fear, domination, ESP, Detect Alignment, hold, stun, psionics, sleep, and feeblemind, much like the 8th-level wizard spell Mind Blank. However, the protection effect uses one charge each time it is used and will only last for 1 turn.
 
-Weight: 1",@642,TRA:bst_setup_ee.tra:@642,,,item_description,unknown,,bst/items/bsgrstne.itm,IDENTIFIED_DESC,setup-bst.tp2:1019 SAY IDENTIFIED_DESC,,
+Weight: 1",@642,TRA:bst_setup_ee.tra:@642,,,item_description,unknown,,bst/items/bsgrstne.itm,IDENTIFIED_DESC,Mod author comment on this string: [BG:EE #22139 adapted]; setup-bst.tp2:1019 SAY IDENTIFIED_DESC,,

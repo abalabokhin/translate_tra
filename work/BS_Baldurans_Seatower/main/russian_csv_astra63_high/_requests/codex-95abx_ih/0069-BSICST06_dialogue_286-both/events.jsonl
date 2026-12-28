@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b96f-d3e2-7d11-81da-d241e777481c"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Как хорошо, что между Хегоми и Фомтардом больше нет напряжённости.\",\"female\":\"Как хорошо, что между Хегоми и Фомтардом больше нет напряжённости.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15679,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":164,"reasoning_output_tokens":103}}

@@ -1,2 +1,2 @@
 Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
-BSISAGR1,z_old_temple_island_b4d84b36::BSISAGR1:hostile_portalroom_01_SAY_0,,You desecrated the portal rooms!,@85,TRA:z_old_temple_island.tra:@85,,,"D entry conditions: Global ( ""bs_SahuaginPortalRoom"" , ""GLOBAL"" , 2 ) GlobalGT ( ""bs_ti_SahuaginMeeting"" , ""GLOBAL"" , 1 )",dialogue,,
+BSISAGR1,z_old_temple_island_b4d84b36::BSISAGR1:hostile_portalroom_01_SAY_0,,You desecrated the portal rooms!,@85,TRA:z_old_temple_island.tra:@85,,,"D entry conditions: Global ( ""bs_SahuaginPortalRoom"" , ""GLOBAL"" , 2 ) GlobalGT ( ""bs_ti_SahuaginMeeting"" , ""GLOBAL"" , 1 )",dialogue,MALE,

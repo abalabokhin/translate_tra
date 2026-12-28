@@ -13,7 +13,8 @@ from pathlib import Path
 import re
 import struct
 
-from translation_common import DIALOGUE_COLUMNS, write_csv, read_csv, parse_reference
+from translation_common import (DIALOGUE_COLUMNS, write_csv, read_csv, parse_reference,
+                                comment_context, split_comment)
 from baf_parser import baf_responses, calls, render
 from scene_context import SceneContext, script_actions
 
@@ -167,14 +168,17 @@ class CategorizedTextBuilder:
         if key not in self.inventory:
             raise ValueError(f'{location}: resolved TRA {key[0]}:@{key[1]} is outside the supplied flat TRA folder')
         entry = self.inventory[key]
+        texts = [split_comment(variant.text)[1] for variant in entry.variants]
+        comment = comment_context(*(variant.text for variant in entry.variants))
         row = dict.fromkeys(COLUMNS, '')
         row.update(Actor=actor.name, Speaker_Gender=actor.gender,
-                   Dialogue_Text=entry.variants[0].text, TRA_Reference=f'@{key[1]}',
+                   Dialogue_Text=texts[0], TRA_Reference=f'@{key[1]}',
                    Additional_Info=f'TRA:{key[0].name}:@{key[1]}',
-                   Source_Female_Text=entry.variants[1].text if len(entry.variants) == 2 else '',
+                   Source_Female_Text=texts[1] if len(texts) == 2 else '',
                    Source_Has_Female='1' if len(entry.variants) == 2 else '', Text_Type=text_type,
                    Source_Context=location)
         row.update(metadata)
+        row['Source_Context'] = '; '.join(filter(None, (comment, row['Source_Context'])))
         self.claimed.add(key)
         return row
 

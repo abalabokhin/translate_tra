@@ -12,7 +12,7 @@ from typing import Dict, Optional
 from collections import defaultdict
 from functools import partial
 from tra_format import TraEntry, parse_tra, read_text, replace_entry
-from translation_common import (DIALOGUE_COLUMNS, TRANSLATION_COLUMNS,
+from translation_common import (DIALOGUE_COLUMNS, TRANSLATION_COLUMNS, split_comment,
                                 atomic_write, existing_russian, female_source, is_read_only, parse_reference, read_csv,
                                 validate_translation)
 
@@ -163,10 +163,12 @@ class TraUpdater:
         for number in sorted(tra_translations, key=lambda n: original_entries[n].variants[0].start, reverse=True):
             data = tra_translations[number]
             entry = original_entries[number]
-            self._validate_translation(entry.variants[0].text, data['male'], f'{tra_file}:@{number}/male')
-            self._validate_translation(entry.variants[-1].text, data['female'], f'{tra_file}:@{number}/female',
-                                       female=True)
-            updated_content = replace_entry(updated_content, entry, data['male'], data['female'])
+            # Leading [comments] are not translated; CSVs made before that rule still contain them.
+            male, female = split_comment(data['male'])[1], split_comment(data['female'])[1]
+            self._validate_translation(split_comment(entry.variants[0].text)[1], male, f'{tra_file}:@{number}/male')
+            self._validate_translation(split_comment(entry.variants[-1].text)[1], female,
+                                       f'{tra_file}:@{number}/female', female=True)
+            updated_content = replace_entry(updated_content, entry, male, female)
         if parse_tra(updated_content, allow_references=True, duplicate_policy='last').keys() != original_entries.keys():
             raise ValueError(f"{tra_file}: generated TRA entries differ from original")
         if write:

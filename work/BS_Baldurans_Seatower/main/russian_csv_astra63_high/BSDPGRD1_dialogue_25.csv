@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSDPGRD1,bsdpgrd1_446aaa7a::BSDPGRD1:2_SAY_0,,"Stand away, citizen! This is guard's duty.",@10077,TRA:bst_setup.tra:@10077,,,"D entry conditions: RandomNum ( 6 , 2 )",dialogue,MALE,,"Отойди, гражданин! Это дело стражи.","Отойди, гражданка! Это дело стражи."

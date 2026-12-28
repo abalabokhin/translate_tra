@@ -1,0 +1,5 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+BSALGBK;REGION:bsalgbk,1,,Door Riddle,@197,TRA:bst_setup.tra:@197,,,creature_name,NEITHER;unknown,,bst/cre/bsalgbk.cre,NAME1; NAME2,setup-bst.tp2:2323 SAY NAME1; setup-bst.tp2:2324 SAY NAME2,,
+BSALGBK;REGION:bsalgbk,2,,Dripping Water,@206,TRA:bst_setup.tra:@206,,,creature_name,NEITHER;unknown,,bst/cre/bsalgbk.cre,NAME1; NAME2,setup-bst.tp2:2330 SAY NAME1; setup-bst.tp2:2331 SAY NAME2,,
+BSALGBK;REGION:bsalgbk,3,,The Book Of Planes,@529,TRA:bst_setup.tra:@529,,,creature_name,NEITHER;unknown,,bst/cre/bsalgbk.cre,NAME1; NAME2,setup-bst.tp2:1390 SAY NAME1; setup-bst.tp2:1391 SAY NAME2,,
+BSALGBK;REGION:bsalgbk,4,,The Book Of Future Memories,@589,TRA:bst_setup.tra:@589,,,creature_name,NEITHER;unknown,,bst/cre/bsalgbk.cre,NAME1; NAME2,setup-bst.tp2:1394 SAY NAME1; setup-bst.tp2:1395 SAY NAME2,,

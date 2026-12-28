@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b970-84a9-73e3-bd3f-d4331f4e2832"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Может, тот жрец даст нам приют?\",\"female\":\"Может, тот жрец даст нам приют?\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15566,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":97,"reasoning_output_tokens":49}}

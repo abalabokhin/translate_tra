@@ -15,6 +15,7 @@ from DLexer import DLexer
 from DParser import DParser
 from dialogue_graph import StateLabel
 from tra_format import parse_tra, read_text
+from translation_common import comment_context, split_comment
 from weidu_usage import WeiduUsage
 from antlr4.error.ErrorListener import ErrorListener
 
@@ -1253,16 +1254,23 @@ class ImprovedGrammarDialogueParser:
                                 continue
                             predecessors_str = ";".join(visible_predecessors(line))
                             tra_ref = line.original_ref or ""
+                            text = line.text
+                            female = ((line.reference_female or '') if line.read_only
+                                      else self.source_female_text(line.source_info))
+                            comment = ''
+                            if not line.read_only:
+                                comment = comment_context(text, female)
+                                text, female = split_comment(text)[1], split_comment(female)[1]
                             row = [
                                 line.speaker,
                                 line.line_id, 
                                 predecessors_str,
-                                line.text,
+                                text,
                                 tra_ref,
                                 line.source_info,  # Source information for translation
-                                (line.reference_female or '') if line.read_only else self.source_female_text(line.source_info),
+                                female,
                                 ('1' if line.reference_female is not None else '') if line.read_only else self.source_has_female(line.source_info),
-                                '; '.join(filter(None, (readonly_context, line.reference_context)))
+                                '; '.join(filter(None, (comment, readonly_context, line.reference_context)))
                             ]
                             if mixed:
                                 row += ['1', *line.existing_russian] if line.read_only else ['', '', '']
@@ -1296,7 +1304,8 @@ class ImprovedGrammarDialogueParser:
                     has_female = '1' if tra_number in self.tra_female_cache.get(tra_filename.casefold(), {}) else ''
                     physical_key = ((Path(self.tra_folder) / tra_filename).resolve(), tra_number)
                     text_type = 'journal' if self.usage and physical_key in self.usage.journal_entries else ''
-                    unused_lines.append((reference, tra_text, female, has_female, text_type))
+                    unused_lines.append((reference, split_comment(tra_text)[1], split_comment(female)[1],
+                                         has_female, text_type))
 
         if not unused_lines:
             print("No unused TRA lines found")

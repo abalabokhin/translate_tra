@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b961-a4c9-77a0-8752-f9935c0d446b"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ух, какой здоровенный сигнальный костёр! Когда вырасту, хочу стать его стражем!\",\"female\":\"Ух, какой здоровенный сигнальный костёр! Когда вырасту, хочу стать его стражем!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15338,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":238,"reasoning_output_tokens":166}}

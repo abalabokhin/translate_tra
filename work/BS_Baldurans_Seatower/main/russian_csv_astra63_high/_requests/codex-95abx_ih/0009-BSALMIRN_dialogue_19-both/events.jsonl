@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b960-b09c-74e3-943a-950ff8c6c0f9"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ты пытаешься прочесть свиток, но буквы пляшут по всему пергаменту. Через несколько секунд тебя начинает сильно мутить. Похоже, здесь магия свитка не действует.\",\"female\":\"Ты пытаешься прочесть свиток, но буквы пляшут по всему пергаменту. Через несколько секунд тебя начинает сильно мутить. Похоже, здесь магия свитка не действует.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15493,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":219,"reasoning_output_tokens":106}}

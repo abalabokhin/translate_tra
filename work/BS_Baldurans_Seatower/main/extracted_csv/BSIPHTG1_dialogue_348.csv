@@ -1,2 +1,2 @@
 Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
-BSIPHTG1,z_old_temple_island_sidequests_5cd356ec::BSIPHTG1:mist_form_SAY_0,,"In this misty form, the apparition does not seem to react at all.",@453,TRA:z_old_temple_island_sidequests.tra:@453,,,D entry conditions: True ( ),dialogue,,
+BSIPHTG1,z_old_temple_island_sidequests_5cd356ec::BSIPHTG1:mist_form_SAY_0,,"In this misty form, the apparition does not seem to react at all.",@453,TRA:z_old_temple_island_sidequests.tra:@453,,,D entry conditions: True ( ),dialogue,MALE,

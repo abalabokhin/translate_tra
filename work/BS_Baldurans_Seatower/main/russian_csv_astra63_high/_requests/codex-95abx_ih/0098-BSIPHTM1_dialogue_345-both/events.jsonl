@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b97a-ba84-7961-81b4-0c7f67b04de1"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Призрак, кажется, что-то ищет, но при этом словно не замечает ничего, кроме ярко пылающей жаровни перед собой.\",\"female\":\"Призрак, кажется, что-то ищет, но при этом словно не замечает ничего, кроме ярко пылающей жаровни перед собой.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":14932,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":205,"reasoning_output_tokens":118}}

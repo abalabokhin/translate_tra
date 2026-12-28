@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b964-1eb1-7311-b9a5-0aa2870a0a34"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Я бы не отказался от хорошей рыбки... От морской вони у меня ссслюнки текут.\",\"female\":\"Я бы не отказался от хорошей рыбки... От морской вони у меня ссслюнки текут.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15347,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":207,"reasoning_output_tokens":132}}

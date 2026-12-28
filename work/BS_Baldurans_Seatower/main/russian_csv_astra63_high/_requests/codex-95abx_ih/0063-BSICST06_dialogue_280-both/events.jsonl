@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b96f-3ee9-7133-a1ae-0894789a7366"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Дела у нас совсем плохи.\",\"female\":\"Дела у нас совсем плохи.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15613,"cached_input_tokens":11904,"cache_write_input_tokens":0,"output_tokens":69,"reasoning_output_tokens":30}}

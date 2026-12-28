@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b966-d294-7203-90da-333b09805cdc"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Тебе здесь всегда будут рады, друг мой.\",\"female\":\"Тебе здесь всегда будут рады, подруга моя.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15343,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":130,"reasoning_output_tokens":84}}

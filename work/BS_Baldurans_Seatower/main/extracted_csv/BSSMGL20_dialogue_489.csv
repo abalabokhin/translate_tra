@@ -1,2 +1,2 @@
 Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
-BSSMGL20,z_quest_smugglers_8ab4cc1b::BSSMGL20:soldier_SAY_0,,I serve the Flaming Fist!,@705,TRA:z_quest_smugglers.tra:@705,,,D entry conditions: True ( ),dialogue,,
+BSSMGL20,z_quest_smugglers_8ab4cc1b::BSSMGL20:soldier_SAY_0,,I serve the Flaming Fist!,@705,TRA:z_quest_smugglers.tra:@705,,,D entry conditions: True ( ),dialogue,MALE,

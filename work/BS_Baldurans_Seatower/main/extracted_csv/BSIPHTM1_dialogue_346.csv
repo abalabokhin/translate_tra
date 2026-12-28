@@ -1,2 +1,2 @@
 Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
-BSIPHTM1,z_old_temple_island_sidequests_5cd356ec::BSIPHTM1:freed_SAY_0,,You... freeeed me. Thank you.,@451,TRA:z_old_temple_island_sidequests.tra:@451,,,"D entry conditions: Global ( ""bs_ApparitionsMerge"" , ""MYAREA"" , 1 )",dialogue,,
+BSIPHTM1,z_old_temple_island_sidequests_5cd356ec::BSIPHTM1:freed_SAY_0,,You... freeeed me. Thank you.,@451,TRA:z_old_temple_island_sidequests.tra:@451,,,"D entry conditions: Global ( ""bs_ApparitionsMerge"" , ""MYAREA"" , 1 )",dialogue,MALE,

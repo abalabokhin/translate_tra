@@ -1,0 +1,38 @@
+{
+  "status": "completed",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "started_utc": "2026-12-27T21:47:46.784153+00:00",
+  "wall_seconds": 18.422,
+  "usage": {
+    "input_tokens": 17896,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 768,
+    "reasoning_output_tokens": 171
+  },
+  "error": null,
+  "command": [
+    "codex",
+    "exec",
+    "-c",
+    "model_reasoning_effort=\"high\"",
+    "--ignore-user-config",
+    "--ephemeral",
+    "--skip-git-repo-check",
+    "--sandbox",
+    "read-only",
+    "--model",
+    "gpt-6.3-astra",
+    "--color",
+    "never",
+    "--json",
+    "--output-schema",
+    "/tmp/tra-codex-9ap0hp7f/schema.json",
+    "--output-last-message",
+    "/tmp/tra-codex-9ap0hp7f/response.txt",
+    "-"
+  ],
+  "returncode": 0,
+  "finished_utc": "2026-12-27T21:48:05.206657+00:00"
+}

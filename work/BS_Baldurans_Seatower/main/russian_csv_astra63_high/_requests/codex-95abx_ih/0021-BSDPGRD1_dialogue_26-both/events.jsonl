@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b963-8afb-7bd1-8a96-e0893e64429a"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Что-то тут явно нечисто.\",\"female\":\"Что-то тут явно нечисто.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15312,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":64,"reasoning_output_tokens":25}}

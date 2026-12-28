@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b97d-e56a-74a1-8df9-979b2003246b"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Эта белка, кажется, чуточку доверчивее, чем полагается белке, но поймать её всё равно не удаётся.\",\"female\":\"Эта белка, кажется, чуточку доверчивее, чем полагается белке, но поймать её всё равно не удаётся.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15328,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":216,"reasoning_output_tokens":129}}

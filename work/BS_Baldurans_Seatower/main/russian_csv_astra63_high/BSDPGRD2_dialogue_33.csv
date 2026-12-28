@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSDPGRD2,bsdpgrd2_f4cf80ea::BSDPGRD2:4_SAY_0,,"What does that mage think, does he think he'll scare usss?",@10074,TRA:bst_setup.tra:@10074,,,"D entry conditions: ! PartyHasItem ( ""bsdopdr"" ) RandomNum ( 6 , 4 )",dialogue,MALE,,"Что этот маг себе думает? Думает, напугает нас-с-с?","Что этот маг себе думает? Думает, напугает нас-с-с?"

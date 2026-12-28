@@ -321,6 +321,43 @@ class PipelineTests(unittest.TestCase):
         return json.dumps({'translations': {r['id']: values[r['id']] if values else r['english']
                                            for r in data['dialogue']}}, ensure_ascii=False)
 
+    def test_leading_comments_go_to_the_context_and_are_not_exported(self):
+        d_folder = self.root / 'd'
+        d_folder.mkdir()
+        (d_folder / 'test.d').write_text('BEGIN ~NPC~\nIF ~~ THEN BEGIN start\nSAY @1\n'
+                                       '++ @2 EXIT\n++ @3 EXIT\nEND\n', encoding='utf-8')
+        (self.tra / 'TEST.TRA').write_text(
+            '@1 = ~[Alguine]Very well.~ [VOICE]\n@2 = ~[PC male] I [really] returned.~ ~[PC female] I returned.~\n'
+            '@3 = ~[DRIZZT 2]~\n@4 = ~[Note]Unused~\n', encoding='utf-8')
+        result = subprocess.run([sys.executable, str(SCRIPTS / 'parse_d_grammar.py'),
+                                 str(d_folder), str(self.tra), str(self.source)], capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stderr + result.stdout)
+        path = next(p for p in self.source.glob('*.csv') if p.name != '_unused_tra_lines.csv')
+        rows = {r['TRA_Reference']: r for r in read_csv(path, DIALOGUE_COLUMNS)[1]}
+        self.assertEqual(rows['@1']['Dialogue_Text'], 'Very well.')
+        self.assertIn('[Alguine]', rows['@1']['Source_Context'])
+        self.assertEqual((rows['@2']['Dialogue_Text'], rows['@2']['Source_Female_Text']),
+                         ('I [really] returned.', 'I returned.'))
+        self.assertIn('[PC male] [PC female]', rows['@2']['Source_Context'])
+        self.assertEqual(rows['@3']['Dialogue_Text'], '[DRIZZT 2]')  # Nothing but a comment: unchanged.
+        self.assertTrue(self.translator(test_mode=True).translate_all_dialogs())
+        updater = TraUpdater(self.tra, self.target, self.output)
+        updater.load_translations_from_csvs()
+        updater.update_all_tra_files()
+        self.assertEqual((self.output / 'TEST.TRA').read_text(encoding='utf-8'),
+                         '@1 = ~Very well.~ [VOICE]\n@2 = ~I [really] returned.~ ~I returned.~\n'
+                         '@3 = ~[DRIZZT 2]~\n@4 = ~Unused~\n')
+
+    def test_translated_comments_in_older_csvs_are_dropped_on_export(self):
+        (self.tra / 'TEST.TRA').write_text('@1 = ~[Alguine]Indeed.~\n', encoding='utf-8')
+        row = dict(zip(DIALOGUE_COLUMNS, ['NPC', '1', '', '[Alguine]Indeed.', '@1', 'TRA:TEST.tra:@1']))
+        row.update(Russian_Male='[Альгуин]Именно.', Russian_Female='[Альгуин]Именно.')
+        write_csv(self.target / 'dialogue.csv', DIALOGUE_COLUMNS + ['Russian_Male', 'Russian_Female'], [row])
+        updater = TraUpdater(self.tra, self.target, self.output)
+        updater.load_translations_from_csvs()
+        updater.update_all_tra_files()
+        self.assertEqual((self.output / 'TEST.TRA').read_text(encoding='utf-8'), '@1 = ~Именно.~\n')
+
     def test_actor_information_names_speakers_nobody_mentions(self):
         self.dictionary.write_text('''Noon Silverfeel,Нун Сильверфил,Full name of the male aasimar knight
 Ondar,Ондар,Male husband of Noon

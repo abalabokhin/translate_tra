@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b97a-a21b-7b11-be45-b551aa1bf697"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"В этом туманном облике призрак, похоже, ни на что не реагирует.\",\"female\":\"В этом туманном облике призрак, похоже, ни на что не реагирует.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15328,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":121,"reasoning_output_tokens":58}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b97a-eef7-7db1-b931-8f41fa8e327b"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Как и тот, что у входа в склеп, этот призрак, похоже, не замечает ничего, кроме ярко пылающей жаровни перед собой.\",\"female\":\"Как и тот, что у входа в склеп, этот призрак, похоже, не замечает ничего, кроме ярко пылающей жаровни перед собой.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15373,"cached_input_tokens":11904,"cache_write_input_tokens":0,"output_tokens":249,"reasoning_output_tokens":152}}

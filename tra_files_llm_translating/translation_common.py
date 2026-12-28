@@ -47,6 +47,21 @@ PLAYER1_TOKENS = {
 }
 PLAYER1_TOKEN_PATTERN = re.compile('|'.join(map(re.escape, PLAYER1_TOKENS)), re.IGNORECASE | re.ASCII)
 
+# "[Alguine]Very well.": a leading note for translators, which the game does not show.
+LEADING_COMMENT = re.compile(r'\s*((?:\[[^\[\]]*\]\s*)+)(?=\S)')
+
+
+def split_comment(text):
+    """Separate a leading [comment] from the text; a string that is only a comment stays text."""
+    match = LEADING_COMMENT.match(text)
+    return (match[1].strip(), text[match.end():]) if match else ('', text)
+
+
+def comment_context(*texts):
+    """Describe the removed comments for the translator."""
+    comments = list(dict.fromkeys(filter(None, (split_comment(text)[0] for text in texts))))
+    return 'Mod author comment on this string: ' + ' '.join(comments) if comments else ''
+
 
 def expand_player1_tokens(text, *, female=False):
     """Expand only known Player1 tags in an English source variant."""

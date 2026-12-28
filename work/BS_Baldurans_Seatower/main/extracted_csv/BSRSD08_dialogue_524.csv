@@ -1,2 +1,2 @@
 Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
-BSRSD08,moggythecat_6145bff6::BSRSD08:cat_blocking_SAY_0,,"The bed is freshly made and ready to use. At least, it would be, but you can't fold the bed down. The cat is in the way.",@0,TRA:moggythecat.tra:@0,,,"D entry conditions: Global ( ""bs_MoggyIsHere"" , ""MYAREA"" , 1 )",dialogue,,
+BSRSD08,moggythecat_6145bff6::BSRSD08:cat_blocking_SAY_0,,"The bed is freshly made and ready to use. At least, it would be, but you can't fold the bed down. The cat is in the way.",@0,TRA:moggythecat.tra:@0,,,"D entry conditions: Global ( ""bs_MoggyIsHere"" , ""MYAREA"" , 1 )",dialogue,MALE,

@@ -1,11 +1,11 @@
 Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
-NARRATOR,1,,"[#17054 adjusted]A ring is a small band of precious metal that is used as jewelry.  Some rare rings have had enchantments placed upon them that confer various magical abilities.  These rings are highly sought after, especially by those of the adventuring profession.
+NARRATOR,1,,"A ring is a small band of precious metal that is used as jewelry.  Some rare rings have had enchantments placed upon them that confer various magical abilities.  These rings are highly sought after, especially by those of the adventuring profession.
 
-This is one of the gold rings you found with the victims of the doppelganger scheme.",@50014,TRA:bst_setup.tra:@50014,,,item_description,unknown,,ring10.itm,IDENTIFIED_DESC,setup-bst.tp2:968 SAY IDENTIFIED_DESC,,
-NARRATOR,2,,"[#17054 adjusted]A ring is a small band of precious metal that is used as jewelry. Some rare rings have had enchantments placed upon them that confer various magical abilities. These rings are highly sought after, especially by those of the adventuring profession.
+This is one of the gold rings you found with the victims of the doppelganger scheme.",@50014,TRA:bst_setup.tra:@50014,,,item_description,unknown,,ring10.itm,IDENTIFIED_DESC,Mod author comment on this string: [#17054 adjusted]; setup-bst.tp2:968 SAY IDENTIFIED_DESC,,
+NARRATOR,2,,"A ring is a small band of precious metal that is used as jewelry. Some rare rings have had enchantments placed upon them that confer various magical abilities. These rings are highly sought after, especially by those of the adventuring profession.
 
 This is one of the gold rings you found with the victims of the doppelganger scheme.
 
 STATISTICS:
 
-Weight: 0",@50014,TRA:bst_setup_ee.tra:@50014,,,item_description,unknown,,ring10.itm,IDENTIFIED_DESC,setup-bst.tp2:968 SAY IDENTIFIED_DESC,,
+Weight: 0",@50014,TRA:bst_setup_ee.tra:@50014,,,item_description,unknown,,ring10.itm,IDENTIFIED_DESC,Mod author comment on this string: [#17054 adjusted]; setup-bst.tp2:968 SAY IDENTIFIED_DESC,,

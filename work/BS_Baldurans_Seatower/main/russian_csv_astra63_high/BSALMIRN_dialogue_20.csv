@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSALMIRN,bsalmirn_b373e97f::BSALMIRN:empty_SAY_0,,The scroll has lost its magic for you.,@1507,TRA:bst_setup.tra:@1507,,,"D entry conditions: GlobalGT ( ""bsUsedAlmiranScroll"" , ""GLOBAL"" , 0 )",dialogue,,,Для тебя свиток утратил свою магическую силу.,Для тебя свиток утратил свою магическую силу.

@@ -49,18 +49,23 @@ the matching glossary with each export.
 - **Balduran's Seatower v1.0_beta260923 (BG1EE/BGT/EET), translation in progress
   (2026-12-27).** Files are in
   `work/BS_Baldurans_Seatower/main`, source `origin/main` `3a230b1` of `~/source/BS_Baldurans_Seatower`.
-  Done: 875 CSVs in `extracted_csv` with 5,613 entries, `actors.csv` (217 of 218 speakers), and a glossary of 185
+  Done: 879 CSVs in `extracted_csv` with 5,613 entries, `actors.csv` (217 of 218 speakers), and a glossary of 185
   terms. The user wants everything translated from scratch; CblblP decides what to do with the result.
   Next steps:
   1. Done: all terms are approved and committed in `dict.csv`. Correct terms there, then run
      `main/build_glossary.py` to update the dictionary for the translation.
      [sent to CblblP](reviews/BS_Baldurans_Seatower/cblblp_against_bg1.csv). Also ask about his two spellings of
      Iakhovas (Йаховас, Иаховас) and Telmov (Тэлмо, Телмов).
-  2. In progress since 2026-12-27: the first window gave 164 of 875 CSVs (about 5% of the text) and used 16% of the
-     weekly limit; roughly 6-7 more windows, up to 13. The user agrees to each window separately. Command: translate
+  2. In progress since 2026-12-27: two windows gave 315 of 879 CSVs (about 20% of the text) and used 31% of the
+     weekly limit (resets January 3); roughly 6 more windows. The user agrees to each window separately. Command: translate
      `main/extracted_csv` with `--actors main/actors.csv --dictionary main/reviewed_dictionary_final.csv
      --target main/russian_csv_astra63_high --resume`. That dictionary is `dict.csv` plus the terms, without "Er",
      "Familiar" and "Wa", which match ordinary words here.
+     `extracted_csv` was regenerated after window 2 without the leading `[comments]` and with the reviewed genders, and
+     the comments were removed from the finished translations. To extract again: `main/bst` with `main/bst/language/english`,
+     `--tp2-file main/bst/setup-bst.tp2 --source-language english --actors-file main/actors.csv`,
+     `--cre-folder reference/bg1ee_sod_cre --game-d-folder reference/bg1ee_sod_d`,
+     `--game-english-tra reference/bg1-english.tra` and `--game-russian-tra` with `bgee.tra` of `~/source/BG1RUS-EET`.
   3. Export, and write «Морская###Башня###Балдурана» into `worldmap.tra` by hand: its entry has a name, not a number.
   Sources: `dict.csv` and BG1, then CblblP's hand translation (`bst_setup`, `bst_setup_ee`, `bst_highlevel`, `worldmap`
   in `reference_ru/russian`, not in git), then ours. The other archive files are machine-translated, and so is the

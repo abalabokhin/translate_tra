@@ -1,2 +1,2 @@
 Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
-BSISAGB3,z_old_temple_island_b4d84b36::BSISAGB3:oneliner_SAY_0,,"Talk to Baron Ghrumshrtl, not me.",@209,TRA:z_old_temple_island.tra:@209,,,D entry conditions: True ( ),dialogue,,
+BSISAGB3,z_old_temple_island_b4d84b36::BSISAGB3:oneliner_SAY_0,,"Talk to Baron Ghrumshrtl, not me.",@209,TRA:z_old_temple_island.tra:@209,,,D entry conditions: True ( ),dialogue,MALE,

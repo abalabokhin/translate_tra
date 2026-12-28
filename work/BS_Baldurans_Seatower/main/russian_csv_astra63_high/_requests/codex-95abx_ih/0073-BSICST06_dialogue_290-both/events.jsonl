@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b970-4128-7c73-80aa-b7a90234cd56"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Так Хегоми и надо, я тебе говорю.\",\"female\":\"Так Хегоми и надо, я тебе говорю.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15553,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":78,"reasoning_output_tokens":31}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b970-2728-7cb0-8b86-4f640c5e7901"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Жаль, что Хегоми умер. Он был славный малый и хотел как лучше.\",\"female\":\"Жаль, что Хегоми умер. Он был славный малый и хотел как лучше.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15567,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":150,"reasoning_output_tokens":87}}

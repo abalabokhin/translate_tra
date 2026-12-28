@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b964-ce1d-7e13-b50c-2b582d747ca6"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ты пришёл с даром для моего дерева.\",\"female\":\"Ты пришла с даром для моего дерева.\"},\"2\":{\"male\":\"Как и обещала, я подарю тебе то, что у меня есть.\",\"female\":\"Как и обещала, я подарю тебе то, что у меня есть.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15490,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":191,"reasoning_output_tokens":109}}

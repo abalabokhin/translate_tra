@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b970-06f8-7942-9232-5e469147b85a"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Фомтарда в трусости не упрекнёшь — взял да и пошёл в разведку. Уж точно не упрекнёшь.\",\"female\":\"Фомтарда в трусости не упрекнёшь — взял да и пошёл в разведку. Уж точно не упрекнёшь.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15136,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":243,"reasoning_output_tokens":150}}

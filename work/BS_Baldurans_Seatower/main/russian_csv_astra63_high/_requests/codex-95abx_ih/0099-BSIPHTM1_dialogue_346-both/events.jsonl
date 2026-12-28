@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b97a-d8bd-73e1-b9c5-96e1525d3cf9"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ты... освободи-и-ил меня. Спасибо тебе.\",\"female\":\"Ты... освободи-и-ила меня. Спасибо тебе.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15327,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":102,"reasoning_output_tokens":55}}

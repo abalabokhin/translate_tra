@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b979-a17c-70f2-90af-5e527bc125b1"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Загнннали их тудааа... Ждут... Ждут, когда снимут пррроклятиеее... Их прокляла Амберлииии... Предупреждаю, дррруг мой... Разззум затуманен многими... не входиии...\",\"female\":\"Загнннали их тудааа... Ждут... Ждут, когда снимут пррроклятиеее... Их прокляла Амберлииии... Предупреждаю, подррруга моя... Разззум затуманен многими... не входиии...\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15489,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":336,"reasoning_output_tokens":185}}

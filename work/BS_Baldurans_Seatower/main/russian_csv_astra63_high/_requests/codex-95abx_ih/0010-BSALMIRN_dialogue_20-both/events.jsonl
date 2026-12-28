@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2b960-d3ba-73e1-8b2d-b27b3ba7b2c1"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Для тебя свиток утратил свою магическую силу.\",\"female\":\"Для тебя свиток утратил свою магическую силу.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15403,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":104,"reasoning_output_tokens":55}}
