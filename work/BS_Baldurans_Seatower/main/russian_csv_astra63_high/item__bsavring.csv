@@ -1,0 +1,37 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Ring of Anti-Venom,@544,TRA:bst_setup.tra:@544,,,item_name,unknown,,bst/items/bsavring.itm,NAME2,Mod author comment on this string: [#73906 (BGII)]; setup-bst.tp2:816 SAY NAME2,,,Кольцо противоядия,Кольцо противоядия
+NARRATOR,2,,"This ring is an unadorned silver band. However, its plain appearance belies the powerful magic within. A Ring of Anti-Venom is eagerly sought after by royalty, influential political figures and other potential assassination targets.
+
+STATISTICS:
+
+Wearer is immune to all poison.",@545,TRA:bst_setup.tra:@545,,,item_description,unknown,,bst/items/bsavring.itm,IDENTIFIED_DESC,Mod author comment on this string: [#73913 (BGII)]; setup-bst.tp2:817 SAY IDENTIFIED_DESC,,,"Это гладкое серебряное кольцо без всяких украшений. Однако за его неприметным видом скрывается могущественная магия. Кольцо противоядия мечтают заполучить особы королевской крови, влиятельные политики и все прочие, кому грозит покушение.
+
+ПАРАМЕТРЫ:
+
+Кольцо даёт тому, кто его носит, иммунитет ко всем ядам.","Это гладкое серебряное кольцо без всяких украшений. Однако за его неприметным видом скрывается могущественная магия. Кольцо противоядия мечтают заполучить особы королевской крови, влиятельные политики и все прочие, кому грозит покушение.
+
+ПАРАМЕТРЫ:
+
+Кольцо даёт тому, кто его носит, иммунитет ко всем ядам."
+NARRATOR,3,,"This ring is an unadorned silver band. However, its plain appearance belies the powerful magic within. A Ring of Anti-Venom is eagerly sought after by royalty, influential political figures, and other potential assassination targets.
+
+STATISTICS:
+
+Equipped abilities:
+– Immunity to poison
+
+Weight: 0",@545,TRA:bst_setup_ee.tra:@545,,,item_description,unknown,,bst/items/bsavring.itm,IDENTIFIED_DESC,Mod author comment on this string: [#73913 (BGII)]; setup-bst.tp2:817 SAY IDENTIFIED_DESC,,,"Это гладкое серебряное кольцо без всяких украшений. Однако за его неприметным видом скрывается могущественная магия. Кольцо противоядия мечтают заполучить особы королевской крови, влиятельные политики и все прочие, кому грозит покушение.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- иммунитет к яду.
+
+Вес: 0","Это гладкое серебряное кольцо без всяких украшений. Однако за его неприметным видом скрывается могущественная магия. Кольцо противоядия мечтают заполучить особы королевской крови, влиятельные политики и все прочие, кому грозит покушение.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- иммунитет к яду.
+
+Вес: 0"

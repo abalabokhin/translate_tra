@@ -1,0 +1,10 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Alguine's Key,@512,TRA:bst_setup.tra:@512,,,item_name,unknown,,override/bsfmkey.itm,NAME2,tpa/create_items.tpa:44 SAY NAME2,,,Ключ Альгуина,Ключ Альгуина
+NARRATOR,2,,Alguine's key opens the locked door in the Halls of Future Memories.,@513,TRA:bst_setup.tra:@513,,,item_description,unknown,,override/bsfmkey.itm,IDENTIFIED_DESC,tpa/create_items.tpa:53 SAY IDENTIFIED_DESC,,,Ключ Альгуина открывает запертую дверь в Залах Будущих Воспоминаний.,Ключ Альгуина открывает запертую дверь в Залах Будущих Воспоминаний.
+NARRATOR,3,,"Alguine's key opens the locked door in the Halls of Future Memories.
+
+Weight: 0",@513,TRA:bst_setup_ee.tra:@513,,,item_description,unknown,,override/bsfmkey.itm,IDENTIFIED_DESC,tpa/create_items.tpa:53 SAY IDENTIFIED_DESC,,,"Ключ Альгуина открывает запертую дверь в Залах Будущих Воспоминаний.
+
+Вес: 0","Ключ Альгуина открывает запертую дверь в Залах Будущих Воспоминаний.
+
+Вес: 0"

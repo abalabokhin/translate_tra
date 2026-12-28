@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bceb-1c6c-7093-b717-f4c3142590e8"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ключ Альгуина\",\"female\":\"Ключ Альгуина\"},\"2\":{\"male\":\"Ключ Альгуина открывает запертую дверь в Залах Будущих Воспоминаний.\",\"female\":\"Ключ Альгуина открывает запертую дверь в Залах Будущих Воспоминаний.\"},\"3\":{\"male\":\"Ключ Альгуина открывает запертую дверь в Залах Будущих Воспоминаний.\\n\\nВес: 0\",\"female\":\"Ключ Альгуина открывает запертую дверь в Залах Будущих Воспоминаний.\\n\\nВес: 0\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15842,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":148,"reasoning_output_tokens":0}}

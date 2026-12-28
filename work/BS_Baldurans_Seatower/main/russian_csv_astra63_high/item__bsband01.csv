@@ -1,0 +1,37 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Headband of Charisma,@616,TRA:bst_setup.tra:@616,,,item_name,unknown,,bst/items/bsband01.itm,NAME2,setup-bst.tp2:1074 SAY NAME2,,,Обруч харизмы,Обруч харизмы
+NARRATOR,2,,"This jewel-studded headband would already fetch plenty of attention on its own, but it bears a subtle enchantment that makes viewers see the bearer in a very positive light, regarding <PRO_HIMHER> as a great leader or trustworthy authority.
+
+STATISTICS:
+
+Charisma: set to 18",@617,TRA:bst_setup.tra:@617,,,item_description,unknown,,bst/items/bsband01.itm,IDENTIFIED_DESC,setup-bst.tp2:1075 SAY IDENTIFIED_DESC,,,"Этот усыпанный самоцветами обруч и сам по себе привлёк бы немало взглядов, но на него ещё и наложены тонкие чары, благодаря которым его владелец предстаёт перед окружающими в самом выгодном свете, и они видят в нём великого предводителя или того, чьему суждению можно доверять.
+
+ПАРАМЕТРЫ:
+
+Харизма: устанавливается равной 18","Этот усыпанный самоцветами обруч и сам по себе привлёк бы немало взглядов, но на него ещё и наложены тонкие чары, благодаря которым его владелица предстаёт перед окружающими в самом выгодном свете, и они видят в ней великую предводительницу или ту, чьему суждению можно доверять.
+
+ПАРАМЕТРЫ:
+
+Харизма: устанавливается равной 18"
+NARRATOR,3,,"This jewel-studded headband would already fetch plenty of attention on its own, but it bears a subtle enchantment that makes viewers see the bearer in a very positive light, regarding <PRO_HIMHER> as a great leader or trustworthy authority.
+
+STATISTICS:
+
+Equipped abilities:
+– Charisma: Set to 18
+
+Weight: 1",@617,TRA:bst_setup_ee.tra:@617,,,item_description,unknown,,bst/items/bsband01.itm,IDENTIFIED_DESC,setup-bst.tp2:1075 SAY IDENTIFIED_DESC,,,"Этот усыпанный самоцветами обруч и сам по себе привлёк бы немало взглядов, но на него ещё и наложены тонкие чары, благодаря которым его владелец предстаёт перед окружающими в самом выгодном свете, и они видят в нём великого предводителя или того, чьему суждению можно доверять.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- харизма: устанавливается равной 18.
+
+Вес: 1","Этот усыпанный самоцветами обруч и сам по себе привлёк бы немало взглядов, но на него ещё и наложены тонкие чары, благодаря которым его владелица предстаёт перед окружающими в самом выгодном свете, и они видят в ней великую предводительницу или ту, чьему суждению можно доверять.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- харизма: устанавливается равной 18.
+
+Вес: 1"

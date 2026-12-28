@@ -1,0 +1,102 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Suth Staff +2,@50010,TRA:bst_setup.tra:@50010,,,item_name,unknown,,bst/items/bsblun02.itm,NAME2,setup-bst.tp2:1179 SAY NAME2,,,Посох из сутовой древесины +2,Посох из сутовой древесины +2
+NARRATOR,2,,"This sturdy quarterstaff has been carved from suth, the hardest known wood in Faerûn. As such it need not even be ironshod to be effective in combat. The enchantment also transfers some of this sturdiness to the wielder while the staff is held.
+This staff is the proud result of the Seatower fletcher trying her hand at weapon crafting. The staff is good, but creative naming is not the fletcher's forte, it seems.
+
+STATISTICS:
+
+THAC0: +2 bonus
+Damage:  1D6 +2
+Special: Wielder is under the effect of Barkskin (base AC 3, +1 on all saves except Spell)
+Damage type:  crushing
+Weight: 3
+Speed Factor: 2
+Proficiency Type: Quarterstaff
+Type:  2-handed
+Requires: 5 Strength
+",@50011,TRA:bst_setup.tra:@50011,,,item_description,unknown,,bst/items/bsblun02.itm,IDENTIFIED_DESC,setup-bst.tp2:1180 SAY IDENTIFIED_DESC,,,"Этот крепкий посох вырезан из сутовой древесины — самой твёрдой из всех известных в Фаэруне. Поэтому он хорош в бою даже без железной оковки. Благодаря чарам часть этой крепости передаётся тому, кто держит посох в руках.
+Мастерица, что делает стрелы в Морской Башне, решила попробовать свои силы в оружейном деле и теперь по праву гордится этим посохом. Посох хорош, а вот придумывать оригинальные названия мастерица, похоже, не горазда.
+
+ПАРАМЕТРЫ:
+
+Особенности:
+- на владельца действует заклинание «Кожа-кора» (базовый класс защиты 3, +1 ко всем спасброскам, кроме спасбросков от заклинаний).
+
+THAC0: бонус +2
+Урон: 1D6 +2
+Тип урона: дробящий
+Фактор скорости: 2
+Навык: посох
+Тип: двуручное
+Требования:
+ Сила 5
+
+Вес: 3
+","Этот крепкий посох вырезан из сутовой древесины — самой твёрдой из всех известных в Фаэруне. Поэтому он хорош в бою даже без железной оковки. Благодаря чарам часть этой крепости передаётся тому, кто держит посох в руках.
+Мастерица, что делает стрелы в Морской Башне, решила попробовать свои силы в оружейном деле и теперь по праву гордится этим посохом. Посох хорош, а вот придумывать оригинальные названия мастерица, похоже, не горазда.
+
+ПАРАМЕТРЫ:
+
+Особенности:
+- на владельца действует заклинание «Кожа-кора» (базовый класс защиты 3, +1 ко всем спасброскам, кроме спасбросков от заклинаний).
+
+THAC0: бонус +2
+Урон: 1D6 +2
+Тип урона: дробящий
+Фактор скорости: 2
+Навык: посох
+Тип: двуручное
+Требования:
+ Сила 5
+
+Вес: 3
+"
+NARRATOR,3,,"This sturdy quarterstaff has been carved from suth, the hardest known wood in Faerûn. As such it need not even be ironshod to be effective in combat. The enchantment also transfers some of this sturdiness to the wielder while the staff is held.
+This staff is the proud result of the Seatower fletcher trying her hand at weapon crafting. The staff is good, but creative naming is not the fletcher's forte, it seems.
+
+STATISTICS:
+
+Equipped abilities:
+– Wielder is under the effect of Barkskin (base Armor Class of 3, +1 to all saves except Spell)
+
+THAC0: +2
+Damage: 1d6+2 (crushing)
+Speed Factor: 2
+Proficiency Type: Quarterstaff
+Type: Two-handed
+Requires:
+ 5 Strength
+
+Weight: 3",@50011,TRA:bst_setup_ee.tra:@50011,,,item_description,unknown,,bst/items/bsblun02.itm,IDENTIFIED_DESC,setup-bst.tp2:1180 SAY IDENTIFIED_DESC,,,"Этот крепкий посох вырезан из сутовой древесины — самой твёрдой из всех известных в Фаэруне. Поэтому он хорош в бою даже без железной оковки. Благодаря чарам часть этой крепости передаётся тому, кто держит посох в руках.
+Мастерица, что делает стрелы в Морской Башне, решила попробовать свои силы в оружейном деле и теперь по праву гордится этим посохом. Посох хорош, а вот придумывать оригинальные названия мастерица, похоже, не горазда.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- на владельца действует заклинание «Кожа-кора» (базовый класс защиты 3, +1 ко всем спасброскам, кроме спасбросков от заклинаний).
+
+THAC0: +2
+Урон: 1d6+2 (дробящий)
+Фактор скорости: 2
+Навык: посох
+Тип: двуручное
+Требования:
+ Сила 5
+
+Вес: 3","Этот крепкий посох вырезан из сутовой древесины — самой твёрдой из всех известных в Фаэруне. Поэтому он хорош в бою даже без железной оковки. Благодаря чарам часть этой крепости передаётся тому, кто держит посох в руках.
+Мастерица, что делает стрелы в Морской Башне, решила попробовать свои силы в оружейном деле и теперь по праву гордится этим посохом. Посох хорош, а вот придумывать оригинальные названия мастерица, похоже, не горазда.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- на владельца действует заклинание «Кожа-кора» (базовый класс защиты 3, +1 ко всем спасброскам, кроме спасбросков от заклинаний).
+
+THAC0: +2
+Урон: 1d6+2 (дробящий)
+Фактор скорости: 2
+Навык: посох
+Тип: двуручное
+Требования:
+ Сила 5
+
+Вес: 3"

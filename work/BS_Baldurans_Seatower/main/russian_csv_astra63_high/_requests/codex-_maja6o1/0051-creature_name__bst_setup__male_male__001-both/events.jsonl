@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bcdf-2f32-75f3-b181-87f149fc3acb"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Чародей\",\"female\":\"Чародей\"},\"2\":{\"male\":\"Монах Ильматера\",\"female\":\"Монах Ильматера\"},\"3\":{\"male\":\"Расколотый призрак\",\"female\":\"Расколотый призрак\"},\"4\":{\"male\":\"Телохранитель Маластеров\",\"female\":\"Телохранитель Маластеров\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16281,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":153,"reasoning_output_tokens":60}}

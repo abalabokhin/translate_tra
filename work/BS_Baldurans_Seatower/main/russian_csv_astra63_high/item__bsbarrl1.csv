@@ -1,0 +1,10 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Empty Barrel,@565,TRA:bst_setup.tra:@565,,,item_name,unknown,,bst/items/bsbarrl1.itm,NAME1; NAME2,setup-bst.tp2:876 SAY NAME1; setup-bst.tp2:877 SAY NAME2,,,Пустая бочка,Пустая бочка
+NARRATOR,2,,This is an empty barrel.,@566,TRA:bst_setup.tra:@566,,,item_description,unknown,,bst/items/bsbarrl1.itm,IDENTIFIED_DESC,setup-bst.tp2:878 SAY IDENTIFIED_DESC,,,Это пустая бочка.,Это пустая бочка.
+NARRATOR,3,,"This is an empty barrel.
+
+Weight: 5",@566,TRA:bst_setup_ee.tra:@566,,,item_description,unknown,,bst/items/bsbarrl1.itm,IDENTIFIED_DESC,setup-bst.tp2:878 SAY IDENTIFIED_DESC,,,"Это пустая бочка.
+
+Вес: 5","Это пустая бочка.
+
+Вес: 5"

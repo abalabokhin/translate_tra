@@ -1,0 +1,4 @@
+TRA:bst_setup.tra:@194  speakers: BSILCDN1, BSILCDN3
+  English: Lacedon
+  male Player1 (speakers: unknown, unknown): Лацедон
+  female Player1 (speakers: unknown, unknown): Лацедон

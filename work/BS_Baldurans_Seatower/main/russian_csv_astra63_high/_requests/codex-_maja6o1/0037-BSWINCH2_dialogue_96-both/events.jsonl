@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bcda-f4b4-72b3-8894-308a1f0d6a84"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Да?\",\"female\":\"Да?\"},\"2\":{\"male\":\"Кто ты?\",\"female\":\"Кто ты?\"},\"3\":{\"male\":\"Я его помощник. Если хочешь узнать побольше об этом месте, лучше спроси у него. Я тут только на прошлой неделе начал работать.\",\"female\":\"Я его помощник. Если хочешь узнать побольше об этом месте, лучше спроси у него. Я тут только на прошлой неделе начал работать.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15584,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":154,"reasoning_output_tokens":39}}

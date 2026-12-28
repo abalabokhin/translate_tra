@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bccc-e171-7311-a218-dafdf9d66cd4"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Не открывай эту дверь! Он опять за своё. Этот тип *спятил*!\",\"female\":\"Не открывай эту дверь! Он опять за своё. Этот тип *спятил*!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15325,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":147,"reasoning_output_tokens":86}}

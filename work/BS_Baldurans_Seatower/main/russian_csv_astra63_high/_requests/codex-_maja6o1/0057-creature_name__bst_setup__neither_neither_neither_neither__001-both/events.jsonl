@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bce0-0bb0-7342-b230-5fc0f27bade5"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Неупокоенные мертвецы\",\"female\":\"Неупокоенные мертвецы\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15569,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":85,"reasoning_output_tokens":45}}

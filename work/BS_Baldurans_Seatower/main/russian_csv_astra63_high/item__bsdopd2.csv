@@ -1,0 +1,10 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Empty Mimic Powder,@554,TRA:bst_setup.tra:@554,,,item_name,unknown,,bst/items/bsdopd2.itm,NAME1; NAME2,setup-bst.tp2:869 SAY NAME1; setup-bst.tp2:870 SAY NAME2,,,Пустой флакон из-под порошка мимика,Пустой флакон из-под порошка мимика
+NARRATOR,2,,There is no more content inside the flask. The potion is no longer effective against doppelgangers.,@555,TRA:bst_setup.tra:@555,,,item_description,unknown,,bst/items/bsdopd2.itm,IDENTIFIED_DESC,setup-bst.tp2:871 SAY IDENTIFIED_DESC,,,Во флаконе ничего не осталось. Зелье больше не действует на доппельгангеров.,Во флаконе ничего не осталось. Зелье больше не действует на доппельгангеров.
+NARRATOR,3,,"There is no more content inside the flask. The potion is no longer effective against doppelgangers.
+
+Weight: 0",@555,TRA:bst_setup_ee.tra:@555,,,item_description,unknown,,bst/items/bsdopd2.itm,IDENTIFIED_DESC,setup-bst.tp2:871 SAY IDENTIFIED_DESC,,,"Во флаконе ничего не осталось. Зелье больше не действует на доппельгангеров.
+
+Вес: 0","Во флаконе ничего не осталось. Зелье больше не действует на доппельгангеров.
+
+Вес: 0"

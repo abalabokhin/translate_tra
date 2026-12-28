@@ -1,0 +1,12 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Adventurer's Note,@652,TRA:bst_setup.tra:@652,,,item_name,unknown,,override/bsiadvnt.itm,NAME1; NAME2,tpa/create_items.tpa:471 SAY NAME1; tpa/create_items.tpa:472 SAY NAME2,,,Записка искателя приключений,Записка искателя приключений
+NARRATOR,2,,"Tuck,
+since you insisted on it, I'll put it in writing that we'll divide the treasures we find neatly by 3. Maybe we can also ask the Umberlee bitches for an additional reward, if that tooth is so precious to them.
+We just need to find the stupid thing, I'm sure your sneaking skills will make that a piece of cake.
+Roger",@653,TRA:bst_setup.tra:@653,,,item_description,unknown,,override/bsiadvnt.itm,IDENTIFIED_DESC,tpa/create_items.tpa:477 SAY IDENTIFIED_DESC,,,"Тук,
+по твоему настоянию подтверждаю письменно, что все сокровища, которые мы найдём, разделим на 3 равные доли. Может, ещё и у этих сук Амберли попросим дополнительную награду, раз им так дорог этот зуб.
+Нам осталось только найти эту дурацкую штуковину, а уж с твоим умением бесшумно красться это, не сомневаюсь, будет проще простого.
+Роджер","Тук,
+по твоему настоянию подтверждаю письменно, что все сокровища, которые мы найдём, разделим на 3 равные доли. Может, ещё и у этих сук Амберли попросим дополнительную награду, раз им так дорог этот зуб.
+Нам осталось только найти эту дурацкую штуковину, а уж с твоим умением бесшумно красться это, не сомневаюсь, будет проще простого.
+Роджер"

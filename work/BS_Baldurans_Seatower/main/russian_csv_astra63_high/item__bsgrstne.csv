@@ -1,0 +1,44 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Tattered Amulet,@640,TRA:bst_setup.tra:@640,,,item_name,unknown,,bst/items/bsgrstne.itm,NAME1,setup-bst.tp2:1017 SAY NAME1,,,Потрёпанный амулет,Потрёпанный амулет
+NARRATOR,2,,Tattered Greenstone Amulet,@641,TRA:bst_setup.tra:@641,,,item_name,unknown,,bst/items/bsgrstne.itm,NAME2,setup-bst.tp2:1018 SAY NAME2,,,Потрёпанный амулет с зеленчаком,Потрёпанный амулет с зеленчаком
+NARRATOR,3,,"This is a tattered Greenstone Amulet. When activated, the greenstone protects the wearer from all forms of mind attacks, including psionics. (note: it does not confer COMPLETE immunity to psionics)
+It is still powerful, but it was holding only three charges when you received it.
+
+STATISTICS:
+
+Special Abilities:
+This amulet confers the wearer protection against all charm, confusion, fear, domination, ESP, detect alignment, hold, stun, psionics, sleep and feeblemind. However the protection effect uses one charge each time it is used and will only last for 1 turn.",@642,TRA:bst_setup.tra:@642,,,item_description,unknown,,bst/items/bsgrstne.itm,IDENTIFIED_DESC,setup-bst.tp2:1019 SAY IDENTIFIED_DESC,,,"Это потрёпанный амулет с зеленчаком. При активации амулета зеленчак защищает того, кто его носит, от любых атак на разум, в том числе псионических. (примечание: амулет не даёт ПОЛНОГО иммунитета к псионике)
+Амулет по-прежнему обладает большой силой, но когда он попал к тебе в руки, в нём оставалось всего три заряда.
+
+ПАРАМЕТРЫ:
+
+Особые возможности:
+- амулет защищает того, кто его носит, от всех видов очарования, замешательства, страха, подчинения, чтения мыслей, определения мировоззрения, обездвиживания, оглушения, псионических воздействий, сна и слабоумия. Однако при каждом использовании расходуется один заряд, а защита действует всего 1 ход.","Это потрёпанный амулет с зеленчаком. При активации амулета зеленчак защищает того, кто его носит, от любых атак на разум, в том числе псионических. (примечание: амулет не даёт ПОЛНОГО иммунитета к псионике)
+Амулет по-прежнему обладает большой силой, но когда он попал к тебе в руки, в нём оставалось всего три заряда.
+
+ПАРАМЕТРЫ:
+
+Особые возможности:
+- амулет защищает того, кто его носит, от всех видов очарования, замешательства, страха, подчинения, чтения мыслей, определения мировоззрения, обездвиживания, оглушения, псионических воздействий, сна и слабоумия. Однако при каждом использовании расходуется один заряд, а защита действует всего 1 ход."
+NARRATOR,4,,"This is a tattered Greenstone Amulet. The deep green stone at the center of the amulet has lost its shimmer, but it still hold powerful magics.
+
+STATISTICS:
+
+Charge abilities:
+– This amulet confers the wearer protection against charm, confusion, fear, domination, ESP, Detect Alignment, hold, stun, psionics, sleep, and feeblemind, much like the 8th-level wizard spell Mind Blank. However, the protection effect uses one charge each time it is used and will only last for 1 turn.
+
+Weight: 1",@642,TRA:bst_setup_ee.tra:@642,,,item_description,unknown,,bst/items/bsgrstne.itm,IDENTIFIED_DESC,Mod author comment on this string: [BG:EE #22139 adapted]; setup-bst.tp2:1019 SAY IDENTIFIED_DESC,,,"Это потрёпанный амулет с зеленчаком. Тёмно-зелёный камень в центре амулета утратил свой блеск, но в нём по-прежнему заключены могущественные чары.
+
+ПАРАМЕТРЫ:
+
+Свойства зарядов:
+- подобно заклинанию волшебника 8-го уровня «Очистка разума», амулет защищает того, кто его носит, от очарования, замешательства, страха, подчинения, чтения мыслей, определения мировоззрения, обездвиживания, оглушения, псионических воздействий, сна и слабоумия. Однако при каждом использовании расходуется один заряд, а защита действует всего 1 ход.
+
+Вес: 1","Это потрёпанный амулет с зеленчаком. Тёмно-зелёный камень в центре амулета утратил свой блеск, но в нём по-прежнему заключены могущественные чары.
+
+ПАРАМЕТРЫ:
+
+Свойства зарядов:
+- подобно заклинанию волшебника 8-го уровня «Очистка разума», амулет защищает того, кто его носит, от очарования, замешательства, страха, подчинения, чтения мыслей, определения мировоззрения, обездвиживания, оглушения, псионических воздействий, сна и слабоумия. Однако при каждом использовании расходуется один заряд, а защита действует всего 1 ход.
+
+Вес: 1"

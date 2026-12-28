@@ -1,0 +1,862 @@
+Skipping AMCARRAS_dialogue_499.csv: output CSV already exists (--resume).
+Skipping area_text__bst_setup__unknown__001.csv: output CSV already exists (--resume).
+Skipping baf__ar4900__d1a2a23c__b0012_r01.csv: output CSV already exists (--resume).
+Skipping baf__baldur__240c39db__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs#114in__93d4217b__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs#114in__93d4217b__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs#114in__93d4217b__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0101__0c7479f6__b0008_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0101__0c7479f6__b0009_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0101__0c7479f6__b0010_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0101t9__d7b7bf10__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0101t9__d7b7bf10__b0004_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0101ta__e3f1c13b__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0101ta__e3f1c13b__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0101ta__e3f1c13b__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0101ta__e3f1c13b__b0004_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0102__b7d9e8c1__b0019_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0102t4__e2ff1a1f__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0102t4__e2ff1a1f__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0103t1__4c024e41__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0103t1__4c024e41__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0103t2__3c8b7f07__b0008_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0103t3__66cd6d9d__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0104__963efaab__b0006_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0104__963efaab__b0018_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0104__963efaab__b0024_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0104__963efaab__b0032_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0104__963efaab__b0044_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0104__963efaab__b0048_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0104t1__972ee221__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0104t1__972ee221__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0104t3__d0577559__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0104t3__d0577559__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0105__047520a9__b0011_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0111__1a6d3918__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0114__ba9b53a3__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0114__ba9b53a3__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0134t2__dd19d4eb__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0134t2__dd19d4eb__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0134t2__dd19d4eb__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0138t1__4d162d81__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0138t1__4d162d81__b0005_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0138t1__4d162d81__b0006_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0138t1__4d162d81__b0007_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0138t2__6b39d0b4__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0151__7cc51e7d__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0200t1__9385d60e__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0200t2__eed0408f__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0200t2__eed0408f__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0200t2__eed0408f__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0200t2__eed0408f__b0004_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0200t2__eed0408f__b0005_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0200t3__35ea7ff4__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0200t3__35ea7ff4__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0200t3__35ea7ff4__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0200t4__106c1c20__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0200t4__106c1c20__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0200t4__106c1c20__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0200t5__f15ba490__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0200t5__f15ba490__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0200t5__f15ba490__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0200t5__f15ba490__b0004_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0200t5__f15ba490__b0005_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs0609tr__85c9f1e2__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs1000__7086d046__b0009_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs1000t2__7bdc5860__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs1000t3__b654be8a__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs1000t3__b654be8a__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs1000t3__b654be8a__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bs1010__d8e1db4f__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsalgbk__6b0774e5__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsb130t1__f901965f__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsb130t1__f901965f__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsb130t1__f901965f__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsb130t1__f901965f__b0004_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsb130t1__f901965f__b0005_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsbodyt1__6610d8cc__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bscut014__cdc2782f__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsfrelea__5f7e9e4b__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsfrelea__5f7e9e4b__b0004_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsgrdbcn__ec85f6c8__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsgrdbcn__ec85f6c8__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsgrdbcn__ec85f6c8__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsgrdbcn__ec85f6c8__b0004_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsgrdbcn__ec85f6c8__b0005_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsgrdbcn__ec85f6c8__b0006_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsgrdbcn__ec85f6c8__b0007_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsgrdbcn__ec85f6c8__b0008_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsicst01__88c950df__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsicst01__88c950df__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsicst04__53f23f52__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsihermi__3bebfc29__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsihermi__3bebfc29__b0005_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsihermi__3bebfc29__b0006_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsihermi__3bebfc29__b0009_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsihermi__3bebfc29__b0009_r02.csv: output CSV already exists (--resume).
+Skipping baf__bsihermi__3bebfc29__b0009_r03.csv: output CSV already exists (--resume).
+Skipping baf__bsihermi__3bebfc29__b0009_r04.csv: output CSV already exists (--resume).
+Skipping baf__bsisagp1__f4285cb3__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsisagss__1ececa80__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsisagss__1ececa80__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsisagss__1ececa80__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bslenard__3ef79a50__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bslenard__3ef79a50__b0003_r02.csv: output CSV already exists (--resume).
+Skipping baf__bslenard__3ef79a50__b0003_r03.csv: output CSV already exists (--resume).
+Skipping baf__bslenard__3ef79a50__b0003_r04.csv: output CSV already exists (--resume).
+Skipping baf__bsqln001__15046e8b__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsqln001__15046e8b__b0004_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsqln001__15046e8b__b0005_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsqln001__15046e8b__b0006_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsqln001__15046e8b__b0007_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsqln002__a46b592d__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsqln002__a46b592d__b0004_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsqln002__a46b592d__b0005_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsqln002__a46b592d__b0006_r01.csv: output CSV already exists (--resume).
+Skipping baf__bsqln002__a46b592d__b0007_r01.csv: output CSV already exists (--resume).
+Skipping baf__bssmgl02__5cbcee20__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bssmgl06__57935ef3__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bswellgl__67c0f340__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bswellgl__67c0f340__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bswellgl__67c0f340__b0004_r01.csv: output CSV already exists (--resume).
+Skipping baf__bswellgl__67c0f340__b0005_r01.csv: output CSV already exists (--resume).
+Skipping baf__bswellgl__67c0f340__b0006_r01.csv: output CSV already exists (--resume).
+Skipping baf__bswellgl__67c0f340__b0007_r01.csv: output CSV already exists (--resume).
+Skipping baf__bswellgl__67c0f340__b0008_r01.csv: output CSV already exists (--resume).
+Skipping baf__bswnchgl__492fcea4__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__bswnchgl__492fcea4__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__bswnchgl__492fcea4__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__bswnchgl__492fcea4__b0004_r01.csv: output CSV already exists (--resume).
+Skipping baf__bswnchgl__492fcea4__b0005_r01.csv: output CSV already exists (--resume).
+Skipping baf__bswnchgl__492fcea4__b0006_r01.csv: output CSV already exists (--resume).
+Skipping baf__bswnchgl__492fcea4__b0007_r01.csv: output CSV already exists (--resume).
+Skipping baf__bswnchgl__492fcea4__b0008_r01.csv: output CSV already exists (--resume).
+Skipping baf__bswnchgl__492fcea4__b0009_r01.csv: output CSV already exists (--resume).
+Skipping baf__ys0106tr__32a7470e__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__ys0106tr__32a7470e__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__ys0106tr__32a7470e__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__ys0106tr__32a7470e__b0004_r01.csv: output CSV already exists (--resume).
+Skipping baf__ys0107t1__962db276__b0005_r01.csv: output CSV already exists (--resume).
+Skipping baf__ys0117__b5819f45__b0005_r01.csv: output CSV already exists (--resume).
+Skipping baf__ys0117t2__1e45eb85__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__ys0117t2__1e45eb85__b0002_r01.csv: output CSV already exists (--resume).
+Skipping baf__ys0123t1__59f1bb65__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__ys0123t1__59f1bb65__b0003_r01.csv: output CSV already exists (--resume).
+Skipping baf__ys119txx__a3fb3d98__b0001_r01.csv: output CSV already exists (--resume).
+Skipping baf__ys119txx__a3fb3d98__b0001_r02.csv: output CSV already exists (--resume).
+Skipping baf__ys119txx__a3fb3d98__b0001_r03.csv: output CSV already exists (--resume).
+Skipping baf__ys119txx__a3fb3d98__b0001_r04.csv: output CSV already exists (--resume).
+Skipping baf__ys119txx__a3fb3d98__b0001_r05.csv: output CSV already exists (--resume).
+Skipping baf__ys119txx__a3fb3d98__b0001_r06.csv: output CSV already exists (--resume).
+Skipping baf__ys119txx__a3fb3d98__b0001_r07.csv: output CSV already exists (--resume).
+Skipping baf__ys119txx__a3fb3d98__b0001_r08.csv: output CSV already exists (--resume).
+Skipping baf__ys119txx__a3fb3d98__b0001_r09.csv: output CSV already exists (--resume).
+Skipping baf__ys119txx__a3fb3d98__b0001_r10.csv: output CSV already exists (--resume).
+Skipping baf__ys119txx__a3fb3d98__b0002_r01.csv: output CSV already exists (--resume).
+Skipping BDELTAN_dialogue_380.csv: output CSV already exists (--resume).
+Skipping BEGGBA_dialogue_405.csv: output CSV already exists (--resume).
+Skipping BSALGB2_dialogue_4.csv: output CSV already exists (--resume).
+Skipping BSALGBK_dialogue_5.csv: output CSV already exists (--resume).
+Skipping BSALGUNE_dialogue_10.csv: output CSV already exists (--resume).
+Skipping BSALGUNE_dialogue_11.csv: output CSV already exists (--resume).
+Skipping BSALGUNE_dialogue_12.csv: output CSV already exists (--resume).
+Skipping BSALGUNE_dialogue_13.csv: output CSV already exists (--resume).
+Skipping BSALGUNE_dialogue_14.csv: output CSV already exists (--resume).
+Skipping BSALGUNE_dialogue_15.csv: output CSV already exists (--resume).
+Skipping BSALGUNE_dialogue_16.csv: output CSV already exists (--resume).
+Skipping BSALGUNE_dialogue_17.csv: output CSV already exists (--resume).
+Skipping BSALGUNE_dialogue_6.csv: output CSV already exists (--resume).
+Skipping BSALGUNE_dialogue_7.csv: output CSV already exists (--resume).
+Skipping BSALGUNE_dialogue_8.csv: output CSV already exists (--resume).
+Skipping BSALGUNE_dialogue_9.csv: output CSV already exists (--resume).
+Skipping BSALMIRN_dialogue_18.csv: output CSV already exists (--resume).
+Skipping BSALMIRN_dialogue_19.csv: output CSV already exists (--resume).
+Skipping BSALMIRN_dialogue_20.csv: output CSV already exists (--resume).
+Skipping BSBIFF_dialogue_2.csv: output CSV already exists (--resume).
+Skipping BSBOYBCN_dialogue_522.csv: output CSV already exists (--resume).
+Skipping BSCH7GRD_dialogue_500.csv: output CSV already exists (--resume).
+Skipping BSCMDCH7_dialogue_501.csv: output CSV already exists (--resume).
+Skipping BSCOMMW1_dialogue_21.csv: output CSV already exists (--resume).
+Skipping BSDIALOG_dialogue_22.csv: output CSV already exists (--resume).
+Skipping BSDIALOG_dialogue_23.csv: output CSV already exists (--resume).
+Skipping BSDPCIV_dialogue_391.csv: output CSV already exists (--resume).
+Skipping BSDPGRD1_dialogue_24.csv: output CSV already exists (--resume).
+Skipping BSDPGRD1_dialogue_25.csv: output CSV already exists (--resume).
+Skipping BSDPGRD1_dialogue_26.csv: output CSV already exists (--resume).
+Skipping BSDPGRD1_dialogue_27.csv: output CSV already exists (--resume).
+Skipping BSDPGRD1_dialogue_28.csv: output CSV already exists (--resume).
+Skipping BSDPGRD1_dialogue_29.csv: output CSV already exists (--resume).
+Skipping BSDPGRD2_dialogue_30.csv: output CSV already exists (--resume).
+Skipping BSDPGRD2_dialogue_31.csv: output CSV already exists (--resume).
+Skipping BSDPGRD2_dialogue_32.csv: output CSV already exists (--resume).
+Skipping BSDPGRD2_dialogue_33.csv: output CSV already exists (--resume).
+Skipping BSDPGRD2_dialogue_34.csv: output CSV already exists (--resume).
+Skipping BSDPGRD2_dialogue_35.csv: output CSV already exists (--resume).
+Skipping BSDPGRD2_dialogue_36.csv: output CSV already exists (--resume).
+Skipping BSDRYADA_dialogue_37.csv: output CSV already exists (--resume).
+Skipping BSDRYADA_dialogue_38.csv: output CSV already exists (--resume).
+Skipping BSDRYADA_dialogue_39.csv: output CSV already exists (--resume).
+Skipping BSFRELEM_dialogue_520.csv: output CSV already exists (--resume).
+Skipping BSGENMES_dialogue_401.csv: output CSV already exists (--resume).
+Skipping BSGENMES_dialogue_402.csv: output CSV already exists (--resume).
+Skipping BSGHAST2_dialogue_419.csv: output CSV already exists (--resume).
+Skipping BSGHAST2_dialogue_431.csv: output CSV already exists (--resume).
+Skipping BSGORIOD_dialogue_40.csv: output CSV already exists (--resume).
+Skipping BSGRDBCN_dialogue_521.csv: output CSV already exists (--resume).
+Skipping BSHDLET1_dialogue_197.csv: output CSV already exists (--resume).
+Skipping BSHDLET1_dialogue_198.csv: output CSV already exists (--resume).
+Skipping BSHDLET1_dialogue_199.csv: output CSV already exists (--resume).
+Skipping BSICST01_dialogue_262.csv: output CSV already exists (--resume).
+Skipping BSICST01_dialogue_263.csv: output CSV already exists (--resume).
+Skipping BSICST01_dialogue_264.csv: output CSV already exists (--resume).
+Skipping BSICST01_dialogue_265.csv: output CSV already exists (--resume).
+Skipping BSICST02_dialogue_266.csv: output CSV already exists (--resume).
+Skipping BSICST02_dialogue_267.csv: output CSV already exists (--resume).
+Skipping BSICST02_dialogue_268.csv: output CSV already exists (--resume).
+Skipping BSICST03_dialogue_269.csv: output CSV already exists (--resume).
+Skipping BSICST03_dialogue_270.csv: output CSV already exists (--resume).
+Skipping BSICST03_dialogue_271.csv: output CSV already exists (--resume).
+Skipping BSICST04_dialogue_272.csv: output CSV already exists (--resume).
+Skipping BSICST04_dialogue_273.csv: output CSV already exists (--resume).
+Skipping BSICST04_dialogue_274.csv: output CSV already exists (--resume).
+Skipping BSICST05_dialogue_275.csv: output CSV already exists (--resume).
+Skipping BSICST05_dialogue_276.csv: output CSV already exists (--resume).
+Skipping BSICST05_dialogue_277.csv: output CSV already exists (--resume).
+Skipping BSICST05_dialogue_278.csv: output CSV already exists (--resume).
+Skipping BSICST06_dialogue_279.csv: output CSV already exists (--resume).
+Skipping BSICST06_dialogue_280.csv: output CSV already exists (--resume).
+Skipping BSICST06_dialogue_281.csv: output CSV already exists (--resume).
+Skipping BSICST06_dialogue_282.csv: output CSV already exists (--resume).
+Skipping BSICST06_dialogue_283.csv: output CSV already exists (--resume).
+Skipping BSICST06_dialogue_284.csv: output CSV already exists (--resume).
+Skipping BSICST06_dialogue_285.csv: output CSV already exists (--resume).
+Skipping BSICST06_dialogue_286.csv: output CSV already exists (--resume).
+Skipping BSICST06_dialogue_287.csv: output CSV already exists (--resume).
+Skipping BSICST06_dialogue_288.csv: output CSV already exists (--resume).
+Skipping BSICST06_dialogue_289.csv: output CSV already exists (--resume).
+Skipping BSICST06_dialogue_290.csv: output CSV already exists (--resume).
+Skipping BSICST06_dialogue_291.csv: output CSV already exists (--resume).
+Skipping BSICST06_dialogue_292.csv: output CSV already exists (--resume).
+Skipping BSICST06_dialogue_293.csv: output CSV already exists (--resume).
+Skipping BSICST06_dialogue_294.csv: output CSV already exists (--resume).
+Skipping BSICST07_dialogue_295.csv: output CSV already exists (--resume).
+Skipping BSICST07_dialogue_296.csv: output CSV already exists (--resume).
+Skipping BSICST07_dialogue_297.csv: output CSV already exists (--resume).
+Skipping BSICST07_dialogue_298.csv: output CSV already exists (--resume).
+Skipping BSICST07_dialogue_299.csv: output CSV already exists (--resume).
+Skipping BSICST07_dialogue_300.csv: output CSV already exists (--resume).
+Skipping BSICST07_dialogue_301.csv: output CSV already exists (--resume).
+Skipping BSICST07_dialogue_302.csv: output CSV already exists (--resume).
+Skipping BSICST07_dialogue_303.csv: output CSV already exists (--resume).
+Skipping BSICST07_dialogue_304.csv: output CSV already exists (--resume).
+Skipping BSICST07_dialogue_305.csv: output CSV already exists (--resume).
+Skipping BSICST07_dialogue_306.csv: output CSV already exists (--resume).
+Skipping BSICST07_dialogue_307.csv: output CSV already exists (--resume).
+Skipping BSICST07_dialogue_308.csv: output CSV already exists (--resume).
+Skipping BSICST07_dialogue_309.csv: output CSV already exists (--resume).
+Skipping BSICST07_dialogue_310.csv: output CSV already exists (--resume).
+Skipping BSICST08_dialogue_311.csv: output CSV already exists (--resume).
+Skipping BSICST08_dialogue_312.csv: output CSV already exists (--resume).
+Skipping BSICST08_dialogue_313.csv: output CSV already exists (--resume).
+Skipping BSICST08_dialogue_314.csv: output CSV already exists (--resume).
+Skipping BSICST08_dialogue_315.csv: output CSV already exists (--resume).
+Skipping BSICST08_dialogue_316.csv: output CSV already exists (--resume).
+Skipping BSICST08_dialogue_317.csv: output CSV already exists (--resume).
+Skipping BSICST08_dialogue_318.csv: output CSV already exists (--resume).
+Skipping BSICST08_dialogue_319.csv: output CSV already exists (--resume).
+Skipping BSICST08_dialogue_320.csv: output CSV already exists (--resume).
+Skipping BSICST08_dialogue_321.csv: output CSV already exists (--resume).
+Skipping BSICST08_dialogue_322.csv: output CSV already exists (--resume).
+Skipping BSICST08_dialogue_323.csv: output CSV already exists (--resume).
+Skipping BSICST08_dialogue_324.csv: output CSV already exists (--resume).
+Skipping BSICST08_dialogue_325.csv: output CSV already exists (--resume).
+Skipping BSICST08_dialogue_326.csv: output CSV already exists (--resume).
+Skipping BSICST09_dialogue_327.csv: output CSV already exists (--resume).
+Skipping BSICST09_dialogue_328.csv: output CSV already exists (--resume).
+Skipping BSICST09_dialogue_329.csv: output CSV already exists (--resume).
+Skipping BSICST09_dialogue_330.csv: output CSV already exists (--resume).
+Skipping BSICST09_dialogue_331.csv: output CSV already exists (--resume).
+Skipping BSICST09_dialogue_332.csv: output CSV already exists (--resume).
+Skipping BSICST09_dialogue_333.csv: output CSV already exists (--resume).
+Skipping BSICST09_dialogue_334.csv: output CSV already exists (--resume).
+Skipping BSICST09_dialogue_335.csv: output CSV already exists (--resume).
+Skipping BSICST09_dialogue_336.csv: output CSV already exists (--resume).
+Skipping BSICST09_dialogue_337.csv: output CSV already exists (--resume).
+Skipping BSICST09_dialogue_338.csv: output CSV already exists (--resume).
+Skipping BSICST09_dialogue_339.csv: output CSV already exists (--resume).
+Skipping BSICST09_dialogue_340.csv: output CSV already exists (--resume).
+Skipping BSICST09_dialogue_341.csv: output CSV already exists (--resume).
+Skipping BSICST09_dialogue_342.csv: output CSV already exists (--resume).
+Skipping BSICST10_dialogue_343.csv: output CSV already exists (--resume).
+Skipping BSICST10_dialogue_344.csv: output CSV already exists (--resume).
+Skipping BSIDGIRL_dialogue_247.csv: output CSV already exists (--resume).
+Skipping BSIDGIRL_dialogue_248.csv: output CSV already exists (--resume).
+Skipping BSIDOOMS_dialogue_249.csv: output CSV already exists (--resume).
+Skipping BSIDRIPS_dialogue_260.csv: output CSV already exists (--resume).
+Skipping BSIDRIPS_dialogue_261.csv: output CSV already exists (--resume).
+Skipping BSIHERMI_dialogue_234.csv: output CSV already exists (--resume).
+Skipping BSIHERMI_dialogue_235.csv: output CSV already exists (--resume).
+Skipping BSIHERMI_dialogue_236.csv: output CSV already exists (--resume).
+Skipping BSIHERMI_dialogue_237.csv: output CSV already exists (--resume).
+Skipping BSIHIDOR_dialogue_259.csv: output CSV already exists (--resume).
+Skipping BSILCDN2_dialogue_254.csv: output CSV already exists (--resume).
+Skipping BSILCDN2_dialogue_255.csv: output CSV already exists (--resume).
+Skipping BSILCDN2_dialogue_256.csv: output CSV already exists (--resume).
+Skipping BSILCDN3_dialogue_257.csv: output CSV already exists (--resume).
+Skipping BSILCDN3_dialogue_258.csv: output CSV already exists (--resume).
+Skipping BSIPHTG1_dialogue_348.csv: output CSV already exists (--resume).
+Skipping BSIPHTM1_dialogue_345.csv: output CSV already exists (--resume).
+Skipping BSIPHTM1_dialogue_346.csv: output CSV already exists (--resume).
+Skipping BSIPHTM2_dialogue_347.csv: output CSV already exists (--resume).
+Skipping BSIPRUM1_dialogue_205.csv: output CSV already exists (--resume).
+Skipping BSIPRUM1_dialogue_206.csv: output CSV already exists (--resume).
+Skipping BSIPRUM1_dialogue_207.csv: output CSV already exists (--resume).
+Skipping BSIPRUM1_dialogue_208.csv: output CSV already exists (--resume).
+Skipping BSIPSQRL_dialogue_239.csv: output CSV already exists (--resume).
+Skipping BSISAGB1_dialogue_219.csv: output CSV already exists (--resume).
+Skipping BSISAGB2_dialogue_227.csv: output CSV already exists (--resume).
+Skipping BSISAGB3_dialogue_228.csv: output CSV already exists (--resume).
+Skipping BSISAGG1_dialogue_220.csv: output CSV already exists (--resume).
+Skipping BSISAGG1_dialogue_221.csv: output CSV already exists (--resume).
+Skipping BSISAGG2_dialogue_222.csv: output CSV already exists (--resume).
+Skipping BSISAGP1_dialogue_211.csv: output CSV already exists (--resume).
+Skipping BSISAGP1_dialogue_212.csv: output CSV already exists (--resume).
+Skipping BSISAGP1_dialogue_213.csv: output CSV already exists (--resume).
+Skipping BSISAGP1_dialogue_214.csv: output CSV already exists (--resume).
+Skipping BSISAGP1_dialogue_215.csv: output CSV already exists (--resume).
+Skipping BSISAGP1_dialogue_218.csv: output CSV already exists (--resume).
+Skipping BSISAGR1_dialogue_209.csv: output CSV already exists (--resume).
+Skipping BSISAGR1_dialogue_210.csv: output CSV already exists (--resume).
+Skipping BSISAGR1_dialogue_216.csv: output CSV already exists (--resume).
+Skipping BSISAGR1_dialogue_217.csv: output CSV already exists (--resume).
+Skipping BSISAGR2_dialogue_225.csv: output CSV already exists (--resume).
+Skipping BSISAGR3_dialogue_226.csv: output CSV already exists (--resume).
+Skipping BSISAGW1_dialogue_224.csv: output CSV already exists (--resume).
+Skipping BSISAGW3_dialogue_223.csv: output CSV already exists (--resume).
+Skipping BSITALOS_dialogue_230.csv: output CSV already exists (--resume).
+Skipping BSITALOS_dialogue_231.csv: output CSV already exists (--resume).
+Skipping BSITRNPR_dialogue_252.csv: output CSV already exists (--resume).
+Skipping BSITRNPR_dialogue_253.csv: output CSV already exists (--resume).
+Skipping BSIUMHLK_dialogue_250.csv: output CSV already exists (--resume).
+Skipping BSIUMHLK_dialogue_251.csv: output CSV already exists (--resume).
+Skipping BSLENARD_dialogue_403.csv: output CSV already exists (--resume).
+Skipping BSLENARD_dialogue_404.csv: output CSV already exists (--resume).
+Skipping BSMANBCN_dialogue_523.csv: output CSV already exists (--resume).
+Skipping BSMESSED_dialogue_41.csv: output CSV already exists (--resume).
+Skipping BSMIMIC1_dialogue_396.csv: output CSV already exists (--resume).
+Skipping BSMM001_dialogue_406.csv: output CSV already exists (--resume).
+Skipping BSMM001_dialogue_407.csv: output CSV already exists (--resume).
+Skipping BSMM001_dialogue_408.csv: output CSV already exists (--resume).
+Skipping BSMM002_dialogue_409.csv: output CSV already exists (--resume).
+Skipping BSMM002_dialogue_410.csv: output CSV already exists (--resume).
+Skipping BSMM002_dialogue_411.csv: output CSV already exists (--resume).
+Skipping BSMOGGY_dialogue_525.csv: output CSV already exists (--resume).
+Skipping BSMONK_dialogue_42.csv: output CSV already exists (--resume).
+Skipping BSMONK_dialogue_43.csv: output CSV already exists (--resume).
+Skipping BSMONK_dialogue_44.csv: output CSV already exists (--resume).
+Skipping BSMONK_dialogue_45.csv: output CSV already exists (--resume).
+Skipping BSMONK_dialogue_46.csv: output CSV already exists (--resume).
+Skipping BSMONK_dialogue_47.csv: output CSV already exists (--resume).
+Skipping BSMONK_dialogue_48.csv: output CSV already exists (--resume).
+Skipping BSMONK_dialogue_49.csv: output CSV already exists (--resume).
+Skipping BSNOBA_D_dialogue_50.csv: output CSV already exists (--resume).
+Skipping BSOGRED_dialogue_51.csv: output CSV already exists (--resume).
+Skipping BSORCED2_dialogue_52.csv: output CSV already exists (--resume).
+Skipping BSPIRATD_dialogue_242.csv: output CSV already exists (--resume).
+Skipping BSPIRATE_dialogue_243.csv: output CSV already exists (--resume).
+Skipping BSPIRATE_dialogue_244.csv: output CSV already exists (--resume).
+Skipping BSPIRATE_dialogue_245.csv: output CSV already exists (--resume).
+Skipping BSPIRATE_dialogue_246.csv: output CSV already exists (--resume).
+Skipping BSPIRATS_dialogue_240.csv: output CSV already exists (--resume).
+Skipping BSPIRATS_dialogue_241.csv: output CSV already exists (--resume).
+Skipping BSPIRCPT_dialogue_53.csv: output CSV already exists (--resume).
+Skipping BSPOISOD_dialogue_54.csv: output CSV already exists (--resume).
+Skipping BSPRGRD1_dialogue_381.csv: output CSV already exists (--resume).
+Skipping BSPRGRD1_dialogue_55.csv: output CSV already exists (--resume).
+Skipping BSPRGRD2_dialogue_56.csv: output CSV already exists (--resume).
+Skipping BSPRGRD2_dialogue_57.csv: output CSV already exists (--resume).
+Skipping BSPRGRD2_dialogue_58.csv: output CSV already exists (--resume).
+Skipping BSPRGRD2_dialogue_59.csv: output CSV already exists (--resume).
+Skipping BSPRGRD2_dialogue_60.csv: output CSV already exists (--resume).
+Skipping BSPRGRD2_dialogue_61.csv: output CSV already exists (--resume).
+Skipping BSPRGRD2_dialogue_62.csv: output CSV already exists (--resume).
+Skipping BSPRGRD2_dialogue_63.csv: output CSV already exists (--resume).
+Skipping BSPRIS01_dialogue_351.csv: output CSV already exists (--resume).
+Skipping BSPRIS01_dialogue_352.csv: output CSV already exists (--resume).
+Skipping BSPRIS01_dialogue_353.csv: output CSV already exists (--resume).
+Skipping BSPRIS01_dialogue_354.csv: output CSV already exists (--resume).
+Skipping BSPRIS02_dialogue_355.csv: output CSV already exists (--resume).
+Skipping BSPRIS02_dialogue_356.csv: output CSV already exists (--resume).
+Skipping BSPRIS02_dialogue_357.csv: output CSV already exists (--resume).
+Skipping BSPRIS03_dialogue_358.csv: output CSV already exists (--resume).
+Skipping BSPRIS03_dialogue_359.csv: output CSV already exists (--resume).
+Skipping BSPRIS03_dialogue_360.csv: output CSV already exists (--resume).
+Skipping BSPRIS03_dialogue_361.csv: output CSV already exists (--resume).
+Skipping BSPRIS04_dialogue_362.csv: output CSV already exists (--resume).
+Skipping BSPRIS04_dialogue_363.csv: output CSV already exists (--resume).
+Skipping BSPRIS04_dialogue_364.csv: output CSV already exists (--resume).
+Skipping BSPRIS04_dialogue_365.csv: output CSV already exists (--resume).
+Skipping BSPRIS05_dialogue_366.csv: output CSV already exists (--resume).
+Skipping BSPRIS05_dialogue_367.csv: output CSV already exists (--resume).
+Skipping BSPRIS06_dialogue_368.csv: output CSV already exists (--resume).
+Skipping BSPRIS06_dialogue_369.csv: output CSV already exists (--resume).
+Skipping BSPRIS06_dialogue_370.csv: output CSV already exists (--resume).
+Skipping BSPRIS06_dialogue_371.csv: output CSV already exists (--resume).
+Skipping BSPRIS07_dialogue_372.csv: output CSV already exists (--resume).
+Skipping BSPRIS08_dialogue_373.csv: output CSV already exists (--resume).
+Skipping BSPRIS08_dialogue_374.csv: output CSV already exists (--resume).
+Skipping BSPRIS08_dialogue_375.csv: output CSV already exists (--resume).
+Skipping BSPRTMAG_dialogue_238.csv: output CSV already exists (--resume).
+Skipping BSQLN001_dialogue_200.csv: output CSV already exists (--resume).
+Skipping BSQLN001_dialogue_201.csv: output CSV already exists (--resume).
+Skipping BSQLN002_dialogue_202.csv: output CSV already exists (--resume).
+Skipping BSQLN003_dialogue_203.csv: output CSV already exists (--resume).
+Skipping BSQLN003_dialogue_204.csv: output CSV already exists (--resume).
+Skipping BSRABBIT_dialogue_504.csv: output CSV already exists (--resume).
+Skipping BSRORYN_dialogue_502.csv: output CSV already exists (--resume).
+Skipping BSRSD01_dialogue_510.csv: output CSV already exists (--resume).
+Skipping BSRSD01_dialogue_511.csv: output CSV already exists (--resume).
+Skipping BSRSD01_dialogue_512.csv: output CSV already exists (--resume).
+Skipping BSRSD03_dialogue_517.csv: output CSV already exists (--resume).
+Skipping BSRSD03_dialogue_518.csv: output CSV already exists (--resume).
+Skipping BSRSD07_dialogue_513.csv: output CSV already exists (--resume).
+Skipping BSRSD07_dialogue_514.csv: output CSV already exists (--resume).
+Skipping BSRSD08_dialogue_519.csv: output CSV already exists (--resume).
+Skipping BSRSD08_dialogue_524.csv: output CSV already exists (--resume).
+Skipping BSRSDS7_dialogue_515.csv: output CSV already exists (--resume).
+Skipping BSRSDS7_dialogue_516.csv: output CSV already exists (--resume).
+Skipping BSSAHU04_dialogue_64.csv: output CSV already exists (--resume).
+Skipping BSSATOS_dialogue_65.csv: output CSV already exists (--resume).
+Skipping BSSATOS_dialogue_66.csv: output CSV already exists (--resume).
+Skipping BSSATOS_dialogue_67.csv: output CSV already exists (--resume).
+Skipping BSSHCKBR_dialogue_441.csv: output CSV already exists (--resume).
+Skipping BSSHUCK_dialogue_438.csv: output CSV already exists (--resume).
+Skipping BSSHUCK_dialogue_439.csv: output CSV already exists (--resume).
+Skipping BSSHUCK_dialogue_440.csv: output CSV already exists (--resume).
+Skipping BSSLAV01_dialogue_432.csv: output CSV already exists (--resume).
+Skipping BSSLAV01_dialogue_433.csv: output CSV already exists (--resume).
+Skipping BSSLAV04_dialogue_437.csv: output CSV already exists (--resume).
+Skipping BSSLAVFF_dialogue_435.csv: output CSV already exists (--resume).
+Skipping BSSLAVFF_dialogue_436.csv: output CSV already exists (--resume).
+Skipping BSSLVMSG_dialogue_434.csv: output CSV already exists (--resume).
+Skipping BSSLVMSG_dialogue_495.csv: output CSV already exists (--resume).
+Skipping BSSMGL01_dialogue_444.csv: output CSV already exists (--resume).
+Skipping BSSMGL01_dialogue_445.csv: output CSV already exists (--resume).
+Skipping BSSMGL02_dialogue_446.csv: output CSV already exists (--resume).
+Skipping BSSMGL02_dialogue_447.csv: output CSV already exists (--resume).
+Skipping BSSMGL02_dialogue_448.csv: output CSV already exists (--resume).
+Skipping BSSMGL02_dialogue_449.csv: output CSV already exists (--resume).
+Skipping BSSMGL02_dialogue_450.csv: output CSV already exists (--resume).
+Skipping BSSMGL02_dialogue_451.csv: output CSV already exists (--resume).
+Skipping BSSMGL02_dialogue_452.csv: output CSV already exists (--resume).
+Skipping BSSMGL02_dialogue_453.csv: output CSV already exists (--resume).
+Skipping BSSMGL03_dialogue_454.csv: output CSV already exists (--resume).
+Skipping BSSMGL06_dialogue_397.csv: output CSV already exists (--resume).
+Skipping BSSMGL06_dialogue_398.csv: output CSV already exists (--resume).
+Skipping BSSMGL06_dialogue_399.csv: output CSV already exists (--resume).
+Skipping BSSMGL08_dialogue_457.csv: output CSV already exists (--resume).
+Skipping BSSMGL09_dialogue_458.csv: output CSV already exists (--resume).
+Skipping BSSMGL09_dialogue_459.csv: output CSV already exists (--resume).
+Skipping BSSMGL13_dialogue_460.csv: output CSV already exists (--resume).
+Skipping BSSMGL14_dialogue_461.csv: output CSV already exists (--resume).
+Skipping BSSMGL14_dialogue_462.csv: output CSV already exists (--resume).
+Skipping BSSMGL14_dialogue_463.csv: output CSV already exists (--resume).
+Skipping BSSMGL14_dialogue_464.csv: output CSV already exists (--resume).
+Skipping BSSMGL14_dialogue_465.csv: output CSV already exists (--resume).
+Skipping BSSMGL15_dialogue_456.csv: output CSV already exists (--resume).
+Skipping BSSMGL15_dialogue_467.csv: output CSV already exists (--resume).
+Skipping BSSMGL15_dialogue_468.csv: output CSV already exists (--resume).
+Skipping BSSMGL15_dialogue_469.csv: output CSV already exists (--resume).
+Skipping BSSMGL16_dialogue_476.csv: output CSV already exists (--resume).
+Skipping BSSMGL16_dialogue_477.csv: output CSV already exists (--resume).
+Skipping BSSMGL16_dialogue_478.csv: output CSV already exists (--resume).
+Skipping BSSMGL16_dialogue_479.csv: output CSV already exists (--resume).
+Skipping BSSMGL16_dialogue_480.csv: output CSV already exists (--resume).
+Skipping BSSMGL16_dialogue_481.csv: output CSV already exists (--resume).
+Skipping BSSMGL17_dialogue_482.csv: output CSV already exists (--resume).
+Skipping BSSMGL17_dialogue_488.csv: output CSV already exists (--resume).
+Skipping BSSMGL18_dialogue_483.csv: output CSV already exists (--resume).
+Skipping BSSMGL18_dialogue_484.csv: output CSV already exists (--resume).
+Skipping BSSMGL18_dialogue_485.csv: output CSV already exists (--resume).
+Skipping BSSMGL19_dialogue_486.csv: output CSV already exists (--resume).
+Skipping BSSMGL19_dialogue_487.csv: output CSV already exists (--resume).
+Skipping BSSMGL20_dialogue_489.csv: output CSV already exists (--resume).
+Skipping BSSMGL21_dialogue_492.csv: output CSV already exists (--resume).
+Skipping BSSMGL21_dialogue_493.csv: output CSV already exists (--resume).
+Skipping BSSMGL21_dialogue_494.csv: output CSV already exists (--resume).
+Skipping BSSMGL22_dialogue_70.csv: output CSV already exists (--resume).
+Skipping BSSMGLB2_dialogue_490.csv: output CSV already exists (--resume).
+Skipping BSSMGLB2_dialogue_491.csv: output CSV already exists (--resume).
+Skipping BSSMQ002_dialogue_68.csv: output CSV already exists (--resume).
+Skipping BSSMQ004_dialogue_69.csv: output CSV already exists (--resume).
+Skipping BSSMQ008_dialogue_71.csv: output CSV already exists (--resume).
+Skipping BSSORCED_dialogue_72.csv: output CSV already exists (--resume).
+Skipping BSSTGC_dialogue_387.csv: output CSV already exists (--resume).
+Skipping BSSTGC_dialogue_388.csv: output CSV already exists (--resume).
+Skipping BSSTGC_dialogue_73.csv: output CSV already exists (--resume).
+Skipping BSSTGC_dialogue_74.csv: output CSV already exists (--resume).
+Skipping BSSTGC_dialogue_75.csv: output CSV already exists (--resume).
+Skipping BSSTGC_dialogue_76.csv: output CSV already exists (--resume).
+Skipping BSSTGC_dialogue_77.csv: output CSV already exists (--resume).
+Skipping BSTAIL02_dialogue_394.csv: output CSV already exists (--resume).
+Skipping BSTAIL02_dialogue_395.csv: output CSV already exists (--resume).
+Skipping BSTAILOR_dialogue_392.csv: output CSV already exists (--resume).
+Skipping BSTAILOR_dialogue_393.csv: output CSV already exists (--resume).
+Skipping BSTANNER_dialogue_78.csv: output CSV already exists (--resume).
+Skipping BSTANNER_dialogue_79.csv: output CSV already exists (--resume).
+Skipping BSTQ001_dialogue_417.csv: output CSV already exists (--resume).
+Skipping BSTQ001_dialogue_418.csv: output CSV already exists (--resume).
+Skipping BSTQ002_dialogue_412.csv: output CSV already exists (--resume).
+Skipping BSTQ002_dialogue_413.csv: output CSV already exists (--resume).
+Skipping BSTQ002_dialogue_414.csv: output CSV already exists (--resume).
+Skipping BSTQ003_dialogue_415.csv: output CSV already exists (--resume).
+Processing BSTQ003_dialogue_416.csv...
+  Translating both genders together (1 lines)...
+  Codex request evidence: /home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/russian_csv_astra63_high/_requests/codex-_maja6o1
+  Saved russian_csv_astra63_high/BSTQ003_dialogue_416.csv (6.60s)
+Processing BSTQ004_dialogue_422.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSTQ004_dialogue_422.csv (7.51s)
+Processing BSTQ004_dialogue_423.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/BSTQ004_dialogue_423.csv (14.04s)
+Processing BSTQ004_dialogue_424.csv...
+  Translating both genders together (12 lines)...
+  Saved russian_csv_astra63_high/BSTQ004_dialogue_424.csv (16.62s)
+Processing BSTQ004_dialogue_425.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSTQ004_dialogue_425.csv (6.46s)
+Processing BSTQ004_dialogue_426.csv...
+  Translating both genders together (20 lines)...
+  Saved russian_csv_astra63_high/BSTQ004_dialogue_426.csv (51.67s)
+Processing BSTQ004_dialogue_427.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSTQ004_dialogue_427.csv (6.94s)
+Processing BSTQ004_dialogue_428.csv...
+  Translating both genders together (4 lines)...
+  Saved russian_csv_astra63_high/BSTQ004_dialogue_428.csv (10.90s)
+Processing BSTQ004_dialogue_429.csv...
+  Merged 1 reused TRA strings; retaining the full dialogue.
+  Translating both genders together (27 lines)...
+  Saved russian_csv_astra63_high/BSTQ004_dialogue_429.csv (62.02s)
+Processing BSTQ004_dialogue_430.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSTQ004_dialogue_430.csv (6.45s)
+Processing BSTQ005_dialogue_421.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSTQ005_dialogue_421.csv (8.77s)
+Processing BSTQ006_dialogue_420.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSTQ006_dialogue_420.csv (12.18s)
+Processing BSTQ009_dialogue_503.csv...
+  Translating both genders together (3 lines)...
+  Kept existing translations of strings shared with BSRORYN_dialogue_502.csv
+  Saved russian_csv_astra63_high/BSTQ009_dialogue_503.csv (14.20s)
+Processing BSTQ010_dialogue_505.csv...
+  Merged 3 reused TRA strings; retaining the full dialogue.
+  Translating both genders together (28 lines)...
+  Saved russian_csv_astra63_high/BSTQ010_dialogue_505.csv (56.24s)
+Processing BSTRCMDR_dialogue_382.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSTRCMDR_dialogue_382.csv (4.39s)
+Processing BSTRCMDR_dialogue_383.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSTRCMDR_dialogue_383.csv (9.21s)
+Processing BSTRCMDR_dialogue_384.csv...
+  Translating both genders together (7 lines)...
+  Saved russian_csv_astra63_high/BSTRCMDR_dialogue_384.csv (47.68s)
+Processing BSTRCMDR_dialogue_385.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSTRCMDR_dialogue_385.csv (7.56s)
+Processing BSTRCMDR_dialogue_386.csv...
+  Translating both genders together (7 lines)...
+  Saved russian_csv_astra63_high/BSTRCMDR_dialogue_386.csv (29.61s)
+Processing BSTRCMDR_dialogue_81.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/BSTRCMDR_dialogue_81.csv (12.96s)
+Processing BSTRCMDR_dialogue_82.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/BSTRCMDR_dialogue_82.csv (23.18s)
+Processing BSTRCMDR_dialogue_83.csv...
+  Merged 2 reused TRA strings; retaining the full dialogue.
+  Translating both genders together (153 lines)...
+  Saved russian_csv_astra63_high/BSTRCMDR_dialogue_83.csv (302.33s)
+Processing BSTRMAGE_dialogue_390.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSTRMAGE_dialogue_390.csv (5.84s)
+Processing BSTRMAGE_dialogue_84.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSTRMAGE_dialogue_84.csv (14.40s)
+Processing BSTRMAGE_dialogue_85.csv...
+  Merged 3 reused TRA strings; retaining the full dialogue.
+  Translating both genders together (83 lines)...
+  Saved russian_csv_astra63_high/BSTRMAGE_dialogue_85.csv (155.45s)
+Processing BSTRMAGE_dialogue_86.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSTRMAGE_dialogue_86.csv (13.41s)
+Processing BSTRSURE_dialogue_87.csv...
+  Merged 5 reused TRA strings; retaining the full dialogue.
+  Translating both genders together (11 lines)...
+  Saved russian_csv_astra63_high/BSTRSURE_dialogue_87.csv (19.91s)
+Processing BSVOICE_dialogue_88.csv...
+  Translating both genders together (11 lines)...
+  Saved russian_csv_astra63_high/BSVOICE_dialogue_88.csv (24.81s)
+Processing BSVOICE_dialogue_89.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSVOICE_dialogue_89.csv (12.50s)
+Processing BSVOICE_dialogue_90.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSVOICE_dialogue_90.csv (9.93s)
+Processing BSVOICE_dialogue_91.csv...
+  Translating both genders together (10 lines)...
+  Saved russian_csv_astra63_high/BSVOICE_dialogue_91.csv (39.72s)
+Processing BSWELLBO_dialogue_509.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSWELLBO_dialogue_509.csv (6.55s)
+Processing BSWELLGL_dialogue_508.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSWELLGL_dialogue_508.csv (8.84s)
+Processing BSWELLMA_dialogue_507.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSWELLMA_dialogue_507.csv (8.99s)
+Processing BSWINCH1_dialogue_92.csv...
+  Translating both genders together (6 lines)...
+  Saved russian_csv_astra63_high/BSWINCH1_dialogue_92.csv (15.00s)
+Processing BSWINCH1_dialogue_93.csv...
+  Merged 1 reused TRA strings; retaining the full dialogue.
+  Translating both genders together (19 lines)...
+  Kept existing translations of strings shared with BSWINCH1_dialogue_92.csv
+  Saved russian_csv_astra63_high/BSWINCH1_dialogue_93.csv (34.45s)
+Processing BSWINCH2_dialogue_96.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/BSWINCH2_dialogue_96.csv (8.70s)
+Processing BSWINCH2_dialogue_97.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSWINCH2_dialogue_97.csv (9.01s)
+Processing BSWLLSPY_dialogue_506.csv...
+  Merged 1 reused TRA strings; retaining the full dialogue.
+  Translating both genders together (51 lines)...
+  Saved russian_csv_astra63_high/BSWLLSPY_dialogue_506.csv (97.26s)
+Processing BSWNCHGL_dialogue_94.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSWNCHGL_dialogue_94.csv (8.45s)
+Processing BSWNCHWM_dialogue_95.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/BSWNCHWM_dialogue_95.csv (12.92s)
+Processing C#STSRV1_dialogue_1.csv...
+  Translating both genders together (4 lines)...
+  Saved russian_csv_astra63_high/C#STSRV1_dialogue_1.csv (11.16s)
+Processing creature_name__bst_highlevel__neither__001.csv...
+  Merged 1 reused TRA strings; retaining the full dialogue.
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/creature_name__bst_highlevel__neither__001.csv (5.04s)
+Processing creature_name__bst_setup__female__001.csv...
+  Translating both genders together (24 lines)...
+  Saved russian_csv_astra63_high/creature_name__bst_setup__female__001.csv (17.70s)
+Processing creature_name__bst_setup__female_female__001.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/creature_name__bst_setup__female_female__001.csv (6.64s)
+Processing creature_name__bst_setup__female_male_male_male__001.csv...
+  Translating both genders together (1 lines)...
+  WARNING: strings shared by speakers of different genders; check russian_csv_astra63_high/creature_name__bst_setup__female_male_male_male__001.shared_strings_review.txt
+  Saved russian_csv_astra63_high/creature_name__bst_setup__female_male_male_male__001.csv (6.60s)
+Processing creature_name__bst_setup__male__001.csv...
+  Translating both genders together (40 lines)...
+  Saved russian_csv_astra63_high/creature_name__bst_setup__male__001.csv (25.80s)
+Processing creature_name__bst_setup__male__002.csv...
+  Translating both genders together (28 lines)...
+  Saved russian_csv_astra63_high/creature_name__bst_setup__male__002.csv (20.71s)
+Processing creature_name__bst_setup__male_female_male__001.csv...
+  Translating both genders together (1 lines)...
+  WARNING: strings shared by speakers of different genders; check russian_csv_astra63_high/creature_name__bst_setup__male_female_male__001.shared_strings_review.txt
+  Saved russian_csv_astra63_high/creature_name__bst_setup__male_female_male__001.csv (6.15s)
+Processing creature_name__bst_setup__male_female_mixed_male_female__001.csv...
+  Translating both genders together (1 lines)...
+  WARNING: strings shared by speakers of different genders; check russian_csv_astra63_high/creature_name__bst_setup__male_female_mixed_male_female__001.shared_strings_review.txt
+  Saved russian_csv_astra63_high/creature_name__bst_setup__male_female_mixed_male_female__001.csv (8.84s)
+Processing creature_name__bst_setup__male_male__001.csv...
+  Translating both genders together (4 lines)...
+  Saved russian_csv_astra63_high/creature_name__bst_setup__male_male__001.csv (9.30s)
+Processing creature_name__bst_setup__male_male_male__001.csv...
+  Translating both genders together (2 lines)...
+  Saved russian_csv_astra63_high/creature_name__bst_setup__male_male_male__001.csv (8.20s)
+Processing creature_name__bst_setup__male_male_male_male__001.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/creature_name__bst_setup__male_male_male_male__001.csv (7.09s)
+Processing creature_name__bst_setup__male_male_male_male_male_male_male_male_male_male_male_male_male_male_male_male_male__001.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/creature_name__bst_setup__male_male_male_male_male_male_male_male_male_male_male_male_male_male_male_male_male__001.csv (6.97s)
+Processing creature_name__bst_setup__neither__001.csv...
+  Translating both genders together (7 lines)...
+  Saved russian_csv_astra63_high/creature_name__bst_setup__neither__001.csv (10.15s)
+Processing creature_name__bst_setup__neither_neither__001.csv...
+  Translating both genders together (1 lines)...
+  WARNING: strings shared by speakers of different genders; check russian_csv_astra63_high/creature_name__bst_setup__neither_neither__001.shared_strings_review.txt
+  Saved russian_csv_astra63_high/creature_name__bst_setup__neither_neither__001.csv (8.07s)
+Processing creature_name__bst_setup__neither_neither_neither_neither__001.csv...
+  Translating both genders together (1 lines)...
+  WARNING: strings shared by speakers of different genders; check russian_csv_astra63_high/creature_name__bst_setup__neither_neither_neither_neither__001.shared_strings_review.txt
+  Saved russian_csv_astra63_high/creature_name__bst_setup__neither_neither_neither_neither__001.csv (9.97s)
+Processing creature_name__bst_setup__neither_unknown__001.csv...
+  Translating both genders together (4 lines)...
+  WARNING: strings shared by speakers of different genders; check russian_csv_astra63_high/creature_name__bst_setup__neither_unknown__001.shared_strings_review.txt
+  Saved russian_csv_astra63_high/creature_name__bst_setup__neither_unknown__001.csv (8.57s)
+Processing creature_name__bst_setup__unknown__001.csv...
+  Translating both genders together (2 lines)...
+  Kept existing translations of strings shared with creature_name__bst_setup__male__001.csv
+  Saved russian_csv_astra63_high/creature_name__bst_setup__unknown__001.csv (9.78s)
+Processing creature_name__bst_setup__unknown_male__001.csv...
+  Translating both genders together (1 lines)...
+  WARNING: strings shared by speakers of different genders; check russian_csv_astra63_high/creature_name__bst_setup__unknown_male__001.shared_strings_review.txt
+  Saved russian_csv_astra63_high/creature_name__bst_setup__unknown_male__001.csv (7.83s)
+Processing DELTAN2_dialogue_377.csv...
+  Reused established TRA translations; no model request needed.
+Processing HALBAZ_dialogue_99.csv...
+  Translating both genders together (1 lines)...
+  Saved russian_csv_astra63_high/HALBAZ_dialogue_99.csv (15.16s)
+Processing item__amul02.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__amul02.csv (10.51s)
+Processing item__book10.csv...
+  Translating both genders together (6 lines)...
+  Saved russian_csv_astra63_high/item__book10.csv (25.11s)
+Processing item__bs#114co.csv...
+  Translating both genders together (2 lines)...
+  Saved russian_csv_astra63_high/item__bs#114co.csv (15.77s)
+Processing item__bsalepo2.csv...
+  Translating both genders together (3 lines)...
+  WARNING: translation adds quotation marks or drops a tag; check russian_csv_astra63_high/item__bsalepo2.wording_review.txt
+  Saved russian_csv_astra63_high/item__bsalepo2.csv (20.02s)
+Processing item__bsalmirn.csv...
+  Translating both genders together (6 lines)...
+  Saved russian_csv_astra63_high/item__bsalmirn.csv (16.96s)
+Processing item__bsamul01.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsamul01.csv (16.09s)
+Processing item__bsavring.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsavring.csv (18.37s)
+Processing item__bsbalfrk.csv...
+  Translating both genders together (6 lines)...
+  Saved russian_csv_astra63_high/item__bsbalfrk.csv (30.61s)
+Processing item__bsband01.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsband01.csv (20.62s)
+Processing item__bsbarrl1.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsbarrl1.csv (12.48s)
+Processing item__bsbarrl2.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsbarrl2.csv (14.63s)
+Processing item__bsbarrl3.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsbarrl3.csv (14.90s)
+Processing item__bsbarrl4.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsbarrl4.csv (13.45s)
+Processing item__bsbdboot.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsbdboot.csv (36.90s)
+Processing item__bsblkprl.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsblkprl.csv (28.25s)
+Processing item__bsblun01.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsblun01.csv (20.35s)
+Processing item__bsblun02.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsblun02.csv (34.75s)
+Processing item__bsbull01.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsbull01.csv (18.02s)
+Processing item__bscage.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bscage.csv (13.36s)
+Processing item__bscandld.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bscandld.csv (10.07s)
+Processing item__bscckey.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bscckey.csv (8.16s)
+Processing item__bscdkey.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bscdkey.csv (9.33s)
+Processing item__bsclawd.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsclawd.csv (9.33s)
+Processing item__bsdaggd.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsdaggd.csv (13.18s)
+Processing item__bsdart01.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsdart01.csv (22.80s)
+Processing item__bsdopd2.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsdopd2.csv (10.70s)
+Processing item__bsdopdr.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsdopdr.csv (33.91s)
+Processing item__bsdparst.csv...
+  Translating both genders together (5 lines)...
+  Saved russian_csv_astra63_high/item__bsdparst.csv (20.39s)
+Processing item__bsdpliqu.csv...
+  Translating both genders together (9 lines)...
+  Saved russian_csv_astra63_high/item__bsdpliqu.csv (23.25s)
+Processing item__bsdprmhp.csv...
+  Translating both genders together (5 lines)...
+  Saved russian_csv_astra63_high/item__bsdprmhp.csv (20.82s)
+Processing item__bsdprrh2.csv...
+  Translating both genders together (5 lines)...
+  Saved russian_csv_astra63_high/item__bsdprrh2.csv (34.87s)
+Processing item__bsdprrhi.csv...
+  Translating both genders together (5 lines)...
+  Kept existing translations of strings shared with item__bsdprrh2.csv
+  Saved russian_csv_astra63_high/item__bsdprrhi.csv (30.71s)
+Processing item__bsdprtco.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsdprtco.csv (22.80s)
+Processing item__bsdrwate.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsdrwate.csv (6.65s)
+Processing item__bsfmkey.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsfmkey.csv (7.51s)
+Processing item__bsgrstne.csv...
+  Translating both genders together (4 lines)...
+  Saved russian_csv_astra63_high/item__bsgrstne.csv (32.90s)
+Processing item__bshdlet1.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bshdlet1.csv (10.06s)
+Processing item__bshdlet2.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bshdlet2.csv (9.28s)
+Processing item__bshdlet3.csv...
+  Translating both genders together (3 lines)...
+  Kept existing translations of strings shared with item__bshdlet1.csv
+  Saved russian_csv_astra63_high/item__bshdlet3.csv (11.37s)
+Processing item__bshdlet4.csv...
+  Translating both genders together (3 lines)...
+  Kept existing translations of strings shared with item__bshdlet2.csv
+  Saved russian_csv_astra63_high/item__bshdlet4.csv (28.50s)
+Processing item__bshleaxe.csv...
+  Translating both genders together (2 lines)...
+  Saved russian_csv_astra63_high/item__bshleaxe.csv (19.31s)
+Processing item__bsiadvnt.csv...
+  Translating both genders together (2 lines)...
+  Saved russian_csv_astra63_high/item__bsiadvnt.csv (17.38s)
+Processing item__bsiblood.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsiblood.csv (24.46s)
+Processing item__bsicandl.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsicandl.csv (10.63s)
+Processing item__bsichees.csv...
+  Translating both genders together (3 lines)...
+  Saved russian_csv_astra63_high/item__bsichees.csv (9.08s)
+Processing item__bsihammr.csv...
+  Translating both genders together (3 lines)...
+Error processing item__bsihammr.csv: line 2: item statistics numbers, signs, percentages or dice changed (raw reply kept in russian_csv_astra63_high/item__bsihammr.both.rejected.txt). No new export; any old CSV remains unchanged.
+Processing item__bsihnot1.csv...
+  Translating both genders together (3 lines)...
+Stopping batch at item__bsihnot1.csv: Codex request failed: CLI failure: {'type': 'error', 'message': 'You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 1:14 PM.'}; evidence in /home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/russian_csv_astra63_high/_requests/codex-_maja6o1/0108-item__bsihnot1-both. Completed CSVs are preserved; rerun with --resume after allowance is available.
+Completed 107/879 files; 512 skipped; 2 failed; 258 not attempted.

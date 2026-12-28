@@ -1,0 +1,16 @@
+TRA:bst_setup.tra:@197  speakers: BSALGBK, REGION:bsalgbk
+  English: Door Riddle
+  male Player1 (speakers: unknown, unknown): Загадка на двери
+  female Player1 (speakers: unknown, unknown): Загадка на двери
+TRA:bst_setup.tra:@206  speakers: BSALGBK, REGION:bsalgbk
+  English: Dripping Water
+  male Player1 (speakers: unknown, unknown): Капающая вода
+  female Player1 (speakers: unknown, unknown): Капающая вода
+TRA:bst_setup.tra:@529  speakers: BSALGBK, REGION:bsalgbk
+  English: The Book Of Planes
+  male Player1 (speakers: unknown, unknown): Книга Планов
+  female Player1 (speakers: unknown, unknown): Книга Планов
+TRA:bst_setup.tra:@589  speakers: BSALGBK, REGION:bsalgbk
+  English: The Book Of Future Memories
+  male Player1 (speakers: unknown, unknown): Книга Будущих Воспоминаний
+  female Player1 (speakers: unknown, unknown): Книга Будущих Воспоминаний

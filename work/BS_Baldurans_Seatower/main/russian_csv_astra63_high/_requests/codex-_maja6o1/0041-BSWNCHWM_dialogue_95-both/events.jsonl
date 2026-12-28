@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bcdc-f3b1-7961-9fe3-0aaab6d1f11d"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Тут пахнет несвежей рыбой и водорослями. Как будто мало той вони, что и так всегда стоит вокруг башни.\",\"female\":\"Тут пахнет несвежей рыбой и водорослями. Как будто мало той вони, что и так всегда стоит вокруг башни.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15344,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":213,"reasoning_output_tokens":126}}

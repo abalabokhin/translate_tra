@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bceb-e601-72f3-895f-066f9285edb6"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Письмо от Балдуина\",\"female\":\"Письмо от Балдуина\"},\"2\":{\"male\":\"Это любовное письмо Балдуина к Ивонне. Вместо подписи нарисованы два переплетённых сердца.\",\"female\":\"Это любовное письмо Балдуина к Ивонне. Вместо подписи нарисованы два переплетённых сердца.\"},\"3\":{\"male\":\"Это любовное письмо Балдуина к Ивонне. Вместо подписи нарисованы два переплетённых сердца.\\n\\nВес: 0\",\"female\":\"Это любовное письмо Балдуина к Ивонне. Вместо подписи нарисованы два переплетённых сердца.\\n\\nВес: 0\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15967,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":213,"reasoning_output_tokens":47}}

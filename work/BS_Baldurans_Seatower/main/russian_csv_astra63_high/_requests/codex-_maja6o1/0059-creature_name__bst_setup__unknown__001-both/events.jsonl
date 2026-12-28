@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bce0-577f-7ac2-a5e7-b053285d612c"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Пират\",\"female\":\"Пират\"},\"2\":{\"male\":\"Лорд Альдаберт Дласкер II\",\"female\":\"Лорд Альдаберт Дласкер II\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15935,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":57,"reasoning_output_tokens":0}}

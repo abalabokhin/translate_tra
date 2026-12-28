@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSTQ004,z_quest_rabbits_and_nabassus_fab5e22b::BSTQ004:inmonastery_SAY_0,,Thank you so much for helping us!,@57,TRA:z_quest_rabbits_and_nabassus.tra:@57,,,"D entry conditions: GlobalGT ( ""bsFreedUlf"" , ""GLOBAL"" , 2 )",dialogue,MALE,,"Спасибо тебе огромное, что помог нам!","Спасибо тебе огромное, что помогла нам!"

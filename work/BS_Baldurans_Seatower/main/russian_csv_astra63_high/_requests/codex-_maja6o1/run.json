@@ -1,0 +1,9 @@
+{
+  "started_utc": "2026-12-28T13:14:36.442364+00:00",
+  "backend": "codex",
+  "model": "gpt-6.3-astra",
+  "method": "both",
+  "reasoning_effort": "high",
+  "source_folder": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/extracted_csv",
+  "target_folder": "/home/paladin/source/translate_tra/work/BS_Baldurans_Seatower/main/russian_csv_astra63_high"
+}

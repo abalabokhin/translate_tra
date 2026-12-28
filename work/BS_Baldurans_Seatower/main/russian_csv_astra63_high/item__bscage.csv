@@ -1,0 +1,10 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Rabbit Cage,@533,TRA:bst_setup.tra:@533,,,item_name,unknown,,bst/items/bscage.itm,NAME1; NAME2,setup-bst.tp2:762 SAY NAME1; setup-bst.tp2:763 SAY NAME2,,,Клетка для кроликов,Клетка для кроликов
+NARRATOR,2,,This is the cage Inn Master Roryn gave you to collect all the rabbits from the third floor of Balduran's Seatower Inn.,@534,TRA:bst_setup.tra:@534,,,item_description,unknown,,bst/items/bscage.itm,IDENTIFIED_DESC,setup-bst.tp2:764 SAY IDENTIFIED_DESC,,,"Эту клетку тебе дал трактирщик Рорин, чтобы в неё можно было собрать всех кроликов с третьего этажа трактира в Морской Башне Балдурана.","Эту клетку тебе дал трактирщик Рорин, чтобы в неё можно было собрать всех кроликов с третьего этажа трактира в Морской Башне Балдурана."
+NARRATOR,3,,"This is the cage Inn Master Roryn gave you to collect all the rabbits from the third floor of Balduran's Seatower Inn.
+
+Weight: 5",@534,TRA:bst_setup_ee.tra:@534,,,item_description,unknown,,bst/items/bscage.itm,IDENTIFIED_DESC,setup-bst.tp2:764 SAY IDENTIFIED_DESC,,,"Эту клетку тебе дал трактирщик Рорин, чтобы в неё можно было собрать всех кроликов с третьего этажа трактира в Морской Башне Балдурана.
+
+Вес: 5","Эту клетку тебе дал трактирщик Рорин, чтобы в неё можно было собрать всех кроликов с третьего этажа трактира в Морской Башне Балдурана.
+
+Вес: 5"

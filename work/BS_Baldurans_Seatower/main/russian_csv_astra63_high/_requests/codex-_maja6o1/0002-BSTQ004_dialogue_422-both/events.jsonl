@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bcc9-fc72-7f62-a9cd-513a2cac934d"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Мне надо призвать тех самых. Те самые его освободят! Те самые убьют чудовище. Те самые...\",\"female\":\"Мне надо призвать тех самых. Те самые его освободят! Те самые убьют чудовище. Те самые...\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15380,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":155,"reasoning_output_tokens":81}}

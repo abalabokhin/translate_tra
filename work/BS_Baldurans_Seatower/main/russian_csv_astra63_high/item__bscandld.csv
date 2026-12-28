@@ -1,0 +1,10 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,The Sorcerer's Candle,@522,TRA:bst_setup.tra:@522,,,item_name,unknown,,override/bscandld.itm,NAME2,tpa/create_items.tpa:1237 SAY NAME2,,,Свеча Чародея,Свеча Чародея
+NARRATOR,2,,"This candle contains a single Wish spell. In taking it, you denied the Sorcerer his last request.",@523,TRA:bst_setup.tra:@523,,,item_description,unknown,,override/bscandld.itm,IDENTIFIED_DESC,tpa/create_items.tpa:1243 SAY IDENTIFIED_DESC,,,"В этой свече заключено одно заклинание «Желание». Забрав её, ты отказал Чародею в его последней просьбе.","В этой свече заключено одно заклинание «Желание». Забрав её, ты отказала Чародею в его последней просьбе."
+NARRATOR,3,,"This candle contains a single Wish spell. In taking it, you denied the Sorcerer his last request.
+
+Weight: 1",@523,TRA:bst_setup_ee.tra:@523,,,item_description,unknown,,override/bscandld.itm,IDENTIFIED_DESC,tpa/create_items.tpa:1243 SAY IDENTIFIED_DESC,,,"В этой свече заключено одно заклинание «Желание». Забрав её, ты отказал Чародею в его последней просьбе.
+
+Вес: 1","В этой свече заключено одно заклинание «Желание». Забрав её, ты отказала Чародею в его последней просьбе.
+
+Вес: 1"

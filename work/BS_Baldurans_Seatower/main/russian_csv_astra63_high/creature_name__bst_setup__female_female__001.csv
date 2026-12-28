@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+YSSELUNE;bstq007,1,,Priestess of Selûne,@103,TRA:bst_setup.tra:@103,,,creature_name,FEMALE;FEMALE,,bst/cre/bstq007.cre; bst/cre/ysselune.cre,NAME1; NAME2,setup-bst.tp2:1233 SAY NAME1; setup-bst.tp2:1234 SAY NAME2; setup-bst.tp2:1566 SAY NAME1; setup-bst.tp2:1567 SAY NAME2,,,Жрица Селуны,Жрица Селуны

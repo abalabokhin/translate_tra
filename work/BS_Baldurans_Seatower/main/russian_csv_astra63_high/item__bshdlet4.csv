@@ -1,0 +1,46 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Letter from Balduin,@609,TRA:bst_setup.tra:@609,,,item_name,unknown,,override/bshdlet4.itm,NAME1; NAME2,tpa/create_items.tpa:335 SAY NAME1; tpa/create_items.tpa:336 SAY NAME2; tpa/create_items.tpa:361 SAY NAME1; tpa/create_items.tpa:362 SAY NAME2,Same physical TRA string; one translation must suit all these uses: NARRATOR [unknown]; item_name; tpa/create_items.tpa:335 SAY NAME1; tpa/create_items.tpa:336 SAY NAME2; tpa/create_items.tpa:361 SAY NAME1; tpa/create_items.tpa:362 SAY NAME2,,Письмо от Балдуина,Письмо от Балдуина
+NARRATOR,2,,"Dear unknown reader,
+
+We noticed that someone was reading our hidden correspondence. We moved our secret place elsewhere.
+
+Nevertheless, you have our sincere thanks for not disturbing our communication. Take this as our token of appreciation.
+
+Balduin and Ivonne",@613,TRA:bst_setup.tra:@613,,,item_description,unknown,,override/bshdlet4.itm,IDENTIFIED_DESC,tpa/create_items.tpa:367 SAY IDENTIFIED_DESC,,,"Дорогой неведомый читатель,
+
+Мы заметили, что кто-то читал письма, которые мы прятали. Мы перенесли наш тайник в другое место.
+
+И всё же мы от души благодарим тебя за то, что ты не мешал нам переписываться. Прими это в знак нашей признательности.
+
+Балдуин и Ивонна","Дорогая неведомая читательница,
+
+Мы заметили, что кто-то читал письма, которые мы прятали. Мы перенесли наш тайник в другое место.
+
+И всё же мы от души благодарим тебя за то, что ты не мешала нам переписываться. Прими это в знак нашей признательности.
+
+Балдуин и Ивонна"
+NARRATOR,3,,"Dear unknown reader,
+
+We noticed that someone was reading our hidden correspondence. We moved our secret place elsewhere.
+
+Nevertheless, you have our sincere thanks for not disturbing our communication. Take this as our token of appreciation.
+
+Balduin and Ivonne
+
+Weight: 0",@613,TRA:bst_setup_ee.tra:@613,,,item_description,unknown,,override/bshdlet4.itm,IDENTIFIED_DESC,tpa/create_items.tpa:367 SAY IDENTIFIED_DESC,,,"Дорогой неведомый читатель,
+
+Мы заметили, что кто-то читал письма, которые мы прятали. Мы перенесли наш тайник в другое место.
+
+И всё же мы от души благодарим тебя за то, что ты не мешал нам переписываться. Прими это в знак нашей признательности.
+
+Балдуин и Ивонна
+
+Вес: 0","Дорогая неведомая читательница,
+
+Мы заметили, что кто-то читал письма, которые мы прятали. Мы перенесли наш тайник в другое место.
+
+И всё же мы от души благодарим тебя за то, что ты не мешала нам переписываться. Прими это в знак нашей признательности.
+
+Балдуин и Ивонна
+
+Вес: 0"

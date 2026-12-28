@@ -1,0 +1,83 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Craftsman's Hammer,@654,TRA:bst_setup.tra:@654,,,item_name,unknown,,bst/items/bsihammr.itm,NAME1; NAME2,setup-bst.tp2:1036 SAY NAME1; setup-bst.tp2:1037 SAY NAME2,,,Молоток ремесленника,Молоток ремесленника
+NARRATOR,2,,"This is a craftsman's hammer, ideal for doing all kinds of carpentry work.
+
+STATISTICS:
+
+Damage:  1D4
+Damage type:  crushing
+Weight: 6
+Speed Factor: 4
+Proficiency Type: War Hammer
+Type:  1-handed
+Requires: 9 Strength
+Not Usable By:
+ Druid
+ Mage
+ Thief",@655,TRA:bst_setup.tra:@655,,,item_description,unknown,,bst/items/bsihammr.itm,IDENTIFIED_DESC,setup-bst.tp2:1038 SAY IDENTIFIED_DESC,,,"Этот молоток ремесленника идеально подходит для любых плотницких работ.
+
+ПАРАМЕТРЫ:
+
+Урон: 1D4
+Тип урона: дробящий
+Фактор скорости: 4
+Навык: боевой молот
+Тип: одноручное
+Требования:
+ Сила 9
+Не могут использовать:
+ Друид
+ Маг
+ Вор
+
+Вес: 6","Этот молоток ремесленника идеально подходит для любых плотницких работ.
+
+ПАРАМЕТРЫ:
+
+Урон: 1D4
+Тип урона: дробящий
+Фактор скорости: 4
+Навык: боевой молот
+Тип: одноручное
+Требования:
+ Сила 9
+Не могут использовать:
+ Друид
+ Маг
+ Вор
+
+Вес: 6"
+NARRATOR,3,,"This is a craftsman's hammer, ideal for doing all kinds of carpentry work.
+
+STATISTICS:
+
+Damage: 1d4 (crushing)
+Speed Factor: 4
+Proficiency Type: War Hammer
+Type: One-handed
+Requires:
+ 9 Strength
+
+Weight: 6",@655,TRA:bst_setup_ee.tra:@655,,,item_description,unknown,,bst/items/bsihammr.itm,IDENTIFIED_DESC,setup-bst.tp2:1038 SAY IDENTIFIED_DESC,,,"Этот молоток ремесленника идеально подходит для любых плотницких работ.
+
+ПАРАМЕТРЫ:
+
+Урон: 1d4 (дробящий)
+Фактор скорости: 4
+Навык: боевой молот
+Тип: одноручное
+Требования:
+ Сила 9
+
+Вес: 6","Этот молоток ремесленника идеально подходит для любых плотницких работ.
+
+ПАРАМЕТРЫ:
+
+Урон: 1d4 (дробящий)
+Фактор скорости: 4
+Навык: боевой молот
+Тип: одноручное
+Требования:
+ Сила 9
+
+Вес: 6"

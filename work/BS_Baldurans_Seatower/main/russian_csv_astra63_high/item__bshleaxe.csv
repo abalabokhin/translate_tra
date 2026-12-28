@@ -1,0 +1,42 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Fiendfizzler,@8004,TRA:bst_highlevel.tra:@8004,,,item_name,unknown,,bst/bst_Highlevel/itm/bshleaxe.itm,NAME2,bst_highlevel/bst_highlevel.tpa:73 SAY NAME2,,,Крошащий демонов,Крошащий демонов
+NARRATOR,2,,"Crafted in the ancient forges of the dwarven realm of Ammarindar, Fiendfizzler was created for a single purpose: To hold back the fiendish hordes pouring from Hellgate Keep. Fashioned from cold-forged iron and adorned with runes, the axe proved formidable in the early defense of the dwarven kingdom. When Ammarindar fell, the weapon was lost in the chaos fiends wrought upon the city.
+
+STATISTICS:
+
+THAC0: +2, +4 vs. fiends
+Damage: 1d8+2, +4 vs. fiends
+Damage type: Slashing
+Speed Factor: 5
+Proficiency Type: Axe
+Type: One-handed
+Requires:
+ 10 Strength
+
+Weight: 5",@8005,TRA:bst_highlevel.tra:@8005,,,item_description,unknown,,bst/bst_Highlevel/itm/bshleaxe.itm,DESC,Mod author comment on this string: [EE style description]; bst_highlevel/bst_highlevel.tpa:74 SAY DESC,,,"Крошащий демонов был выкован в древних кузнях дварфского королевства Аммариндар с одной-единственной целью — сдерживать натиск полчищ исчадий, хлынувших из Крепости Адских Врат. Уже в первые дни обороны дварфского королевства этот украшенный рунами топор из железа холодной ковки показал себя грозным оружием. Когда Аммариндар пал, оружие затерялось в хаосе, который исчадия посеяли в городе.
+
+ПАРАМЕТРЫ:
+
+THAC0: +2, +4 против исчадий
+Урон: 1d8+2, +4 против исчадий
+Тип урона: рубящий
+Фактор скорости: 5
+Навык: топор
+Тип: одноручное
+Требования:
+ Сила 10
+
+Вес: 5","Крошащий демонов был выкован в древних кузнях дварфского королевства Аммариндар с одной-единственной целью — сдерживать натиск полчищ исчадий, хлынувших из Крепости Адских Врат. Уже в первые дни обороны дварфского королевства этот украшенный рунами топор из железа холодной ковки показал себя грозным оружием. Когда Аммариндар пал, оружие затерялось в хаосе, который исчадия посеяли в городе.
+
+ПАРАМЕТРЫ:
+
+THAC0: +2, +4 против исчадий
+Урон: 1d8+2, +4 против исчадий
+Тип урона: рубящий
+Фактор скорости: 5
+Навык: топор
+Тип: одноручное
+Требования:
+ Сила 10
+
+Вес: 5"

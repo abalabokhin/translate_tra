@@ -1,0 +1,22 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Enshelled Black Pearl,@546,TRA:bst_setup.tra:@546,,,item_name,unknown,,bst/items/bsblkprl.itm,NAME1; NAME2,setup-bst.tp2:834 SAY NAME1; setup-bst.tp2:835 SAY NAME2,,,Чёрная жемчужина в раковине,Чёрная жемчужина в раковине
+NARRATOR,2,,"Pearls consist of layers of aragonite agonizingly formed around a bit of grit or other irritant inside oysters and other mollusks. The resulting pearl has a rich, deep luster. Most of the pearls in the realms are white, however there are rarer varieties such as rainbow and black. This pearl is black, a highly valued variant for their unique magical properties, particularly by diviners.
+
+This pearl is fresh from its shell and gleams with seawater.",@547,TRA:bst_setup.tra:@547,,,item_description,unknown,,bst/items/bsblkprl.itm,IDENTIFIED_DESC,setup-bst.tp2:836 SAY IDENTIFIED_DESC,,,"Жемчужины состоят из слоёв арагонита, которые мучительно медленно нарастают вокруг песчинки или другого инородного тела, раздражающего ткани устрицы или иного моллюска. Образовавшаяся жемчужина обладает насыщенным, глубоким блеском. Большинство жемчужин в Королевствах белые, однако встречаются и более редкие разновидности — радужные и чёрные. Эта жемчужина чёрная, а чёрный жемчуг высоко ценится за свои уникальные магические свойства, особенно среди прорицателей.
+
+Эту жемчужину только что вынули из раковины, и на ней ещё блестят капли морской воды.","Жемчужины состоят из слоёв арагонита, которые мучительно медленно нарастают вокруг песчинки или другого инородного тела, раздражающего ткани устрицы или иного моллюска. Образовавшаяся жемчужина обладает насыщенным, глубоким блеском. Большинство жемчужин в Королевствах белые, однако встречаются и более редкие разновидности — радужные и чёрные. Эта жемчужина чёрная, а чёрный жемчуг высоко ценится за свои уникальные магические свойства, особенно среди прорицателей.
+
+Эту жемчужину только что вынули из раковины, и на ней ещё блестят капли морской воды."
+NARRATOR,3,,"Pearls consist of layers of aragonite agonizingly formed around a bit of grit or other irritant inside oysters and other mollusks. The resulting pearl has a rich, deep luster. Most of the pearls in the realms are white; however there are varieties that are much more rare such as rainbow and black. This pearl is black, a highly valued variant for their unique magical properties, particularly by diviners.
+
+This pearl is fresh from its shell and gleams with seawater.
+
+Weight: 0",@547,TRA:bst_setup_ee.tra:@547,,,item_description,unknown,,bst/items/bsblkprl.itm,IDENTIFIED_DESC,Mod author comment on this string: [main text from #17520 BGII]; setup-bst.tp2:836 SAY IDENTIFIED_DESC,,,"Жемчужины состоят из слоёв арагонита, которые мучительно медленно нарастают вокруг песчинки или другого инородного тела, раздражающего ткани устрицы или иного моллюска. Образовавшаяся жемчужина обладает насыщенным, глубоким блеском. Большинство жемчужин в Королевствах белые, однако встречаются и гораздо более редкие разновидности — радужные и чёрные. Эта жемчужина чёрная, а чёрный жемчуг высоко ценится за свои уникальные магические свойства, особенно среди прорицателей.
+
+Эту жемчужину только что вынули из раковины, и на ней ещё блестят капли морской воды.
+
+Вес: 0","Жемчужины состоят из слоёв арагонита, которые мучительно медленно нарастают вокруг песчинки или другого инородного тела, раздражающего ткани устрицы или иного моллюска. Образовавшаяся жемчужина обладает насыщенным, глубоким блеском. Большинство жемчужин в Королевствах белые, однако встречаются и гораздо более редкие разновидности — радужные и чёрные. Эта жемчужина чёрная, а чёрный жемчуг высоко ценится за свои уникальные магические свойства, особенно среди прорицателей.
+
+Эту жемчужину только что вынули из раковины, и на ней ещё блестят капли морской воды.
+
+Вес: 0"

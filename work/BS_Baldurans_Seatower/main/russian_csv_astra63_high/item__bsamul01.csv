@@ -1,0 +1,49 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Moon Pendant,@50000,TRA:bst_setup.tra:@50000,,,item_name,unknown,,bst/items/bsamul01.itm,NAME2,setup-bst.tp2:1129 SAY NAME2,,,Лунный кулон,Лунный кулон
+NARRATOR,2,,"This amulet of purest silver has been blessed by the clergy of the  Moonmaiden to ward off lycanthropes and undead beings.
+
+STATISTICS:
+
+Armor Class Bonus:  2 vs. lycanthropes and undead
+Saving Throw Bonus:  2 vs. lycanthropes and undead
+
+Weight: 3",@50001,TRA:bst_setup.tra:@50001,,,item_description,unknown,,bst/items/bsamul01.itm,IDENTIFIED_DESC,setup-bst.tp2:1130 SAY IDENTIFIED_DESC,,,"Жрецы Лунной Девы благословили этот амулет из чистейшего серебра, чтобы он защищал от ликантропов и нежити.
+
+ПАРАМЕТРЫ:
+
+Бонус к классу защиты: 2 против ликантропов и нежити
+Бонус к спасброскам: 2 против ликантропов и нежити
+
+Вес: 3","Жрецы Лунной Девы благословили этот амулет из чистейшего серебра, чтобы он защищал от ликантропов и нежити.
+
+ПАРАМЕТРЫ:
+
+Бонус к классу защиты: 2 против ликантропов и нежити
+Бонус к спасброскам: 2 против ликантропов и нежити
+
+Вес: 3"
+NARRATOR,3,,"This amulet of purest silver has been blessed by the clergy of the Moonmaiden to ward off lycanthropes and undead beings.
+
+STATISTICS:
+
+Equipped abilities:
+– Armor Class: +2 vs. lycanthropes and undead
+– Saving Throws: +2 vs. lycanthropes and undead
+
+Weight: 3",@50001,TRA:bst_setup_ee.tra:@50001,,,item_description,unknown,,bst/items/bsamul01.itm,IDENTIFIED_DESC,setup-bst.tp2:1130 SAY IDENTIFIED_DESC,,,"Жрецы Лунной Девы благословили этот амулет из чистейшего серебра, чтобы он защищал от ликантропов и нежити.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- класс защиты: +2 против ликантропов и нежити;
+- спасброски: +2 против ликантропов и нежити.
+
+Вес: 3","Жрецы Лунной Девы благословили этот амулет из чистейшего серебра, чтобы он защищал от ликантропов и нежити.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- класс защиты: +2 против ликантропов и нежити;
+- спасброски: +2 против ликантропов и нежити.
+
+Вес: 3"

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bcc9-e086-7d03-9c66-3e36f0ead196"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Это моя бабушка! Моя бабушка! С виду она немножко страшная, но, кажется, она мне нравится.\",\"female\":\"Это моя бабушка! Моя бабушка! С виду она немножко страшная, но, кажется, она мне нравится.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15366,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":111,"reasoning_output_tokens":34}}

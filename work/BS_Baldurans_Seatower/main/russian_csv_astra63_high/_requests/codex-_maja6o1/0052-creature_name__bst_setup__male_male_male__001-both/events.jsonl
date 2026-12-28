@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bcdf-57c9-7043-8c46-9a6132c8a8fd"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Сахуагин\",\"female\":\"Сахуагин\"},\"2\":{\"male\":\"Сахуагин-страж\",\"female\":\"Сахуагин-страж\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15887,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":99,"reasoning_output_tokens":40}}

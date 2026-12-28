@@ -1,0 +1,4 @@
+TRA:bst_setup.tra:@145  speakers: bsslav02, bsslav03, bsslav04, bsslav05, bsslav06
+  English: Bouncer
+  male Player1 (speakers: male, female, unknown, male, female): Вышибала
+  female Player1 (speakers: male, female, unknown, male, female): Вышибала

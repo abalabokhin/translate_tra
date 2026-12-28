@@ -1,0 +1,10 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Letter from Balduin,@609,TRA:bst_setup.tra:@609,,,item_name,unknown,,override/bshdlet2.itm,NAME1; NAME2,tpa/create_items.tpa:335 SAY NAME1; tpa/create_items.tpa:336 SAY NAME2; tpa/create_items.tpa:361 SAY NAME1; tpa/create_items.tpa:362 SAY NAME2,Same physical TRA string; one translation must suit all these uses: NARRATOR [unknown]; item_name; tpa/create_items.tpa:335 SAY NAME1; tpa/create_items.tpa:336 SAY NAME2; tpa/create_items.tpa:361 SAY NAME1; tpa/create_items.tpa:362 SAY NAME2,,Письмо от Балдуина,Письмо от Балдуина
+NARRATOR,2,,This is a love letter from Balduin to Ivonne. It is signed with two intertwined hearts.,@611,TRA:bst_setup.tra:@611,,,item_description,unknown,,override/bshdlet2.itm,IDENTIFIED_DESC,tpa/create_items.tpa:341 SAY IDENTIFIED_DESC,,,Это любовное письмо Балдуина к Ивонне. Вместо подписи нарисованы два переплетённых сердца.,Это любовное письмо Балдуина к Ивонне. Вместо подписи нарисованы два переплетённых сердца.
+NARRATOR,3,,"This is a love letter from Balduin to Ivonne. It is signed with two intertwined hearts.
+
+Weight: 0",@611,TRA:bst_setup_ee.tra:@611,,,item_description,unknown,,override/bshdlet2.itm,IDENTIFIED_DESC,tpa/create_items.tpa:341 SAY IDENTIFIED_DESC,,,"Это любовное письмо Балдуина к Ивонне. Вместо подписи нарисованы два переплетённых сердца.
+
+Вес: 0","Это любовное письмо Балдуина к Ивонне. Вместо подписи нарисованы два переплетённых сердца.
+
+Вес: 0"

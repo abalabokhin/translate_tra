@@ -57,11 +57,10 @@ the matching glossary with each export.
      `reviewed_dictionary_final.csv` and `build_glossary.py`, which are no longer needed.
      Conflicts with CblblP's wording: [list sent to CblblP](reviews/BS_Baldurans_Seatower/cblblp_against_bg1.csv). Also ask about his two spellings of
      Iakhovas (Йаховас, Иаховас) and Telmov (Тэлмо, Телмов).
-  2. In progress since 2026-12-27: four windows gave 512 of 879 CSVs (60% of the text). A window gives
-     15-25% of the text and uses about 15% of the weekly limit; 2 or 3 more windows. The user agrees to each window separately. Command: translate
+  2. In progress since 2026-12-27: five windows gave 620 of 879 CSVs (74% of the text). The rest are short
+     files (journal, items, small dialogues), and each costs a request: 2 or 3 more windows of about 16% of the weekly limit. The user agrees to each window separately. Command: translate
      `main/extracted_csv` with `--actors main/actors.csv --mod-dictionary main/mod_dict.csv
      --target main/russian_csv_astra63_high --resume`.
-     After window 5: correct "level" by hand in the finished files (see the final review list).
      `extracted_csv` was regenerated after window 2 without the leading `[comments]` and with the reviewed genders, and
      the comments were removed from the finished translations. To extract again: `main/bst` with `main/bst/language/english`,
      `--tp2-file main/bst/setup-bst.tp2 --source-language english --actors-file main/actors.csv`,

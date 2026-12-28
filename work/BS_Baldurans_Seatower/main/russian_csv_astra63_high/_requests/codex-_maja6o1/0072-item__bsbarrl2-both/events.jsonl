@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bce3-c4d8-7eb1-b29f-48d5b60b3a95"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Полная бочка воды\",\"female\":\"Полная бочка воды\"},\"2\":{\"male\":\"Эта бочка полна воды.\",\"female\":\"Эта бочка полна воды.\"},\"3\":{\"male\":\"Эта бочка полна воды.\\n\\nВес: 20\",\"female\":\"Эта бочка полна воды.\\n\\nВес: 20\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15769,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":125,"reasoning_output_tokens":31}}

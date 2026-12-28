@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bceb-0127-7833-b93b-464920ee4e98"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Фляга с водой\",\"female\":\"Фляга с водой\"},\"2\":{\"male\":\"Это фляга с питьевой водой.\",\"female\":\"Это фляга с питьевой водой.\"},\"3\":{\"male\":\"Это фляга с питьевой водой.\\n\\nВес: 0\",\"female\":\"Это фляга с питьевой водой.\\n\\nВес: 0\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15768,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":96,"reasoning_output_tokens":0}}

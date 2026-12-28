@@ -1,0 +1,40 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Ring of Weapon Skill,@602,TRA:bst_setup.tra:@602,,,item_name,unknown,,bst/items/bsdprtco.itm,NAME2,setup-bst.tp2:972 SAY NAME2,,,Кольцо искусного владения оружием,Кольцо искусного владения оружием
+NARRATOR,2,,"As unusual as it may seem that a ring has been enchanted with a property to improve weapon skills, it fits in perfectly with the environment of noble ladies and lords who do not want to walk around in heavy armor and yet have a good reason to improve their ability to defend themselves—possibly even without any attackers being aware.
+
+STATISTICS:
+
+THACO:  +1 bonus
+",@603,TRA:bst_setup.tra:@603,,,item_description,unknown,,bst/items/bsdprtco.itm,IDENTIFIED_DESC,setup-bst.tp2:973 SAY IDENTIFIED_DESC,,,"Каким бы необычным ни казалось кольцо, чары которого помогают искуснее владеть оружием, оно как нельзя более кстати в кругу знатных дам и господ, которые не желают ходить в тяжёлых доспехах, но имеют веские причины совершенствовать своё умение защищаться — да ещё, пожалуй, так, чтобы нападающие об этом и не догадывались.
+
+ПАРАМЕТРЫ:
+
+THAC0: бонус +1
+","Каким бы необычным ни казалось кольцо, чары которого помогают искуснее владеть оружием, оно как нельзя более кстати в кругу знатных дам и господ, которые не желают ходить в тяжёлых доспехах, но имеют веские причины совершенствовать своё умение защищаться — да ещё, пожалуй, так, чтобы нападающие об этом и не догадывались.
+
+ПАРАМЕТРЫ:
+
+THAC0: бонус +1
+"
+NARRATOR,3,,"As unusual as it may seem that a ring has been enchanted with a property to improve weapon skills, it fits in perfectly with the environment of noble ladies and lords who do not want to walk around in heavy armor and yet have a good reason to improve their ability to defend themselves—possibly even without any attackers being aware.
+
+STATISTICS:
+
+Equipped abilities:
+– THAC0: +1
+
+Weight: 0",@603,TRA:bst_setup_ee.tra:@603,,,item_description,unknown,,bst/items/bsdprtco.itm,IDENTIFIED_DESC,setup-bst.tp2:973 SAY IDENTIFIED_DESC,,,"Каким бы необычным ни казалось кольцо, чары которого помогают искуснее владеть оружием, оно как нельзя более кстати в кругу знатных дам и господ, которые не желают ходить в тяжёлых доспехах, но имеют веские причины совершенствовать своё умение защищаться — да ещё, пожалуй, так, чтобы нападающие об этом и не догадывались.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- THAC0: +1.
+
+Вес: 0","Каким бы необычным ни казалось кольцо, чары которого помогают искуснее владеть оружием, оно как нельзя более кстати в кругу знатных дам и господ, которые не желают ходить в тяжёлых доспехах, но имеют веские причины совершенствовать своё умение защищаться — да ещё, пожалуй, так, чтобы нападающие об этом и не догадывались.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- THAC0: +1.
+
+Вес: 0"

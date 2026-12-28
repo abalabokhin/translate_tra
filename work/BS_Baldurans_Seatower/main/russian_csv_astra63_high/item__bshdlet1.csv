@@ -1,0 +1,10 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Letter from Ivonne,@608,TRA:bst_setup.tra:@608,,,item_name,unknown,,override/bshdlet1.itm,NAME1; NAME2,tpa/create_items.tpa:322 SAY NAME1; tpa/create_items.tpa:323 SAY NAME2; tpa/create_items.tpa:348 SAY NAME1; tpa/create_items.tpa:349 SAY NAME2,Same physical TRA string; one translation must suit all these uses: NARRATOR [unknown]; item_name; tpa/create_items.tpa:322 SAY NAME1; tpa/create_items.tpa:323 SAY NAME2; tpa/create_items.tpa:348 SAY NAME1; tpa/create_items.tpa:349 SAY NAME2,,Письмо от Ивонны,Письмо от Ивонны
+NARRATOR,2,,This is a love letter from someone called Ivonne to someone called Balduin. It smells of roses.,@610,TRA:bst_setup.tra:@610,,,item_description,unknown,,override/bshdlet1.itm,IDENTIFIED_DESC,tpa/create_items.tpa:328 SAY IDENTIFIED_DESC,,,Это любовное письмо некой Ивонны к некоему Балдуину. Оно пахнет розами.,Это любовное письмо некой Ивонны к некоему Балдуину. Оно пахнет розами.
+NARRATOR,3,,"This is a love letter from someone called Ivonne to someone called Balduin. It smells of roses.
+
+Weight: 0",@610,TRA:bst_setup_ee.tra:@610,,,item_description,unknown,,override/bshdlet1.itm,IDENTIFIED_DESC,tpa/create_items.tpa:328 SAY IDENTIFIED_DESC,,,"Это любовное письмо некой Ивонны к некоему Балдуину. Оно пахнет розами.
+
+Вес: 0","Это любовное письмо некой Ивонны к некоему Балдуину. Оно пахнет розами.
+
+Вес: 0"

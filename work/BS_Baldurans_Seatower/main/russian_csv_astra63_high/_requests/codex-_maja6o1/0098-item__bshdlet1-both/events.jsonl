@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bceb-bd60-7712-9799-d903c7a6c8d8"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Письмо от Ивонны\",\"female\":\"Письмо от Ивонны\"},\"2\":{\"male\":\"Это любовное письмо некой Ивонны к некоему Балдуину. Оно пахнет розами.\",\"female\":\"Это любовное письмо некой Ивонны к некоему Балдуину. Оно пахнет розами.\"},\"3\":{\"male\":\"Это любовное письмо некой Ивонны к некоему Балдуину. Оно пахнет розами.\\n\\nВес: 0\",\"female\":\"Это любовное письмо некой Ивонны к некоему Балдуину. Оно пахнет розами.\\n\\nВес: 0\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15967,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":207,"reasoning_output_tokens":49}}

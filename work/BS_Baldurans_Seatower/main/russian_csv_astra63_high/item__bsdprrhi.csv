@@ -1,0 +1,57 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,<CHARNAME>'s Ring of Gratitude,@604,TRA:bst_setup.tra:@604,,,item_name,unknown,,bst/items/bsdprrhi.itm,NAME1; NAME2,setup-bst.tp2:978 SAY NAME1; setup-bst.tp2:979 SAY NAME2; setup-bst.tp2:984 SAY NAME1; setup-bst.tp2:985 SAY NAME2,Same physical TRA string; one translation must suit all these uses: NARRATOR [unknown]; item_name; setup-bst.tp2:978 SAY NAME1; setup-bst.tp2:979 SAY NAME2; setup-bst.tp2:984 SAY NAME1; setup-bst.tp2:985 SAY NAME2,,Кольцо благодарности с именем <CHARNAME>,Кольцо благодарности с именем <CHARNAME>
+NARRATOR,2,,"This ring looks like a simple gold ring, but it is clearly enchanted with strong magic. It has an engraving which says ""For <CHARNAME>, in gratitude."" You received this as a belated token of appreciation from several thankful Patriar Families of the city of Baldur's Gate for your help against the doppelganger invasion.",@605,TRA:bst_setup.tra:@605,,,item_description,unknown,,bst/items/bsdprrhi.itm,UNIDENTIFIED_DESC,setup-bst.tp2:980 SAY UNIDENTIFIED_DESC; setup-bst.tp2:986 SAY UNIDENTIFIED_DESC,Same physical TRA string; one translation must suit all these uses: NARRATOR [unknown]; item_description; setup-bst.tp2:980 SAY UNIDENTIFIED_DESC; setup-bst.tp2:986 SAY UNIDENTIFIED_DESC,,"На вид это простое золотое кольцо, но на него явно наложены могущественные чары. На нём выгравированы слова ""Тебе, <CHARNAME>, в знак благодарности."" Несколько аристократических семей из Врат Балдура с опозданием преподнесли тебе это кольцо в знак признательности за помощь в отражении нашествия доппельгангеров.","На вид это простое золотое кольцо, но на него явно наложены могущественные чары. На нём выгравированы слова ""Тебе, <CHARNAME>, в знак благодарности."" Несколько аристократических семей из Врат Балдура с опозданием преподнесли тебе это кольцо в знак признательности за помощь в отражении нашествия доппельгангеров."
+NARRATOR,3,,"This ring looks like a simple gold ring, but it is clearly enchanted with strong magic. It has an engraving which says ""For <CHARNAME>, in gratitude."" You received this as a belated token of appreciation from several thankful Patriar Families of the city of Baldur's Gate for your help against the doppelganger invasion.
+
+STATISTICS:
+
+Equipped Abilities:
+ Raises wielder's charisma to 18
+ Wearer regenerates 1 hit point every 30 seconds
+",@606,TRA:bst_setup.tra:@606,,,item_description,unknown,,bst/items/bsdprrhi.itm,IDENTIFIED_DESC,setup-bst.tp2:981 SAY IDENTIFIED_DESC,,,"На вид это простое золотое кольцо, но на него явно наложены могущественные чары. На нём выгравировано: ""Тебе, <CHARNAME>, с благодарностью."" Несколько аристократических семей Врат Балдура с запозданием преподнесли тебе это кольцо в знак признательности за помощь в отражении нашествия доппельгангеров.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- повышает харизму владельца до 18;
+- владелец восстанавливает 1 пункт здоровья каждые 30 секунд.
+","На вид это простое золотое кольцо, но на него явно наложены могущественные чары. На нём выгравировано: ""Тебе, <CHARNAME>, с благодарностью."" Несколько аристократических семей Врат Балдура с запозданием преподнесли тебе это кольцо в знак признательности за помощь в отражении нашествия доппельгангеров.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- повышает харизму владельца до 18;
+- владелец восстанавливает 1 пункт здоровья каждые 30 секунд.
+"
+NARRATOR,4,,"This ring looks like a simple gold ring, but it is clearly enchanted with strong magic. It has an engraving which says ""For <CHARNAME>, in gratitude."" You received this as a belated token of appreciation from several thankful Patriar Families of the city of Baldur's Gate for your help against the doppelganger invasion.
+
+Weight: 0",@605,TRA:bst_setup_ee.tra:@605,,,item_description,unknown,,bst/items/bsdprrhi.itm,UNIDENTIFIED_DESC,setup-bst.tp2:980 SAY UNIDENTIFIED_DESC; setup-bst.tp2:986 SAY UNIDENTIFIED_DESC,Same physical TRA string; one translation must suit all these uses: NARRATOR [unknown]; item_description; setup-bst.tp2:980 SAY UNIDENTIFIED_DESC; setup-bst.tp2:986 SAY UNIDENTIFIED_DESC,,"На вид это простое золотое кольцо, но на него явно наложены могущественные чары. На нём выгравированы слова ""Тебе, <CHARNAME>, в знак благодарности."" Несколько аристократических семей из Врат Балдура с опозданием преподнесли тебе это кольцо в знак признательности за помощь в отражении нашествия доппельгангеров.
+
+Вес: 0","На вид это простое золотое кольцо, но на него явно наложены могущественные чары. На нём выгравированы слова ""Тебе, <CHARNAME>, в знак благодарности."" Несколько аристократических семей из Врат Балдура с опозданием преподнесли тебе это кольцо в знак признательности за помощь в отражении нашествия доппельгангеров.
+
+Вес: 0"
+NARRATOR,5,,"This ring looks like a simple gold ring, but it is clearly enchanted with strong magic. It has an engraving which says ""For <CHARNAME>, in gratitude."" You received this as a belated token of appreciation from several thankful Patriar Families of the city of Baldur's Gate for your help against the doppelganger invasion.
+
+STATISTICS:
+
+Equipped abilities:
+– Raises wearer's charisma to 18
+– Wearer regenerates 1 Hit Point every 5 rounds
+
+Weight: 0",@606,TRA:bst_setup_ee.tra:@606,,,item_description,unknown,,bst/items/bsdprrhi.itm,IDENTIFIED_DESC,setup-bst.tp2:981 SAY IDENTIFIED_DESC,,,"На вид это простое золотое кольцо, но на него явно наложены могущественные чары. На нём выгравировано: ""Тебе, <CHARNAME>, с благодарностью."" Несколько аристократических семей Врат Балдура с запозданием преподнесли тебе это кольцо в знак признательности за помощь в отражении нашествия доппельгангеров.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- повышает харизму владельца до 18;
+- владелец восстанавливает 1 пункт здоровья каждые 5 раундов.
+
+Вес: 0","На вид это простое золотое кольцо, но на него явно наложены могущественные чары. На нём выгравировано: ""Тебе, <CHARNAME>, с благодарностью."" Несколько аристократических семей Врат Балдура с запозданием преподнесли тебе это кольцо в знак признательности за помощь в отражении нашествия доппельгангеров.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- повышает харизму владельца до 18;
+- владелец восстанавливает 1 пункт здоровья каждые 5 раундов.
+
+Вес: 0"

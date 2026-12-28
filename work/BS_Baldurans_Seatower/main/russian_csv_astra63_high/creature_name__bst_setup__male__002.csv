@@ -1,0 +1,29 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+bsmimic1,1,,Mimic Fledgling,@160,TRA:bst_setup.tra:@160,,,creature_name,MALE,,bst/cre/bsmimic1.cre,NAME1; NAME2,setup-bst.tp2:2570 SAY NAME1; setup-bst.tp2:2571 SAY NAME2,,,Молодой мимик,Молодой мимик
+bstrsure,2,,Tower Treasurer,@161,TRA:bst_setup.tra:@161,,,creature_name,MALE,,bst/cre/bstrsure.cre,NAME1; NAME2,setup-bst.tp2:1347 SAY NAME1; setup-bst.tp2:1348 SAY NAME2,,,Казначей Башни,Казначей Башни
+bsslav07,3,,Mannuf,@162,TRA:bst_setup.tra:@162,,,creature_name,MALE,,bst/cre/bsslav07.cre,NAME1; NAME2,setup-bst.tp2:1779 SAY NAME1; setup-bst.tp2:1780 SAY NAME2,,,Маннуф,Маннуф
+bsgrdbcn,4,,Beacon Guard Jose,@163,TRA:bst_setup.tra:@163,,,creature_name,MALE,,bst/cre/bsgrdbcn.cre,NAME1; NAME2,setup-bst.tp2:1325 SAY NAME1; setup-bst.tp2:1326 SAY NAME2,,,Страж маяка Хосе,Страж маяка Хосе
+BSWINCH2,5,,Winchman's Assistant,@166,TRA:bst_setup.tra:@166,,,creature_name,MALE,,bst/cre/bswinch2.cre,NAME1; NAME2,setup-bst.tp2:1445 SAY NAME1; setup-bst.tp2:1446 SAY NAME2,,,Помощник лебёдчика,Помощник лебёдчика
+None,6,,Young Lord Dlusker,@171,TRA:bst_setup.tra:@171,,,creature_name,MALE,,nobbax_c.cre,NAME1; NAME2,setup-bst.tp2:2712 SAY NAME1; setup-bst.tp2:2713 SAY NAME2,,,Юный лорд Дласкер,Юный лорд Дласкер
+BSMONK,7,,Gerrit,@174,TRA:bst_setup.tra:@174,,,creature_name,MALE,,bst/cre/bsmonk.cre,NAME1; NAME2,setup-bst.tp2:2695 SAY NAME1; setup-bst.tp2:2696 SAY NAME2,,,Геррит,Геррит
+None,8,,Muck,@175,TRA:bst_setup.tra:@175,,,creature_name,MALE,,bst/cre/bsrsd06.cre,NAME1; NAME2,setup-bst.tp2:2745 SAY NAME1; setup-bst.tp2:2746 SAY NAME2,,,Мак,Мак
+bsrsd07,9,,Fuller,@176,TRA:bst_setup.tra:@176,,,creature_name,MALE,,bst/cre/bsrsd07.cre,NAME1; NAME2,setup-bst.tp2:2751 SAY NAME1; setup-bst.tp2:2752 SAY NAME2,,,Фуллер,Фуллер
+bswllspy,10,,Bed,@177,TRA:bst_setup.tra:@177,,,creature_name,MALE,,bst/cre/bswllspy.cre,NAME1; NAME2,setup-bst.tp2:6897 SAY NAME1; setup-bst.tp2:6898 SAY NAME2,,,Кровать,Кровать
+None,11,,Moggy,@178,TRA:bst_setup.tra:@178,,,creature_name,MALE,,cat.cre,NAME1; NAME2,setup-bst.tp2:6989 SAY NAME1; setup-bst.tp2:6990 SAY NAME2,,,Могги,Могги
+BSISAGB1,12,,Baron Ghrumshrtl,@182,TRA:bst_setup.tra:@182,,,creature_name,MALE,,bst/cre/bsisagb1.cre,NAME1; NAME2,setup-bst.tp2:2063 SAY NAME1; setup-bst.tp2:2064 SAY NAME2,,,Барон Грумшртл,Барон Грумшртл
+BSISAGB2,13,,Baronial Guard,@183,TRA:bst_setup.tra:@183,,,creature_name,MALE,,bst/cre/bsisagb2.cre,NAME1; NAME2,setup-bst.tp2:2079 SAY NAME1; setup-bst.tp2:2080 SAY NAME2; setup-bst.tp2:2126 SAY NAME1; setup-bst.tp2:2127 SAY NAME2,,,Страж барона,Страж барона
+BSISAGB1,14,,Baron Frohxlto,@184,TRA:bst_setup.tra:@184,,,creature_name,MALE,,bst/cre/bsisagb1.cre,NAME1; NAME2,setup-bst.tp2:2111 SAY NAME1; setup-bst.tp2:2112 SAY NAME2,,,Барон Фрокслто,Барон Фрокслто
+BSISAGG1,15,,Sahuagin Royal Guard,@185,TRA:bst_setup.tra:@185,,,creature_name,MALE,,bst/cre/bsisagg1.cre,NAME1; NAME2,setup-bst.tp2:2018 SAY NAME1; setup-bst.tp2:2019 SAY NAME2,,,Сахуагин из королевской гвардии,Сахуагин из королевской гвардии
+Doomsayer,16,,Doomsayer Binky,@190,TRA:bst_setup.tra:@190,,,creature_name,MALE,,doomsa.cre,NAME1; NAME2,setup-bst.tp2:2265 SAY NAME1; setup-bst.tp2:2266 SAY NAME2,,,Глашатай судьбы Бинки,Глашатай судьбы Бинки
+BSIUMHLK,17,,Umber Hulk,@192,TRA:bst_setup.tra:@192,,,creature_name,MALE,,bst/cre/bsiumhlk.cre,NAME1; NAME2,setup-bst.tp2:2222 SAY NAME1; setup-bst.tp2:2223 SAY NAME2,,,Бурый увалень,Бурый увалень
+bsimalnt,18,,Malenti,@193,TRA:bst_setup.tra:@193,,,creature_name,MALE,,bst/cre/bsimaln2.cre; bst/cre/bsimalnt.cre,NAME1; NAME2,setup-bst.tp2:2229 SAY NAME1; setup-bst.tp2:2230 SAY NAME2; setup-bst.tp2:2238 SAY NAME1; setup-bst.tp2:2239 SAY NAME2,,,Маленти,Маленти
+BSICST02,19,,Fomthard,@198,TRA:bst_setup.tra:@198,,,creature_name,MALE,,bst/cre/bsicst02.cre,NAME1; NAME2,setup-bst.tp2:2346 SAY NAME1; setup-bst.tp2:2347 SAY NAME2,,,Фомтард,Фомтард
+BSICST04,20,,Hegomee,@200,TRA:bst_setup.tra:@200,,,creature_name,MALE,,bst/cre/bsicst04.cre,NAME1; NAME2,setup-bst.tp2:2361 SAY NAME1; setup-bst.tp2:2362 SAY NAME2,,,Хегоми,Хегоми
+None,21,,Pyromaniac,@212,TRA:bst_setup.tra:@212,,,creature_name,MALE,,beggba.cre,NAME1; NAME2,setup-bst.tp2:1810 SAY NAME1; setup-bst.tp2:1811 SAY NAME2,,,Пироман,Пироман
+bspris05,22,,Captain Dorsay,@213,TRA:bst_setup.tra:@213,,,creature_name,MALE,,bst/cre/bspris05.cre,NAME1; NAME2,setup-bst.tp2:1838 SAY NAME1; setup-bst.tp2:1839 SAY NAME2,,,Капитан Дорси,Капитан Дорси
+BSPRIS06,23,,Timothy Malastair,@214,TRA:bst_setup.tra:@214,,,creature_name,MALE,,bst/cre/bspris06.cre,NAME1; NAME2,setup-bst.tp2:1849 SAY NAME1; setup-bst.tp2:1850 SAY NAME2,,,Тимоти Маластер,Тимоти Маластер
+bssmgl06,24,,Edgar,@217,TRA:bst_setup.tra:@217,,,creature_name,MALE,,bst/cre/bssmgl06.cre,NAME1; NAME2,setup-bst.tp2:1633 SAY NAME1; setup-bst.tp2:1634 SAY NAME2,,,Эдгар,Эдгар
+None,25,,Sergeant Telmov,@219,TRA:bst_setup.tra:@219,,,creature_name,MALE,,amnis.cre,NAME1; NAME2,setup-bst.tp2:1686 SAY NAME1; setup-bst.tp2:1687 SAY NAME2,,,Сержант Телмов,Сержант Телмов
+None,26,,Crimmor Ambassador,@221,TRA:bst_setup.tra:@221,,,creature_name,MALE,,nobbax_c.cre,NAME1; NAME2,setup-bst.tp2:1716 SAY NAME1; setup-bst.tp2:1717 SAY NAME2,,,Посол Криммора,Посол Криммора
+BSSMGL18,27,,Smuggler Contact,@222,TRA:bst_setup.tra:@222,,,creature_name,MALE,,bst/cre/bssmgl18.cre,NAME1; NAME2,setup-bst.tp2:1725 SAY NAME1; setup-bst.tp2:1726 SAY NAME2,,,Связной контрабандистов,Связной контрабандистов
+BSSMGL21,28,,Bruce,@223,TRA:bst_setup.tra:@223,,,creature_name,MALE,,bst/cre/bssmgl21.cre,NAME1; NAME2,setup-bst.tp2:1751 SAY NAME1; setup-bst.tp2:1752 SAY NAME2,,,Брюс,Брюс

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSWNCHGL,bswinch1_1cfea963::BSWNCHGL:girl_SAY_0,,I'm waiting for the chain to be wound up again!,@2455,TRA:bst_setup.tra:@2455,,,D entry conditions: True ( ),dialogue,FEMALE,,"Я жду, когда цепь снова намотают!","Я жду, когда цепь снова намотают!"

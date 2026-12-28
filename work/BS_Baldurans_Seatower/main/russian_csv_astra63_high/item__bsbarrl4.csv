@@ -1,0 +1,16 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Barrel with Fire Elemental,@571,TRA:bst_setup.tra:@571,,,item_name,unknown,,bst/items/bsbarrl4.itm,NAME1; NAME2,setup-bst.tp2:894 SAY NAME1; setup-bst.tp2:895 SAY NAME2,,,Бочка с огненным элементалем,Бочка с огненным элементалем
+NARRATOR,2,,"You trapped the fire elemental from the kitchen's storeroom inside this barrel.
+The barrel feels slightly hot and you hear a low crackling like from a fire from time to time.",@572,TRA:bst_setup.tra:@572,,,item_description,unknown,,bst/items/bsbarrl4.itm,IDENTIFIED_DESC,setup-bst.tp2:896 SAY IDENTIFIED_DESC,,,"Тебе удалось заточить в этой бочке огненного элементаля из кухонной кладовой.
+Бочка горячевата на ощупь, и время от времени ты слышишь тихое потрескивание, как от костра.","Тебе удалось заточить в этой бочке огненного элементаля из кухонной кладовой.
+Бочка горячевата на ощупь, и время от времени ты слышишь тихое потрескивание, как от костра."
+NARRATOR,3,,"You trapped the fire elemental from the kitchen's storeroom inside this barrel.
+The barrel feels slightly hot and you hear a low crackling like from a fire from time to time.
+
+Weight: 20",@572,TRA:bst_setup_ee.tra:@572,,,item_description,unknown,,bst/items/bsbarrl4.itm,IDENTIFIED_DESC,setup-bst.tp2:896 SAY IDENTIFIED_DESC,,,"Тебе удалось заточить в этой бочке огненного элементаля из кухонной кладовой.
+Бочка горячевата на ощупь, и время от времени ты слышишь тихое потрескивание, как от костра.
+
+Вес: 20","Тебе удалось заточить в этой бочке огненного элементаля из кухонной кладовой.
+Бочка горячевата на ощупь, и время от времени ты слышишь тихое потрескивание, как от костра.
+
+Вес: 20"

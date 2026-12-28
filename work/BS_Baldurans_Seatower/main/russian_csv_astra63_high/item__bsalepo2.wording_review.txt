@@ -1,0 +1,54 @@
+TRA:bst_setup.tra:@573
+  English: <CHARNAME>'s Golden Dragon Ale
+  male Player1 (added quotation marks): Эль «Золотой дракон» (<CHARNAME>)
+  female Player1 (added quotation marks): Эль «Золотой дракон» (<CHARNAME>)
+TRA:bst_setup.tra:@574
+  English: A tankard of Golden Dragon Ale brewed by the cook in Balduran's Seatower. Getting it was a bit bothersome, but it was poured for you with best intentions in mind.
+
+STATISTICS:
+
+Dexterity:  -2 penalty
+Special:  Prevents fear
+Duration:  15 turns
+  male Player1 (added quotation marks): Кружка эля «Золотой дракон», сваренного поваром Морской Башни Балдурана. Чтобы раздобыть этот эль, пришлось немного похлопотать, но налили его тебе из самых добрых побуждений.
+
+ПАРАМЕТРЫ:
+
+Ловкость: штраф -2
+Особое: защита от страха
+Длительность: 15 ходов
+  female Player1 (added quotation marks): Кружка эля «Золотой дракон», сваренного поваром Морской Башни Балдурана. Чтобы раздобыть этот эль, пришлось немного похлопотать, но налили его тебе из самых добрых побуждений.
+
+ПАРАМЕТРЫ:
+
+Ловкость: штраф -2
+Особое: защита от страха
+Длительность: 15 ходов
+TRA:bst_setup_ee.tra:@574
+  English: A tankard of Golden Dragon Ale brewed by the cook in Balduran's Seatower. Getting it was a bit bothersome, but it was poured for you with best intentions in mind.
+
+STATISTICS:
+
+Special: Prevents fear
+Dexterity: -2
+Duration: 15 turns
+
+Weight: 1
+  male Player1 (added quotation marks): Кружка эля «Золотой дракон», сваренного поваром Морской Башни Балдурана. Чтобы раздобыть этот эль, пришлось немного похлопотать, но налили его тебе из самых добрых побуждений.
+
+ПАРАМЕТРЫ:
+
+Особое: защита от страха
+Ловкость: -2
+Длительность: 15 ходов
+
+Вес: 1
+  female Player1 (added quotation marks): Кружка эля «Золотой дракон», сваренного поваром Морской Башни Балдурана. Чтобы раздобыть этот эль, пришлось немного похлопотать, но налили его тебе из самых добрых побуждений.
+
+ПАРАМЕТРЫ:
+
+Особое: защита от страха
+Ловкость: -2
+Длительность: 15 ходов
+
+Вес: 1

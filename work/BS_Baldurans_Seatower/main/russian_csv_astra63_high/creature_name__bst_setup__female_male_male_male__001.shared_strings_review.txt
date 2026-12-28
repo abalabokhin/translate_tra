@@ -1,0 +1,4 @@
+TRA:bst_setup.tra:@202  speakers: BSICST06, BSICST07, BSICST08, BSICST09
+  English: Castaway
+  male Player1 (speakers: female, male, male, male): Жертва кораблекрушения
+  female Player1 (speakers: female, male, male, male): Жертва кораблекрушения

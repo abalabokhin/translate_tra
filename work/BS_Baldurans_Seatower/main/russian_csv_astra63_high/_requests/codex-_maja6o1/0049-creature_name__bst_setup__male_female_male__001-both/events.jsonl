@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bcde-ea89-7003-98e9-1ba95a3e2f0d"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ночная Маска\",\"female\":\"Ночная Маска\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15526,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":41,"reasoning_output_tokens":9}}

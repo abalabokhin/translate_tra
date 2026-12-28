@@ -1,0 +1,10 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Piece of Cheese,@634,TRA:bst_setup.tra:@634,,,item_name,unknown,,override/bsichees.itm,NAME1; NAME2,tpa/create_items.tpa:442 SAY NAME1; tpa/create_items.tpa:443 SAY NAME2,,,Кусок сыра,Кусок сыра
+NARRATOR,2,,This is a piece of cheese. It is a bit too ripe for your taste.,@635,TRA:bst_setup.tra:@635,,,item_description,unknown,,override/bsichees.itm,IDENTIFIED_DESC,tpa/create_items.tpa:450 SAY IDENTIFIED_DESC,,,"Это кусок сыра. На твой вкус, он слегка перезрел.","Это кусок сыра. На твой вкус, он слегка перезрел."
+NARRATOR,3,,"This is a piece of cheese. It is a bit too ripe for your taste.
+
+Weight: 1",@635,TRA:bst_setup_ee.tra:@635,,,item_description,unknown,,override/bsichees.itm,IDENTIFIED_DESC,tpa/create_items.tpa:450 SAY IDENTIFIED_DESC,,,"Это кусок сыра. На твой вкус, он слегка перезрел.
+
+Вес: 1","Это кусок сыра. На твой вкус, он слегка перезрел.
+
+Вес: 1"
