@@ -264,6 +264,13 @@ THAC0: +1
             with self.subTest(change=(before, after)), self.assertRaisesRegex(ValueError, 'statistics'):
                 validate_text(source, source.replace(before, after))
 
+    def test_handedness_digit_is_not_a_statistic(self):
+        source = 'A hammer.\n\nSTATISTICS:\n\nDamage: 1D4\nType:  1-handed\nWeight: 6'
+        for kind in ('одноручное', '1-ручное', 'для 1 руки'):
+            validate_text(source, f'Молот.\n\nПАРАМЕТРЫ:\n\nУрон: 1D4\nТип: {kind}\nВес: 6')
+        with self.assertRaisesRegex(ValueError, 'numbers'):
+            validate_text(source, 'Молот.\n\nПАРАМЕТРЫ:\n\nУрон: 1D4\nТип: одноручное\nВес: 5')
+
     def test_statistics_exception_keeps_narrative_and_token_checks(self):
         source = 'Story <CHARNAME>.\n\nSTATISTICS:\nWeight: 4'
         for target in ['Story <PLAYER1>.\n\nПАРАМЕТРЫ:\nВес: 4',

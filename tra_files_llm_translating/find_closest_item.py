@@ -81,6 +81,8 @@ def statistics_parts(text):
 def statistics_numbers(text):
     """A conservative inventory, allowing reordered requirements and decimal commas."""
     text = text.replace('−', '-').replace('–', '-').replace('—', '-')
+    # "1-handed" is a word: the natural Russian is «одноручное», without a digit.
+    text = re.sub(r'(?<!\w)[12](?:-handed|[- ]руч\w+| рук[иу]?)(?!\w)', ' ', text, flags=re.I)
     dice = re.compile(r'(?<!\w)\d+\s*[dDдДкК]\s*\d+(?:\s*[+-]\s*\d+)?')
     expressions = [re.sub(r'\s+', '', value).lower().replace('д', 'd').replace('к', 'd')
                    for value in dice.findall(text)]
