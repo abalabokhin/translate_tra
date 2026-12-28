@@ -738,6 +738,18 @@ The installed Codex CLI must already be logged in. `--backend ollama` selects th
 local alternative; its `--url`, `--num-ctx` and `--think` options apply only there.
 Both backends generate JSON text and Python writes CSV metadata/escaping.
 
+Terms that are right for one mod only go into its own file, `$work_dir/mod_dict.csv`, passed with
+`--mod-dictionary`. It has the `dict.csv` format and is used together with `--dictionary`:
+
+- Its rows replace all shared rows with the same English (upper and lower case do not matter).
+- An empty Russian field ignores the shared term, for example `Er,,Ordinary word here`.
+- Several rows for one English word give Astra a choice; describe each in the context column.
+
+Put there typos that only this mod has (a typo found in two or more independent mods or games goes to `dict.csv`), ordinary words that need one wording in this mod ("level" of a dungeon) and
+corrections of false matches. Names of people, places, gods and creatures stay in `dict.csv`, because other mods can
+use them. Typos found in earlier mods and in the games were moved to `work/<mod or game>/mod_dict.csv` on 2026-12-28;
+pass that file when you translate the text again. Example: [Seatower](../work/BS_Baldurans_Seatower/main/mod_dict.csv).
+
 The separate [mechanics glossary](mechanics_dict.csv) uses the same CSV format
 as `dict.csv` with English, Russian, and an optional context column. It matches
 whole terms case-insensitively and gives longer phrases priority. For items,

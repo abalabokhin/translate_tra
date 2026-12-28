@@ -72,7 +72,7 @@ Ahmadora,Амадора,,iwd2_rus
 Ahmaz,Ахмаз,,BG2EE-russian
 Ahmson,Амсон,,BG2EE-russian
 Ahsdale,Асдейл,,BG2EE-russian
-Ahtkatla,Аткатла,,BG2EE-russian
+Ahtkatla,Аткатла,Source typo for Athkatla,BG2EE-russian
 Aiel,Айел,,BG2EE-russian
 Aihonen,Айонен,,iwd2_rus
 Ainordec,Айнордек,,BG1RUS-EET
@@ -167,7 +167,6 @@ Alurlyath,Алурлиат,,BG1RUS-EET
 Alustriel,Алустриэль,,BG2EE-russian
 Alutho,Алуто,,BG2EE-russian
 Aluve,алувэ,,sod_rus
-Alvahendar,Алванхендар,,iwd2_rus
 Alvanhendar,Алванхендар,,BG1RUS-EET
 Alvanna,Альванна,,BG2EE-russian
 Alveus,Алвеус,,BG1RUS-EET
@@ -211,7 +210,6 @@ Anatha,Аната,,iwd2_rus
 Anauroch,Анаурох,,BG1RUS-EET
 Ancan,Анкан,,BG2EE-russian
 Anchev,Анчев,,BG1RUS-EET
-Anchevsh,Анчев,,BG1RUS-EET
 Anchorome,Анхором,,BG1RUS-EET
 Andante,Анданте,,BG2EE-russian
 Andar,Андар,,BG1RUS-EET
@@ -249,7 +247,6 @@ Antolle,Антоллэ,Elvish language,Kivan_and_Deheriana
 Aocha,Аоча,,iwd2_rus
 Aoln,Аолн,,BG1RUS-EET
 Apati,Апати,,iwd2_rus
-Apheus,Альфеус,,IWDEE-russian
 Aphril,Эфрил,,BG2EE-russian
 Aphrunn,Афранн,,BG2EE-russian
 Applebane,Погибель яблок,,iwd2_rus
@@ -265,7 +262,6 @@ Arabelle,Арабелль,,BG1RUS-EET
 Arach-Tinilith,Арах-Тинилит,,SandrahToT
 Arakon,Аракон,,iwd2_rus
 Araleth,Аралет,,Kivan_and_Deheriana
-Aramande,Амаранд,,BG1NPC
 Aramis,Арамис,,NWNForBG
 Aramite,Арамит,,iwd2_rus
 Aran,Аран,,BG2EE-russian
@@ -305,7 +301,6 @@ Argents,Аргенты,,sod_rus
 Arghain,Аргайн,,BG1RUS-EET
 Argonsan,Аргонсан,,SandrahRtF
 Argrim,Аргрим,,BG2EE-russian
-Arhsstaff,Аркстафф,Misspelling of Arkhstaff in a drunk character’s speech; same surname and translation as Arkhstaff,BG1RUS-EET
 Aribeth,Арибет,,NWNForBG
 Ariena,Ариена,,SandrahEET
 Arilistan,Арилистан,,SandrahEET
@@ -313,7 +308,7 @@ Ariziel,Аризиэль,,BG2EE-russian
 Arkamadis,Аркамадис,,iwd2_rus
 Arkanis,Арканис,,BG1RUS-EET
 Arkhenneld,Аркеннельд,,SandrahEET
-Arkhstaff,Аркстафф,Surname of Krammach Arkhstaff; declines (дом Краммача Аркстаффа); also misspelled as Arhsstaff,BG1RUS-EET
+Arkhstaff,Аркстафф,Surname of Krammach Arkhstaff; declines (дом Краммача Аркстаффа),BG1RUS-EET
 Arkion,Аркион,,BG1RUS-EET
 Arklem,Арклем,,NWNForBG
 Arktash,Аркташ,,sod_rus
@@ -407,7 +402,6 @@ Avia,Авия,,iwd2_rus
 Avista,Ависта,,NWNForBG
 Avrum,Аврум,,BG2EE-russian
 Axehand,Эксхенд,,BG1RUS-EET
-Azala,Алаза,"Innkeeper's daughter, name label and dialogue use different spellings for the same girl",BS_Baldurans_Seatower
 Azallah,Азалла,,NWNForBG
 Azamantes,Азамантис,,BG2EE-russian
 Azar,Азар,,BG1NPC
@@ -442,7 +436,6 @@ Baern,Баерн,,IWDEE-russian
 Baervan,Баэрван,,BG2EE-russian
 Bahamut,Бахамут,,BG1RUS-EET
 Baldemar,Бальдемар,,iwd2_rus
-Balduan,Балдуран,Source typo for Balduran in the line about his boots,BS_Baldurans_Seatower
 Balduin,Балдуин,Writer of love letters to Ivonne,BS_Baldurans_Seatower
 Baldur,Балдур,,BG1RUS-EET
 Baldur's Gate,Врата Балдура,,BG1RUS-EET
@@ -536,7 +529,6 @@ Belhifet,Белхифет,,sod_rus
 Belial,Белиал,,NWNForBG
 Belib,Белиб,,iwd2_rus
 Beljuril,Белджурил,,BG1RUS-EET
-Bellowglym,Беллоуглин,,sod_rus
 Bellowglyn,Беллоуглин,,BG1RUS-EET
 Bellowgulp,Пылеглот,,BG1RUS-EET
 Belm,Бельм,,BG2EE-russian
@@ -974,7 +966,6 @@ Connoly,Конноли,,BG1RUS-EET
 Conster,Констер,,BG2EE-russian
 Conyberry,Кониберри,,NWNForBG
 Cookie,Повариха,"Female cook, used as a nickname",BS_Baldurans_Seatower
-Cooky,Круки,,Kivan_and_Deheriana
 Copernio,Копернио,,SandrahEET
 Copper Coronet,Медная корона,Inn in Athkatla,BG2EE-russian
 Copperpot,Копперпот,,BG2EE-russian
@@ -1114,7 +1105,6 @@ Darbin,Дарбин,,BG2EE-russian
 Darcin,Дарсин,,BG2EE-russian
 Dareeli,Дарили,,sod_rus
 Darehold,Дэрхольд,,BG2EE-russian
-Dareth,Дерет,,iwd2_rus
 Dargab,Даргаб,,iwd2_rus
 Dargon,Даргон,,sod_rus
 Darig,Дариг,,iwd2_rus
@@ -1218,10 +1208,8 @@ Denaini,Денаини,,iwd2_rus
 Denak,Денак,,BG1RUS-EET
 Denal,Денал,,BG2EE-russian
 Dendjelion,Денджелион,Male halfling blackguard and companion of the protagonist,Dendjelion
-Dendjelon,Денджелион,"Misspelling of Dendjelion, the male halfling companion",Dendjelion
 Deneir,Денейр,,BG1RUS-EET
 Deneld,Денелд,,sod_rus
-Denjelion,Денджелион,"Misspelling of Dendjelion, the male halfling companion",Dendjelion
 Denkod,Денкод,,BG1RUS-EET
 Dennaton,Деннатон,,BG2EE-russian
 Denthelm,Мятый Шлем,,iwd2_rus
@@ -1333,15 +1321,12 @@ Dradunce,Драданса,,BG2EE-russian
 Draedel,Дредел,,SandrahEET
 Drafeel,Драфил,,BG2EE-russian
 Draglon,Драглон,,SandrahEET
-Dragolich,драколич,,SandrahEET
 Dragomir,Драгомир,,BG2EE-russian
 Dragon Tower,Башня Дракона,One of the towers of the fortress,BS_Baldurans_Seatower
-DragonTower,Башня Дракона,"Map label, joined spelling of Dragon Tower",BS_Baldurans_Seatower
 Dragonbane,Драконобойка,Sling: Arla’s Dragonbane; do not confuse with the separate weapon Dragon’s Bane = Драконья погибель in BG2EE,BG1RUS-EET
 Dragonclaw,Драконий Коготь,,iwd2_rus
 Dragonkin,Драконорожденный,,iwd2_rus
 Dragonmere,Драгонмир,,BG1NPC
-Dragonsmere,Драгонмир,"Source typo for Dragonmere, a lake in Cormyr",BG1NPC
 Dragonspear,Драконье Копьё,,sod_rus
 Dragonwall,Драконья Стена,Giant magical wall on the border of the Quoya Desert and Shou Lung,Orra
 Dragu,Драгу,,iwd2_rus
@@ -1365,7 +1350,6 @@ Dregin,Дрегин,,NWNForBG
 Dreisbach,Дрейсбах,,iwd2_rus
 Drelik,Дрелик,,BG1RUS-EET
 Drenaur,Дренаур,,BG2EE-russian
-Drended,Дренден,,iwd2_rus
 Drenden,Дренден,,BG2EE-russian
 Dreon,Дреон,,sod_rus
 Dreppin,Дреппин,,BG1RUS-EET
@@ -1551,7 +1535,7 @@ Enneth,Эннет,,BG2EE-russian
 Enoreth,Энорет,,iwd2_rus
 Ensler,Энслер,,sod_rus
 Entar,Энтар,,BG1RUS-EET
-Enteri,Энтрери,,SandrahEET
+Enteri,Энтрери,Source typo for Entreri,SandrahEET
 Entillis,Энтиллис,,BG1RUS-EET
 Entrailspiller,Энтрейлшпиллер,,NWNForBG
 Entreri,Энтрери,,BG2EE-russian
@@ -1882,7 +1866,6 @@ Gatchounkemin,Гатчункемин,,BG2EE-russian
 Gatewarden,Смотритель Врат,,BG1RUS-EET
 Gateway to the West,Врата на Запад,Epithet of the city of Westgate,Dendjelion
 Gath,Гат,,sod_rus
-Gathlenk,Гатленк,,SandrahRtF
 Gauth,гаут,,sod_rus
 Gavid,Гавид,,BG2EE-russian
 Gax,Гакс,,NWNForBG
@@ -1941,7 +1924,7 @@ Ghastkill,Гасткилл,,BG1RUS-EET
 Ghatlenk,Гатленк,,SandrahEET
 Ghaun,Гаун,,iwd2_rus
 Ghaunadaur,Гонадор,,BG2EE-russian
-Ghaundaur,Гонадор,,Kivan_and_Deheriana
+Ghaundaur,Гонадор,Source typo for Ghaunadaur,Kivan_and_Deheriana
 Ghel,Гел,,sod_rus
 Gheldehar,Гелдехар,,BG1RUS-EET
 Ghell,Гелл,,BG2EE-russian
@@ -2081,7 +2064,6 @@ Grenthal,Грентал,,BG1RUS-EET
 Greshal,Грешал,,BG2EE-russian
 Gretek,Гретек,,BG1RUS-EET
 Greycart,Грейкарт,,BG1RUS-EET
-Greycloack,Серый Плащ,,BG1NPC
 Greycloak,Серый Плащ,,BG1RUS-EET
 Greymantle,Серая Мантия,,BG1NPC
 Greywolf,Грейвульф,,BG1RUS-EET
@@ -2165,7 +2147,6 @@ Halasan,Халасан,,sod_rus
 Halaster,Халастер,,iwd2_rus
 Halatathlaer,Халатафлаер,,sod_rus
 Halath,Халат,,sod_rus
-Halbazzar,Халбаззер,"Source typo for Halbazzer Drin, the wizard at Sorcerous Sundries",BG1RUS-EET
 Halbazzer,Халбаззер,,BG1RUS-EET
 Haldamir,Халдамир,,SandrahEET
 Haldi,Халди,,BG2EE-russian
@@ -2403,7 +2384,7 @@ Illium,Иллиум,,iwd2_rus
 Illon,Иллон,,BG2EE-russian
 Illuryssallya,Иллуриссалия,,BG2EE-russian
 Illusk,Иллуск,,NWNForBG
-Illythiiri,илитиири,,Kivan_and_Deheriana
+Illythiiri,илитиири,Source typo for Ilythiiri,Kivan_and_Deheriana
 Ilmadia,Ильмадия,,iwd2_rus
 Ilmatari,ильматари,,iwd2_rus
 Ilmater,Ильматер,,BG1RUS-EET
@@ -2593,7 +2574,6 @@ Jhaeri,Джери,,BG2EE-russian
 Jhan,Ян,,sod_rus
 Jhareg,Джарег,,NWNForBG
 Jhasso,Джассо,,BG1RUS-EET
-Jhereg,Джарег,,NWNForBG
 Jhonen,Джонен,,iwd2_rus
 Jhor,Джор,,BG2EE-russian
 Jhovan,Джован,,BG2EE-russian
@@ -2799,7 +2779,6 @@ Khollynnus,Коллинус,,BG2EE-russian
 Kholsa,Хольза,,iwd2_rus
 Khosann,Кхосанн,,BG1RUS-EET
 Khree,Кхри,,iwd2_rus
-Khurt,Курт,,NWNForBG
 Kibby,Кибби,,Kivan_and_Deheriana
 Kich,Кич,,BG2EE-russian
 Kickshaw,Пустячок,,iwd2_rus
@@ -2810,7 +2789,6 @@ Kif,Киф,,BG1RUS-EET
 Killen,Киллен,,BG2EE-russian
 Killis,Киллис,,BG2EE-russian
 Kilm,килм,Race,NWNForBG
-Kilrag,Крилаг,,iwd2_rus
 Kimble,Кимбл,,sod_rus
 Kimmuriel,Киммуриэль,,SandrahEET
 Kimono of the Ten Dozen Crinifers,Кимоно десяти дюжин турако,Magic kimono sewn by Orra; Crinifer is a genus of turaco birds,Orra
@@ -2902,7 +2880,6 @@ Kryll,Крилл,,BG1RUS-EET
 Kryn,Крин,,sod_rus
 Kryptgarden,Криптгарден,,BG1NPC
 Krystin,Кристин,,BG1RUS-EET
-Kua Toan,куо-тоа,"Source variant of kuo-toa, a fishlike humanoid",BG1NPC
 Kul'gobussen,кул'гобуссен,Drow language,BG2EE-russian
 Kuldahar,Кулдахар,,BG2EE-russian
 Kuleera,Кулира,,SandrahEET
@@ -3120,7 +3097,6 @@ Luremaster,Повелитель Соблазнов,,iwd2_rus
 Lurkwood,Лурквуд,,BG2EE-russian
 Lurraxol,Люрраксол,,BG2EE-russian
 Lurraxols,Люрраксолы,,BG2EE-russian
-Lushelyn,Лусселин,,BG1RUS-EET
 Luskan,Лускан,,BG1RUS-EET
 Luskanite,лусканец,,iwd2_rus
 Lusselyn,Лусселин,,BG1RUS-EET
@@ -3136,7 +3112,6 @@ Lyricus,Лирикуса,,NWNForBG
 Lysan,Лисан,,iwd2_rus
 Lysara,Лисара,,iwd2_rus
 Ma'fel'no'sei'kedeh'naar,Ма'фел'но'сей'кедех'наар,,NWNForBG
-Ma'fel'no'sey'kedeh'naar,Ма'фел'но'сей'кедех'наар,,NWNForBG
 Maadrazel,Маадразель,,BG2EE-russian
 Macarthy,Макарти,,iwd2_rus
 Madadh,Мадад,,SandrahEET
@@ -3245,7 +3220,6 @@ Maugrim,Маугрим,,NWNForBG
 Mauletar,Молетар,,BG1RUS-EET
 Maunu,Мауну,,BG2EE-russian
 Maurezhi,Мауреджи,,BG2EE-russian
-Mauseleum,Мавзолей,Source typo for Mausoleum in a map label,BS_Baldurans_Seatower
 Maxiel,Максиэль,,iwd2_rus
 Mayzom,Майзом,,iwd2_rus
 Mazewalker,Блуждающая в Лабиринте,,BG2EE-russian
@@ -3464,7 +3438,7 @@ Myrvek,Мирвек,,iwd2_rus
 Mys,Мис,,SandrahEET
 Myson,Майсон,,iwd2_rus
 Mystra,Мистра,,BG1RUS-EET
-Mystril,Мистрил,,SandrahEET
+Mystril,Мистрил,Source typo for Mystryl,SandrahEET
 Mystryl,Мистрил,,BG1NPC
 Mythal,мифал,,iwd2_rus
 Mythril Shield,мифриловый щит,,SandrahEET
@@ -3591,7 +3565,6 @@ Nightmaster,Ночных Дел Мастер,,BG2EE-russian
 Nightshades,Ночные Тени,"False name for the Night Masks in a smuggler’s wordplay, preserve the distinction",BS_Baldurans_Seatower
 Nightsinger,Ночная Певица,,BG1RUS-EET
 Nightstep,Ночка,,iwd2_rus
-Nigtal,Найтал,,BG1NPC
 Niklos,Никлос,,BG1RUS-EET
 Nila,Нила,,BG1RUS-EET
 Nildjek,Нилджек,,SandrahRtF
@@ -4496,7 +4469,6 @@ Spendelard,Спенделард,,iwd2_rus
 Spensse,Спенс,,sod_rus
 Sphene,Сфен,,BG1RUS-EET
 Spider Queen,Паучья Королева,Established epithet for Lolth.,BG2EE-russian
-Spiderqueen,Паучья Королева,,SandrahEET
 Spine of the World,Хребет Мира,Mountain range in the far north,BG1RUS-EET
 Spinesheath,Ножны-в-спине,,iwd2_rus
 Spiritcaller,Герольд мёртвых,,iwd2_rus
@@ -4634,7 +4606,6 @@ Sylerim,Силерим,,SandrahEET
 Sylla'cerra,Силла'серра,,SandrahEET
 Sylvar,Сильвар,,BG1NPC
 Symbol of Bhaal,Символ Баала,Holy symbol of Bhaal; use lowercase in descriptive references,BG2EE-russian
-Symiaz,Симьяз,,SandrahEET
 Symm,Симм,,BG2EE-russian
 Syndar,Синдар,,IWDEE-russian
 Sythillis,Ситсилл,,BG2EE-russian
@@ -4660,7 +4631,6 @@ Taield,Тайелд,,sod_rus
 Taig,Тайг,,sod_rus
 Tailas,Тайлас,,BG1RUS-EET
 Takasi,Такаси,,NWNForBG
-Takhovas,Йаховас,Source typo for Iakhovas in the line about the sacred tooth,BS_Baldurans_Seatower
 Takiyah,Такийя,,BG1RUS-EET
 Takkok,Таккок,,BG1RUS-EET
 Takos,Такос,,sod_rus
@@ -5255,7 +5225,7 @@ Wa,Ва,"Island country in Kara-Tur, neighbour of Kozakura; indeclinable; may be
 Wael,ваэл,Drow language,iwd2_rus
 Waela,ваэла,Drow language,BG2EE-russian
 Waizahb,Вайзаб,,sod_rus
-Wakishashi,Вакизаши,,iwd2_rus
+Wakishashi,Вакизаши,Source typo for Wakizashi,iwd2_rus
 Wakizashi,вакизаши,,BG1RUS-EET
 Wallag,Валлаг,,BG2EE-russian
 Wallen,Валлен,,BG1RUS-EET
@@ -5272,7 +5242,6 @@ Watashi wa totemo nodo ga kawaite imasu,Ваташи ва тотэмо нодо 
 Watat,Ватат,,BG1RUS-EET
 Watchknight,Рыцарь-дозорный,,BG2EE-russian
 Water Queen,Королева Вод,Title of Umberlee,BG1RUS-EET
-WaterQueen,Королева Вод,,iwd2_rus
 Waterdeep,Вотердип,,BG1RUS-EET
 Waterdhavian,вотердипский,,BG1RUS-EET
 Waterdhavians,вотердипцы,,sod_rus
@@ -5302,7 +5271,7 @@ Wererat,крыса-оборотень,,sod_rus
 Wern'nt,Верн'нт,,BG2EE-russian
 Wessalen,Вессален,,BG2EE-russian
 Wessel,Вессел,,sod_rus
-Wesselan,Вессален,,BG1NPC
+Wesselan,Вессален,Source typo for Wessalen,BG1NPC
 Westchar,Вестшар,,SandrahEET
 Westgate,Западные Врата,Port city on the Sea of Fallen Stars,BG1RUS-EET
 Westhavian,житель Западных Врат,Resident of Westgate; use the city name where the source accidentally uses the demonym as a place,Dendjelion
@@ -5487,7 +5456,7 @@ Zelma,Зелма,,sod_rus
 Zelnick,Зелник,,BG1RUS-EET
 Zemblan,зембланский,,BG2EE-russian
 Zemeria,Земерия,,NWNForBG
-Zenthil,Зентил,,BG1NPC
+Zenthil,Зентил,Source typo for Zhentil,BG1NPC
 Zeph'ulp-Maress,Зеф'ульп-Маресс,,iwd2_rus
 Zephalim,Зефалим,,IWDEE-russian
 Zephir,Зефир,,BG2EE-russian

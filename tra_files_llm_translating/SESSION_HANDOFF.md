@@ -52,15 +52,16 @@ the matching glossary with each export.
   Done: 879 CSVs in `extracted_csv` with 5,613 entries, `actors.csv` (217 of 218 speakers), and a glossary of 185
   terms. The user wants everything translated from scratch; CblblP decides what to do with the result.
   Next steps:
-  1. Done: all terms are approved and committed in `dict.csv`. Correct terms there, then run
-     `main/build_glossary.py` to update the dictionary for the translation.
-     [sent to CblblP](reviews/BS_Baldurans_Seatower/cblblp_against_bg1.csv). Also ask about his two spellings of
+  1. Done: all terms are approved and committed in `dict.csv`. Correct names there. Typos of the source, "level" and
+     false matches ("Er", "Familiar", "Wa") are in `main/mod_dict.csv`. From window 6 these two files replace
+     `reviewed_dictionary_final.csv` and `build_glossary.py`, which are no longer needed.
+     Conflicts with CblblP's wording: [list sent to CblblP](reviews/BS_Baldurans_Seatower/cblblp_against_bg1.csv). Also ask about his two spellings of
      Iakhovas (Йаховас, Иаховас) and Telmov (Тэлмо, Телмов).
-  2. In progress since 2026-12-27: three windows gave 423 of 879 CSVs (35% of the text). A window gives about
-     15% of the text and uses about 16% of the weekly limit; roughly 5 more windows. The user agrees to each window separately. Command: translate
-     `main/extracted_csv` with `--actors main/actors.csv --dictionary main/reviewed_dictionary_final.csv
-     --target main/russian_csv_astra63_high --resume`. That dictionary is `dict.csv` plus the terms, without "Er",
-     "Familiar" and "Wa", which match ordinary words here.
+  2. In progress since 2026-12-27: four windows gave 512 of 879 CSVs (60% of the text). A window gives
+     15-25% of the text and uses about 15% of the weekly limit; 2 or 3 more windows. The user agrees to each window separately. Command: translate
+     `main/extracted_csv` with `--actors main/actors.csv --mod-dictionary main/mod_dict.csv
+     --target main/russian_csv_astra63_high --resume`.
+     After window 5: correct "level" by hand in the finished files (see the final review list).
      `extracted_csv` was regenerated after window 2 without the leading `[comments]` and with the reviewed genders, and
      the comments were removed from the finished translations. To extract again: `main/bst` with `main/bst/language/english`,
      `--tp2-file main/bst/setup-bst.tp2 --source-language english --actors-file main/actors.csv`,

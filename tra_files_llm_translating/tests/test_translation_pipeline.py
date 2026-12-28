@@ -612,6 +612,19 @@ Aerie,Аэри
         self.assertIn('"Cowled Wizard"', translator._build_dictionary_context('The Cowled Wizards came.'))
         self.assertEqual(translator._build_dictionary_context('Cowled Wizardry'), '')
 
+    def test_mod_dictionary_replaces_and_ignores_shared_terms(self):
+        self.dictionary.write_text('Er,эр,Elvish\nBane,Бейн\nRob,Роб\nRob,Робби\n', encoding='utf-8')
+        mod = self.root / 'mod_dict.csv'
+        mod.write_text('er,,Ordinary word here\nRob,Роберт\nlevel,ярус,Of the ruins\nlevel,этаж,Of a house\n',
+                       encoding='utf-8')
+        translator = self.translator(test_mode=True, mod_dict_file=str(mod))
+        self.assertEqual(translator.dictionary, {
+            'Bane': [('Бейн', '')], 'Rob': [('Роберт', '')], 'level': [('ярус', 'Of the ruins'), ('этаж', 'Of a house')]})
+        self.assertEqual(translator._build_dictionary_context('Er, boss?'), '')
+        self.assertIn('"ярус" (Of the ruins) or "этаж"', translator._build_dictionary_context('The lower levels'))
+        with self.assertRaisesRegex(ValueError, 'Mod glossary does not exist'):
+            self.translator(test_mode=True, mod_dict_file=str(self.root / 'missing.csv'))
+
     def test_glossary_plural_forms(self):
         self.dictionary.write_text('Rob,Роб\nfairy,фея\ndwarf,дварф\nwatchman,стражник\nhuman,человек\n',
                                    encoding='utf-8')

@@ -174,7 +174,7 @@ class DialogTranslator:
                  item_templates: bool = True, item_reference_english=None,
                  item_reference_russian=None, resume: bool = False, *,
                  spell_templates: bool = True, spell_reference_english=None,
-                 spell_reference_russian=None, mechanics_dict_file=None):
+                 spell_reference_russian=None, mechanics_dict_file=None, mod_dict_file=None):
         if backend not in ('ollama', 'codex'):
             raise ValueError('Backend must be ollama or codex')
         self.backend = backend
@@ -212,6 +212,8 @@ class DialogTranslator:
         self.actor_names = {}
         self.actors = self._load_actors()
         self.dictionary = self._load_dictionary(self.dict_file)
+        if mod_dict_file:
+            self._apply_mod_dictionary(Path(mod_dict_file))
         self.mechanics_dict_file = (Path(mechanics_dict_file) if mechanics_dict_file is not None
                                     else DEFAULT_MECHANICS_DICTIONARY)
         self.mechanics_dictionary = self._load_dictionary(self.mechanics_dict_file, mechanics=True)
@@ -333,6 +335,16 @@ class DialogTranslator:
                                            (row['Russian_Male'], row['Russian_Female'], path.name,
                                             (row['Dialogue_Text'], female_source(row, row['Dialogue_Text']))))
         return established
+
+    def _apply_mod_dictionary(self, path: Path) -> None:
+        """Terms of one mod. They replace the shared rows with the same English; empty Russian ignores the term."""
+        if not path.is_file():
+            raise ValueError(f"Mod glossary does not exist: {path}")
+        with path.open('r', encoding='utf-8-sig', newline='') as handle:
+            own = {row[0].strip().casefold() for row in csv.reader(handle) if row and row[0].strip()}
+        self.dictionary = {english: translations for english, translations in self.dictionary.items()
+                           if english.casefold() not in own}
+        self.dictionary.update(self._load_dictionary(path))
 
     def _build_actor_info(self, actors_in_dialog: List[str]) -> str:
         """Who speaks: gender, name and the dictionary rows about that character."""
@@ -1098,6 +1110,8 @@ def main(argv=None):
                         help='Skip source CSVs with an existing same-name CSV in the target folder')
     parser.add_argument('--actors', help='Actor descriptions; default: actors.csv beside the script')
     parser.add_argument('--dictionary', help='Glossary; default: dict.csv beside the script')
+    parser.add_argument('--mod-dictionary', help='Terms of this mod only, in the dict.csv format. They replace the '
+                        'rows of --dictionary with the same English; an empty Russian field ignores the term')
     parser.add_argument('--mechanics-dictionary', type=Path, default=DEFAULT_MECHANICS_DICTIONARY,
                         help='Scoped spell and item statistics glossary; default: mechanics_dict.csv beside the script')
     parser.add_argument('--item-templates', action=argparse.BooleanOptionalAction, default=True,
@@ -1121,7 +1135,8 @@ def main(argv=None):
             item_templates=args.item_templates, item_reference_english=args.item_reference_english,
             item_reference_russian=args.item_reference_russian, resume=args.resume,
             spell_templates=args.spell_templates, spell_reference_english=args.spell_reference_english,
-            spell_reference_russian=args.spell_reference_russian, mechanics_dict_file=args.mechanics_dictionary)
+            spell_reference_russian=args.spell_reference_russian, mechanics_dict_file=args.mechanics_dictionary,
+            mod_dict_file=args.mod_dictionary)
         return 0 if translator.translate_all_dialogs() else 1
     except KeyboardInterrupt:
         print('Interrupted; no automatic retry.', file=sys.stderr)
