@@ -14,8 +14,3 @@ the later files too. "Second floor" of the tower or the inn is correctly «эт�
 | этаж | `z_old_temple_island_sidequests.tra` @359 ("on this floor") |
 
 Mollager's dialogue (`BSITRNPR_dialogue_253.csv`) mixes «ярус» (@190) with «уровень» (@208, @215, @218).
-
-## "Lacedon": «лацедон», not «ласедон»
-
-BG2EE and `dict.csv` have «лацедон». Correct «ласедон» in: `bst_setup.tra` @3618;
-`z_old_temple_island_sidequests.tra` @184, @334, @335, @347, @356, @359, @384, @388.
