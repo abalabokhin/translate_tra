@@ -1,37 +1,62 @@
 # SoD 2.7 merge review: progress
 
-Updated 2026-12-27. Replace outdated text here, do not append a log.
+Updated 2026-12-28. Replace outdated text here, do not append a log.
 
 **File being corrected:** `/home/paladin/source/sod_rus/sodrus/tra/sod-russian.tra` (English beside it).
 Fixes are applied to the working copy only; the user commits.
 
 ## Where we are
 
-| | Strings |
-|---|---|
-| Changed by the merge (`55a674c`) after @34935 | 1473 |
-| Reviewed with the user | 68 |
-| Left | 1405 (982 in dialogs, 423 in no D file) |
-| of them @35068-@35331: already read, drafts below | 53 |
-| of them after @35331: not read yet | 1352 |
+All 1405 strings that were left (`left.txt`) are reviewed. On 2026-12-27 the user asked to stop the one-by-one
+approval: Claude fixes everything, the user checks `git diff` in `sod_rus` and asks questions.
+About 4700 entries are changed since `3ae77c8`: merge strings plus lines of the same dialogs.
+A second pass (2026-12-27) read the 12,294 lines of the 158 reviewed dialogs that were still unchanged and fixed only
+clear errors (wrong meaning, gender, typos, ты/вы, oaths): 1553 entries. Lines outside these dialogs were not read.
 
-191 strings are edited so far, counting unchanged neighbours in the same dialogs.
-Full list of what is left, by dialog: `left.txt`.
+**Next:** the user reads the review from **@36000** on and asks about single ids. The review up to 2026-12-27 is committed in `sod_rus`
+as `26ef9dd`; to see it: `git diff --word-diff=color -U0 3ae77c8 -- sodrus/tra/sod-russian.tra`. Later fixes are uncommitted: the user
+commits them, Claude does not. `sodrus/tra/_` in `sod_rus` is the user's own saved diff: leave it.
 
-**Next: item 96, @57353 (25853), @57355, @57356**, Corwin and player at the Iron Throne building, BDSCHAEL states 101-102. Shown to the user on 2026-12-27 but not answered yet: show again, not applied. Then @57358-@57366 (states 104-106). Items 1-95 are closed.
+How a question goes: the user names an id (sometimes only its last digits). Show the lines around it in dialog order with
+the speaker, say what the English means, then a better wording. A complaint or the user's own wording: apply it at once.
+A bare question: propose and ask. After a change look for the same English text elsewhere (`@35858` = `@35866`) and at the
+neighbours. Say so when a string is used in no dialog. Answer in the language of the user's message.
 
-Then: the rest of BDSCHAEL (Corwin) after state 106, the other Corwin drafts, Skie, Entar, Imoen, then `left.txt` from @35332.
+**Settled wording**
+
+- Decided by the user (2026-12-27) and applied:
+  - Quest "The Cabal": «Клика тёмных магов».
+  - Shield "The Suncatcher": «Ловец солнца».
+  - "Sharran": «шарранин», feminine «шарранка», plural «шарране», lower case; «шарранцы» only as a contemptuous form
+    (Si1ver's answer, 2026-12-28; also in dict.csv). SoD has only @47195 and @59105, both «шарранка».
+  - Months: the BG2EE forms are the canon for all games and mods: «Чез», «Альтуриак» (user, 2026-12-28; also in dict.csv).
+    SoD has no month names.
+  - "Wight": «пожиратель», as in BG2EE and IWDEE (also in dict.csv); Imbued Wight «Кровавый пожиратель», Cold Wight «Холодный пожиратель».
+  - "Bloom-Sac": «споровый мешок» in the item, dialogs and journal.
+  - "Vigilant": «вигилант» stays for now.
+  - @35841 (Caelar) deliberately ends with the text of @35842, which the game never shows: the player's replies
+    @35844-@35846 answer it. The voice file does not contain it (user, 2026-12-27).
+  - Quest "The Uncommon Cold": mold is «плесень», «заплесневелая кора», not «мох».
+  - ты is the standard between the player and NPCs; вы only for dukes, kings and other important persons. General
+    Stonehand and Alyth Elendara (who says ты in BG1EE too): ты.
+    All SoD dialogs were checked (about 270 lines moved to ты). «вы» to one person stays on purpose for: the player to the dukes,
+    to the nobles (Delend, Araya, Therton, Dushvik) and to Lieutenant Kharm and Captain Dreon (disguise, «сэр»); palace
+    servants to the player (BDPOOL02, BDSERV, BDFKSER1); mock politeness: «Ваше Высочество» (@39579, @70083),
+    «сэр» to Bence (@35907), Wilch's sigh «Как вам угодно, милорд» (@36006).
+    «ты, сэр» sounds wrong to the user: a line with «сэр», «мэм» or «господин» keeps вы, and so do passers-by, soldiers and
+    traders who say «милорд» in one or two lines (38 lines went back to вы, Byzon's first questions and all of Kazzrem's among them). A character who
+    otherwise says ты keeps ты with «милорд» (Alyth, Pritchard, Waizahb). The tag <PRO_SIRMAAM> is «мой друг», so it goes with ты.
+    Open: in BG1EE the player says ты to the dukes (Eltan @1451, @11815; Belt @2301; Liia @2280), in SoD вы. The user keeps
+    вы in SoD for now and will decide later (2026-12-27).
 
 ## How we work
 
-- ONE item per message: @id (line), who -> whom, previous line (EN + RU), EN, now, fix, short why. The user says "ok" or writes the wording.
-- A related line (the previous one, the reply) may be offered in the same message. If the user does not mention it, it is approved.
-- Re-check later drafts against wording already accepted, since the lines answer each other.
-- Scope: changed strings, plus unchanged ones in the same dialogs that need fixing. Cut strings: judge how they sound.
-- Do not propose a change that is only as good as the current text; there must be a real benefit (user, about @35125).
-- If a line only needs wording the user has already approved and raises no other question, fix it without asking, then report it (user, 2026-12-27).
-- Obvious format bugs: fix without asking, then report.
-- Rules: «мы по-русски так не говорим»; `TRANSLATION_RULES` in `translate_dialogs.py` (no чёрт, «люди» only for humans, ты for one person).
+- Fix without asking, following the rules below; the user reviews the diff and commits.
+- A female variant is a normal option: if the natural sentence depends on the player's gender, add one instead of
+  rephrasing (user, 2026-12-27).
+- Do not make a change that is only as good as the current text (user, about @35125).
+- Rules: «мы по-русски так не говорим»; `TRANSLATION_RULES` in `translate_dialogs.py` (no чёрт, «люди» only for humans,
+  ты for one person). Exception: the player says «вы» to the dukes, as the whole file does.
 
 ## Wording the user has settled
 
@@ -46,41 +71,6 @@ Then: the rest of BDSCHAEL (Corwin) after state 106, the other Corwin drafts, Sk
 
 ## Tools (run with `python3`)
 
+- `show.py ID...`: EN, current RU, RU before the review (`3ae77c8`), RU before the merge, and the dialogs that use the string.
 - `ctx.py DIALOG FROM TO`: dialog states with EN and current RU, line numbers. Example: `ctx.py BDSCHAEL 79 88`.
 - `fix.py ID COUNT OLD NEW`: exact replacement inside one @ID line; stops if OLD does not occur COUNT times. One-line entries only.
-
-## Drafts not shown yet
-
-Check each against the English and the accepted wording before showing.
-
-**Corwin (BDSCHAEL and others)**
-- @57353 Какие у меня могут быть дела в бывшем оплоте Саревока? (now a case error: «в средоточие»)
-- @57355 После битвы с Саревоком я тут впервые... и заходить внутрь мне не очень-то хочется. («сразился» has no female variant)
-- @57356 «После того, как ты покончил с Саревоком,» -> «После твоей победы над Саревоком» (same reason; the rest unchanged)
-- @67286 (BDSCHAEL state 0): Corwin is female: «Я уверена, что...»; and «освободят комнату для героя» (one entry, two variants) / @64609 "your friend" is singular (Имоен), now «твои друзья»
-- @52832 Не думаю, что Бу понравится не спать тем способом, который они имеют в виду. / @52833 У меня перед глазами одни задницы... Злые задницы, которым мы надаём пинков! / @52834 И то, чему мы можем помешать.
-- To check: 57358, 57361, 57363, 57364, 57366 («Вау»), 60943 (mistranslated), 60961, 60978 and 60997 (Corwin is female), 60970, 60994, 62538, 39876, 39878-39890, 44525 (case), 44537, 52830, 52839
-
-**Skie and the servant**
-- @35182 Если ты здесь, чтобы убить меня, то выходит у тебя неважно. А если чтобы позлить - поздравляю, справляешься на славу.
-- @35211 Нет, послушай, я правда записалась! Под вымышленным именем - папа бы ни за что не разрешил, - но меня приняли. Завтра я отправляюсь на север вместе с тобой! / @35213 ...Но меня приняли.
-- @35218, @35221 спи дальше... Ой, тебе, похоже, спать уже некогда. Скоро увидимся.
-- @35223 Нет, правда. Честно!
-- @35228 ...Чего мы только вместе не вытворяли! Мы с ним занимались любовью под луной и тянули золото из папочки, а потом Элдот бросил меня ради какой-то потаскухи.
-- @35241 ...и не знал, как поскорее избавиться от меня, свинья.
-- @35249 Простите, милорд/миледи. Не буду вам мешать.
-
-**Entar**
-- @35269, @35295 ...пойти мне наперекор... Уверяю тебя, меня это тоже не радует.
-- @35275 begins: Осталось ещё кое-что.
-- @35278 И ещё кое-что. Мало кто из твоих спутников будет знать, кто такая Скай на самом деле. И никаких поблажек от Пламенного Кулака она получать не должна.
-- @35294 В этом городе о ней и не такое говорят.
-- @35296 Жаловаться ей будет некому. Приказ ясен: обращаться с ней как с любым другим бойцом Кулака. ...
-
-**Imoen**
-- @35313 Не-а, не готова. Не надо нам идти на север и связываться с этим Освободительным походом, <CHARNAME>. Это... это плохая затея.
-- @35318 Я иду на поправку, но и тебе нужно исцелиться. И не только от ран, полученных в бою с Саревоком, - это всего лишь порезы да шрамы. Тебе нужно примириться с... ну, ты понимаешь. С тем, кто ты есть. Пусть "Сияющей Леди" займётся кто-нибудь другой. Пожалуйста.
-- @35320 Я бы и рад/рада, но Каэлар не оставила мне выбора.
-- @35322 Нельзя допустить, чтобы Каэлар и её Освободительный поход снова на нас напали.
-- @35348 consider «Плетение»
-- @35350 Мне казалось, ты покрепче, Имоен. Раз ты так настроена, лучше тебе с нами не ходить. Обуза мне не нужна.
