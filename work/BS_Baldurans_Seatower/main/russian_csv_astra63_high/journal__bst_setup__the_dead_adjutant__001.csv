@@ -1,0 +1,22 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"The Dead Adjutant
+
+I found a dead sergeant in the sea cave beneath the Seatower that I entered through the opening in the prison. I should report this to the Seatower authorities! What is especially strange is that it seems to be the adjutant of the Seatower commander, whom I saw only recently in the commander's office—alive.",@819,TRA:bst_setup.tra:@819,,,journal,player,,,,setup-bst.tp2:550; area scripts/bs0200.baf:232; area scripts/gamebcs/bgt_ar0602.baf:77; dialog/z_quest_doppelgangers.d:107,,,"Мёртвый адъютант
+
+Через лаз в тюрьме я попал в морскую пещеру под Морской Башней и нашёл там мёртвого сержанта. Надо сообщить об этом начальству Морской Башни! Особенно странно то, что это, похоже, адъютант коменданта Морской Башни, а ведь я совсем недавно видел его в кабинете коменданта — живым.","Мёртвый адъютант
+
+Через лаз в тюрьме я попала в морскую пещеру под Морской Башней и нашла там мёртвого сержанта. Надо сообщить об этом начальству Морской Башни! Особенно странно то, что это, похоже, адъютант коменданта Морской Башни, а ведь я совсем недавно видела его в кабинете коменданта — живым."
+Player1,2,,"The Dead Adjutant
+
+I found the poor dead adjutant's body in the sea cave beneath the Seatower that I entered through the opening in the prison. I should report this to the Seatower commander.",@820,TRA:bst_setup.tra:@820,,,journal,player,,,,setup-bst.tp2:550; area scripts/bs0200.baf:242; area scripts/gamebcs/bgt_ar0602.baf:78; dialog/z_quest_doppelgangers.d:108,,,"Мёртвый адъютант
+
+Через лаз в тюрьме я попал в морскую пещеру под Морской Башней и нашёл там тело бедного адъютанта. Надо сообщить об этом коменданту Морской Башни.","Мёртвый адъютант
+
+Через лаз в тюрьме я попала в морскую пещеру под Морской Башней и нашла там тело бедного адъютанта. Надо сообщить об этом коменданту Морской Башни."
+Player1,3,,"The Dead Adjutant
+
+I told the Seatower commander about the adjutant's body in the sea cave beneath the Seatower. He said he will arrange a proper burial.",@821,TRA:bst_setup.tra:@821,,,journal,player,,,,setup-bst.tp2:550; area scripts/gamebcs/bgt_ar0602.baf:79; dialog/z_quest_doppelgangers.d:108,,,"Мёртвый адъютант
+
+Я сообщил коменданту Морской Башни, что в морской пещере под Морской Башней лежит тело адъютанта. Он сказал, что устроит достойные похороны.","Мёртвый адъютант
+
+Я сообщила коменданту Морской Башни, что в морской пещере под Морской Башней лежит тело адъютанта. Он сказал, что устроит достойные похороны."

@@ -1,0 +1,29 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"The Lost Necklace
+
+A girl called Melly has lost a necklace somewhere on the grounds of Balduran's Seatower. Melly mentioned ""apples"", but her mother is sure this doesn't refer to the kitchen. She suspects it is somewhere between the Winch and the East Towers—but knowing children, it could be anywhere.",@100078,TRA:bst_setup.tra:@100078,,,journal,player,,,,setup-bst.tp2:612; area scripts/gamebcs/bgt_ar0602.baf:360; area scripts/ys0118.baf:7; dialog/z_lost_necklace.d:39; dialog/z_lost_necklace.d:71; dialog/z_lost_necklace.d:84,,,"Пропавшее ожерелье
+
+Девочка по имени Мэлли потеряла ожерелье где-то на территории Морской Башни Балдурана. Мэлли упомянула ""яблоки"", но её мать уверена, что речь шла не о кухне. Она полагает, что ожерелье где-то между Лебёдочной и Восточной башнями, но дети есть дети — оно может оказаться где угодно.","Пропавшее ожерелье
+
+Девочка по имени Мэлли потеряла ожерелье где-то на территории Морской Башни Балдурана. Мэлли упомянула ""яблоки"", но её мать уверена, что речь шла не о кухне. Она полагает, что ожерелье где-то между Лебёдочной и Восточной башнями, но дети есть дети — оно может оказаться где угодно."
+Player1,2,,"The Lost Necklace
+
+I lied something about a magpie taking away the necklace. The child's face was priceless!",@100079,TRA:bst_setup.tra:@100079,,,journal,player,,,,setup-bst.tp2:612; area scripts/gamebcs/bgt_ar0602.baf:361; dialog/z_lost_necklace.d:85,,,"Пропавшее ожерелье
+
+Я наплёл что-то про сороку, которая якобы утащила ожерелье. Надо было видеть лицо девчонки!","Пропавшее ожерелье
+
+Я наплела что-то про сороку, которая якобы утащила ожерелье. Надо было видеть лицо девчонки!"
+Player1,3,,"The Lost Necklace
+
+I found the missing necklace. Apples, all right—I admit there was a barrel full of them there, but man, that was not helpful. I should take the necklace to the girl Melly in the Seatower Tavern.",@100080,TRA:bst_setup.tra:@100080,,,journal,player,,,,setup-bst.tp2:612; area scripts/gamebcs/bgt_ar0602.baf:362; area scripts/ys0118.baf:8; dialog/z_lost_necklace.d:72; dialog/z_lost_necklace.d:85,,,"Пропавшее ожерелье
+
+Я нашёл пропавшее ожерелье. Ну да, яблоки — признаю, там их была целая бочка, но толку-то от этой подсказки не было никакого. Мне стоит отнести ожерелье девочке Мэлли в таверну Морской Башни.","Пропавшее ожерелье
+
+Я нашла пропавшее ожерелье. Ну да, яблоки — признаю, там их была целая бочка, но толку-то от этой подсказки не было никакого. Мне стоит отнести ожерелье девочке Мэлли в таверну Морской Башни."
+Player1,4,,"The Lost Necklace
+
+I brought Melly her necklace.",@100081,TRA:bst_setup.tra:@100081,,,journal,player,,,,setup-bst.tp2:612; area scripts/gamebcs/bgt_ar0602.baf:363; dialog/z_lost_necklace.d:73,,,"Пропавшее ожерелье
+
+Я принёс Мэлли её ожерелье.","Пропавшее ожерелье
+
+Я принесла Мэлли её ожерелье."

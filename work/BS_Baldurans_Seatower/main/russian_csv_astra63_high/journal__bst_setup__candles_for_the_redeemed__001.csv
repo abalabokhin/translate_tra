@@ -1,0 +1,25 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Candles for the Redeemed
+
+The pirates who were cursed into lacedons and are now at the bottom of the stairs leading to the library would like to have some candles. They can be found in the crypt part of the lower temple ruins.
+They didn't ask me for fetching some, but it will take a while until they are recovered enough to go down there themselves.",@100035,TRA:bst_setup.tra:@100035,,,journal,player,,,,setup-bst.tp2:600; area scripts/bs0101.baf:216; area scripts/bs0200.baf:189; area scripts/gamebcs/bgt_ar0602.baf:329; dialog/z_old_temple_island_sidequests.d:1059; dialog/z_old_temple_island_sidequests.d:1079,,,"Свечи для избавленных от проклятия
+
+Пираты, которых проклятие превратило в лацедонов, сейчас у подножия лестницы, ведущей в библиотеку, и им бы хотелось раздобыть свечей. Свечи можно найти в склепе на нижнем ярусе руин храма.
+Они не просили меня принести им свечей, но пройдёт ещё немало времени, прежде чем они наберутся сил и смогут сами туда спуститься.","Свечи для избавленных от проклятия
+
+Пираты, которых проклятие превратило в лацедонов, сейчас у подножия лестницы, ведущей в библиотеку, и им бы хотелось раздобыть свечей. Свечи можно найти в склепе на нижнем ярусе руин храма.
+Они не просили меня принести им свечей, но пройдёт ещё немало времени, прежде чем они наберутся сил и смогут сами туда спуститься."
+Player1,2,,"Candles for the Redeemed
+
+I brought the redeemed pirates a candle. Their smile upon receiving it lit up the room by itself.",@100036,TRA:bst_setup.tra:@100036,,,journal,player,,,,setup-bst.tp2:600; area scripts/gamebcs/bgt_ar0602.baf:330; dialog/z_old_temple_island_sidequests.d:1081,,,"Свечи для избавленных от проклятия
+
+Я принёс избавленным от проклятия пиратам свечу. Получив её, они так заулыбались, что от одних их улыбок в комнате стало светло.","Свечи для избавленных от проклятия
+
+Я принесла избавленным от проклятия пиратам свечу. Получив её, они так заулыбались, что от одних их улыбок в комнате стало светло."
+Player1,3,,"Candles for the Redeemed
+
+With the redeemed pirate chief dead, I guess he doesn't have a need for a candle any more, either.",@100045,TRA:bst_setup.tra:@100045,,,journal,player,,,,setup-bst.tp2:600; area scripts/bs0101.baf:217; area scripts/gamebcs/bgt_ar0602.baf:331,,,"Свечи для избавленных от проклятия
+
+Теперь, когда избавленный от проклятия главарь пиратов мёртв, думаю, и свеча ему больше не нужна.","Свечи для избавленных от проклятия
+
+Теперь, когда избавленный от проклятия главарь пиратов мёртв, думаю, и свеча ему больше не нужна."

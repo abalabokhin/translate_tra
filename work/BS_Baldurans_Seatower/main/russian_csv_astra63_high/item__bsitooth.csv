@@ -1,0 +1,16 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Tooth of Iakhovas,@614,TRA:bst_setup.tra:@614,,,item_name,unknown,,override/bsitooth.itm,NAME1; NAME2,tpa/create_items.tpa:400 SAY NAME1; tpa/create_items.tpa:401 SAY NAME2,,,Зуб Йаховаса,Зуб Йаховаса
+NARRATOR,2,,"This relic is a tooth from Iakhovas, former lover of Umberlee. It was brought back by Balduran from his sea travels. Rumor has it that he came into possession of it when his ship was attacked by sahuagin.
+He donated it to the Temple of Umberlee to gain the goddess's favor for further ventures and the newly fortified city of Baldur's Gate.
+The tooth is sacred to the temple.",@615,TRA:bst_setup.tra:@615,,,item_description,unknown,,override/bsitooth.itm,IDENTIFIED_DESC,tpa/create_items.tpa:406 SAY IDENTIFIED_DESC,,,"Эта реликвия — зуб Йаховаса, бывшего возлюбленного Амберли. Балдуран привёз его из своих морских странствий. По слухам, зуб попал к нему, когда на его корабль напали сахуагины.
+Он принёс зуб в дар храму Амберли, чтобы богиня благоволила его дальнейшим начинаниям и недавно укреплённым Вратам Балдура.
+В храме зуб почитают как святыню.","Эта реликвия — зуб Йаховаса, бывшего возлюбленного Амберли. Балдуран привёз его из своих морских странствий. По слухам, зуб попал к нему, когда на его корабль напали сахуагины.
+Он принёс зуб в дар храму Амберли, чтобы богиня благоволила его дальнейшим начинаниям и недавно укреплённым Вратам Балдура.
+В храме зуб почитают как святыню."
+NARRATOR,3,,"This relic is a tooth from Iakhovas, former lover of Umberlee. It was brought back by Balduran from his sea travels. Rumor has it that he came into possession of it when his ship was attacked by sahuagin.
+He donated it to the Temple of Umberlee to gain the goddess's favor for further ventures and the newly fortified city of Baldur's Gate.
+The tooth is sacred to the temple.",@615,TRA:bst_setup_ee.tra:@615,,,item_description,unknown,,override/bsitooth.itm,IDENTIFIED_DESC,tpa/create_items.tpa:406 SAY IDENTIFIED_DESC,,,"Эта реликвия — зуб Йаховаса, бывшего возлюбленного Амберли. Балдуран привёз его из своих морских странствий. По слухам, зуб попал к нему, когда на его корабль напали сахуагины.
+Он принёс зуб в дар храму Амберли, чтобы богиня благоволила его дальнейшим начинаниям и недавно укреплённым Вратам Балдура.
+В храме зуб почитают как святыню.","Эта реликвия — зуб Йаховаса, бывшего возлюбленного Амберли. Балдуран привёз его из своих морских странствий. По слухам, зуб попал к нему, когда на его корабль напали сахуагины.
+Он принёс зуб в дар храму Амберли, чтобы богиня благоволила его дальнейшим начинаниям и недавно укреплённым Вратам Балдура.
+В храме зуб почитают как святыню."

@@ -1,0 +1,90 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Help Shuck's Brother
+
+Shuck, a former soldier of the Seatower and now imprisoned in the Seatower prison, asked me to help his brother who is being threatened by smugglers in Nashkel.
+To confront them, I need to find their contact south of the Lotus Tent at the Nashkel Carnival.
+Before I do that, I need to take the gold out of one of the trunks in one of the tower wall quarters. Shuck explained to me how to open the trunk so I'd find the gold. It's in the Dragon Tower, the tower south of the smithy.",@805,TRA:bst_setup.tra:@805,,,journal,player,,,,setup-bst.tp2:522; area scripts/gamebcs/ar4900.baf:111; area scripts/gamebcs/bgt_ar0602.baf:63; area scripts/ys0124.baf:17; area scripts/ys0124.baf:29; dialog/z_quest_smugglers.d:185,,,"Помочь брату Шака
+
+Шак, бывший солдат гарнизона Морской Башни, а ныне узник её тюрьмы, попросил меня помочь его брату, которому в Нашкеле угрожают контрабандисты.
+Чтобы с ними разобраться, мне нужно найти их связного на нашкельском карнавале, к югу от шатра Лотоса.
+Но сперва мне нужно зайти в одну из жилых комнат в стене башни и забрать золото из одного из сундуков. Шак объяснил мне, как открыть сундук, чтобы найти в нём золото. Сундук стоит в Башне Дракона, той, что к югу от кузницы.","Помочь брату Шака
+
+Шак, бывший солдат гарнизона Морской Башни, а ныне узник её тюрьмы, попросил меня помочь его брату, которому в Нашкеле угрожают контрабандисты.
+Чтобы с ними разобраться, мне нужно найти их связного на нашкельском карнавале, к югу от шатра Лотоса.
+Но сперва мне нужно зайти в одну из жилых комнат в стене башни и забрать золото из одного из сундуков. Шак объяснил мне, как открыть сундук, чтобы найти в нём золото. Сундук стоит в Башне Дракона, той, что к югу от кузницы."
+Player1,2,,"Help Shuck's Brother
+
+I killed the smugglers before they could tell me where they brought Shuck's brother, so I couldn't help them.",@806,TRA:bst_setup.tra:@806,,,journal,player,,,,setup-bst.tp2:522; area scripts/gamebcs/ar4900.baf:112; area scripts/gamebcs/bgt_ar0602.baf:64,,,"Помочь брату Шака
+
+Я убил контрабандистов, прежде чем они успели сказать мне, куда увезли брата Шака, и потому так и не смог помочь братьям.","Помочь брату Шака
+
+Я убила контрабандистов, прежде чем они успели сказать мне, куда увезли брата Шака, и потому так и не смогла помочь братьям."
+Player1,3,,"Help Shuck's Brother
+
+I couldn't be bothered to help Shuck's brother.",@807,TRA:bst_setup.tra:@807,,,journal,player,,,,setup-bst.tp2:522; area scripts/gamebcs/bgt_ar0602.baf:65; area scripts/ys0113.baf:144; dialog/z_quest_slavers.d:51; dialog/z_quest_slavers.d:119; dialog/z_quest_slavers.d:93; dialog/z_quest_slavers.d:348; dialog/z_quest_slavers.d:364; dialog/z_quest_smugglers.d:254; dialog/z_quest_smugglers.d:838,,,"Помочь брату Шака
+
+Я не дал себе труда помочь брату Шака.","Помочь брату Шака
+
+Я не дала себе труда помочь брату Шака."
+Player1,4,,"Help Shuck's Brother
+
+Shuck, a former soldier of the Seatower and now imprisoned in the Seatower prison, asked me to help his brother who is being threatened by smugglers in Nashkel.
+To confront them, I need to find their contact south of the Lotus Tent at the Nashkel Carnival.",@808,TRA:bst_setup.tra:@808,,,journal,player,,,,setup-bst.tp2:522; area scripts/gamebcs/bgt_ar0602.baf:66; area scripts/ys0124.baf:19; dialog/z_quest_smugglers.d:251; dialog/z_quest_smugglers.d:654; dialog/z_quest_smugglers.d:655; dialog/z_quest_smugglers.d:656; dialog/z_quest_smugglers.d:657; dialog/z_quest_smugglers.d:658; dialog/z_quest_smugglers.d:750; dialog/z_quest_smugglers.d:761; dialog/z_quest_smugglers.d:780; dialog/z_quest_smugglers.d:791; dialog/z_quest_smugglers.d:838,,,"Помочь брату Шака
+
+Шак, бывший солдат гарнизона Морской Башни, а ныне узник её тюрьмы, попросил меня помочь его брату, которому в Нашкеле угрожают контрабандисты.
+Чтобы с ними разобраться, мне нужно найти их связного на нашкельском карнавале, к югу от шатра Лотоса.","Помочь брату Шака
+
+Шак, бывший солдат гарнизона Морской Башни, а ныне узник её тюрьмы, попросил меня помочь его брату, которому в Нашкеле угрожают контрабандисты.
+Чтобы с ними разобраться, мне нужно найти их связного на нашкельском карнавале, к югу от шатра Лотоса."
+Player1,5,,"Help Shuck's Brother
+
+Shuck, a former soldier of the Seatower and now imprisoned in the Seatower prison, asked me to help his brother.
+I confronted the smugglers and learned about the whereabouts of Shuck's brother. They sold the brother to slave traders! I need to confront the slavers' contact. They can be found inside the Balduran's Seatower on the top level, pretending to organize excursions into the wild. I need to ask to see the ""special creatures"" to be recognized as a slave ""customer"".",@809,TRA:bst_setup.tra:@809,,,journal,player,,,,setup-bst.tp2:522; area scripts/gamebcs/bgt_ar0602.baf:67; area scripts/ys0113.baf:145; dialog/z_quest_slavers.d:51; dialog/z_quest_slavers.d:94; dialog/z_quest_slavers.d:119; dialog/z_quest_slavers.d:192; dialog/z_quest_slavers.d:201; dialog/z_quest_slavers.d:211; dialog/z_quest_slavers.d:349; dialog/z_quest_slavers.d:365; dialog/z_quest_smugglers.d:654; dialog/z_quest_smugglers.d:655; dialog/z_quest_smugglers.d:656; dialog/z_quest_smugglers.d:657; dialog/z_quest_smugglers.d:658; dialog/z_quest_smugglers.d:685; dialog/z_quest_smugglers.d:754; dialog/z_quest_smugglers.d:764; dialog/z_quest_smugglers.d:784; dialog/z_quest_smugglers.d:794; dialog/z_quest_smugglers.d:252,,,"Помочь брату Шака
+
+Шак, бывший солдат гарнизона Морской Башни, а ныне узник её тюрьмы, попросил меня помочь его брату.
+Я разобрался с контрабандистами и узнал, где теперь брат Шака. Они продали его работорговцам! Мне нужно встретиться со связным работорговцев. Искать его следует на верхнем этаже Морской Башни Балдурана, где он делает вид, будто организует экскурсии в дикие края. Мне нужно попросить показать мне ""особых существ"", чтобы меня приняли за ""покупателя"" рабов.","Помочь брату Шака
+
+Шак, бывший солдат гарнизона Морской Башни, а ныне узник её тюрьмы, попросил меня помочь его брату.
+Я разобралась с контрабандистами и узнала, где теперь брат Шака. Они продали его работорговцам! Мне нужно встретиться со связным работорговцев. Искать его следует на верхнем этаже Морской Башни Балдурана, где он делает вид, будто организует экскурсии в дикие края. Мне нужно попросить показать мне ""особых существ"", чтобы меня приняли за ""покупательницу"" рабов."
+Player1,6,,"Help Shuck's Brother
+
+I killed the slave traders before the deal to buy the freedom of Shuck's brother was through, so I couldn't help them.",@810,TRA:bst_setup.tra:@810,,,journal,player,,,,setup-bst.tp2:522; area scripts/gamebcs/bgt_ar0602.baf:68; area scripts/ys0113.baf:147; dialog/z_quest_slavers.d:351; dialog/z_quest_slavers.d:367,,,"Помочь брату Шака
+
+Я убил работорговцев, не успев завершить сделку по выкупу брата Шака, и потому так и не смог помочь братьям.","Помочь брату Шака
+
+Я убила работорговцев, не успев завершить сделку по выкупу брата Шака, и потому так и не смогла помочь братьям."
+Player1,7,,"Help Shuck's Brother
+
+I waited too long to make the deal to buy the freedom of Shuck's brother, so I couldn't help them.",@811,TRA:bst_setup.tra:@811,,,journal,player,,,,setup-bst.tp2:522; area scripts/gamebcs/bgt_ar0602.baf:69; dialog/z_quest_slavers.d:96; dialog/z_quest_slavers.d:213,,,"Помочь брату Шака
+
+Я слишком долго тянул с заключением сделки по выкупу брата Шака и потому так и не смог помочь братьям.","Помочь брату Шака
+
+Я слишком долго тянула с заключением сделки по выкупу брата Шака и потому так и не смогла помочь братьям."
+Player1,8,,"Help Shuck's Brother
+
+Buying the freedom of Shuck's brother will cost 20,000 gold! I am to bring the sum to Leonhard on the top floor of the Balduran's Seatower.",@812,TRA:bst_setup.tra:@812,,,journal,player,,,,setup-bst.tp2:522; area scripts/gamebcs/bgt_ar0602.baf:70; dialog/z_quest_slavers.d:193; dialog/z_quest_slavers.d:202; dialog/z_quest_slavers.d:212; dialog/z_quest_smugglers.d:253; dialog/z_quest_smugglers.d:357,,,"Помочь брату Шака
+
+За свободу брата Шака придётся заплатить 20 000 золотых! Я должен принести эту сумму Леонхарду на верхний этаж Морской Башни Балдурана.","Помочь брату Шака
+
+За свободу брата Шака придётся заплатить 20 000 золотых! Я должна принести эту сумму Леонхарду на верхний этаж Морской Башни Балдурана."
+Player1,9,,"Help Shuck's Brother
+
+I paid the requested sum to free Shuck's brother. He will be ""delivered"" to the Ilmater monastery on the morrow! I should tell Shuck about this as soon as possible.",@813,TRA:bst_setup.tra:@813,,,journal,player,,,,setup-bst.tp2:522; area scripts/gamebcs/bgt_ar0602.baf:71; area scripts/ys0113.baf:146; dialog/z_quest_slavers.d:95; dialog/z_quest_slavers.d:203; dialog/z_quest_slavers.d:350; dialog/z_quest_slavers.d:366; dialog/z_quest_smugglers.d:358,,,"Помочь брату Шака
+
+Я заплатил за освобождение брата Шака столько, сколько с меня потребовали. Завтра его ""доставят"" в монастырь Ильматера! Мне стоит как можно скорее сообщить об этом Шаку.","Помочь брату Шака
+
+Я заплатила за освобождение брата Шака столько, сколько с меня потребовали. Завтра его ""доставят"" в монастырь Ильматера! Мне стоит как можно скорее сообщить об этом Шаку."
+Player1,10,,"Help Shuck's Brother
+
+Shuck's brother Nathoriel is safe in the Ilmater monastery. I am sure Shuck would like to know about that.",@814,TRA:bst_setup.tra:@814,,,journal,player,,,,setup-bst.tp2:522; area scripts/gamebcs/bgt_ar0602.baf:72; dialog/z_quest_smugglers.d:359; dialog/z_quest_smugglers.d:273,,,"Помочь брату Шака
+
+Брат Шака Наториэль в безопасности в монастыре Ильматера. Я уверен, что Шак хотел бы об этом знать.","Помочь брату Шака
+
+Брат Шака Наториэль в безопасности в монастыре Ильматера. Я уверена, что Шак хотел бы об этом знать."
+Player1,11,,"Help Shuck's Brother
+
+I freed Nathoriel, brother to imprisoned Tower Guard Shuck from the slave traders.",@815,TRA:bst_setup.tra:@815,,,journal,player,,,,setup-bst.tp2:522; area scripts/gamebcs/bgt_ar0602.baf:73; dialog/z_quest_smugglers.d:274,,,"Помочь брату Шака
+
+Я вызволил из рук работорговцев Наториэля — брата Шака, стражника Башни, ныне томящегося в темнице.","Помочь брату Шака
+
+Я вызволила из рук работорговцев Наториэля — брата Шака, стражника Башни, ныне томящегося в темнице."

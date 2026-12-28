@@ -1,0 +1,16 @@
+TRA:bst_setup.tra:@497
+  English: Citizens of Baldur's Gate!
+
+Let it be known that, by edict of the Grand Dukes, the famous Seatower of Balduran is henceforth open to the public! Donate at Selûne's temple, seek shelter in Ilmater's monastery, and enjoy the famous Golden Dragon Ale in Roryn's tavern. But be warned: there are rumors of hidden danger beneath the surface, and the waters are unusually calm this year.
+
+Duke Eltan, Hammer 1368 DR.
+  male Player1 (added quotation marks): Граждане Врат Балдура!
+
+Да будет всем ведомо, что по указу Великих Герцогов знаменитая Морская Башня Балдурана отныне открыта для всех! Делайте пожертвования в храме Селуны, ищите приюта в монастыре Ильматера и наслаждайтесь знаменитым элем «Золотой дракон» в таверне Рорина. Но будьте начеку — поговаривают, что под водой таится опасность, а море в этом году необычайно спокойно.
+
+Герцог Эльтан, хаммер 1368 года по ЛД.
+  female Player1 (added quotation marks): Граждане Врат Балдура!
+
+Да будет всем ведомо, что по указу Великих Герцогов знаменитая Морская Башня Балдурана отныне открыта для всех! Делайте пожертвования в храме Селуны, ищите приюта в монастыре Ильматера и наслаждайтесь знаменитым элем «Золотой дракон» в таверне Рорина. Но будьте начеку — поговаривают, что под водой таится опасность, а море в этом году необычайно спокойно.
+
+Герцог Эльтан, хаммер 1368 года по ЛД.

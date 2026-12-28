@@ -1,0 +1,63 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Lord Dlusker's Tomb Visit
+
+I met a devastated lady and her... nitwit son in front of the Seatower Mausoleum entrance at the Chionthar Tower. Some Lord Dlusker seems to have entered to pay respects to their ancestors at the tombs, but hasn't returned in a timely fashion. His wife is concerned something might have happened to him.
+Don't tell me the fool got in the way of the Great Evil in the catacombs!",@931,TRA:bst_setup.tra:@931,,,journal,player,,,,setup-bst.tp2:564; area scripts/bs1000.baf:367; area scripts/gamebcs/bgt_ar0602.baf:192; dialog/zz_quest_dark_power_catacombs.d:382; dialog/zz_quest_dark_power_catacombs.d:464,,,"Визит лорда Дласкера в склеп
+
+У башни Чионтара перед входом в мавзолей Морской Башни я встретил убитую горем даму и её... сынка-остолопа. Похоже, некий лорд Дласкер вошёл в мавзолей, чтобы почтить память предков у их могил, да так и не вернулся, хотя давно пора. Его жена опасается, что с ним что-то случилось.
+Только не хватало, чтобы этот дурень перешёл дорогу Великому Злу в катакомбах!","Визит лорда Дласкера в склеп
+
+У башни Чионтара перед входом в мавзолей Морской Башни я встретила убитую горем даму и её... сынка-остолопа. Похоже, некий лорд Дласкер вошёл в мавзолей, чтобы почтить память предков у их могил, да так и не вернулся, хотя давно пора. Его жена опасается, что с ним что-то случилось.
+Только не хватало, чтобы этот дурень перешёл дорогу Великому Злу в катакомбах!"
+Player1,2,,"Lord Dlusker's Tomb Visit
+
+So much for Abbot Guoremor's words that the mausoleum should be safe! I think I found Lord Dlusker. The poor fool somehow turned into a zombie.
+And, judging by the noises coming out of the family's tomb, I do have the feeling this is not over.",@932,TRA:bst_setup.tra:@932,,,journal,player,,,,setup-bst.tp2:564; area scripts/bs1000.baf:368; area scripts/gamebcs/bgt_ar0602.baf:193; area scripts/ys0117.baf:46; dialog/zz_quest_dark_power_catacombs.d:465,,,"Визит лорда Дласкера в склеп
+
+Вот тебе и уверения настоятеля Гуоремора, что в мавзолее должно быть безопасно! Кажется, я нашёл лорда Дласкера. Бедный дурень каким-то образом превратился в зомби.
+И судя по звукам, доносящимся из семейного склепа, у меня такое чувство, что это ещё не конец.","Визит лорда Дласкера в склеп
+
+Вот тебе и уверения настоятеля Гуоремора, что в мавзолее должно быть безопасно! Кажется, я нашла лорда Дласкера. Бедный дурень каким-то образом превратился в зомби.
+И судя по звукам, доносящимся из семейного склепа, у меня такое чувство, что это ещё не конец."
+Player1,3,,"Lord Dlusker's Tomb Visit
+
+Would you look at that. Taking from Lord Dlusker's journal, he tried to summon one of his ancestors, which, apparently, went horribly wrong, seeing that the Lord himself was turned into a zombie.",@933,TRA:bst_setup.tra:@933,,,journal,player,,,,setup-bst.tp2:564; area scripts/bs1000.baf:369; area scripts/gamebcs/bgt_ar0602.baf:194; area scripts/ys0117.baf:57; dialog/zz_quest_dark_power_catacombs.d:466,,,"Визит лорда Дласкера в склеп
+
+Вот оно что. Судя по дневнику лорда Дласкера, он пытался призвать одного из своих предков, и затея эта, видимо, обернулась настоящей катастрофой, раз уж самого лорда обратило в зомби.","Визит лорда Дласкера в склеп
+
+Вот оно что. Судя по дневнику лорда Дласкера, он пытался призвать одного из своих предков, и затея эта, видимо, обернулась настоящей катастрофой, раз уж самого лорда обратило в зомби."
+Player1,4,,"Lord Dlusker's Tomb Visit
+
+I'll never complain again if an allegedly safe crypt contains a single meager zombie. Lord Dlusker's ancestor came back as a wraith!",@934,TRA:bst_setup.tra:@934,,,journal,player,,,,setup-bst.tp2:564; area scripts/bs1000.baf:370; area scripts/gamebcs/bgt_ar0602.baf:195; area scripts/ys0117.baf:81; dialog/zz_quest_dark_power_catacombs.d:467,,,"Визит лорда Дласкера в склеп
+
+Больше я ни за что не стану жаловаться, если в якобы безопасном склепе мне попадётся один-единственный захудалый зомби. Предок лорда Дласкера вернулся с того света призраком!","Визит лорда Дласкера в склеп
+
+Больше я ни за что не стану жаловаться, если в якобы безопасном склепе мне попадётся один-единственный захудалый зомби. Предок лорда Дласкера вернулся с того света призраком!"
+Player1,5,,"Lord Dlusker's Tomb Visit
+
+An inch and a whole mile and all that. *Of course* now I'm supposed to clean the grave of whatever was awakened in there by Lord Dlusker's spell gone wrong.",@935,TRA:bst_setup.tra:@935,,,journal,player,,,,setup-bst.tp2:564; area scripts/bs1000.baf:371; area scripts/gamebcs/bgt_ar0602.baf:196; dialog/zz_quest_dark_power_catacombs.d:414; dialog/zz_quest_dark_power_catacombs.d:468,,,"Визит лорда Дласкера в склеп
+
+Дай им палец, они и всю руку откусят, и всё такое. Теперь я, *разумеется*, должен очистить склеп от всего, что там пробудило неудачное заклинание лорда Дласкера.","Визит лорда Дласкера в склеп
+
+Дай им палец, они и всю руку откусят, и всё такое. Теперь я, *разумеется*, должна очистить склеп от всего, что там пробудило неудачное заклинание лорда Дласкера."
+Player1,6,,"Lord Dlusker's Tomb Visit
+
+Lady Dlusker left me with her husband's magical item as a reward for cleaning the Dlusker family grave. I hope they'll be all right—although I have to admit, I'll at least somewhat appreciate the idea of this careless son now being forced to actually work for gold for the first time in his life.",@936,TRA:bst_setup.tra:@936,,,journal,player,,,,setup-bst.tp2:564; area scripts/gamebcs/bgt_ar0602.baf:197; dialog/zz_quest_dark_power_catacombs.d:453,,,"Визит лорда Дласкера в склеп
+
+Леди Дласкер оставила мне волшебный предмет своего мужа в награду за то, что я очистил семейный склеп Дласкеров. Надеюсь, у них всё будет хорошо — хотя, признаюсь, мне всё же доставит некоторое удовольствие мысль о том, что этому беспечному сынку теперь впервые в жизни придётся зарабатывать золото собственным трудом.","Визит лорда Дласкера в склеп
+
+Леди Дласкер оставила мне волшебный предмет своего мужа в награду за то, что я очистила семейный склеп Дласкеров. Надеюсь, у них всё будет хорошо — хотя, признаюсь, мне всё же доставит некоторое удовольствие мысль о том, что этому беспечному сынку теперь впервые в жизни придётся зарабатывать золото собственным трудом."
+Player1,7,,"Lord Dlusker's Tomb Visit
+
+Good I kept the necklace I found in the grave as well as the magical one that was on that lord—an appropriate compensation for cleaning their grave from the stupidity he caused. I have to admit, the idea of this dimwit son now being forced to actually work for gold for the first time in his life is really making my day.",@937,TRA:bst_setup.tra:@937,,,journal,player,,,,setup-bst.tp2:564; area scripts/gamebcs/bgt_ar0602.baf:198; dialog/zz_quest_dark_power_catacombs.d:458,,,"Визит лорда Дласкера в склеп
+
+Хорошо, что я оставил себе и ожерелье, которое нашёл в склепе, и то волшебное, что было на самом лорде, — вполне достойная плата за то, что я навёл порядок в их склепе после всего, что он там по глупости натворил. Признаюсь, от одной мысли о том, что этому сынку-остолопу теперь впервые в жизни придётся зарабатывать золото собственным трудом, у меня прямо праздник на душе.","Визит лорда Дласкера в склеп
+
+Хорошо, что я оставила себе и ожерелье, которое нашла в склепе, и то волшебное, что было на самом лорде, — вполне достойная плата за то, что я навела порядок в их склепе после всего, что он там по глупости натворил. Признаюсь, от одной мысли о том, что этому сынку-остолопу теперь впервые в жизни придётся зарабатывать золото собственным трудом, у меня прямо праздник на душе."
+Player1,8,,"Lord Dlusker's Tomb Visit
+
+Lady and young Lord Dlusker went to join their husband or father in their family grave, whoops.",@938,TRA:bst_setup.tra:@938,,,journal,player,,,,setup-bst.tp2:564; area scripts/bs1000.baf:372; area scripts/gamebcs/bgt_ar0602.baf:199,,,"Визит лорда Дласкера в склеп
+
+Леди Дласкер и юный лорд Дласкер отправились в семейный склеп — она вслед за мужем, он вслед за отцом. Упс.","Визит лорда Дласкера в склеп
+
+Леди Дласкер и юный лорд Дласкер отправились в семейный склеп — она вслед за мужем, он вслед за отцом. Упс."

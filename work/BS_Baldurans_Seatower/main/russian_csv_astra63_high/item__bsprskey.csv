@@ -1,0 +1,25 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,The Key to the Prison Cells,@677,TRA:bst_setup.tra:@677,,,item_name,unknown,,override/bsprskey.itm,NAME2,tpa/create_items.tpa:608 SAY NAME2,,,Ключ от тюремных камер,Ключ от тюремных камер
+NARRATOR,2,,"This key opens the prison cells in the Balduran's Seatower dungeon. It was given to you so you can speak to Tower Guard Shuck. It also seems to open the other cell doors, but the guards will see to it that those are not left unlocked for long.
+You should hold on to this key if you want to talk to other prisoners later.",@678,TRA:bst_setup.tra:@678,,,item_description,unknown,,override/bsprskey.itm,IDENTIFIED_DESC,tpa/create_items.tpa:617 SAY IDENTIFIED_DESC,,,"Этот ключ отпирает тюремные камеры в подземелье Морской Башни Балдурана. Его тебе дали, чтобы можно было поговорить со стражником Башни Шаком. Похоже, им можно отпереть и двери других камер, но стражники проследят, чтобы те недолго оставались незапертыми.
+Если хочешь потом поговорить с другими заключёнными, лучше держи этот ключ при себе.","Этот ключ отпирает тюремные камеры в подземелье Морской Башни Балдурана. Его тебе дали, чтобы можно было поговорить со стражником Башни Шаком. Похоже, им можно отпереть и двери других камер, но стражники проследят, чтобы те недолго оставались незапертыми.
+Если хочешь потом поговорить с другими заключёнными, лучше держи этот ключ при себе."
+NARRATOR,3,,"This key opens the prison cells in the Balduran's Seatower dungeon. It was given to you so you can speak to Tower Guard Shuck. It also seems to open the other cell doors, but the guards will see to it that those are not left unlocked for long.
+You should hold on to this key if you want to talk to other prisoners later.
+
+
+STATISTICS:
+
+Weight: 0",@678,TRA:bst_setup_ee.tra:@678,,,item_description,unknown,,override/bsprskey.itm,IDENTIFIED_DESC,tpa/create_items.tpa:617 SAY IDENTIFIED_DESC,,,"Этот ключ отпирает тюремные камеры в подземелье Морской Башни Балдурана. Его тебе дали, чтобы можно было поговорить со стражником Башни Шаком. Похоже, им можно отпереть и двери других камер, но стражники проследят, чтобы те недолго оставались незапертыми.
+Если хочешь потом поговорить с другими заключёнными, лучше держи этот ключ при себе.
+
+
+ПАРАМЕТРЫ:
+
+Вес: 0","Этот ключ отпирает тюремные камеры в подземелье Морской Башни Балдурана. Его тебе дали, чтобы можно было поговорить со стражником Башни Шаком. Похоже, им можно отпереть и двери других камер, но стражники проследят, чтобы те недолго оставались незапертыми.
+Если хочешь потом поговорить с другими заключёнными, лучше держи этот ключ при себе.
+
+
+ПАРАМЕТРЫ:
+
+Вес: 0"

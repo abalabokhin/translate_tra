@@ -1,0 +1,29 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Diddy's Missing Dagger
+
+A castaway who is hiding with the others in the upper inner level of the Old Temple Ruins had to leave her dagger in her hiding place. It's in the dormitory next to the hidden door, her bunk was the second bed from the entrance. She'd be happy if we'd retrieve it for her.",@100019,TRA:bst_setup.tra:@100019,,,journal,player,,,,setup-bst.tp2:594; area scripts/bs0101.baf:232; area scripts/bs0200.baf:178; area scripts/gamebcs/bgt_ar0602.baf:312; dialog/z_old_temple_island_sidequests.d:2150; dialog/z_old_temple_island_sidequests.d:2306; dialog/z_old_temple_island_sidequests.d:2312; dialog/z_old_temple_island_sidequests.d:2332; dialog/z_old_temple_island_sidequests.d:2341,,,"Пропавший кинжал Дидди
+
+Одной из потерпевших кораблекрушение, которая прячется вместе с остальными на верхнем внутреннем ярусе руин Древнего Храма, пришлось оставить свой кинжал в укрытии. Кинжал в общей спальне рядом с потайной дверью. Её койка была второй от входа. Она была бы рада, если бы мы принесли ей кинжал.","Пропавший кинжал Дидди
+
+Одной из потерпевших кораблекрушение, которая прячется вместе с остальными на верхнем внутреннем ярусе руин Древнего Храма, пришлось оставить свой кинжал в укрытии. Кинжал в общей спальне рядом с потайной дверью. Её койка была второй от входа. Она была бы рада, если бы мы принесли ей кинжал."
+Player1,2,,"Diddy's Missing Dagger
+
+I searched the bed like Diddy told me, but there was nothing there to be found!",@100020,TRA:bst_setup.tra:@100020,,,journal,player,,,,setup-bst.tp2:594; area scripts/bs0101.baf:233; area scripts/bs0101ta.baf:10; area scripts/bs0200.baf:179; area scripts/gamebcs/bgt_ar0602.baf:313; dialog/z_old_temple_island_sidequests.d:2307; dialog/z_old_temple_island_sidequests.d:2313; dialog/z_old_temple_island_sidequests.d:2333; dialog/z_old_temple_island_sidequests.d:2342,,,"Пропавший кинжал Дидди
+
+Я обыскал койку, как мне и сказала Дидди, но там ничего не оказалось!","Пропавший кинжал Дидди
+
+Я обыскала койку, как мне и сказала Дидди, но там ничего не оказалось!"
+Player1,3,,"Diddy's Missing Dagger
+
+I saw to Diddy having a dagger. I couldn't leave her without a weapon.",@100021,TRA:bst_setup.tra:@100021,,,journal,player,,,,setup-bst.tp2:594; area scripts/gamebcs/bgt_ar0602.baf:314; dialog/z_old_temple_island_sidequests.d:2344,,,"Пропавший кинжал Дидди
+
+Я позаботился о том, чтобы у Дидди был кинжал. Я не мог оставить её без оружия.","Пропавший кинжал Дидди
+
+Я позаботилась о том, чтобы у Дидди был кинжал. Я не могла оставить её без оружия."
+Player1,4,,"Diddy's Missing Dagger
+
+Well, seems like Diddy should have kept her dagger with her. Now it's gone.",@100022,TRA:bst_setup.tra:@100022,,,journal,player,,,,setup-bst.tp2:594; area scripts/bs0101.baf:234; area scripts/gamebcs/bgt_ar0602.baf:315; dialog/z_old_temple_island_sidequests.d:2308; dialog/z_old_temple_island_sidequests.d:2314; dialog/z_old_temple_island_sidequests.d:2334,,,"Пропавший кинжал Дидди
+
+Что ж, похоже, Дидди стоило держать кинжал при себе. Теперь он пропал.","Пропавший кинжал Дидди
+
+Что ж, похоже, Дидди стоило держать кинжал при себе. Теперь он пропал."

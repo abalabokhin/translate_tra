@@ -1,0 +1,15 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Seatower Proclamation,@496,TRA:bst_setup.tra:@496,,,item_name,unknown,,override/bsproclm.itm,NAME1; NAME2,tpa/create_items.tpa:680 SAY NAME1; tpa/create_items.tpa:681 SAY NAME2,,,Воззвание о Морской Башне,Воззвание о Морской Башне
+NARRATOR,2,,"Citizens of Baldur's Gate!
+
+Let it be known that, by edict of the Grand Dukes, the famous Seatower of Balduran is henceforth open to the public! Donate at Selûne's temple, seek shelter in Ilmater's monastery, and enjoy the famous Golden Dragon Ale in Roryn's tavern. But be warned: there are rumors of hidden danger beneath the surface, and the waters are unusually calm this year.
+
+Duke Eltan, Hammer 1368 DR.",@497,TRA:bst_setup.tra:@497,,,item_description,unknown,,override/bsproclm.itm,IDENTIFIED_DESC,tpa/create_items.tpa:686 SAY IDENTIFIED_DESC,,,"Граждане Врат Балдура!
+
+Да будет всем ведомо, что по указу Великих Герцогов знаменитая Морская Башня Балдурана отныне открыта для всех! Делайте пожертвования в храме Селуны, ищите приюта в монастыре Ильматера и наслаждайтесь знаменитым элем «Золотой дракон» в таверне Рорина. Но будьте начеку — поговаривают, что под водой таится опасность, а море в этом году необычайно спокойно.
+
+Герцог Эльтан, хаммер 1368 года по ЛД.","Граждане Врат Балдура!
+
+Да будет всем ведомо, что по указу Великих Герцогов знаменитая Морская Башня Балдурана отныне открыта для всех! Делайте пожертвования в храме Селуны, ищите приюта в монастыре Ильматера и наслаждайтесь знаменитым элем «Золотой дракон» в таверне Рорина. Но будьте начеку — поговаривают, что под водой таится опасность, а море в этом году необычайно спокойно.
+
+Герцог Эльтан, хаммер 1368 года по ЛД."

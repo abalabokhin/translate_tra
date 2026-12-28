@@ -1,0 +1,18 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Fragmented Soul
+
+I found notes about a gruesome ritual. Some poor soul has been fragmented on purpose, making them unable to move onto the afterlife. I assume it's the ghostly figures wandering these halls.
+They need to meet each other, I guess—but because of their limited perceptive ability, I guess I can only attract their attention by being a bit... let's say forceful. Due to their rather gaseous state, they should not really come to any harm if hit.",@100038,TRA:bst_setup.tra:@100038,,,journal,player,,,,setup-bst.tp2:602; area scripts/bs0102.baf:242; area scripts/bs0200.baf:191; area scripts/gamebcs/bgt_ar0602.baf:333; cre scripts/bsiphtm1.baf:64,,,"Расколотая душа
+
+Я нашёл записи о жутком ритуале. Чью-то бедную душу нарочно раскололи на части, и теперь она не может уйти в мир иной. Полагаю, призрачные фигуры, что бродят по этим залам, — это и есть осколки той души.
+Думаю, им нужно встретиться — но они так мало замечают вокруг, что привлечь их внимание я, пожалуй, смогу лишь в том случае, если применю немного... скажем так, силы. Они ведь чуть ли не в газообразном состоянии, так что удары вряд ли им повредят.","Расколотая душа
+
+Я нашла записи о жутком ритуале. Чью-то бедную душу нарочно раскололи на части, и теперь она не может уйти в мир иной. Полагаю, призрачные фигуры, что бродят по этим залам, — это и есть осколки той души.
+Думаю, им нужно встретиться — но они так мало замечают вокруг, что привлечь их внимание я, пожалуй, смогу лишь в том случае, если применю немного... скажем так, силы. Они ведь чуть ли не в газообразном состоянии, так что удары вряд ли им повредят."
+Player1,2,,"Fragmented Soul
+
+I let one fragment follow me to the other one, and they found each other and merged again. The soul is free, at last.",@100039,TRA:bst_setup.tra:@100039,,,journal,player,,,,setup-bst.tp2:602; area scripts/gamebcs/bgt_ar0602.baf:334; cre scripts/bsiphtm1.baf:65,,,"Расколотая душа
+
+Я позволил одному осколку души последовать за мной к другому, и они нашли друг друга и вновь слились воедино. Душа наконец свободна.","Расколотая душа
+
+Я позволила одному осколку души последовать за мной к другому, и они нашли друг друга и вновь слились воедино. Душа наконец свободна."

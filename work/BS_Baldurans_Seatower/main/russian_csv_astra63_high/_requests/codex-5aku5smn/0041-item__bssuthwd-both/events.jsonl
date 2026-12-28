@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bde9-261d-7cf3-ac92-3a3f8f9cad32"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Сутовая древесина\",\"female\":\"Сутовая древесина\"},\"2\":{\"male\":\"Это сутовая древесина, известная тем, что не расщепляется даже от сильных ударов.\",\"female\":\"Это сутовая древесина, известная тем, что не расщепляется даже от сильных ударов.\"},\"3\":{\"male\":\"Это сутовая древесина, известная тем, что не расщепляется даже от сильных ударов.\\n\\nПАРАМЕТРЫ:\\n\\nВес: 4\",\"female\":\"Это сутовая древесина, известная тем, что не расщепляется даже от сильных ударов.\\n\\nПАРАМЕТРЫ:\\n\\nВес: 4\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16244,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":253,"reasoning_output_tokens":81}}

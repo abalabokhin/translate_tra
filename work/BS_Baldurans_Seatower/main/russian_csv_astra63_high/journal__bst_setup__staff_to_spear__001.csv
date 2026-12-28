@@ -1,0 +1,28 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Staff to Spear
+
+The Seatower armorer would make a spear out of the fletcher's staff. I'd need to bring him a dagger +1 and 1,000 gold.
+I need to ask the fletcher for her consent first, though. The good man was very hesitant to just alter her work.",@100172,TRA:bst_setup.tra:@100172,,,journal,player,,,,setup-bst.tp2:626; area scripts/gamebcs/bgt_ar0602.baf:433; dialog/ysblksmt.d:142; dialog/ysfltchr.d:121,,,"Копьё из посоха
+
+Оружейник из Морской Башни готов переделать посох изготовительницы стрел в копьё. Для этого мне нужно будет принести ему кинжал +1 и 1 000 золотых.
+Но сперва мне нужно спросить согласия мастерицы. Добряк никак не решался вот так взять и переделать её работу.","Копьё из посоха
+
+Оружейник из Морской Башни готов переделать посох изготовительницы стрел в копьё. Для этого мне нужно будет принести ему кинжал +1 и 1 000 золотых.
+Но сперва мне нужно спросить согласия мастерицы. Добряк никак не решался вот так взять и переделать её работу."
+Player1,2,,"Staff to Spear
+
+I have the fletcher's consent.
+The Seatower armorer would make a spear out of the fletcher's staff. I'd need to bring him a dagger +1 and 1,000 gold.",@100173,TRA:bst_setup.tra:@100173,,,journal,player,,,,setup-bst.tp2:626; area scripts/gamebcs/bgt_ar0602.baf:434; cre scripts/ysblksmt.baf:22; dialog/ysblksmt.d:165; dialog/ysfltchr.d:121,,,"Копьё из посоха
+
+У меня есть согласие изготовительницы стрел.
+Оружейник из Морской Башни готов переделать посох изготовительницы стрел в копьё. Для этого мне нужно будет принести ему кинжал +1 и 1 000 золотых.","Копьё из посоха
+
+У меня есть согласие изготовительницы стрел.
+Оружейник из Морской Башни готов переделать посох изготовительницы стрел в копьё. Для этого мне нужно будет принести ему кинжал +1 и 1 000 золотых."
+Player1,3,,"Staff to Spear
+
+The Seatower armorer made a spear out of the fletcher's staff.",@100174,TRA:bst_setup.tra:@100174,,,journal,player,,,,setup-bst.tp2:626; area scripts/gamebcs/bgt_ar0602.baf:435; cre scripts/ysblksmt.baf:23,,,"Копьё из посоха
+
+Оружейник из Морской Башни переделал посох изготовительницы стрел в копьё.","Копьё из посоха
+
+Оружейник из Морской Башни переделал посох изготовительницы стрел в копьё."

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bde8-7118-7901-8b81-f00514b4fbb9"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Свидетельство о разоблачении контрабандистов\",\"female\":\"Свидетельство о разоблачении контрабандистов\"},\"2\":{\"male\":\"Это письменное подтверждение того, что с твоей помощью во Вратах Балдура удалось разоблачить контрабандистов.\",\"female\":\"Это письменное подтверждение того, что с твоей помощью во Вратах Балдура удалось разоблачить контрабандистов.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15657,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":246,"reasoning_output_tokens":134}}

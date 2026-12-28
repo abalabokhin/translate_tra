@@ -1,0 +1,16 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Shell Horn,@665,TRA:bst_setup.tra:@665,,,item_name,unknown,,bst/items/bsihorn.itm,NAME1; NAME2,setup-bst.tp2:1042 SAY NAME1; setup-bst.tp2:1043 SAY NAME2,,,Рог из раковины,Рог из раковины
+NARRATOR,2,,This is horn made out of a seashell. It has a hole at the tip and has been carved a little into shape so it fits nicely into a humanoid hand.,@666,TRA:bst_setup.tra:@666,,,item_description,unknown,,bst/items/bsihorn.itm,IDENTIFIED_DESC,setup-bst.tp2:1044 SAY IDENTIFIED_DESC,,,"Этот рог сделан из морской раковины. На её кончике проделали отверстие, а саму раковину слегка обточили, чтобы рог удобно лежал в руке гуманоида.","Этот рог сделан из морской раковины. На её кончике проделали отверстие, а саму раковину слегка обточили, чтобы рог удобно лежал в руке гуманоида."
+NARRATOR,3,,"This is horn made out of a seashell. It has a hole at the tip and has been carved a little into shape so it fits nicely into a humanoid hand.
+
+STATISTICS:
+
+Weight: 1",@666,TRA:bst_setup_ee.tra:@666,,,item_description,unknown,,bst/items/bsihorn.itm,IDENTIFIED_DESC,setup-bst.tp2:1044 SAY IDENTIFIED_DESC,,,"Этот рог сделан из морской раковины. На её кончике проделали отверстие, а саму раковину слегка обточили, чтобы рог удобно лежал в руке гуманоида.
+
+ПАРАМЕТРЫ:
+
+Вес: 1","Этот рог сделан из морской раковины. На её кончике проделали отверстие, а саму раковину слегка обточили, чтобы рог удобно лежал в руке гуманоида.
+
+ПАРАМЕТРЫ:
+
+Вес: 1"

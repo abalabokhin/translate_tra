@@ -1,0 +1,64 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Slave Trader's Notes,@542,TRA:bst_setup.tra:@542,,,item_name,unknown,,override/bssmq003.itm,NAME1; NAME2,tpa/create_items.tpa:223 SAY NAME1; tpa/create_items.tpa:224 SAY NAME2,,,Записки работорговца,Записки работорговца
+NARRATOR,2,,"These are the notes you found on the body of ""Leonhard the Fierce"", the slave trader contact. It contains a schedule of a variety of innocent-sounding excursions.
+There is one entry with a date in the future called ""Special Creatures Pursuit"".",@543,TRA:bst_setup.tra:@543,,,item_description,unknown,,override/bssmq003.itm,IDENTIFIED_DESC,tpa/create_items.tpa:231 SAY IDENTIFIED_DESC,,,"Это записки, найденные тобой на теле ""Леонхарда Свирепого"", связного работорговцев. В них приведено расписание всевозможных экскурсий с вполне безобидными названиями.
+Одна из записей датирована будущим числом и озаглавлена ""Охота на особых существ"".","Это записки, найденные тобой на теле ""Леонхарда Свирепого"", связного работорговцев. В них приведено расписание всевозможных экскурсий с вполне безобидными названиями.
+Одна из записей датирована будущим числом и озаглавлена ""Охота на особых существ""."
+NARRATOR,3,,Lord Dlusker's Journal,@590,TRA:bst_setup.tra:@590,,,item_name,unknown,,override/bssmq003.itm,NAME1; NAME2,tpa/create_items.tpa:307 SAY NAME1; tpa/create_items.tpa:308 SAY NAME2,,,Дневник лорда Дласкера,Дневник лорда Дласкера
+NARRATOR,4,,"This seems to be Lord Dlusker's personal notes. It tells about the family's financial struggles and the lord's increasingly frantic attempts to overcome them.
+The last page reads:
+""I now have the means to ask Aldabert II personally about the hidden treasure! To think that the priests wanted 1,000 gold pieces for one Speak with Dead, while I got my hands on a Temporary Resurrection for just 200!
+I'm looking forward to seeing Margot's face when I can tell her about a treasure chest in our home! I won't tell her just yet, she'll be too scared about me performing such a ritual.
+The monks assured us that the mausoleum is safe despite some increased undead activity in the catacombs. I didn't plan on going there, anyway, so I do not see a problem. Plus, I have my grandfather's magical necklace that will protect me from any misfired magic.
+The monks' warning will be the perfect excuse to make Margot wait outside so she doesn't have to worry, though (and, hand on heart, will also stop her from interfering).""",@591,TRA:bst_setup.tra:@591,,,item_description,unknown,,override/bssmq003.itm,IDENTIFIED_DESC,tpa/create_items.tpa:315 SAY IDENTIFIED_DESC,,,"Похоже, это личные записи лорда Дласкера. В них он рассказывает о денежных затруднениях семьи и своих всё более отчаянных попытках с ними справиться.
+На последней странице написано:
+""Теперь у меня есть возможность лично расспросить Альдаберта II о спрятанных сокровищах! Подумать только, жрецы просили 1 000 золотых за один Разговор с мёртвыми, а я раздобыл временное «Воскрешение» всего за 200!
+Не терпится увидеть, какое лицо будет у Марго, когда я наконец смогу сказать ей, что у нас в доме спрятан сундук с сокровищами! Пока ничего ей не скажу, а то она слишком уж перепугается, узнав, что я собираюсь провести такой обряд.
+Монахи заверили нас, что в мавзолее безопасно, хотя нежить в катакомбах стала вести себя несколько активнее. Я в катакомбы и так не собирался, так что не вижу в этом никакой беды. К тому же у меня есть волшебное ожерелье моего деда, которое защитит меня, если какое-нибудь заклинание сработает не так, как надо.
+Зато предупреждение монахов даст мне прекрасный повод велеть Марго подождать снаружи, чтобы ей не пришлось волноваться (и, положа руку на сердце, заодно не даст ей вмешаться).""","Похоже, это личные записи лорда Дласкера. В них он рассказывает о денежных затруднениях семьи и своих всё более отчаянных попытках с ними справиться.
+На последней странице написано:
+""Теперь у меня есть возможность лично расспросить Альдаберта II о спрятанных сокровищах! Подумать только, жрецы просили 1 000 золотых за один Разговор с мёртвыми, а я раздобыл временное «Воскрешение» всего за 200!
+Не терпится увидеть, какое лицо будет у Марго, когда я наконец смогу сказать ей, что у нас в доме спрятан сундук с сокровищами! Пока ничего ей не скажу, а то она слишком уж перепугается, узнав, что я собираюсь провести такой обряд.
+Монахи заверили нас, что в мавзолее безопасно, хотя нежить в катакомбах стала вести себя несколько активнее. Я в катакомбы и так не собирался, так что не вижу в этом никакой беды. К тому же у меня есть волшебное ожерелье моего деда, которое защитит меня, если какое-нибудь заклинание сработает не так, как надо.
+Зато предупреждение монахов даст мне прекрасный повод велеть Марго подождать снаружи, чтобы ей не пришлось волноваться (и, положа руку на сердце, заодно не даст ей вмешаться)."""
+NARRATOR,5,,Hermit's Notes,@630,TRA:bst_setup.tra:@630,,,item_name,unknown,,override/bssmq003.itm,NAME1; NAME2,tpa/create_items.tpa:413 SAY NAME1; tpa/create_items.tpa:414 SAY NAME2,,,Записки отшельника,Записки отшельника
+NARRATOR,6,,"This is the notebook of the hermit in the library of the Old Temple Island. It is empty, with a lot of pages already missing.",@631,TRA:bst_setup.tra:@631,,,item_description,unknown,,override/bssmq003.itm,IDENTIFIED_DESC,tpa/create_items.tpa:421 SAY IDENTIFIED_DESC,,,"Это записная книжка отшельника из библиотеки на Острове Древнего Храма. В ней нет ни одной записи, да и многих страниц уже не хватает.","Это записная книжка отшельника из библиотеки на Острове Древнего Храма. В ней нет ни одной записи, да и многих страниц уже не хватает."
+NARRATOR,7,,"These are the notes you found on the body of ""Leonhard the Fierce"", the slave trader contact. It contains a schedule of a variety of innocent-sounding excursions.
+There is one entry with a date in the future called ""Special Creatures Pursuit"".
+
+Weight: 0",@543,TRA:bst_setup_ee.tra:@543,,,item_description,unknown,,override/bssmq003.itm,IDENTIFIED_DESC,tpa/create_items.tpa:231 SAY IDENTIFIED_DESC,,,"Это записки, найденные тобой на теле ""Леонхарда Свирепого"", связного работорговцев. В них приведено расписание всевозможных экскурсий с вполне безобидными названиями.
+Одна из записей датирована будущим числом и озаглавлена ""Охота на особых существ"".
+
+Вес: 0","Это записки, найденные тобой на теле ""Леонхарда Свирепого"", связного работорговцев. В них приведено расписание всевозможных экскурсий с вполне безобидными названиями.
+Одна из записей датирована будущим числом и озаглавлена ""Охота на особых существ"".
+
+Вес: 0"
+NARRATOR,8,,"This seems to be Lord Dlusker's personal notes. It tells about the family's financial struggles and the lord's increasingly frantic attempts to overcome them.
+The last page reads:
+""I now have the means to ask Aldabert II personally about the hidden treasure! To think that the priests wanted 1,000 gold pieces for one Speak with Dead, while I got my hands on a Temporary Resurrection for just 200!
+I'm looking forward to seeing Margot's face when I can tell her about a treasure chest in our home! I won't tell her just yet, she'll be too scared about me performing such a ritual.
+The monks assured us that the mausoleum is safe despite some increased undead activity in the catacombs. I didn't plan on going there, anyway, so I do not see a problem. Plus, I have my grandfather's magical necklace that will protect me from any misfired magic.
+The monks' warning will be the perfect excuse to make Margot wait outside so she doesn't have to worry, though (and, hand on heart, will also stop her from interfering).""
+
+Weight: 0",@591,TRA:bst_setup_ee.tra:@591,,,item_description,unknown,,override/bssmq003.itm,IDENTIFIED_DESC,tpa/create_items.tpa:315 SAY IDENTIFIED_DESC,,,"Похоже, это личные записи лорда Дласкера. В них он рассказывает о денежных затруднениях семьи и своих всё более отчаянных попытках с ними справиться.
+На последней странице написано:
+""Теперь у меня есть возможность лично расспросить Альдаберта II о спрятанных сокровищах! Подумать только, жрецы просили 1 000 золотых за один Разговор с мёртвыми, а я раздобыл временное «Воскрешение» всего за 200!
+Не терпится увидеть, какое лицо будет у Марго, когда я наконец смогу сказать ей, что у нас в доме спрятан сундук с сокровищами! Пока ничего ей не скажу, а то она слишком уж перепугается, узнав, что я собираюсь провести такой обряд.
+Монахи заверили нас, что в мавзолее безопасно, хотя нежить в катакомбах стала вести себя несколько активнее. Я в катакомбы и так не собирался, так что не вижу в этом никакой беды. К тому же у меня есть волшебное ожерелье моего деда, которое защитит меня, если какое-нибудь заклинание сработает не так, как надо.
+Зато предупреждение монахов даст мне прекрасный повод велеть Марго подождать снаружи, чтобы ей не пришлось волноваться (и, положа руку на сердце, заодно не даст ей вмешаться).""
+
+Вес: 0","Похоже, это личные записи лорда Дласкера. В них он рассказывает о денежных затруднениях семьи и своих всё более отчаянных попытках с ними справиться.
+На последней странице написано:
+""Теперь у меня есть возможность лично расспросить Альдаберта II о спрятанных сокровищах! Подумать только, жрецы просили 1 000 золотых за один Разговор с мёртвыми, а я раздобыл временное «Воскрешение» всего за 200!
+Не терпится увидеть, какое лицо будет у Марго, когда я наконец смогу сказать ей, что у нас в доме спрятан сундук с сокровищами! Пока ничего ей не скажу, а то она слишком уж перепугается, узнав, что я собираюсь провести такой обряд.
+Монахи заверили нас, что в мавзолее безопасно, хотя нежить в катакомбах стала вести себя несколько активнее. Я в катакомбы и так не собирался, так что не вижу в этом никакой беды. К тому же у меня есть волшебное ожерелье моего деда, которое защитит меня, если какое-нибудь заклинание сработает не так, как надо.
+Зато предупреждение монахов даст мне прекрасный повод велеть Марго подождать снаружи, чтобы ей не пришлось волноваться (и, положа руку на сердце, заодно не даст ей вмешаться).""
+
+Вес: 0"
+NARRATOR,9,,"This is the notebook of the hermit in the library of the Old Temple Island. It is empty, with a lot of pages already missing.
+
+Weight: 0",@631,TRA:bst_setup_ee.tra:@631,,,item_description,unknown,,override/bssmq003.itm,IDENTIFIED_DESC,tpa/create_items.tpa:421 SAY IDENTIFIED_DESC,,,"Это записная книжка отшельника из библиотеки на Острове Древнего Храма. В ней нет ни одной записи, да и многих страниц уже не хватает.
+
+Вес: 0","Это записная книжка отшельника из библиотеки на Острове Древнего Храма. В ней нет ни одной записи, да и многих страниц уже не хватает.
+
+Вес: 0"

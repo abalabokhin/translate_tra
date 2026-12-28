@@ -1,0 +1,36 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"The Breach in the Seatower Prison
+
+Behind the hole in the prison wall is a real cave, with exits to several places! I should report to Seatower Commander Airard that this is not a dead end.",@816,TRA:bst_setup.tra:@816,,,journal,player,,,,setup-bst.tp2:546; area scripts/bs0200.baf:86; area scripts/gamebcs/bgt_ar0602.baf:74; dialog/bsprgrd1.d:230; dialog/bsprgrd1.d:277; dialog/z_quest_doppelgangers.d:81; dialog/z_quest_doppelgangers.d:90,,,"Пролом в стене тюрьмы Морской Башни
+
+За проломом в тюремной стене — настоящая пещера, и выходы из неё ведут в разные места! Мне стоит доложить коменданту Морской Башни Айрарду, что там вовсе не тупик.","Пролом в стене тюрьмы Морской Башни
+
+За проломом в тюремной стене — настоящая пещера, и выходы из неё ведут в разные места! Мне стоит доложить коменданту Морской Башни Айрарду, что там вовсе не тупик."
+Player1,2,,"The Breach in the Seatower Prison
+
+I reported the findings behind the hole in the prison wall to the prison guards, and one of them went to report to the Seatower commander. He acted kind of weird, though... as if something was wrong with him. I should go to the Seatower commander's office in the Seatower and see for myself that the information is passed on accordingly, as it is of utmost importance to the tower's safety.",@817,TRA:bst_setup.tra:@817,,,journal,player,,,,setup-bst.tp2:546; area scripts/gamebcs/bgt_ar0602.baf:75; dialog/bsprgrd1.d:230; dialog/bsprgrd1.d:278; dialog/z_quest_doppelgangers.d:82; dialog/z_quest_doppelgangers.d:91,,,"Пролом в стене тюрьмы Морской Башни
+
+Я рассказал тюремным стражникам, что обнаружил за проломом в тюремной стене, и один из них пошёл доложить об этом коменданту Морской Башни. Правда, вёл он себя как-то странно... словно с ним что-то было не так. Мне стоит зайти в кабинет коменданта в Морской Башне и самому убедиться, что ему всё передали как положено, ведь эти сведения крайне важны для безопасности башни.","Пролом в стене тюрьмы Морской Башни
+
+Я рассказала тюремным стражникам, что обнаружила за проломом в тюремной стене, и один из них пошёл доложить об этом коменданту Морской Башни. Правда, вёл он себя как-то странно... словно с ним что-то было не так. Мне стоит зайти в кабинет коменданта в Морской Башне и самой убедиться, что ему всё передали как положено, ведь эти сведения крайне важны для безопасности башни."
+Player1,3,,"The Breach in the Seatower Prison
+
+The Seatower commander asked me to investigate the sea cave under the Seatower accessible through the tower's prison. Especially the question whether there are more doppelgangers lurking and where they came from in the first place. If I have information, I will find him in his normal study on the second level of the tower.",@818,TRA:bst_setup.tra:@818,,,journal,player,,,,setup-bst.tp2:546; area scripts/gamebcs/bgt_ar0602.baf:76; cre scripts/bstrcmdr.baf:60; dialog/bstrcmdr.d:405; dialog/z_quest_doppelgangers.d:92,,,"Пролом в стене тюрьмы Морской Башни
+
+Комендант Морской Башни попросил меня исследовать морскую пещеру под башней, в которую можно попасть через тюрьму. Больше всего его интересует, не затаились ли там ещё доппельгангеры и откуда они вообще взялись. Если я что-нибудь узнаю, то найду его, как обычно, в кабинете на втором этаже башни.","Пролом в стене тюрьмы Морской Башни
+
+Комендант Морской Башни попросил меня исследовать морскую пещеру под башней, в которую можно попасть через тюрьму. Больше всего его интересует, не затаились ли там ещё доппельгангеры и откуда они вообще взялись. Если я что-нибудь узнаю, то найду его, как обычно, в кабинете на втором этаже башни."
+Player1,4,,"The Breach in the Seatower Prison
+
+I reported everything of importance about the sea cave to the Seatower commander.",@822,TRA:bst_setup.tra:@822,,,journal,player,,,,setup-bst.tp2:546; area scripts/gamebcs/bgt_ar0602.baf:80; cre scripts/bstrcmdr.baf:61,,,"Пролом в стене тюрьмы Морской Башни
+
+Я сообщил коменданту Морской Башни все важные сведения о морской пещере.","Пролом в стене тюрьмы Морской Башни
+
+Я сообщила коменданту Морской Башни все важные сведения о морской пещере."
+Player1,5,,"The Breach in the Seatower Prison
+
+The Seatower commander asked me to investigate the tower's prison, and why both soldiers going down to investigate came back as doppelgangers. He suspects that I will find a breach in the wall where doppelgangers are coming in! If I have information, I will find him in his normal study on the second level of the tower.",@823,TRA:bst_setup.tra:@823,,,journal,player,,,,setup-bst.tp2:546; area scripts/gamebcs/bgt_ar0602.baf:81; dialog/bstrcmdr.d:404; dialog/z_quest_doppelgangers.d:83,,,"Пролом в стене тюрьмы Морской Башни
+
+Комендант Морской Башни попросил меня обследовать тюрьму в башне и выяснить, почему оба солдата, спустившиеся туда, чтобы разобраться в происходящем, по возвращении оказались доппельгангерами. Он подозревает, что я найду в стене пролом, через который внутрь пробираются доппельгангеры! Если я что-нибудь узнаю, то найду его, как обычно, в кабинете на втором этаже башни.","Пролом в стене тюрьмы Морской Башни
+
+Комендант Морской Башни попросил меня обследовать тюрьму в башне и выяснить, почему оба солдата, спустившиеся туда, чтобы разобраться в происходящем, по возвращении оказались доппельгангерами. Он подозревает, что я найду в стене пролом, через который внутрь пробираются доппельгангеры! Если я что-нибудь узнаю, то найду его, как обычно, в кабинете на втором этаже башни."

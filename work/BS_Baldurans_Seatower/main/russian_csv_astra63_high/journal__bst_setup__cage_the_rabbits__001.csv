@@ -1,0 +1,22 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Cage the Rabbits
+
+Inn Master Roryn gave me a cage where I can put the rabbits from the third floor of the Seatower. He'll pay me 50 gold for each one I bring back in the cage.",@780,TRA:bst_setup.tra:@780,,,journal,player,,,,setup-bst.tp2:528; area scripts/gamebcs/bgt_ar0602.baf:42; dialog/z_roryn_ratquest.d:97; dialog/z_roryn_ratquest.d:116; dialog/z_roryn_ratquest.d:206,,,"Посадить кроликов в клетку
+
+Хозяин постоялого двора Рорин дал мне клетку, в которую я могу посадить кроликов с третьего этажа Морской Башни. Он заплатит мне 50 золотых за каждого кролика, которого я принесу ему в этой клетке.","Посадить кроликов в клетку
+
+Хозяин постоялого двора Рорин дал мне клетку, в которую я могу посадить кроликов с третьего этажа Морской Башни. Он заплатит мне 50 золотых за каждого кролика, которого я принесу ему в этой клетке."
+Player1,2,,"Cage the Rabbits
+
+I caged as many as possible and gave Inn Master Roryn back the cage. He paid me 50 gold per rabbit as promised.",@781,TRA:bst_setup.tra:@781,,,journal,player,,,,setup-bst.tp2:528; area scripts/gamebcs/bgt_ar0602.baf:43; dialog/z_roryn_ratquest.d:206,,,"Посадить кроликов в клетку
+
+Я посадил в клетку столько кроликов, сколько смог, и вернул клетку хозяину постоялого двора Рорину. Как и обещал, он заплатил мне по 50 золотых за каждого кролика.","Посадить кроликов в клетку
+
+Я посадила в клетку столько кроликов, сколько смогла, и вернула клетку хозяину постоялого двора Рорину. Как и обещал, он заплатил мне по 50 золотых за каждого кролика."
+Player1,3,,"Cage the Rabbits
+
+I lost interest in chasing rabbits and gave Inn Master Roryn back the cage.",@782,TRA:bst_setup.tra:@782,,,journal,player,,,,setup-bst.tp2:528; area scripts/gamebcs/bgt_ar0602.baf:44; dialog/z_roryn_ratquest.d:116,,,"Посадить кроликов в клетку
+
+Мне надоело гоняться за кроликами, и я вернул клетку хозяину постоялого двора Рорину.","Посадить кроликов в клетку
+
+Мне надоело гоняться за кроликами, и я вернула клетку хозяину постоялого двора Рорину."

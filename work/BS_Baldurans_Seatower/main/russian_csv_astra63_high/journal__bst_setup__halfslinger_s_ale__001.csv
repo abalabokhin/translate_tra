@@ -1,0 +1,22 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Halfslinger's Ale
+
+Tomi of Gullykin has somehow persuaded me to get him a mug of ale from the cook and in return he will give me a copy of Arla's Dragonsbane sling. He said I'd be better asking the cook's apprentice for the ale first, which makes me sure that there's more to this than a simple request.",@730,TRA:bst_setup.tra:@730,,,journal,player,,,,setup-bst.tp2:514; area scripts/gamebcs/bgt_ar0602.baf:10; dialog/yshafslg.d:156; dialog/yshafslg.d:169; dialog/ysmcook1.d:75,,,"Эль для Полупращника
+
+Томи из Галликина каким-то образом уговорил меня раздобыть ему у повара кружку эля, а взамен он даст мне пращу — копию Драконобойки Арлы. Он сказал, что мне лучше сперва попросить эля у ученика повара, и теперь я уверен, что за этой нехитрой просьбой кроется что-то ещё.","Эль для Полупращника
+
+Томи из Галликина каким-то образом уговорил меня раздобыть ему у повара кружку эля, а взамен он даст мне пращу — копию Драконобойки Арлы. Он сказал, что мне лучше сперва попросить эля у ученика повара, и теперь я уверена, что за этой нехитрой просьбой кроется что-то ещё."
+Player1,2,,"Halfslinger's Ale
+
+Halfslinger got his ale and after the run-in with the cook I told him he could get his own in future. The sling wasn't worth the effort it took to get it.",@731,TRA:bst_setup.tra:@731,,,journal,player,,,,setup-bst.tp2:514; area scripts/gamebcs/bgt_ar0602.baf:11; dialog/yshafslg.d:172,,,"Эль для Полупращника
+
+Полупращник получил свой эль, а после стычки с поваром я сказал ему, чтобы впредь он сам ходил за элем. Праща не стоила тех усилий, которые пришлось приложить, чтобы её заполучить.","Эль для Полупращника
+
+Полупращник получил свой эль, а после стычки с поваром я сказала ему, чтобы впредь он сам ходил за элем. Праща не стоила тех усилий, которые пришлось приложить, чтобы её заполучить."
+Player1,3,,"Halfslinger's Ale
+
+I received a mug of ale for Halfslinger in the Seatower.",@732,TRA:bst_setup.tra:@732,,,journal,player,,,,setup-bst.tp2:514; area scripts/gamebcs/bgt_ar0602.baf:12; dialog/yshafslg.d:170; dialog/ysmcook1.d:76,,,"Эль для Полупращника
+
+В Морской Башне я получил кружку эля для Полупращника.","Эль для Полупращника
+
+В Морской Башне я получила кружку эля для Полупращника."

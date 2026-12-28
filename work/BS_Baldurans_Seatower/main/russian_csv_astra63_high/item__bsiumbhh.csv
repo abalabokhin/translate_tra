@@ -1,0 +1,28 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Umber Hulk Hide,@648,TRA:bst_setup.tra:@648,,,item_name,unknown,,override/bsiumbhh.itm,NAME1; NAME2,tpa/create_items.tpa:457 SAY NAME1; tpa/create_items.tpa:458 SAY NAME2,,,Панцирь бурого увальня,Панцирь бурого увальня
+NARRATOR,2,,"This umber hulk hide consists of chitin plates and tough skin of a dark brown hue. Even off of the umber hulk's body, it looks thick and impenetrable.
+
+STATISTICS:
+
+Weight: 25",@649,TRA:bst_setup.tra:@649,,,item_description,unknown,,override/bsiumbhh.itm,IDENTIFIED_DESC,tpa/create_items.tpa:464 SAY IDENTIFIED_DESC,,,"Этот панцирь бурого увальня состоит из хитиновых пластин и прочной тёмно-коричневой кожи. Даже снятый с тела бурого увальня, он кажется толстым и непробиваемым.
+
+ПАРАМЕТРЫ:
+
+Вес: 25","Этот панцирь бурого увальня состоит из хитиновых пластин и прочной тёмно-коричневой кожи. Даже снятый с тела бурого увальня, он кажется толстым и непробиваемым.
+
+ПАРАМЕТРЫ:
+
+Вес: 25"
+NARRATOR,3,,"This umber hulk hide consists of chitin plates and tough skin of a dark brown hue. Even off of the umber hulk's body, it looks thick and impenetrable.
+
+STATISTICS:
+
+Weight: 25",@649,TRA:bst_setup_ee.tra:@649,,,item_description,unknown,,override/bsiumbhh.itm,IDENTIFIED_DESC,tpa/create_items.tpa:464 SAY IDENTIFIED_DESC,,,"Этот панцирь бурого увальня состоит из хитиновых пластин и прочной тёмно-коричневой кожи. Даже снятый с тела бурого увальня, он кажется толстым и непробиваемым.
+
+ПАРАМЕТРЫ:
+
+Вес: 25","Этот панцирь бурого увальня состоит из хитиновых пластин и прочной тёмно-коричневой кожи. Даже снятый с тела бурого увальня, он кажется толстым и непробиваемым.
+
+ПАРАМЕТРЫ:
+
+Вес: 25"

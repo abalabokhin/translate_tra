@@ -1,0 +1,14 @@
+TRA:bst_setup.tra:@505
+  English: A tankard of Golden Dragon Ale brewed by the cook in Balduran's Seatower. You don't particularly want to remember what it cost you.
+  male Player1 (added quotation marks): Кружка эля «Золотой дракон», сваренного поваром в Морской Башне Балдурана. Не очень-то хочется вспоминать, во что она тебе обошлась.
+  female Player1 (added quotation marks): Кружка эля «Золотой дракон», сваренного поваром в Морской Башне Балдурана. Не очень-то хочется вспоминать, во что она тебе обошлась.
+TRA:bst_setup_ee.tra:@505
+  English: A tankard of Golden Dragon Ale brewed by the cook in Balduran's Seatower. You don't particularly want to remember what it cost you.
+
+Weight: 1
+  male Player1 (added quotation marks): Кружка эля «Золотой дракон», сваренного поваром в Морской Башне Балдурана. Не очень-то хочется вспоминать, во что она тебе обошлась.
+
+Вес: 1
+  female Player1 (added quotation marks): Кружка эля «Золотой дракон», сваренного поваром в Морской Башне Балдурана. Не очень-то хочется вспоминать, во что она тебе обошлась.
+
+Вес: 1

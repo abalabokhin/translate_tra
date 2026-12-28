@@ -1,0 +1,85 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Confront the Slave Traders in Baldur's Gate
+
+The Seatower commander was aware of the slave traders' doings inside the tower. If I could provide a witness to their schemes it would help the Flaming Fist to take them down.",@880,TRA:bst_setup.tra:@880,,,journal,player,,,,setup-bst.tp2:540; area scripts/gamebcs/bgt_ar0602.baf:156; dialog/bstrcmdr.d:436; dialog/bstrcmdr.d:437; dialog/bstrcmdr.d:430; dialog/bstrcmdr.d:461; dialog/z_quest_slavers.d:336,,,"Выступить против работорговцев во Вратах Балдура
+
+Комендант Морской Башни знал, чем промышляют работорговцы в башне. Если бы я смог привести свидетеля их махинаций, это помогло бы Пламенному Кулаку покончить с работорговцами.","Выступить против работорговцев во Вратах Балдура
+
+Комендант Морской Башни знал, чем промышляют работорговцы в башне. Если бы я смогла привести свидетеля их махинаций, это помогло бы Пламенному Кулаку покончить с работорговцами."
+Player1,2,,"Confront the Slave Traders in Baldur's Gate
+
+The Seatower commander will be interrogating Shuck's brother to get information about the slavers' doings. Next time I return to the commander, he might know more about their plans.",@881,TRA:bst_setup.tra:@881,,,journal,player,,,,setup-bst.tp2:540; area scripts/gamebcs/bgt_ar0602.baf:157; dialog/bstrcmdr.d:431; dialog/bstrcmdr.d:118; dialog/bstrcmdr.d:462,,,"Выступить против работорговцев во Вратах Балдура
+
+Комендант Морской Башни будет допрашивать брата Шака, чтобы разузнать о делах работорговцев. Возможно, когда я в следующий раз вернусь к коменданту, он уже будет знать больше об их планах.","Выступить против работорговцев во Вратах Балдура
+
+Комендант Морской Башни будет допрашивать брата Шака, чтобы разузнать о делах работорговцев. Возможно, когда я в следующий раз вернусь к коменданту, он уже будет знать больше об их планах."
+Player1,3,,"Confront the Slave Traders in Baldur's Gate
+
+I know a place *and* a date for one of the slavers' shipments. I could tell the Seatower commander about it.",@882,TRA:bst_setup.tra:@882,,,journal,player,,,,setup-bst.tp2:540; area scripts/gamebcs/bgt_ar0602.baf:158; dialog/bstrcmdr.d:519; dialog/bstrcmdr.d:536; dialog/z_quest_slavers.d:337,,,"Выступить против работорговцев во Вратах Балдура
+
+Я знаю, где *и* в какой день работорговцы собираются передать партию рабов. Я мог бы рассказать об этом коменданту Морской Башни.","Выступить против работорговцев во Вратах Балдура
+
+Я знаю, где *и* в какой день работорговцы собираются передать партию рабов. Я могла бы рассказать об этом коменданту Морской Башни."
+Player1,4,,"Confront the Slave Traders in Baldur's Gate
+
+I agreed to help the Flaming Fist against the slavers' doings. I am supposed to go to the western shore of the Chionthar, south of Wyrm's Crossing when night has fallen. The slavers are planning a delivery there for which the Flaming Fist will set an ambush.",@883,TRA:bst_setup.tra:@883,,,journal,player,,,,setup-bst.tp2:540; area scripts/gamebcs/bgt_ar0602.baf:159; dialog/bstrcmdr.d:509; dialog/z_quest_slavers.d:398,,,"Выступить против работорговцев во Вратах Балдура
+
+Я согласился помочь Пламенному Кулаку пресечь дела работорговцев. С наступлением ночи я должен отправиться на западный берег Чионтара, к югу от Перекрёстка Змия. Работорговцы собираются доставить туда партию рабов, и Пламенный Кулак устроит там засаду.","Выступить против работорговцев во Вратах Балдура
+
+Я согласилась помочь Пламенному Кулаку пресечь дела работорговцев. С наступлением ночи я должна отправиться на западный берег Чионтара, к югу от Перекрёстка Змия. Работорговцы собираются доставить туда партию рабов, и Пламенный Кулак устроит там засаду."
+Player1,5,,"Confront the Slave Traders in Baldur's Gate
+
+I declined to help against the slavers.",@884,TRA:bst_setup.tra:@884,,,journal,player,,,,setup-bst.tp2:540; area scripts/gamebcs/bgt_ar0602.baf:160; dialog/bstrcmdr.d:514,,,"Выступить против работорговцев во Вратах Балдура
+
+Я отказался помогать в борьбе с работорговцами.","Выступить против работорговцев во Вратах Балдура
+
+Я отказалась помогать в борьбе с работорговцами."
+Player1,6,,"Confront the Slave Traders in Baldur's Gate
+
+I brought the Seatower commander the booklet I found with the slave trader contact. We know *when* they are planning something now. What we still need is the *where*.",@885,TRA:bst_setup.tra:@885,,,journal,player,,,,setup-bst.tp2:540; area scripts/gamebcs/bgt_ar0602.baf:161; dialog/bstrcmdr.d:457,,,"Выступить против работорговцев во Вратах Балдура
+
+Я принёс коменданту Морской Башни книжку, которую нашёл у связного работорговцев. Теперь мы знаем, *когда* они собираются что-то предпринять. Нам осталось выяснить, *где*.","Выступить против работорговцев во Вратах Балдура
+
+Я принесла коменданту Морской Башни книжку, которую нашла у связного работорговцев. Теперь мы знаем, *когда* они собираются что-то предпринять. Нам осталось выяснить, *где*."
+Player1,7,,"Confront the Slave Traders in Baldur's Gate
+
+I brought the Seatower commander the booklet I found with the slave trader contact. Maybe it will help the Flaming Fist in their fight against the slavers although it only contains cryptically listed dates.",@886,TRA:bst_setup.tra:@886,,,journal,player,,,,setup-bst.tp2:540; area scripts/gamebcs/bgt_ar0602.baf:162; dialog/bstrcmdr.d:464; dialog/bstrcmdr.d:537,,,"Выступить против работорговцев во Вратах Балдура
+
+Я принёс коменданту Морской Башни книжку, которую нашёл у связного работорговцев. Возможно, она поможет Пламенному Кулаку в борьбе с работорговцами, хотя в ней всего лишь список дат, записанных каким-то загадочным способом.","Выступить против работорговцев во Вратах Балдура
+
+Я принесла коменданту Морской Башни книжку, которую нашла у связного работорговцев. Возможно, она поможет Пламенному Кулаку в борьбе с работорговцами, хотя в ней всего лишь список дат, записанных каким-то загадочным способом."
+Player1,8,,"Confront the Slave Traders in Baldur's Gate
+
+The Flaming Fist is now approaching the slavers from the south, while I should go to the meeting point from the north and prevent the slaver mercenaries from escaping. I should ready my weapons and hurry!",@887,TRA:bst_setup.tra:@887,,,journal,player,,,,setup-bst.tp2:540; area scripts/gamebcs/bgt_ar0602.baf:163; dialog/z_quest_slavers.d:400; dialog/z_quest_slavers.d:405,,,"Выступить против работорговцев во Вратах Балдура
+
+Пламенный Кулак сейчас подбирается к работорговцам с юга, а я должен подойти к месту встречи с севера и не дать наёмникам работорговцев сбежать. Мне пора изготовить оружие к бою и поторопиться!","Выступить против работорговцев во Вратах Балдура
+
+Пламенный Кулак сейчас подбирается к работорговцам с юга, а я должна подойти к месту встречи с севера и не дать наёмникам работорговцев сбежать. Мне пора изготовить оружие к бою и поторопиться!"
+Player1,9,,"Confront the Slave Traders in Baldur's Gate
+
+Together with the Flaming Fist, we stopped this slavers' shipment and freed the enslaved commoners. I should talk to the Seatower commander about this success.",@888,TRA:bst_setup.tra:@888,,,journal,player,,,,setup-bst.tp2:540; area scripts/gamebcs/bgt_ar0602.baf:164; dialog/bstrcmdr.d:531; dialog/bstrcmdr.d:538; dialog/z_quest_slavers.d:407; dialog/z_quest_slavers.d:467,,,"Выступить против работорговцев во Вратах Балдура
+
+Вместе с Пламенным Кулаком мы перехватили у работорговцев эту партию невольников и освободили обращённых в рабство простолюдинов. Мне стоит поговорить с комендантом Морской Башни о нашем успехе.","Выступить против работорговцев во Вратах Балдура
+
+Вместе с Пламенным Кулаком мы перехватили у работорговцев эту партию невольников и освободили обращённых в рабство простолюдинов. Мне стоит поговорить с комендантом Морской Башни о нашем успехе."
+Player1,10,,"Confront the Slave Traders in Baldur's Gate
+
+Together with the Flaming Fist, we stopped this slavers' shipment and freed the enslaved commoners. I got a reward from the Seatower commander.",@889,TRA:bst_setup.tra:@889,,,journal,player,,,,setup-bst.tp2:540; area scripts/gamebcs/bgt_ar0602.baf:165; dialog/bstrcmdr.d:532,,,"Выступить против работорговцев во Вратах Балдура
+
+Вместе с Пламенным Кулаком мы перехватили у работорговцев эту партию невольников и освободили обращённых в рабство простолюдинов. Я получил награду от коменданта Морской Башни.","Выступить против работорговцев во Вратах Балдура
+
+Вместе с Пламенным Кулаком мы перехватили у работорговцев эту партию невольников и освободили обращённых в рабство простолюдинов. Я получила награду от коменданта Морской Башни."
+Player1,11,,"Confront the Slave Traders in Baldur's Gate
+
+I helped the Flaming Fist to stop a slavers' shipment and free the enslaved commoners. I got a reward from the Seatower commander.",@100101,TRA:bst_setup.tra:@100101,,,journal,player,,,,setup-bst.tp2:540; area scripts/gamebcs/bgt_ar0602.baf:166; dialog/bstrcmdr.d:540,,,"Выступить против работорговцев во Вратах Балдура
+
+Я помог Пламенному Кулаку перехватить у работорговцев партию невольников и освободить обращённых в рабство простолюдинов. Я получил награду от коменданта Морской Башни.","Выступить против работорговцев во Вратах Балдура
+
+Я помогла Пламенному Кулаку перехватить у работорговцев партию невольников и освободить обращённых в рабство простолюдинов. Я получила награду от коменданта Морской Башни."
+Player1,12,,"Confront the Slave Traders in Baldur's Gate
+
+I found a booklet with the slave trader contact which contains cryptically-listed dates. Maybe it will help the Flaming Fist in their fight against the slavers. I should bring it to the Seatower commander.",@100164,TRA:bst_setup.tra:@100164,,,journal,player,,,,setup-bst.tp2:540; area scripts/gamebcs/bgt_ar0602.baf:167; area scripts/ys0113.baf:196; dialog/bstrcmdr.d:463; dialog/bstrcmdr.d:539,,,"Выступить против работорговцев во Вратах Балдура
+
+Я нашёл у связного работорговцев книжку со списком дат, записанных каким-то загадочным способом. Возможно, она поможет Пламенному Кулаку в борьбе с работорговцами. Мне стоит отнести её коменданту Морской Башни.","Выступить против работорговцев во Вратах Балдура
+
+Я нашла у связного работорговцев книжку со списком дат, записанных каким-то загадочным способом. Возможно, она поможет Пламенному Кулаку в борьбе с работорговцами. Мне стоит отнести её коменданту Морской Башни."

@@ -1,0 +1,22 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Calimshan Fragrance,@688,TRA:bst_setup.tra:@688,,,item_name,unknown,,bst/items/bssmq005.itm,NAME1; NAME2,setup-bst.tp2:784 SAY NAME1; setup-bst.tp2:785 SAY NAME2,,,Калимшанские духи,Калимшанские духи
+NARRATOR,2,,"This is a very fine, slightly dry fragrance for men that is highly sought-after in Calimshan.
+It is usually very expensive. Well, if you don't buy it from smugglers, of course.",@689,TRA:bst_setup.tra:@689,,,item_description,unknown,,bst/items/bssmq005.itm,IDENTIFIED_DESC,setup-bst.tp2:786 SAY IDENTIFIED_DESC,,,"Эти изысканные мужские духи с суховатым ароматом пользуются в Калимшане огромным спросом.
+Обычно они стоят очень дорого. Ну, если, конечно, не покупать их у контрабандистов.","Эти изысканные мужские духи с суховатым ароматом пользуются в Калимшане огромным спросом.
+Обычно они стоят очень дорого. Ну, если, конечно, не покупать их у контрабандистов."
+NARRATOR,3,,"This is a very fine, slightly dry fragrance for men that is highly sought-after in Calimshan.
+It is usually very expensive. Well, if you don't buy it from smugglers, of course.
+
+STATISTICS:
+
+Weight: 0",@689,TRA:bst_setup_ee.tra:@689,,,item_description,unknown,,bst/items/bssmq005.itm,IDENTIFIED_DESC,setup-bst.tp2:786 SAY IDENTIFIED_DESC,,,"Эти изысканные мужские духи с суховатым ароматом пользуются в Калимшане огромным спросом.
+Обычно они стоят очень дорого. Ну, если, конечно, не покупать их у контрабандистов.
+
+ПАРАМЕТРЫ:
+
+Вес: 0","Эти изысканные мужские духи с суховатым ароматом пользуются в Калимшане огромным спросом.
+Обычно они стоят очень дорого. Ну, если, конечно, не покупать их у контрабандистов.
+
+ПАРАМЕТРЫ:
+
+Вес: 0"

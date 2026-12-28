@@ -1,0 +1,29 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"A Hammer for the Pirates
+
+I gave the hammer to the pirate captain.",@1000,TRA:bst_setup.tra:@1000,,,journal,player,,,,setup-bst.tp2:578; area scripts/gamebcs/bgt_ar0602.baf:269; dialog/bspircpt.d:122,,,"Молоток для пиратов
+
+Я отдал молоток капитану пиратов.","Молоток для пиратов
+
+Я отдала молоток капитану пиратов."
+Player1,2,,"A Hammer for the Pirates
+
+The pirates outside on the Old Temple island are looking for a craftsman's hammer. They need it to repair their ship.",@1001,TRA:bst_setup.tra:@1001,,,journal,player,,,,setup-bst.tp2:578; area scripts/bs0200.baf:155; area scripts/gamebcs/bgt_ar0602.baf:270; dialog/bspircpt.d:74; dialog/bspircpt.d:120,,,"Молоток для пиратов
+
+Снаружи, на острове Древнего Храма, пираты ищут молоток ремесленника. Он нужен им, чтобы починить корабль.","Молоток для пиратов
+
+Снаружи, на острове Древнего Храма, пираты ищут молоток ремесленника. Он нужен им, чтобы починить корабль."
+Player1,3,,"A Hammer for the Pirates
+
+The priest on the upper inner level of the Old Temple ruins has a craftsman's hammer. He would exchange it for a blunt weapon like a war hammer, a morning star, or a mace.",@1002,TRA:bst_setup.tra:@1002,,,journal,player,,,,setup-bst.tp2:578; area scripts/bs0200.baf:156; area scripts/gamebcs/bgt_ar0602.baf:271; cre scripts/bsitrnpr.baf:161; dialog/bspircpt.d:121; dialog/z_old_temple_island_sidequests.d:955,,,"Молоток для пиратов
+
+У жреца с верхнего внутреннего яруса руин Древнего Храма есть молоток ремесленника. Он готов обменять его на какое-нибудь дробящее оружие, например на боевой молот, моргенштерн или булаву.","Молоток для пиратов
+
+У жреца с верхнего внутреннего яруса руин Древнего Храма есть молоток ремесленника. Он готов обменять его на какое-нибудь дробящее оружие, например на боевой молот, моргенштерн или булаву."
+Player1,4,,"A Hammer for the Pirates
+
+I got the craftsman's hammer from the priest. I should bring it to the pirate captain.",@1003,TRA:bst_setup.tra:@1003,,,journal,player,,,,setup-bst.tp2:578; area scripts/bs0200.baf:157; area scripts/gamebcs/bgt_ar0602.baf:272; cre scripts/bsitrnpr.baf:162; dialog/bspircpt.d:122,,,"Молоток для пиратов
+
+Я получил от жреца молоток ремесленника. Мне стоит отнести его капитану пиратов.","Молоток для пиратов
+
+Я получила от жреца молоток ремесленника. Мне стоит отнести его капитану пиратов."

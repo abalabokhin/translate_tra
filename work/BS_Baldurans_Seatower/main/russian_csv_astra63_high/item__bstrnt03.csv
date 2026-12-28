@@ -1,0 +1,10 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Treasury Note,@556,TRA:bst_setup.tra:@556,,,item_name,unknown,,override/bstrnt03.itm,NAME1; NAME2,tpa/create_items.tpa:255 SAY NAME1; tpa/create_items.tpa:256 SAY NAME2; tpa/create_items.tpa:268 SAY NAME1; tpa/create_items.tpa:269 SAY NAME2; tpa/create_items.tpa:281 SAY NAME1; tpa/create_items.tpa:282 SAY NAME2; tpa/create_items.tpa:294 SAY NAME1; tpa/create_items.tpa:295 SAY NAME2,Same physical TRA string; one translation must suit all these uses: NARRATOR [unknown]; item_name; tpa/create_items.tpa:255 SAY NAME1; tpa/create_items.tpa:256 SAY NAME2; tpa/create_items.tpa:268 SAY NAME1; tpa/create_items.tpa:269 SAY NAME2; tpa/create_items.tpa:281 SAY NAME1; tpa/create_items.tpa:282 SAY NAME2; tpa/create_items.tpa:294 SAY NAME1; tpa/create_items.tpa:295 SAY NAME2,,Казначейская записка,Казначейская записка
+NARRATOR,2,,"This treasury note entitles the bearer to a sum of 3,000 gold, to be collected in the Seatower Treasury.",@557,TRA:bst_setup.tra:@557,,,item_description,unknown,,override/bstrnt03.itm,IDENTIFIED_DESC,tpa/create_items.tpa:274 SAY IDENTIFIED_DESC,,,Эта казначейская записка даёт предъявителю право получить в казначействе Морской Башни 3 000 золотых.,Эта казначейская записка даёт предъявителю право получить в казначействе Морской Башни 3 000 золотых.
+NARRATOR,3,,"This treasury note entitles the bearer to a sum of 3,000 gold, to be collected in the Seatower Treasury.
+
+Weight: 0",@557,TRA:bst_setup_ee.tra:@557,,,item_description,unknown,,override/bstrnt03.itm,IDENTIFIED_DESC,tpa/create_items.tpa:274 SAY IDENTIFIED_DESC,,,"Эта казначейская записка даёт предъявителю право получить в казначействе Морской Башни 3 000 золотых.
+
+Вес: 0","Эта казначейская записка даёт предъявителю право получить в казначействе Морской Башни 3 000 золотых.
+
+Вес: 0"

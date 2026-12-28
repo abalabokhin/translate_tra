@@ -1,0 +1,22 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Rats in the Seatower Inn
+
+Roryn, the innkeeper of Seatower inn, will give me 50 gold for every rat I find on the inn's second floor.",@790,TRA:bst_setup.tra:@790,,,journal,player,,,,setup-bst.tp2:532; area scripts/bs1011.baf:188; area scripts/gamebcs/bgt_ar0602.baf:50; dialog/z_roryn_ratquest.d:333,,,"Крысы на постоялом дворе Морской Башни
+
+Рорин, хозяин постоялого двора Морской Башни, даст мне 50 золотых за каждую крысу, которую я найду на втором этаже его заведения.","Крысы на постоялом дворе Морской Башни
+
+Рорин, хозяин постоялого двора Морской Башни, даст мне 50 золотых за каждую крысу, которую я найду на втором этаже его заведения."
+Player1,2,,"Rats in the Seatower Inn
+
+I found a rat on the second floor of the Seatower inn... and I have the suspicion there won't be any more than this one. I should take it to Roryn.",@791,TRA:bst_setup.tra:@791,,,journal,player,,,,setup-bst.tp2:532; area scripts/bs1011.baf:189; area scripts/gamebcs/bgt_ar0602.baf:51; dialog/z_roryn_ratquest.d:481,,,"Крысы на постоялом дворе Морской Башни
+
+Я нашёл крысу на втором этаже постоялого двора Морской Башни... и подозреваю, что других крыс там не найдётся. Стоит отнести её Рорину.","Крысы на постоялом дворе Морской Башни
+
+Я нашла крысу на втором этаже постоялого двора Морской Башни... и подозреваю, что других крыс там не найдётся. Стоит отнести её Рорину."
+Player1,3,,"Rats in the Seatower Inn
+
+The rat plague of the Seatower inn turned out to be Betsy, the pet rat of the inn master's daughter.",@792,TRA:bst_setup.tra:@792,,,journal,player,,,,setup-bst.tp2:532; area scripts/gamebcs/bgt_ar0602.baf:52; dialog/z_roryn_ratquest.d:482,,,"Крысы на постоялом дворе Морской Башни
+
+Оказалось, что всё крысиное нашествие на постоялом дворе Морской Башни — это одна-единственная Бетси, ручная крыса хозяйской дочки.","Крысы на постоялом дворе Морской Башни
+
+Оказалось, что всё крысиное нашествие на постоялом дворе Морской Башни — это одна-единственная Бетси, ручная крыса хозяйской дочки."

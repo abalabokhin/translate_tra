@@ -1,0 +1,146 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Dark Power in the Seatower Catacombs
+
+It seems the Ilmater monastery is having trouble keeping the catacombs clear of whatever is posing a threat down there. I should talk to the abbot to get more information.",@774,TRA:bst_setup.tra:@774,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:36; dialog/bssatos.d:252; dialog/ysselune.d:28; dialog/ysselune.d:30; dialog/ysselune.d:98; dialog/zz_quest_dark_power_catacombs.d:47,,,"Тёмная сила в катакомбах Морской Башни
+
+Похоже, монахам из обители Ильматера никак не удаётся надолго очистить катакомбы от того, что грозит там бедой. Мне стоит поговорить с настоятелем, чтобы узнать подробности.","Тёмная сила в катакомбах Морской Башни
+
+Похоже, монахам из обители Ильматера никак не удаётся надолго очистить катакомбы от того, что грозит там бедой. Мне стоит поговорить с настоятелем, чтобы узнать подробности."
+Player1,2,,"Dark Power in the Seatower Catacombs
+
+Abbot Guoremor of the Seatower monastery asked me to go into the catacombs, retrieve the key to the inner sanctum, and, if possible, clear out the catacombs of what he called a great evil. He gave me a key for the mausoleum, from which the catacombs are accessible. The entrance to the mausoleum is at the bottom of the Chionthar Tower in the southwest of Balduran's Seatower.
+The key we need to find is for a hidden door that leads to the inner sanctum, which now also holds the ""real evil"", apparently.
+Gerrit, a monk from the monastery, might know more about what happened. He was the only one who came out alive, of the three monks who went into the catacombs to perform the usual incantations.
+The abbot told me to leave the graves alone or more spirits will stir.",@775,TRA:bst_setup.tra:@775,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:37; dialog/bssatos.d:253; dialog/bssatos.d:120; dialog/bssatos.d:136; dialog/bssatos.d:153; dialog/bssatos.d:179; dialog/bssatos.d:197,,,"Тёмная сила в катакомбах Морской Башни
+
+Гуоремор, настоятель монастыря Морской Башни, попросил меня спуститься в катакомбы, принести ключ от внутреннего святилища и по возможности очистить катакомбы от того, что он назвал великим злом. Он дал мне ключ от мавзолея, из которого можно попасть в катакомбы. Вход в мавзолей находится у подножия башни Чионтара, в юго-западной части Морской Башни Балдурана.
+Ключ, который нам нужно найти, открывает потайную дверь во внутреннее святилище, где теперь, по всей видимости, обитает ещё и ""настоящее зло"".
+Геррит, один из монахов обители, возможно, знает больше о случившемся. Из трёх монахов, спустившихся в катакомбы, чтобы произнести обычные заклинания, лишь он один выбрался оттуда живым.
+Настоятель велел мне не трогать могилы, иначе пробудятся и другие духи.","Тёмная сила в катакомбах Морской Башни
+
+Гуоремор, настоятель монастыря Морской Башни, попросил меня спуститься в катакомбы, принести ключ от внутреннего святилища и по возможности очистить катакомбы от того, что он назвал великим злом. Он дал мне ключ от мавзолея, из которого можно попасть в катакомбы. Вход в мавзолей находится у подножия башни Чионтара, в юго-западной части Морской Башни Балдурана.
+Ключ, который нам нужно найти, открывает потайную дверь во внутреннее святилище, где теперь, по всей видимости, обитает ещё и ""настоящее зло"".
+Геррит, один из монахов обители, возможно, знает больше о случившемся. Из трёх монахов, спустившихся в катакомбы, чтобы произнести обычные заклинания, лишь он один выбрался оттуда живым.
+Настоятель велел мне не трогать могилы, иначе пробудятся и другие духи."
+Player1,3,,"Dark Power in the Seatower Catacombs
+
+I got a reward from Abbot Guoremor after clearing out the outer Seatower catacombs.",@776,TRA:bst_setup.tra:@776,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:38; dialog/bssatos.d:129; dialog/bssatos.d:145; dialog/bssatos.d:156,,,"Тёмная сила в катакомбах Морской Башни
+
+Очистив внешние катакомбы Морской Башни, я получил награду от настоятеля Гуоремора.","Тёмная сила в катакомбах Морской Башни
+
+Очистив внешние катакомбы Морской Башни, я получила награду от настоятеля Гуоремора."
+Player1,4,,"Dark Power in the Seatower Catacombs
+
+I found the key to the inner sanctum. The monk who carried it is dead.
+Now I have to decide: do I bring the key back to the abbot and call it a day, or do I use it to open the inner catacombs and try to clear it from whatever evil manifested there?",@940,TRA:bst_setup.tra:@940,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:201; area scripts/ys0119.baf:23; area scripts/ys0119.baf:53; dialog/bssatos.d:121; dialog/bssatos.d:137; dialog/bssatos.d:154; dialog/bssatos.d:166; dialog/bssatos.d:180; dialog/bssatos.d:198,,,"Тёмная сила в катакомбах Морской Башни
+
+Я нашёл ключ от внутреннего святилища. Монах, у которого был ключ, мёртв.
+Теперь мне надо решить — вернуть ключ настоятелю и на этом закончить или же открыть им проход во внутренние катакомбы и попытаться очистить их от зла, которое там объявилось?","Тёмная сила в катакомбах Морской Башни
+
+Я нашла ключ от внутреннего святилища. Монах, у которого был ключ, мёртв.
+Теперь мне надо решить — вернуть ключ настоятелю и на этом закончить или же открыть им проход во внутренние катакомбы и попытаться очистить их от зла, которое там объявилось?"
+Player1,5,,"Dark Power in the Seatower Catacombs
+
+I opened the hidden door to the inner catacombs, so it is decided: I will have a look at what is haunting this place.",@941,TRA:bst_setup.tra:@941,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:202; area scripts/ys0119.baf:55; area scripts/ys0119.baf:123; dialog/bssatos.d:122; dialog/bssatos.d:138; dialog/bssatos.d:181; dialog/bssatos.d:199; dialog/ysrsdead.d:7; dialog/zz_quest_dark_power_catacombs.d:144; dialog/zz_quest_dark_power_catacombs.d:209; dialog/zz_quest_dark_power_catacombs.d:219; dialog/zz_quest_dark_power_catacombs.d:223; dialog/zz_quest_dark_power_catacombs.d:231,,,"Тёмная сила в катакомбах Морской Башни
+
+Я открыл потайную дверь во внутренние катакомбы, так что решено — погляжу, что за нечисть здесь завелась.","Тёмная сила в катакомбах Морской Башни
+
+Я открыла потайную дверь во внутренние катакомбы, так что решено — погляжу, что за нечисть здесь завелась."
+Player1,6,,"Dark Power in the Seatower Catacombs
+
+I agreed to clear out the inner catacombs. I need the key to open the hidden door to the inner sanctum.",@942,TRA:bst_setup.tra:@942,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:203; area scripts/ys0119.baf:54; area scripts/ys0119.baf:124; dialog/bssatos.d:168; dialog/bssatos.d:123; dialog/bssatos.d:139; dialog/bssatos.d:182; dialog/bssatos.d:200; dialog/ysrsdead.d:8; dialog/zz_quest_dark_power_catacombs.d:210; dialog/zz_quest_dark_power_catacombs.d:220; dialog/zz_quest_dark_power_catacombs.d:224; dialog/zz_quest_dark_power_catacombs.d:232,,,"Тёмная сила в катакомбах Морской Башни
+
+Я согласился очистить внутренние катакомбы. Мне нужен ключ, чтобы открыть потайную дверь во внутреннее святилище.","Тёмная сила в катакомбах Морской Башни
+
+Я согласилась очистить внутренние катакомбы. Мне нужен ключ, чтобы открыть потайную дверь во внутреннее святилище."
+Player1,7,,"Dark Power in the Seatower Catacombs
+
+Gerrit told me that some entity manifested in the inner sanctum, calling itself the ""King of the Dead"".",@943,TRA:bst_setup.tra:@943,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:204; dialog/bssatos.d:124; dialog/bssatos.d:140; dialog/bssatos.d:155; dialog/bssatos.d:183; dialog/bssatos.d:201; dialog/ysrsdead.d:9; dialog/ysrsdead.d:146; dialog/ysrsdead.d:151; dialog/ysrsdead.d:155; dialog/zz_quest_dark_power_catacombs.d:64; dialog/zz_quest_dark_power_catacombs.d:211,,,"Тёмная сила в катакомбах Морской Башни
+
+Геррит рассказал мне, что во внутреннем святилище явилась некая сущность, назвавшая себя ""Королём мёртвых"".","Тёмная сила в катакомбах Морской Башни
+
+Геррит рассказал мне, что во внутреннем святилище явилась некая сущность, назвавшая себя ""Королём мёртвых""."
+Player1,8,,"Dark Power in the Seatower Catacombs
+
+Whoops, I killed the last of the missing monks. I guess I'll have to figure out what to do to clear the inner catacombs on my own.",@944,TRA:bst_setup.tra:@944,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:205; area scripts/ys0119.baf:111,,,"Тёмная сила в катакомбах Морской Башни
+
+Упс, я убил последнего из пропавших монахов. Пожалуй, теперь мне придётся самому выяснить, что нужно сделать, чтобы очистить внутренние катакомбы.","Тёмная сила в катакомбах Морской Башни
+
+Упс, я убила последнего из пропавших монахов. Пожалуй, теперь мне придётся самой выяснить, что нужно сделать, чтобы очистить внутренние катакомбы."
+Player1,9,,"Dark Power in the Seatower Catacombs
+
+And—another magic ritual gone wrong. Apparently, the monks thought they were chanting a blessing from Myrkul, which turned out to be a summoning of some undead entity that swamps the catacombs with skeletons.",@945,TRA:bst_setup.tra:@945,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:206; dialog/bssatos.d:125; dialog/bssatos.d:141; dialog/bssatos.d:184; dialog/bssatos.d:202; dialog/zz_quest_dark_power_catacombs.d:145,,,"Тёмная сила в катакомбах Морской Башни
+
+И вот — ещё один магический ритуал пошёл наперекосяк. Похоже, монахи думали, что нараспев читают благословение Миркула, а оказалось, что их песнопение призывает некую нежить, которая наводняет катакомбы скелетами.","Тёмная сила в катакомбах Морской Башни
+
+И вот — ещё один магический ритуал пошёл наперекосяк. Похоже, монахи думали, что нараспев читают благословение Миркула, а оказалось, что их песнопение призывает некую нежить, которая наводняет катакомбы скелетами."
+Player1,10,,"Dark Power in the Seatower Catacombs
+
+I am to retrieve the summoning scroll with which the awakened entity can be banished again, apparently. It should still be on the floor in the inner sanctum. The monk Fuller couldn't reach it due to the restless spirits rising when he tried to go near it.",@946,TRA:bst_setup.tra:@946,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:207; area scripts/ys0119.baf:65; area scripts/ys0119.baf:125; dialog/bssatos.d:126; dialog/bssatos.d:142; dialog/bssatos.d:185; dialog/bssatos.d:203; dialog/ysrsdead.d:10; dialog/zz_quest_dark_power_catacombs.d:148; dialog/zz_quest_dark_power_catacombs.d:212; dialog/zz_quest_dark_power_catacombs.d:221; dialog/zz_quest_dark_power_catacombs.d:225; dialog/zz_quest_dark_power_catacombs.d:233,,,"Тёмная сила в катакомбах Морской Башни
+
+Я должен раздобыть свиток призыва, с помощью которого, судя по всему, можно вновь изгнать пробуждённую сущность. Свиток должен по-прежнему лежать на полу во внутреннем святилище. Монах Фуллер не смог до него добраться — стоило ему попытаться подойти поближе, как восставали неприкаянные духи.","Тёмная сила в катакомбах Морской Башни
+
+Я должна раздобыть свиток призыва, с помощью которого, судя по всему, можно вновь изгнать пробуждённую сущность. Свиток должен по-прежнему лежать на полу во внутреннем святилище. Монах Фуллер не смог до него добраться — стоило ему попытаться подойти поближе, как восставали неприкаянные духи."
+Player1,11,,"Dark Power in the Seatower Catacombs
+
+I retrieved the summoning scroll. According to Fuller, it can be used to banish the undead entity haunting this place.",@947,TRA:bst_setup.tra:@947,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:208; area scripts/ys0119.baf:66; dialog/bssatos.d:127; dialog/bssatos.d:143; dialog/bssatos.d:186; dialog/bssatos.d:204; dialog/ysrsdead.d:11; dialog/zz_quest_dark_power_catacombs.d:213,,,"Тёмная сила в катакомбах Морской Башни
+
+Я раздобыл свиток призыва. По словам Фуллера, с его помощью можно изгнать нежить, обосновавшуюся в этом месте.","Тёмная сила в катакомбах Морской Башни
+
+Я раздобыла свиток призыва. По словам Фуллера, с его помощью можно изгнать нежить, обосновавшуюся в этом месте."
+Player1,12,,"Dark Power in the Seatower Catacombs
+
+I gave the scroll to the monk. I am done with clearing catacombs. I guess I should talk to the abbot about a reward.",@948,TRA:bst_setup.tra:@948,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:209; dialog/bssatos.d:128; dialog/bssatos.d:144; dialog/bssatos.d:187; dialog/bssatos.d:205; dialog/zz_quest_dark_power_catacombs.d:214,,,"Тёмная сила в катакомбах Морской Башни
+
+Я отдал свиток монаху. С очисткой катакомб я закончил. Пожалуй, стоит поговорить с настоятелем о награде.","Тёмная сила в катакомбах Морской Башни
+
+Я отдала свиток монаху. С очисткой катакомб я закончила. Пожалуй, стоит поговорить с настоятелем о награде."
+Player1,13,,"Dark Power in the Seatower Catacombs
+
+I agreed to perform the banishment myself. For this, I need to use the scroll near the place inside the catacombs where the undead entity was summoned.",@949,TRA:bst_setup.tra:@949,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:210; dialog/bssatos.d:188; dialog/bssatos.d:206; dialog/ysrsdead.d:12; dialog/zz_quest_dark_power_catacombs.d:222; dialog/zz_quest_dark_power_catacombs.d:234,,,"Тёмная сила в катакомбах Морской Башни
+
+Я согласился сам провести обряд изгнания. Для этого мне нужно воспользоваться свитком в катакомбах неподалёку от того места, где призвали нежить.","Тёмная сила в катакомбах Морской Башни
+
+Я согласилась сама провести обряд изгнания. Для этого мне нужно воспользоваться свитком в катакомбах неподалёку от того места, где призвали нежить."
+Player1,14,,"Dark Power in the Seatower Catacombs
+
+I banished the Dark Power in the catacombs. The danger should be over now. I should see the abbot for a reward.",@950,TRA:bst_setup.tra:@950,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:211; area scripts/ys0119.baf:126; dialog/bssatos.d:189; dialog/bssatos.d:207; dialog/ysrsdead.d:16; dialog/zz_quest_dark_power_catacombs.d:226,,,"Тёмная сила в катакомбах Морской Башни
+
+Я изгнал Тёмную силу из катакомб. Теперь опасность, должно быть, миновала. Мне стоит зайти к настоятелю за наградой.","Тёмная сила в катакомбах Морской Башни
+
+Я изгнала Тёмную силу из катакомб. Теперь опасность, должно быть, миновала. Мне стоит зайти к настоятелю за наградой."
+Player1,15,,"Dark Power in the Seatower Catacombs
+
+The monk Fuller died during the battle with the undead.",@951,TRA:bst_setup.tra:@951,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:212; area scripts/ys0119.baf:99; dialog/bssatos.d:190; dialog/bssatos.d:208,,,"Тёмная сила в катакомбах Морской Башни
+
+Монах Фуллер погиб в бою с нежитью.","Тёмная сила в катакомбах Морской Башни
+
+Монах Фуллер погиб в бою с нежитью."
+Player1,16,,"Dark Power in the Seatower Catacombs
+
+I got a reward from Abbot Guoremor after clearing out the inner Seatower catacombs.",@952,TRA:bst_setup.tra:@952,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:213; dialog/bssatos.d:191; dialog/bssatos.d:209,,,"Тёмная сила в катакомбах Морской Башни
+
+Очистив внутренние катакомбы Морской Башни, я получил награду от настоятеля Гуоремора.","Тёмная сила в катакомбах Морской Башни
+
+Очистив внутренние катакомбы Морской Башни, я получила награду от настоятеля Гуоремора."
+Player1,17,,"Dark Power in the Seatower Catacombs
+
+I met the King of the Restless Dead. It appeared as a skeleton and talked to me, saying foreboding things about my ""father"". This reminds me of the dream I had in these Halls Of Future Memories.",@953,TRA:bst_setup.tra:@953,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:214; dialog/ysrsdead.d:148; dialog/ysrsdead.d:13,,,"Тёмная сила в катакомбах Морской Башни
+
+Я встретил Короля неупокоенных мертвецов. Он явился мне в облике скелета и заговорил со мной о моём ""отце"", причём слова его не сулили ничего хорошего. Это напоминает мне сон, который я видел в тех самых Чертогах будущих воспоминаний.","Тёмная сила в катакомбах Морской Башни
+
+Я встретила Короля неупокоенных мертвецов. Он явился мне в облике скелета и заговорил со мной о моём ""отце"", причём слова его не сулили ничего хорошего. Это напоминает мне сон, который я видела в тех самых Чертогах будущих воспоминаний."
+Player1,18,,"Dark Power in the Seatower Catacombs
+
+I met the King of the Restless Dead. It appeared as a skeleton and talked to me, saying foreboding things about my ""father"".",@954,TRA:bst_setup.tra:@954,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:215; dialog/ysrsdead.d:153; dialog/ysrsdead.d:14,,,"Тёмная сила в катакомбах Морской Башни
+
+Я встретил Короля неупокоенных мертвецов. Он явился мне в облике скелета и заговорил со мной о моём ""отце"", причём слова его не сулили ничего хорошего.","Тёмная сила в катакомбах Морской Башни
+
+Я встретила Короля неупокоенных мертвецов. Он явился мне в облике скелета и заговорил со мной о моём ""отце"", причём слова его не сулили ничего хорошего."
+Player1,19,,"Dark Power in the Seatower Catacombs
+
+I met the King of the Restless Dead. It appeared as a skeleton and talked to me—from one touched by the realm of the dead to another.",@955,TRA:bst_setup.tra:@955,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:216; dialog/ysrsdead.d:157; dialog/ysrsdead.d:15,,,"Тёмная сила в катакомбах Морской Башни
+
+Я встретил Короля неупокоенных мертвецов. Он явился мне в облике скелета и говорил со мной — так говорят между собой те, кого коснулось дыхание царства мёртвых.","Тёмная сила в катакомбах Морской Башни
+
+Я встретила Короля неупокоенных мертвецов. Он явился мне в облике скелета и говорил со мной — так говорят между собой те, кого коснулось дыхание царства мёртвых."

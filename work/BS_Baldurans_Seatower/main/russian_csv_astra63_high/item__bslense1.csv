@@ -1,0 +1,10 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Focus Lens,@577,TRA:bst_setup.tra:@577,,,item_name,unknown,,bst/items/bslense1.itm,NAME1; NAME2,setup-bst.tp2:932 SAY NAME1; setup-bst.tp2:933 SAY NAME2,,,Фокусирующая линза,Фокусирующая линза
+NARRATOR,2,,This is a lens used for focusing light beams.,@578,TRA:bst_setup.tra:@578,,,item_description,unknown,,bst/items/bslense1.itm,IDENTIFIED_DESC,setup-bst.tp2:934 SAY IDENTIFIED_DESC,,,Эта линза служит для фокусировки световых лучей.,Эта линза служит для фокусировки световых лучей.
+NARRATOR,3,,"This is a lens used for focusing light beams.
+
+Weight: 0",@578,TRA:bst_setup_ee.tra:@578,,,item_description,unknown,,bst/items/bslense1.itm,IDENTIFIED_DESC,setup-bst.tp2:934 SAY IDENTIFIED_DESC,,,"Эта линза служит для фокусировки световых лучей.
+
+Вес: 0","Эта линза служит для фокусировки световых лучей.
+
+Вес: 0"

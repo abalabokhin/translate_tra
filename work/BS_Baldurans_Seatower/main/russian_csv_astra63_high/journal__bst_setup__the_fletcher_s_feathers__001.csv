@@ -1,0 +1,36 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"The Fletcher's Feathers
+
+I've agreed to ask the cook for the goose feathers so the fletcher can make more arrows.",@720,TRA:bst_setup.tra:@720,,,journal,player,,,,setup-bst.tp2:512; area scripts/gamebcs/bgt_ar0602.baf:5; dialog/ysfltchr.d:220; dialog/ysmcook1.d:122,,,"Перья для мастерицы
+
+Я согласился попросить у повара гусиных перьев, чтобы мастерица могла сделать ещё стрел.","Перья для мастерицы
+
+Я согласилась попросить у повара гусиных перьев, чтобы мастерица могла сделать ещё стрел."
+Player1,2,,"The Fletcher's Feathers
+
+The fletcher has her feathers and I have some new arrows.",@721,TRA:bst_setup.tra:@721,,,journal,player,,,,setup-bst.tp2:512; area scripts/gamebcs/bgt_ar0602.baf:6; dialog/ysfltchr.d:14; dialog/ysfltchr.d:26,,,"Перья для мастерицы
+
+Теперь у мастерицы есть перья, а у меня — несколько новых стрел.","Перья для мастерицы
+
+Теперь у мастерицы есть перья, а у меня — несколько новых стрел."
+Player1,3,,"The Fletcher's Feathers
+
+I need to ask the cook for the goose feathers so the fletcher will have time to do me a favor with the barrel.",@722,TRA:bst_setup.tra:@722,,,journal,player,,,,setup-bst.tp2:512; area scripts/gamebcs/bgt_ar0602.baf:7; dialog/ysfltchr.d:257; dialog/ysmcook1.d:122,,,"Перья для мастерицы
+
+Мне нужно попросить у повара гусиных перьев, чтобы у мастерицы нашлось время помочь мне с бочкой.","Перья для мастерицы
+
+Мне нужно попросить у повара гусиных перьев, чтобы у мастерицы нашлось время помочь мне с бочкой."
+Player1,4,,"The Fletcher's Feathers
+
+I have the feathers for the Seatower fletcher.",@723,TRA:bst_setup.tra:@723,,,journal,player,,,,setup-bst.tp2:512; area scripts/gamebcs/bgt_ar0602.baf:8; dialog/ysfltchr.d:11; dialog/ysfltchr.d:23; dialog/ysmcook2.d:32,,,"Перья для мастерицы
+
+У меня есть перья для мастерицы, которая делает стрелы в Морской Башне.","Перья для мастерицы
+
+У меня есть перья для мастерицы, которая делает стрелы в Морской Башне."
+Player1,5,,"The Fletcher's Feathers
+
+I need to ask the cook's apprentice for the goose feathers for the Seatower fletcher.",@724,TRA:bst_setup.tra:@724,,,journal,player,,,,setup-bst.tp2:512; area scripts/gamebcs/bgt_ar0602.baf:9; dialog/ysmcook1.d:122; dialog/ysmcook2.d:30,,,"Перья для мастерицы
+
+Мне нужно попросить у поварёнка гусиных перьев для мастерицы, которая делает стрелы в Морской Башне.","Перья для мастерицы
+
+Мне нужно попросить у поварёнка гусиных перьев для мастерицы, которая делает стрелы в Морской Башне."

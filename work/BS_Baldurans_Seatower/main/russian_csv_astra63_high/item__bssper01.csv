@@ -1,0 +1,100 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Suth Spear +2,@50012,TRA:bst_setup.tra:@50012,,,item_name,unknown,,bst/items/bssper01.itm,NAME2,setup-bst.tp2:1184 SAY NAME2,,,Копьё из сутовой древесины +2,Копьё из сутовой древесины +2
+NARRATOR,2,,"This sturdy spear has a robust shaft carved from suth, the hardest known wood in Faerûn. The enchantment also transfers some of this sturdiness to the wearer while the spear is held.
+This staff is the proud result of the Seatower fletcher trying her hand at weapon crafting and the Seatower armorer turning it into a spear.
+
+Equipped abilities:
+ Wielder is under the effect of Barkskin (base AC 3, +1 on all saves except Spell)
+
+THAC0: +2 bonus
+Damage:  1D6 +2
+Damage type:  piercing
+Weight: 3
+Speed Factor: 4
+Proficiency Type: Spear
+Type:  2-handed
+Requires: 5 Strength
+Not Usable By:
+ Cleric
+ Mage
+ Thief
+",@50013,TRA:bst_setup.tra:@50013,,,item_description,unknown,,bst/items/bssper01.itm,IDENTIFIED_DESC,setup-bst.tp2:1185 SAY IDENTIFIED_DESC,,,"У этого крепкого копья прочное древко, выточенное из сутовой древесины — самой твёрдой из всех известных в Фаэруне. Благодаря чарам часть этой прочности передаётся и тому, кто держит копьё в руках.
+Этим посохом по праву гордятся и мастерица из Морской Башни, которая обычно делает стрелы, но решила попробовать свои силы в оружейном деле, и оружейник Морской Башни, в чьих руках посох превратился в копьё.
+
+Свойства при ношении:
+ На владельца действует заклинание «Кожа-кора» (базовый КЗ 3, +1 ко всем спасброскам, кроме спасбросков от заклинаний)
+
+THAC0: бонус +2
+Урон:  1D6 +2
+Тип урона:  колющий
+Вес: 3
+Фактор скорости: 4
+Навык: копьё
+Тип:  двуручное
+Требования: Сила 5
+Не могут использовать:
+ Жрец
+ Маг
+ Вор
+","У этого крепкого копья прочное древко, выточенное из сутовой древесины — самой твёрдой из всех известных в Фаэруне. Благодаря чарам часть этой прочности передаётся и тому, кто держит копьё в руках.
+Этим посохом по праву гордятся и мастерица из Морской Башни, которая обычно делает стрелы, но решила попробовать свои силы в оружейном деле, и оружейник Морской Башни, в чьих руках посох превратился в копьё.
+
+Свойства при ношении:
+ На владельца действует заклинание «Кожа-кора» (базовый КЗ 3, +1 ко всем спасброскам, кроме спасбросков от заклинаний)
+
+THAC0: бонус +2
+Урон:  1D6 +2
+Тип урона:  колющий
+Вес: 3
+Фактор скорости: 4
+Навык: копьё
+Тип:  двуручное
+Требования: Сила 5
+Не могут использовать:
+ Жрец
+ Маг
+ Вор
+"
+NARRATOR,3,,"This sturdy spear has a robust shaft carved from suth, the hardest known wood in Faerûn. The enchantment also transfers some of this sturdiness to the wearer while the spear is held.
+This staff is the proud result of the Seatower fletcher trying her hand at weapon crafting and the Seatower armorer turning it into a spear.
+
+Equipped abilities:
+– Wielder is under the effect of Barkskin (base Armor Class of 3, +1 to all saves except Spell)
+
+THAC0: +2
+Damage: 1d6+2 (piercing)
+Speed Factor: 4
+Proficiency Type: Spear
+Type: Two-handed
+Requires:
+ 5 Strength
+
+Weight: 3",@50013,TRA:bst_setup_ee.tra:@50013,,,item_description,unknown,,bst/items/bssper01.itm,IDENTIFIED_DESC,setup-bst.tp2:1185 SAY IDENTIFIED_DESC,,,"У этого крепкого копья прочное древко, выточенное из сутовой древесины — самой твёрдой из всех известных в Фаэруне. Благодаря чарам часть этой прочности передаётся и тому, кто держит копьё в руках.
+Этим посохом по праву гордятся и мастерица из Морской Башни, которая обычно делает стрелы, но решила попробовать свои силы в оружейном деле, и оружейник Морской Башни, в чьих руках посох превратился в копьё.
+
+Свойства при ношении:
+– На владельца действует заклинание «Кожа-кора» (базовый класс защиты 3, +1 ко всем спасброскам, кроме спасбросков от заклинаний)
+
+THAC0: +2
+Урон: 1d6+2 (колющий)
+Фактор скорости: 4
+Навык: копьё
+Тип: двуручное
+Требования:
+ Сила 5
+
+Вес: 3","У этого крепкого копья прочное древко, выточенное из сутовой древесины — самой твёрдой из всех известных в Фаэруне. Благодаря чарам часть этой прочности передаётся и тому, кто держит копьё в руках.
+Этим посохом по праву гордятся и мастерица из Морской Башни, которая обычно делает стрелы, но решила попробовать свои силы в оружейном деле, и оружейник Морской Башни, в чьих руках посох превратился в копьё.
+
+Свойства при ношении:
+– На владельца действует заклинание «Кожа-кора» (базовый класс защиты 3, +1 ко всем спасброскам, кроме спасбросков от заклинаний)
+
+THAC0: +2
+Урон: 1d6+2 (колющий)
+Фактор скорости: 4
+Навык: копьё
+Тип: двуручное
+Требования:
+ Сила 5
+
+Вес: 3"

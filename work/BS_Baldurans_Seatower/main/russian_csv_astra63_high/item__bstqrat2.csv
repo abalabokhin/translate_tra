@@ -1,0 +1,19 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Betsy the Rat,@535,TRA:bst_setup.tra:@535,,,item_name,unknown,,bst/items/bstqrat2.itm,NAME1; NAME2,setup-bst.tp2:803 SAY NAME1; setup-bst.tp2:804 SAY NAME2; setup-bst.tp2:809 SAY NAME1; setup-bst.tp2:810 SAY NAME2,Same physical TRA string; one translation must suit all these uses: NARRATOR [unknown]; item_name; setup-bst.tp2:803 SAY NAME1; setup-bst.tp2:804 SAY NAME2; setup-bst.tp2:809 SAY NAME1; setup-bst.tp2:810 SAY NAME2,,Крыса Бетси,Крыса Бетси
+NARRATOR,2,,"This is the carcass of the rat you killed on the second floor of the Seatower Inn. You can still see a tiny pink ribbon on its tail, with ""Betsy"" carefully written on it.",@537,TRA:bst_setup.tra:@537,,,item_description,unknown,,bst/items/bstqrat2.itm,IDENTIFIED_DESC,setup-bst.tp2:811 SAY IDENTIFIED_DESC,,,"Это тушка крысы, убитой тобой на втором этаже гостиницы Морской Башни. На её хвосте всё ещё видна крохотная розовая ленточка, на которой аккуратно выведено ""Бетси"".","Это тушка крысы, убитой тобой на втором этаже гостиницы Морской Башни. На её хвосте всё ещё видна крохотная розовая ленточка, на которой аккуратно выведено ""Бетси""."
+NARRATOR,3,,Dead Rat,@594,TRA:bst_setup.tra:@594,,,item_name,unknown,,bst/items/bstqrat2.itm,NAME1; NAME2,setup-bst.tp2:6979 SAY NAME1; setup-bst.tp2:6980 SAY NAME2,,,Мёртвая крыса,Мёртвая крыса
+NARRATOR,4,,This is a dead rat. It looks surprisingly intact and was placed so you *had* to find it.,@595,TRA:bst_setup.tra:@595,,,item_description,unknown,,bst/items/bstqrat2.itm,IDENTIFIED_DESC,setup-bst.tp2:6981 SAY IDENTIFIED_DESC,,,"Это мёртвая крыса. С виду она на удивление цела, а положили её так, что тебе было *невозможно* её не найти.","Это мёртвая крыса. С виду она на удивление цела, а положили её так, что тебе было *невозможно* её не найти."
+NARRATOR,5,,"This is the carcass of the rat you killed on the second floor of the Seatower Inn. You can still see a tiny pink ribbon on its tail, with ""Betsy"" carefully written on it.
+
+Weight: 1",@537,TRA:bst_setup_ee.tra:@537,,,item_description,unknown,,bst/items/bstqrat2.itm,IDENTIFIED_DESC,setup-bst.tp2:811 SAY IDENTIFIED_DESC,,,"Это тушка крысы, убитой тобой на втором этаже гостиницы Морской Башни. На её хвосте всё ещё видна крохотная розовая ленточка, на которой аккуратно выведено ""Бетси"".
+
+Вес: 1","Это тушка крысы, убитой тобой на втором этаже гостиницы Морской Башни. На её хвосте всё ещё видна крохотная розовая ленточка, на которой аккуратно выведено ""Бетси"".
+
+Вес: 1"
+NARRATOR,6,,"This is a dead rat. It looks surprisingly intact and was placed so you *had* to find it.
+
+Weight: 1",@595,TRA:bst_setup_ee.tra:@595,,,item_description,unknown,,bst/items/bstqrat2.itm,IDENTIFIED_DESC,setup-bst.tp2:6981 SAY IDENTIFIED_DESC,,,"Это мёртвая крыса. С виду она на удивление цела, а положили её так, что тебе было *невозможно* её не найти.
+
+Вес: 1","Это мёртвая крыса. С виду она на удивление цела, а положили её так, что тебе было *невозможно* её не найти.
+
+Вес: 1"

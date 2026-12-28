@@ -1,0 +1,33 @@
+{
+  "status": "failed",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "started_utc": "2026-12-28T18:55:59.649894+00:00",
+  "wall_seconds": 2.103,
+  "usage": null,
+  "error": "CLI failure: {'type': 'error', 'message': 'You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 6:15 PM.'}",
+  "command": [
+    "codex",
+    "exec",
+    "-c",
+    "model_reasoning_effort=\"high\"",
+    "--ignore-user-config",
+    "--ephemeral",
+    "--skip-git-repo-check",
+    "--sandbox",
+    "read-only",
+    "--model",
+    "gpt-6.3-astra",
+    "--color",
+    "never",
+    "--json",
+    "--output-schema",
+    "/tmp/tra-codex-g82aevar/schema.json",
+    "--output-last-message",
+    "/tmp/tra-codex-g82aevar/response.txt",
+    "-"
+  ],
+  "returncode": 1,
+  "failure_kind": "quota",
+  "finished_utc": "2026-12-28T18:56:01.752635+00:00"
+}

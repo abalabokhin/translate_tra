@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bde5-c7bb-7c30-b889-86654e422dd1"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Человеческий череп женщины\",\"female\":\"Человеческий череп женщины\"},\"2\":{\"male\":\"Почерневший и обгоревший череп уцелел в огне, который должен был его уничтожить.\",\"female\":\"Почерневший и обгоревший череп уцелел в огне, который должен был его уничтожить.\"},\"3\":{\"male\":\"Почерневший и обгоревший череп уцелел в огне, который должен был его уничтожить.\\n\\nВес: 1\",\"female\":\"Почерневший и обгоревший череп уцелел в огне, который должен был его уничтожить.\\n\\nВес: 1\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15792,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":280,"reasoning_output_tokens":110}}

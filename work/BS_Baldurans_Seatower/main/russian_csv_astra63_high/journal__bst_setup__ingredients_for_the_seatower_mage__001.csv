@@ -1,0 +1,64 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Ingredients for the Seatower Mage
+
+The Seatower mage is looking for a black pearl, a rather rare specimen of its kind.",@850,TRA:bst_setup.tra:@850,,,journal,player,,,,setup-bst.tp2:548; area scripts/bs0200.baf:260; area scripts/gamebcs/bgt_ar0602.baf:129; cre scripts/bstrmage.baf:21; dialog/bstrmage.d:11; dialog/bstrmage.d:170; dialog/bstrmage.d:176; dialog/z_quest_doppelgangers.d:678,,,"Ингредиенты для мага Морской Башни
+
+Маг Морской Башни ищет чёрную жемчужину — такие встречаются довольно редко.","Ингредиенты для мага Морской Башни
+
+Маг Морской Башни ищет чёрную жемчужину — такие встречаются довольно редко."
+Player1,2,,"Ingredients for the Seatower Mage
+
+The Seatower mage is looking for a black pearl, a rather rare specimen of its kind. I should be able to find it near quiet, salty water pools.",@851,TRA:bst_setup.tra:@851,,,journal,player,,,,setup-bst.tp2:548; area scripts/bs0200.baf:261; area scripts/gamebcs/bgt_ar0602.baf:130; cre scripts/bstrmage.baf:22; dialog/bstrmage.d:170; dialog/bstrmage.d:177; dialog/z_quest_doppelgangers.d:678,,,"Ингредиенты для мага Морской Башни
+
+Маг Морской Башни ищет чёрную жемчужину — такие встречаются довольно редко. Думаю, я смогу найти её у тихих заводей с солёной водой.","Ингредиенты для мага Морской Башни
+
+Маг Морской Башни ищет чёрную жемчужину — такие встречаются довольно редко. Думаю, я смогу найти её у тихих заводей с солёной водой."
+Player1,3,,"Ingredients for the Seatower Mage
+
+The Seatower mage is also looking for a belladonna flower, a winter wolf pelt, and an ankheg shell. He will pay me for any of the three I bring to him.",@852,TRA:bst_setup.tra:@852,,,journal,player,,,,setup-bst.tp2:548; area scripts/gamebcs/bgt_ar0602.baf:131; cre scripts/bstrmage.baf:23; dialog/bstrmage.d:165,,,"Ингредиенты для мага Морской Башни
+
+Маг Морской Башни также ищет цветок белладонны, шкуру зимнего волка и панцирь анкега. Какой бы из этих трёх ингредиентов я ему ни принёс, он мне за него заплатит.","Ингредиенты для мага Морской Башни
+
+Маг Морской Башни также ищет цветок белладонны, шкуру зимнего волка и панцирь анкега. Какой бы из этих трёх ингредиентов я ему ни принесла, он мне за него заплатит."
+Player1,4,,"Ingredients for the Seatower Mage
+
+I brought the Seatower mage a belladonna flower.",@853,TRA:bst_setup.tra:@853,,,journal,player,,,,setup-bst.tp2:548; area scripts/gamebcs/bgt_ar0602.baf:132; cre scripts/bstrmage.baf:24; dialog/bstrmage.d:192; dialog/bstrmage.d:193,,,"Ингредиенты для мага Морской Башни
+
+Я принёс магу Морской Башни цветок белладонны.","Ингредиенты для мага Морской Башни
+
+Я принесла магу Морской Башни цветок белладонны."
+Player1,5,,"Ingredients for the Seatower Mage
+
+I brought the Seatower mage a winter wolf pelt.",@854,TRA:bst_setup.tra:@854,,,journal,player,,,,setup-bst.tp2:548; area scripts/gamebcs/bgt_ar0602.baf:133; cre scripts/bstrmage.baf:25; dialog/bstrmage.d:208,,,"Ингредиенты для мага Морской Башни
+
+Я принёс магу Морской Башни шкуру зимнего волка.","Ингредиенты для мага Морской Башни
+
+Я принесла магу Морской Башни шкуру зимнего волка."
+Player1,6,,"Ingredients for the Seatower Mage
+
+I brought the Seatower mage an ankheg shell.",@855,TRA:bst_setup.tra:@855,,,journal,player,,,,setup-bst.tp2:548; area scripts/gamebcs/bgt_ar0602.baf:134; cre scripts/bstrmage.baf:26; dialog/bstrmage.d:213,,,"Ингредиенты для мага Морской Башни
+
+Я принёс магу Морской Башни панцирь анкега.","Ингредиенты для мага Морской Башни
+
+Я принесла магу Морской Башни панцирь анкега."
+Player1,7,,"Ingredients for the Seatower Mage
+
+I brought the Seatower mage all ingredients he was asking for: a belladonna flower, a winter wolf pelt, an ankheg shell, and a black pearl.",@856,TRA:bst_setup.tra:@856,,,journal,player,,,,setup-bst.tp2:548; area scripts/gamebcs/bgt_ar0602.baf:135; cre scripts/bstrmage.baf:28,,,"Ингредиенты для мага Морской Башни
+
+Я принёс магу Морской Башни все ингредиенты, о которых он просил: цветок белладонны, шкуру зимнего волка, панцирь анкега и чёрную жемчужину.","Ингредиенты для мага Морской Башни
+
+Я принесла магу Морской Башни все ингредиенты, о которых он просил: цветок белладонны, шкуру зимнего волка, панцирь анкега и чёрную жемчужину."
+Player1,8,,"Ingredients for the Seatower Mage
+
+I brought the Seatower mage a black pearl.",@857,TRA:bst_setup.tra:@857,,,journal,player,,,,setup-bst.tp2:548; area scripts/gamebcs/bgt_ar0602.baf:136; cre scripts/bstrmage.baf:27; dialog/bstrmage.d:179,,,"Ингредиенты для мага Морской Башни
+
+Я принёс магу Морской Башни чёрную жемчужину.","Ингредиенты для мага Морской Башни
+
+Я принесла магу Морской Башни чёрную жемчужину."
+Player1,9,,"Ingredients for the Seatower Mage
+
+I have a black pearl for the Seatower mage!",@858,TRA:bst_setup.tra:@858,,,journal,player,,,,setup-bst.tp2:548; area scripts/bs0200.baf:262; area scripts/gamebcs/bgt_ar0602.baf:137; dialog/bstrmage.d:178,,,"Ингредиенты для мага Морской Башни
+
+У меня есть чёрная жемчужина для мага Морской Башни!","Ингредиенты для мага Морской Башни
+
+У меня есть чёрная жемчужина для мага Морской Башни!"

@@ -1,0 +1,50 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Destroy the Great Portal
+
+The old hermit in the library has the idea of closing the portal in the Arena Room with the blood of a powerful land creature. There is no such creature here, but the blood could be faked with something very, very dry. If I find anything remotely fitting this description, I should bring it to her.",@987,TRA:bst_setup.tra:@987,,,journal,player,,,,setup-bst.tp2:574; area scripts/bs0104.baf:589; area scripts/bs0104.baf:605; area scripts/bs0105.baf:66; area scripts/bs0200.baf:197; area scripts/gamebcs/bgt_ar0602.baf:253; dialog/z_old_temple_island_sidequests.d:475; dialog/z_old_temple_island_sidequests.d:568; dialog/z_old_temple_island_sidequests.d:591; dialog/z_old_temple_island_sidequests.d:599; dialog/z_old_temple_island_sidequests.d:613; dialog/z_old_temple_island_sidequests.d:622,,,"Уничтожить Великий Портал
+
+Старая отшельница из библиотеки предлагает закрыть портал в зале арены кровью могучего обитателя суши. Такого существа здесь нет, но его кровь можно подделать с помощью чего-нибудь очень, очень сухого. Если я найду хоть что-нибудь, хотя бы отдалённо подходящее под это описание, мне стоит отнести это ей.","Уничтожить Великий Портал
+
+Старая отшельница из библиотеки предлагает закрыть портал в зале арены кровью могучего обитателя суши. Такого существа здесь нет, но его кровь можно подделать с помощью чего-нибудь очень, очень сухого. Если я найду хоть что-нибудь, хотя бы отдалённо подходящее под это описание, мне стоит отнести это ей."
+Player1,2,,"Destroy the Great Portal
+
+I have the prepared blood that should close the portal in the arena. I have to go there and apply it to the portal.",@988,TRA:bst_setup.tra:@988,,,journal,player,,,,setup-bst.tp2:574; area scripts/bs0104.baf:590; area scripts/bs0104.baf:606; area scripts/bs0200.baf:198; area scripts/gamebcs/bgt_ar0602.baf:254; dialog/z_old_temple_island_sidequests.d:559; dialog/z_old_temple_island_sidequests.d:562; dialog/z_old_temple_island_sidequests.d:592; dialog/z_old_temple_island_sidequests.d:600; dialog/z_old_temple_island_sidequests.d:614; dialog/z_old_temple_island_sidequests.d:623,,,"Уничтожить Великий Портал
+
+У меня есть специально подготовленная кровь, которая должна закрыть портал на арене. Мне нужно отправиться туда и нанести кровь на портал.","Уничтожить Великий Портал
+
+У меня есть специально подготовленная кровь, которая должна закрыть портал на арене. Мне нужно отправиться туда и нанести кровь на портал."
+Player1,3,,"Destroy the Great Portal
+
+The old hermit in the library is looking for ""someone"" to close the portal. I haven't decided on doing that yet.",@989,TRA:bst_setup.tra:@989,,,journal,player,,,,setup-bst.tp2:574; area scripts/bs0104.baf:591; area scripts/bs0104.baf:607; area scripts/bs0200.baf:199; area scripts/gamebcs/bgt_ar0602.baf:255; dialog/z_old_temple_island_sidequests.d:568; dialog/z_old_temple_island_sidequests.d:558; dialog/z_old_temple_island_sidequests.d:561; dialog/z_old_temple_island_sidequests.d:593; dialog/z_old_temple_island_sidequests.d:601; dialog/z_old_temple_island_sidequests.d:615; dialog/z_old_temple_island_sidequests.d:624,,,"Уничтожить Великий Портал
+
+Старая отшельница из библиотеки ищет ""кого-нибудь"", кто закроет портал. Я пока не решил, браться ли мне за это.","Уничтожить Великий Портал
+
+Старая отшельница из библиотеки ищет ""кого-нибудь"", кто закроет портал. Я пока не решила, браться ли мне за это."
+Player1,4,,"Destroy the Great Portal
+
+The portal is destroyed. I should tell the old hermit.",@990,TRA:bst_setup.tra:@990,,,journal,player,,,,setup-bst.tp2:574; area scripts/bs0104.baf:592; area scripts/bs0104.baf:608; area scripts/bs0200.baf:200; area scripts/gamebcs/bgt_ar0602.baf:256; dialog/z_old_temple_island_sidequests.d:594; dialog/z_old_temple_island_sidequests.d:602; dialog/z_old_temple_island_sidequests.d:616; dialog/z_old_temple_island_sidequests.d:625,,,"Уничтожить Великий Портал
+
+Портал уничтожен. Мне стоит сообщить об этом старой отшельнице.","Уничтожить Великий Портал
+
+Портал уничтожен. Мне стоит сообщить об этом старой отшельнице."
+Player1,5,,"Destroy the Great Portal
+
+I destroyed a portal the sahuagin were working on at the Old Temple island. I have the feeling it was a good idea to protect not only Baldur's Gate from more sahuagin attacks—at least for the near future.",@991,TRA:bst_setup.tra:@991,,,journal,player,,,,setup-bst.tp2:574; area scripts/bs0104.baf:609; area scripts/gamebcs/bgt_ar0602.baf:257; dialog/z_old_temple_island_sidequests.d:595; dialog/z_old_temple_island_sidequests.d:603; dialog/z_old_temple_island_sidequests.d:617; dialog/z_old_temple_island_sidequests.d:626,,,"Уничтожить Великий Портал
+
+Я уничтожил портал, над которым сахуагины работали на острове Древнего Храма. Мне кажется, я не зря это сделал, ведь так я защитил от новых нападений сахуагинов не только Врата Балдура — по крайней мере, на ближайшее время.","Уничтожить Великий Портал
+
+Я уничтожила портал, над которым сахуагины работали на острове Древнего Храма. Мне кажется, я не зря это сделала, ведь так я защитила от новых нападений сахуагинов не только Врата Балдура — по крайней мере, на ближайшее время."
+Player1,6,,"Destroy the Great Portal
+
+I guess with the Old Hermit dead, I won't know what she were planning about destroying the great sahuagin portal.",@100050,TRA:bst_setup.tra:@100050,,,journal,player,,,,setup-bst.tp2:574; area scripts/bs0105.baf:67; area scripts/gamebcs/bgt_ar0602.baf:258,,,"Уничтожить Великий Портал
+
+Теперь, когда Старая Отшельница мертва, я, пожалуй, так и не узнаю, как она собиралась уничтожить великий портал сахуагинов.","Уничтожить Великий Портал
+
+Теперь, когда Старая Отшельница мертва, я, пожалуй, так и не узнаю, как она собиралась уничтожить великий портал сахуагинов."
+Player1,7,,"Destroy the Great Portal
+
+I guess the portal the sahuagin were working on will not be destroyed, after all.",@100066,TRA:bst_setup.tra:@100066,,,journal,player,,,,setup-bst.tp2:574; area scripts/bs0200.baf:219; area scripts/gamebcs/bgt_ar0602.baf:259,,,"Уничтожить Великий Портал
+
+Думаю, портал, над которым работали сахуагины, так и не уничтожат.","Уничтожить Великий Портал
+
+Думаю, портал, над которым работали сахуагины, так и не уничтожат."

@@ -1,0 +1,43 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Missing Monk in the Seatower
+
+Lenard, a soldier of Balduran's Seatower is missing his secret lover Martina, a monk from the Seatower's Ilmater monastery who went missing while being on an errand in town. She was last seen at the Ilmater shrine in north east Baldur's Gate. I should go there and ask around whether anyone has seen her lately.",@793,TRA:bst_setup.tra:@793,,,journal,player,,,,setup-bst.tp2:534; area scripts/gamebcs/bgt_ar0602.baf:53; dialog/z_quest_missingmonk.d:32; dialog/z_quest_missingmonk.d:64,,,"Пропавшая монахиня из Морской Башни
+
+Ленард, солдат из Морской Башни Балдурана, тоскует по своей тайной возлюбленной Мартине, монахине из монастыря Ильматера в Морской Башне, которая отправилась в город по поручению и пропала. В последний раз её видели у святилища Ильматера на северо-востоке Врат Балдура. Мне стоит отправиться туда и поспрашивать, не видел ли кто-нибудь Мартину в последнее время.","Пропавшая монахиня из Морской Башни
+
+Ленард, солдат из Морской Башни Балдурана, тоскует по своей тайной возлюбленной Мартине, монахине из монастыря Ильматера в Морской Башне, которая отправилась в город по поручению и пропала. В последний раз её видели у святилища Ильматера на северо-востоке Врат Балдура. Мне стоит отправиться туда и поспрашивать, не видел ли кто-нибудь Мартину в последнее время."
+Player1,2,,"Missing Monk in the Seatower
+
+A beggar inside the Ilmater's shrine suggested I'd go around and ask other beggars about the missing monk Martina. I need to find the beggar who was here at the shrine when Martina was here.",@794,TRA:bst_setup.tra:@794,,,journal,player,,,,setup-bst.tp2:534; area scripts/gamebcs/bgt_ar0602.baf:54; dialog/z_quest_missingmonk.d:94; dialog/z_quest_missingmonk.d:65,,,"Пропавшая монахиня из Морской Башни
+
+Нищий в святилище Ильматера посоветовал мне обойти других нищих и расспросить их о пропавшей монахине Мартине. Мне нужно найти того нищего, который был здесь, у святилища, в то же время, что и Мартина.","Пропавшая монахиня из Морской Башни
+
+Нищий в святилище Ильматера посоветовал мне обойти других нищих и расспросить их о пропавшей монахине Мартине. Мне нужно найти того нищего, который был здесь, у святилища, в то же время, что и Мартина."
+Player1,3,,"Missing Monk in the Seatower
+
+A beggar in front of the Ilmater's shrine suggested I ask his comrade who should be in front of the palace currently. He was at the shrine the time Martina was there and might have seen her.",@795,TRA:bst_setup.tra:@795,,,journal,player,,,,setup-bst.tp2:534; area scripts/gamebcs/bgt_ar0602.baf:55; dialog/z_quest_missingmonk.d:123; dialog/z_quest_missingmonk.d:66,,,"Пропавшая монахиня из Морской Башни
+
+Нищий перед святилищем Ильматера посоветовал мне расспросить его товарища, который сейчас должен быть перед дворцом. Он был у святилища в то же время, что и Мартина, и, возможно, видел её.","Пропавшая монахиня из Морской Башни
+
+Нищий перед святилищем Ильматера посоветовал мне расспросить его товарища, который сейчас должен быть перед дворцом. Он был у святилища в то же время, что и Мартина, и, возможно, видел её."
+Player1,4,,"Missing Monk in the Seatower
+
+A beggar in front of the palace told me that he saw a soldier following Martina behind the Ilmater's shrine and only him coming back after a while. I surely hope this has nothing to say, but to make sure, I should have a close look behind the shrine myself. If we are dealing with a crime, I fear I need proof before reporting to anyone.",@796,TRA:bst_setup.tra:@796,,,journal,player,,,,setup-bst.tp2:534; area scripts/gamebcs/bgt_ar0602.baf:56; dialog/z_quest_missingmonk.d:200; dialog/z_quest_missingmonk.d:67,,,"Пропавшая монахиня из Морской Башни
+
+Нищий перед дворцом рассказал мне, что видел, как солдат пошёл вслед за Мартиной за святилище Ильматера, а некоторое время спустя вернулся один. Очень надеюсь, что это ни о чём не говорит, но, чтобы убедиться в этом, мне стоит самому хорошенько осмотреть всё за святилищем. Если мы имеем дело с преступлением, боюсь, прежде чем сообщать о нём кому-либо, мне придётся раздобыть доказательства.","Пропавшая монахиня из Морской Башни
+
+Нищий перед дворцом рассказал мне, что видел, как солдат пошёл вслед за Мартиной за святилище Ильматера, а некоторое время спустя вернулся один. Очень надеюсь, что это ни о чём не говорит, но, чтобы убедиться в этом, мне стоит самой хорошенько осмотреть всё за святилищем. Если мы имеем дело с преступлением, боюсь, прежде чем сообщать о нём кому-либо, мне придётся раздобыть доказательства."
+Player1,5,,"Missing Monk in the Seatower
+
+I found Martina... She is dead. From what I know I have to believe the soldier who was sent to search for her killed her, or at least knows what happened that day behind the shrine. Lenard came here and took her remains back to the tower. He suggested I'd go back and talk to the Ilmater monastery abbot, and maybe the Seatower commander would like to talk to me about this, too.",@797,TRA:bst_setup.tra:@797,,,journal,player,,,,setup-bst.tp2:534; area scripts/gamebcs/bgt_ar0602.baf:57; dialog/bssatos.d:20; dialog/bssatos.d:24; dialog/bssatos.d:28; dialog/z_quest_missingmonk.d:68,,,"Пропавшая монахиня из Морской Башни
+
+Я нашёл Мартину... Она мертва. Судя по тому, что мне известно, я вынужден заключить, что солдат, которого отправили на её поиски, убил её или по крайней мере знает, что случилось в тот день за святилищем. Ленард пришёл сюда и отнёс её останки обратно в башню. Он посоветовал мне вернуться и поговорить с настоятелем монастыря Ильматера, да и командир Морской Башни, возможно, тоже захочет поговорить со мной об этом.","Пропавшая монахиня из Морской Башни
+
+Я нашла Мартину... Она мертва. Судя по тому, что мне известно, я вынуждена заключить, что солдат, которого отправили на её поиски, убил её или по крайней мере знает, что случилось в тот день за святилищем. Ленард пришёл сюда и отнёс её останки обратно в башню. Он посоветовал мне вернуться и поговорить с настоятелем монастыря Ильматера, да и командир Морской Башни, возможно, тоже захочет поговорить со мной об этом."
+Player1,6,,"Missing Monk in the Seatower
+
+I found Martina... She is dead. The soldier who was sent to search for her killed her, and took the gold the monks collected for alms. Lenard came and took her remains. The Ilmater monastery abbot gave me some priest scrolls for my help.",@798,TRA:bst_setup.tra:@798,,,journal,player,,,,setup-bst.tp2:534; area scripts/gamebcs/bgt_ar0602.baf:58; dialog/bssatos.d:21; dialog/bssatos.d:25; dialog/bssatos.d:29,,,"Пропавшая монахиня из Морской Башни
+
+Я нашёл Мартину... Она мертва. Солдат, которого отправили на её поиски, убил её и забрал золото, которое монахи собрали для раздачи милостыни. Ленард пришёл и забрал её останки. В благодарность за помощь настоятель монастыря Ильматера дал мне несколько свитков с жреческими заклинаниями.","Пропавшая монахиня из Морской Башни
+
+Я нашла Мартину... Она мертва. Солдат, которого отправили на её поиски, убил её и забрал золото, которое монахи собрали для раздачи милостыни. Ленард пришёл и забрал её останки. В благодарность за помощь настоятель монастыря Ильматера дал мне несколько свитков с жреческими заклинаниями."

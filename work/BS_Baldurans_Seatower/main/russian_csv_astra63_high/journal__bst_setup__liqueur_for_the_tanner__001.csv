@@ -1,0 +1,57 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Liqueur for the Tanner
+
+I found a bottle of ""Herb Liqueur"". I guess this qualifies for the Seatower tanner's purpose.",@871,TRA:bst_setup.tra:@871,,,journal,player,,,,setup-bst.tp2:554; area scripts/gamebcs/bgt_ar0602.baf:147; cre scripts/bstanner.baf:12,,,"Ликёр для кожевника
+
+Я нашёл бутылку ""Травяного ликёра"". Думаю, для нужд кожевника из Морской Башни этот ликёр вполне подойдёт.","Ликёр для кожевника
+
+Я нашла бутылку ""Травяного ликёра"". Думаю, для нужд кожевника из Морской Башни этот ликёр вполне подойдёт."
+Player1,2,,"Liqueur for the Tanner
+
+I found a bottle of ""Calimshan Plum Liqueur"". I guess this qualifies for the Seatower tanner's purpose.",@872,TRA:bst_setup.tra:@872,,,journal,player,,,,setup-bst.tp2:554; area scripts/gamebcs/bgt_ar0602.baf:148; cre scripts/bstanner.baf:27,,,"Ликёр для кожевника
+
+Я нашёл бутылку ""Калимшанского сливового ликёра"". Думаю, для нужд кожевника из Морской Башни этот ликёр вполне подойдёт.","Ликёр для кожевника
+
+Я нашла бутылку ""Калимшанского сливового ликёра"". Думаю, для нужд кожевника из Морской Башни этот ликёр вполне подойдёт."
+Player1,3,,"Liqueur for the Tanner
+
+I found a bottle of ""Amnian Bitter Liqueur"". I guess this qualifies for the Seatower tanner's purpose.",@873,TRA:bst_setup.tra:@873,,,journal,player,,,,setup-bst.tp2:554; area scripts/gamebcs/bgt_ar0602.baf:149; cre scripts/bstanner.baf:42,,,"Ликёр для кожевника
+
+Я нашёл бутылку ""Амнского горького ликёра"". Думаю, для нужд кожевника из Морской Башни этот ликёр вполне подойдёт.","Ликёр для кожевника
+
+Я нашла бутылку ""Амнского горького ликёра"". Думаю, для нужд кожевника из Морской Башни этот ликёр вполне подойдёт."
+Player1,4,,"Liqueur for the Tanner
+
+The Seatower tanner is interested in three bottles of exquisite liqueur. I guess any bottle of not-too-cheap high-proof beverage will do.",@874,TRA:bst_setup.tra:@874,,,journal,player,,,,setup-bst.tp2:554; area scripts/gamebcs/bgt_ar0602.baf:150; cre scripts/bstanner.baf:113; dialog/bstanner.d:52,,,"Ликёр для кожевника
+
+Кожевник из Морской Башни хочет раздобыть три бутылки изысканного ликёра. Думаю, сгодится любая бутылка крепкого спиртного, лишь бы оно не было слишком дешёвым.","Ликёр для кожевника
+
+Кожевник из Морской Башни хочет раздобыть три бутылки изысканного ликёра. Думаю, сгодится любая бутылка крепкого спиртного, лишь бы оно не было слишком дешёвым."
+Player1,5,,"Liqueur for the Tanner
+
+The Seatower tanner will see the three bottles of exquisite liqueur as compensation for his lost batch.",@876,TRA:bst_setup.tra:@876,,,journal,player,,,,setup-bst.tp2:554; area scripts/gamebcs/bgt_ar0602.baf:151; cre scripts/bstanner.baf:114; dialog/bstanner.d:497,,,"Ликёр для кожевника
+
+Кожевник из Морской Башни примет эти три бутылки изысканного ликёра в качестве компенсации за потерянную партию товара.","Ликёр для кожевника
+
+Кожевник из Морской Башни примет эти три бутылки изысканного ликёра в качестве компенсации за потерянную партию товара."
+Player1,6,,"Liqueur for the Tanner
+
+I brought the tanner in the Seatower one bottle of liqueur.",@877,TRA:bst_setup.tra:@877,,,journal,player,,,,setup-bst.tp2:554; area scripts/gamebcs/bgt_ar0602.baf:152; cre scripts/bstanner.baf:96; cre scripts/bstanner.baf:104; cre scripts/bstanner.baf:115,,,"Ликёр для кожевника
+
+Я принёс кожевнику в Морской Башне одну бутылку ликёра.","Ликёр для кожевника
+
+Я принесла кожевнику в Морской Башне одну бутылку ликёра."
+Player1,7,,"Liqueur for the Tanner
+
+I brought the tanner in the Seatower two bottles of liqueur.",@878,TRA:bst_setup.tra:@878,,,journal,player,,,,setup-bst.tp2:554; area scripts/gamebcs/bgt_ar0602.baf:153; cre scripts/bstanner.baf:105; cre scripts/bstanner.baf:116,,,"Ликёр для кожевника
+
+Я принёс кожевнику в Морской Башне две бутылки ликёра.","Ликёр для кожевника
+
+Я принесла кожевнику в Морской Башне две бутылки ликёра."
+Player1,8,,"Liqueur for the Tanner
+
+I brought the tanner in the Seatower all three requested bottles of liqueur.",@879,TRA:bst_setup.tra:@879,,,journal,player,,,,setup-bst.tp2:554; area scripts/gamebcs/bgt_ar0602.baf:154; cre scripts/bstanner.baf:117,,,"Ликёр для кожевника
+
+Я принёс кожевнику в Морской Башне все три бутылки ликёра, о которых он просил.","Ликёр для кожевника
+
+Я принесла кожевнику в Морской Башне все три бутылки ликёра, о которых он просил."

@@ -1,0 +1,10 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Storeroom key,@500,TRA:bst_setup.tra:@500,,,item_name,unknown,,override/ysstokey.itm,NAME2,tpa/create_items.tpa:179 SAY NAME2,,,Ключ от кладовой,Ключ от кладовой
+NARRATOR,2,,This is the key you found on the cook in Balduran's Seatower. It opens the sheds in the kitchen's storeroom.,@501,TRA:bst_setup.tra:@501,,,item_description,unknown,,override/ysstokey.itm,IDENTIFIED_DESC,tpa/create_items.tpa:188 SAY IDENTIFIED_DESC,,,Этот ключ ты нашёл у повара в Морской Башне Балдурана. Им можно отпереть сарайчики в кухонной кладовой.,Этот ключ ты нашла у повара в Морской Башне Балдурана. Им можно отпереть сарайчики в кухонной кладовой.
+NARRATOR,3,,"This is the key you found on the cook in Balduran's Seatower. It opens the sheds in the kitchen's storeroom.
+
+Weight: 0",@501,TRA:bst_setup_ee.tra:@501,,,item_description,unknown,,override/ysstokey.itm,IDENTIFIED_DESC,tpa/create_items.tpa:188 SAY IDENTIFIED_DESC,,,"Этот ключ ты нашёл у повара в Морской Башне Балдурана. Им можно отпереть сарайчики в кухонной кладовой.
+
+Вес: 0","Этот ключ ты нашла у повара в Морской Башне Балдурана. Им можно отпереть сарайчики в кухонной кладовой.
+
+Вес: 0"

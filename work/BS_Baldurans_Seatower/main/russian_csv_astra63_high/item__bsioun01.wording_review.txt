@@ -1,0 +1,4 @@
+TRA:bst_setup.tra:@620
+  English: Silver Sphere Ioun Stone
+  male Player1 (added quotation marks): Камень иоун «Серебряная сфера»
+  female Player1 (added quotation marks): Камень иоун «Серебряная сфера»

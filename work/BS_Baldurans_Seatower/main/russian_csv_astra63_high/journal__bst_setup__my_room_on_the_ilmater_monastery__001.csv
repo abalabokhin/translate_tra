@@ -1,0 +1,8 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"My Room on the Ilmater Monastery
+
+The first room next to the entrance in the Ilmater monastery in the Balduran's Seatower is mine. There is a trunk there where I can put stuff. For resting, I just need to fold down the bed that's in there.",@956,TRA:bst_setup.tra:@956,,,journal,player,,,,area scripts/gamebcs/bgt_ar0602.baf:218; dialog/bssatos.d:432,,,"Моя комната в монастыре Ильматера
+
+В монастыре Ильматера в Морской Башне Балдурана первая комната у самого входа — моя. Там стоит сундук, куда я могу складывать вещи. Чтобы отдохнуть, мне достаточно опустить откидную кровать, которая там стоит.","Моя комната в монастыре Ильматера
+
+В монастыре Ильматера в Морской Башне Балдурана первая комната у самого входа — моя. Там стоит сундук, куда я могу складывать вещи. Чтобы отдохнуть, мне достаточно опустить откидную кровать, которая там стоит."

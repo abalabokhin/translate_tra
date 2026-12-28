@@ -1,0 +1,10 @@
+TRA:bst_setup.tra:@100158
+  English: Another Smuggler Errand
+
+Holger is waiting for me in the Three Old Kegs, the inn at the east side of the palace in north Baldur's Gate. He has another job for me, apparently.
+  male Player1 (added quotation marks): Ещё одно поручение контрабандиста
+
+Хольгер ждёт меня в «Трёх Старых Бочонках», гостинице к востоку от дворца на севере Врат Балдура. Похоже, у него для меня есть ещё одна работёнка.
+  female Player1 (added quotation marks): Ещё одно поручение контрабандиста
+
+Хольгер ждёт меня в «Трёх Старых Бочонках», гостинице к востоку от дворца на севере Врат Балдура. Похоже, у него для меня есть ещё одна работёнка.

@@ -1,0 +1,22 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"A Girl inside the Sarcophagus
+
+A girl is hiding inside a sarcophagus in the crypt in the lower inner level of the Old Temple ruins. She threatened us—I guess?—with someone named ""Binky"" waking up if we'd disturb the sarcophagus again. Or some*thing*? I have the feeling she wasn't referring to her kitten or a white horse, despite the name.",@1012,TRA:bst_setup.tra:@1012,,,journal,player,,,,setup-bst.tp2:584; area scripts/bs0200.baf:162; area scripts/gamebcs/bgt_ar0602.baf:288; dialog/z_old_temple_island_sidequests.d:800; dialog/z_old_temple_island_sidequests.d:807,,,"Девочка в саркофаге
+
+В саркофаге в склепе на нижнем внутреннем ярусе руин Древнего Храма прячется девочка. Она пригрозила нам — если я правильно понял? — что, если мы ещё раз потревожим саркофаг, проснётся кто-то по имени ""Бинки"". Или *что*-то? У меня такое чувство, что, несмотря на имя, речь шла вовсе не о её котёнке и не о белом коне.","Девочка в саркофаге
+
+В саркофаге в склепе на нижнем внутреннем ярусе руин Древнего Храма прячется девочка. Она пригрозила нам — если я правильно поняла? — что, если мы ещё раз потревожим саркофаг, проснётся кто-то по имени ""Бинки"". Или *что*-то? У меня такое чувство, что, несмотря на имя, речь шла вовсе не о её котёнке и не о белом коне."
+Player1,2,,"A Girl inside the Sarcophagus
+
+The girl, I mean the, er, whatever that was, went off to—I have no idea where, but definitely down the big hole in the ground. I think we'll refrain from poking that one.",@1013,TRA:bst_setup.tra:@1013,,,journal,player,,,,setup-bst.tp2:584; area scripts/gamebcs/bgt_ar0602.baf:289; dialog/z_old_temple_island_sidequests.d:811,,,"Девочка в саркофаге
+
+Девочка, то есть, э-э, что бы это ни было, отправилась — я понятия не имею куда, но уж точно вниз, в ту здоровенную дыру в земле. Думаю, мы туда соваться не станем.","Девочка в саркофаге
+
+Девочка, то есть, э-э, что бы это ни было, отправилась — я понятия не имею куда, но уж точно вниз, в ту здоровенную дыру в земле. Думаю, мы туда соваться не станем."
+Player1,3,,"A Girl inside the Sarcophagus
+
+Turns out ""Binky"" was a Doomsayer. I guess it didn't perceive the girl as a disturbance, but we definitely were.",@1014,TRA:bst_setup.tra:@1014,,,journal,player,,,,setup-bst.tp2:584; area scripts/bs0200.baf:163; area scripts/gamebcs/bgt_ar0602.baf:290; dialog/z_old_temple_island_sidequests.d:819; dialog/z_old_temple_island_sidequests.d:808,,,"Девочка в саркофаге
+
+Оказалось, что ""Бинки"" — глашатай судьбы. Думаю, девочка его не беспокоила, а вот мы его точно побеспокоили.","Девочка в саркофаге
+
+Оказалось, что ""Бинки"" — глашатай судьбы. Думаю, девочка его не беспокоила, а вот мы его точно побеспокоили."
