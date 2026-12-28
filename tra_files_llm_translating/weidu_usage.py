@@ -209,6 +209,7 @@ class WeiduUsage:
         self.table_errors = {}
         self.usage = defaultdict(set)
         self.journal_entries = set()
+        self.journal_titles = set()
         self.consumers = defaultdict(list)
         self.locations = defaultdict(list)
         self.warnings = []
@@ -677,7 +678,7 @@ class WeiduUsage:
             return list(result.items())
         raise ValueError(f'{source}: @{number} missing from corresponding TRA and declared fallbacks')
 
-    def record(self, source, token, kind, fallbacks, journal=False, context=None):
+    def record(self, source, token, kind, fallbacks, journal=False, context=None, title=False):
         number = int(token.value[1:])
         try:
             candidates = self.resolve_candidates(source, number, fallbacks)
@@ -698,12 +699,16 @@ class WeiduUsage:
             self.usage[key].add(kind)
             if journal:
                 self.journal_entries.add(key)
+            if title:
+                self.journal_titles.add(key)
             self.locations[key].append(f'{source}:{token.line} ({kind})')
         for path, entry in candidates:
             for actual_path, actual_entry in self.follow_alias(path, entry, source, fallbacks):
                 self.usage[(actual_path, actual_entry.number)].add(kind)
                 if journal:
                     self.journal_entries.add((actual_path, actual_entry.number))
+                if title:
+                    self.journal_titles.add((actual_path, actual_entry.number))
                 detail = dict(context or {})
                 detail.update(source=str(source), line=token.line, kind=kind)
                 detail['resources'] = [self.expand(value) for value in detail.get('resources', [])]
@@ -774,6 +779,24 @@ class WeiduUsage:
                 yield value.line, actions
 
     @staticmethod
+    def journal_title_refs(tokens):
+        """Quest titles: ADD_JOURNAL [EXISTING] [MANAGED] TITLE (@1) @2 @3."""
+        indices = set()
+        for i, token in enumerate(tokens):
+            if token.kind != 'word' or token.value.upper() != 'ADD_JOURNAL':
+                continue
+            j = i + 1
+            while j < len(tokens) and tokens[j].kind == 'word' and tokens[j].value.upper() in {'EXISTING', 'MANAGED'}:
+                j += 1
+            if j < len(tokens) and tokens[j].kind == 'word' and tokens[j].value.upper() == 'TITLE':
+                j += 1
+                if j < len(tokens) and tokens[j].kind == 'word' and tokens[j].value == '(':
+                    j += 1
+                if j < len(tokens) and tokens[j].kind == 'ref':
+                    indices.add(j)
+        return indices
+
+    @staticmethod
     def journal_refs(tokens):
         """Identify journal text by its consumer, without guessing from prose."""
         indices = set()
@@ -800,7 +823,8 @@ class WeiduUsage:
                     following = tokens[j]
                     if following.kind == 'ref':
                         indices.add(j)
-                    elif following.kind == 'word' and following.value.upper() not in {'TITLE', '(', ')', ','}:
+                    elif following.kind == 'word' and following.value.upper() not in {
+                            'EXISTING', 'MANAGED', 'TITLE', '(', ')', ','}:
                         break
                     elif following.kind == 'string':
                         break
@@ -1018,6 +1042,7 @@ class WeiduUsage:
             ignored.update(range(start, closing + 1))
         installer = self.installer_refs(tokens)
         journals = self.journal_refs(tokens)
+        titles = self.journal_title_refs(tokens)
         reference_contexts = self.reference_contexts(tokens, ignored, resource_context)
         using = self.using_refs(tokens)
         active = list(fallbacks)
@@ -1029,7 +1054,7 @@ class WeiduUsage:
             if token.kind == 'ref':
                 local = self.resolve_paths(using[i], path, 'USING') if i in using else []
                 self.record(path, token, 'installer' if i in installer else 'unknown', active + local,
-                            journal=i in journals, context=reference_contexts.get(i))
+                            journal=i in journals, context=reference_contexts.get(i), title=i in titles)
             elif token.kind == 'string':
                 # Code strings are not resolved at their declaration site.
                 # Their actual compiler may select a different TRA via USING.

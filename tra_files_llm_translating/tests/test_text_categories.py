@@ -193,6 +193,17 @@ SAY @2 IF ~~ THEN EXIT END
         self.assertEqual({r['Actor'] for r in journal}, {'Player1'})
         self.assertEqual(len([r for r in self.rows if r['Text_Type'] == 'map_label']), 1)
 
+    def test_add_journal_options_and_titles_in_tpa_and_tph(self):
+        (self.mod / 'a.tpa').write_text('ADD_JOURNAL TITLE (@2) @3 USING ~mod/english/setup.tra~\nPRINT @9')
+        (self.mod / 'b.tph').write_text('ADD_JOURNAL EXISTING @4 @5\nADD_JOURNAL MANAGED @6\n'
+                                        'ADD_JOURNAL EXISTING MANAGED TITLE (@7) @8')
+        self.script('INCLUDE ~mod/a.tpa~\nINCLUDE ~mod/b.tph~',
+                    ' '.join(f'@{i}=~Text {i}~' for i in range(1, 10)))
+        self.build()
+        journal = [r for r in self.rows if r['Text_Type'] == 'journal']
+        self.assertEqual({r['TRA_Reference'] for r in journal}, {f'@{i}' for i in range(2, 9)})
+        self.assertEqual({r['TRA_Reference'] for r in journal if r['Field'] == 'quest title'}, {'@2', '@7'})
+
     def test_all_three_d_journal_transition_clauses_are_separate_journal_rows(self):
         (self.d / 'talk.d').write_text('''BEGIN NPC
 IF ~~ THEN BEGIN start

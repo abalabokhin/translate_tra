@@ -164,6 +164,7 @@ modified during this audit. Tests write only to temporary directories.
 | 2. Review/translate dictionary | Manual editing; `find_translations_with_llm.py` | Manual route available. Automatic finder is legacy Ollama-only, requires existing parallel Russian TRA files and still uses a narrow line parser. |
 | 3. Associate CRE genders | `extract_actors_using_grammar.py` | With mod CREs and the BG2EE reference CREs/dialogue tables: all 42 speaking actors resolve (28 MALE, 10 FEMALE, 4 NEITHER). Empty declarations are excluded; NEITHER still needs translation context. |
 | 4. Build source CSVs | `parse_d_grammar.py` | With TP2 analysis: 417 unique references across 56 dialogue CSVs; the other 178 entries are split into contextual BAF, journal and resource CSVs. Three installer-only entries deliberately stay English. Cross-file D targets are linked after parsing all sources; arbitrary runtime-generated resource transformations remain a boundary. |
+| 4b. Prepare the per-mod dictionary | `collect_quest_names.py`, manual editing | Added 2026-12-28, after the audit. Collects quest names from the CSVs of step 4 for `mod_dict.csv`; first used on Seatower. |
 | 5. Translate CSVs | `translate_dialogs.py` | Codex backend works in offline tests and shares the live-tested transport. Codex, `gpt-6.3-astra`, `high` effort and one pass for both variants are the CLI defaults. |
 | 6. Rebuild Russian TRA | `update_tra_from_csv.py` | Synthetic tests and an InkGallery mock round trip pass: all 598 entries/original variants preserved in 26 output TRA files. Does not register a new WeiDU language. |
 | 7. Install/review | Game/WeiDU plus human review | Not performed; Russian language registration, unresolved strings, terminology and in-game review remain. |
@@ -719,24 +720,44 @@ that locked Russian text was preserved and writes only the mod TRA references.
 and unavailable game states or localization text. Use matching game D/TLK
 exports; a modded override can contain strings absent from the base-game TRA.
 
-### 5. Translate CSVs with Codex as the chosen workflow default
+### 4b. Prepare the mod's own dictionary and its quest names
 
-Run this step after collecting and reviewing the mod's terminology and filling
-the required Russian entries in `dict.csv` in steps 1 and 2.
+Run this step once per mod, **after** step 4, because the script reads the English CSVs, and **before** the first run
+of step 5. Skip the quest names if the mod has no journal entries.
 
-```bash
-python3 tra_files_llm_translating/translate_dialogs.py "$work_dir/english_csv" \
-  --target "$work_dir/russian_csv_astra63_high" \
-  --backend codex --model gpt-6.3-astra --effort high --method both \
-  --actors "$work_dir/actors.csv" --dictionary "$glossary" --resume
-```
+A quest name appears in its title string and again as the first line of every journal entry of that quest. These
+strings are translated in different requests, so without this step they get different names.
 
-The backend, model, effort and method flags above match the CLI defaults, so they
-can be omitted. All defaults are listed under [Backend parameters](#backend-parameters). Use a fresh target
-directory for the first Astra-high run and use `--resume` within that run.
-The installed Codex CLI must already be logged in. `--backend ollama` selects the
-local alternative; its `--url`, `--num-ctx` and `--think` options apply only there.
-Both backends generate JSON text and Python writes CSV metadata/escaping.
+1. Collect the names. Nothing is added to a dictionary yet:
+
+   ```bash
+   python3 tra_files_llm_translating/collect_quest_names.py "$work_dir/english_csv" \
+     --mod-dictionary "$work_dir/mod_dict.csv" --output "$work_dir/quest_names.csv"
+   ```
+
+2. Fill in the `Russian` column of `quest_names.csv`. Read the entries of each quest first: the name must fit what the
+   quest is about and the gender of the people in it. A person checks the list.
+3. Add the checked names to `mod_dict.csv`. The script stops if a Russian name is missing:
+
+   ```bash
+   python3 tra_files_llm_translating/collect_quest_names.py --accept "$work_dir/quest_names.csv" \
+     --mod-dictionary "$work_dir/mod_dict.csv" --source MOD_NAME
+   ```
+
+4. Pass the file to step 5 with `--mod-dictionary "$work_dir/mod_dict.csv"`.
+5. After the translation, check that every quest has one name: `Other_Russian` must be empty in every row.
+
+   ```bash
+   python3 tra_files_llm_translating/collect_quest_names.py "$work_dir/english_csv" \
+     --translations "$work_dir/russian_csv_astra63_high" --output "$work_dir/quest_names_check.csv"
+   ```
+
+The list has the `ADD_JOURNAL TITLE` strings and the first lines of journal entries, without the names that `dict.csv`
+or `mod_dict.csv` already has. `Also_In` shows dialogues or items with the same capitalized words: the name applies
+there too. For a mod that is already partly translated, add `--translations` to the first command; it fills in the
+Russian from the finished files. `--accept` leaves existing rows alone, so change an accepted name in `mod_dict.csv`.
+
+#### What else belongs in the per-mod dictionary
 
 Terms that are right for one mod only go into its own file, `$work_dir/mod_dict.csv`, passed with
 `--mod-dictionary`. It has the `dict.csv` format and is used together with `--dictionary`:
@@ -750,10 +771,32 @@ corrections of false matches. Names of people, places, gods and creatures stay i
 use them. Typos found in earlier mods and in the games were moved to `work/<mod or game>/mod_dict.csv` on 2026-12-28;
 pass that file when you translate the text again. Example: [Seatower](../work/BS_Baldurans_Seatower/main/mod_dict.csv).
 
+### 5. Translate CSVs with Codex as the chosen workflow default
+
+Run this step after collecting and reviewing the mod's terminology and filling
+the required Russian entries in `dict.csv` in steps 1 and 2, and after preparing `mod_dict.csv` with the quest names
+in step 4b. Leave out `--mod-dictionary` only if the mod has no such file.
+
+```bash
+python3 tra_files_llm_translating/translate_dialogs.py "$work_dir/english_csv" \
+  --target "$work_dir/russian_csv_astra63_high" \
+  --backend codex --model gpt-6.3-astra --effort high --method both \
+  --actors "$work_dir/actors.csv" --dictionary "$glossary" \
+  --mod-dictionary "$work_dir/mod_dict.csv" --resume
+```
+
+The backend, model, effort and method flags above match the CLI defaults, so they
+can be omitted. All defaults are listed under [Backend parameters](#backend-parameters). Use a fresh target
+directory for the first Astra-high run and use `--resume` within that run.
+The installed Codex CLI must already be logged in. `--backend ollama` selects the
+local alternative; its `--url`, `--num-ctx` and `--think` options apply only there.
+Both backends generate JSON text and Python writes CSV metadata/escaping.
+
 The separate [mechanics glossary](mechanics_dict.csv) uses the same CSV format
 as `dict.csv` with English, Russian, and an optional context column. It matches
 whole terms case-insensitively and gives longer phrases priority. For items,
-the translator matches terms within the `STATISTICS:` block. For spells, it
+the translator matches terms within the `STATISTICS:` block, or from the first statistics field where an item
+description has no such heading. For spells, it
 includes matching terms in the spell prompt and directs the model to use them
 when the English denotes a game mechanic. This also covers short bonus
 messages identified as spell text, and class and kit names and descriptions
@@ -861,6 +904,9 @@ inferring it from speed or token counts.
 
 Any source description with a `STATISTICS:` heading (case-insensitive, on its own
 line) receives item-specific prompt instructions, regardless of its CSV category.
+An item description (`Text_Type` `item_description`) without that heading gets them too: its statistics start at the
+first field line, such as `Armor Class:`, `Equipped abilities:` or `Weight:`. A heading always has priority. For these
+texts the example is sent without its heading, and Astra must keep the source's layout and not add «ПАРАМЕТРЫ».
 This applies to categorized CSVs and the legacy unused-lines CSV, with either
 translation backend and either gender method. The ordinary glossary still applies.
 
@@ -1183,7 +1229,8 @@ invent first-person narration where the source has none.
 
 With `--tp2-file`, extraction identifies journal references consumed by BAF
 `AddJournalEntry`/`EraseJournalEntry`, D `JOURNAL`/`SOLVED_JOURNAL`/`UNSOLVED_JOURNAL`,
-and TP2 `ADD_JOURNAL`, including journal actions in D `DO` strings. Journal rows
+and `ADD_JOURNAL` in TP2, TPA and TPH files, with or without `EXISTING`, `MANAGED` and `TITLE`,
+including journal actions in D `DO` strings. `ADD_JOURNAL TITLE` strings have `Field=quest title`. Journal rows
 carry `Text_Type=journal`; the translator routes those rows to Player1 and
 preserves the role in its CSV export. Other
 standalone rows retain unspecified speaker gender. Regenerate older CSVs with

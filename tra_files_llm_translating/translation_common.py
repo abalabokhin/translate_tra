@@ -47,6 +47,11 @@ PLAYER1_TOKENS = {
 }
 PLAYER1_TOKEN_PATTERN = re.compile('|'.join(map(re.escape, PLAYER1_TOKENS)), re.IGNORECASE | re.ASCII)
 
+# Journal entries repeat the quest title as their first line, followed by an empty line.
+JOURNAL_HEADING = re.compile(r'^([^\r\n]{1,120})\r?\n\s*\r?\n')
+# Field value of the ADD_JOURNAL TITLE strings in the source CSVs.
+QUEST_TITLE_FIELD = 'quest title'
+
 # "[Alguine]Very well.": a leading note for translators, which the game does not show.
 LEADING_COMMENT = re.compile(r'\s*((?:\[[^\[\]]*\]\s*)+)(?=\S)')
 

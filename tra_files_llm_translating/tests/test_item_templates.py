@@ -13,7 +13,7 @@ from unittest.mock import patch
 SCRIPTS = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SCRIPTS))
 from find_closest_item import (DEFAULT_ENGLISH, DEFAULT_RUSSIAN, ItemTemplateIndex,
-                               statistics_section, statistics_labels)
+                               item_statistics, statistics_section, statistics_labels)
 from translate_dialogs import DialogTranslator
 from translation_common import DIALOGUE_COLUMNS, read_csv, validate_text, write_csv
 from update_tra_from_csv import TraUpdater
@@ -263,6 +263,33 @@ THAC0: +1
         for before, after in [('+1', '-1'), ('50%', '50'), ('Weight: 4', 'Weight: 5'), ('STATISTICS:', 'No heading')]:
             with self.subTest(change=(before, after)), self.assertRaisesRegex(ValueError, 'statistics'):
                 validate_text(source, source.replace(before, after))
+
+    def test_statistics_without_a_heading_only_in_item_descriptions(self):
+        text = 'Lore: a tale.\r\n\r\nEquipped abilities:\r\n Bark\r\n\r\nTHAC0: +2\r\nWeight: 3'
+        self.assertEqual(item_statistics(text, 'item_description'),
+                         ('Equipped abilities:\n Bark\n\nTHAC0: +2\nWeight: 3', False))
+        self.assertEqual(item_statistics(text), (None, False))
+        self.assertEqual(item_statistics(text, 'spell_description'), (None, False))
+        self.assertEqual(item_statistics('A tale about damage and weight.', 'item_description'), (None, False))
+        headed = 'Weight: a burden.\nSTATISTICS:\nWeight: 3'
+        self.assertEqual(item_statistics(headed, 'item_description'), ('STATISTICS:\nWeight: 3', True))
+
+    def test_prompt_for_statistics_without_a_heading(self):
+        translator = self.translator()
+        line = {'english': 'Lore.\n\nTHAC0: +1\nDamage: 1d6+1\nSpeed Factor: 3\nType: 2-handed',
+                'text_type': 'item_description'}
+        translator._add_reference_template(line)
+        translator._add_mechanics_glossary(line)
+        self.assertIn('"THAC0: +1"', line['item_statistics_instruction'])
+        self.assertIn('Do NOT add a STATISTICS', line['item_statistics_instruction'])
+        template = line['item_statistics_template']
+        self.assertEqual(template['reference'], '@1')
+        self.assertTrue(template['russian_statistics'].startswith('THAC0: +1'))
+        self.assertNotIn('STATISTICS', template['english_statistics'])
+        self.assertIn('двуручное', line['mechanics_glossary']['terms'])
+        name = {'english': 'THAC0: +1', 'text_type': 'item_name'}
+        translator._add_reference_template(name)
+        self.assertNotIn('item_statistics_template', name)
 
     def test_handedness_digit_is_not_a_statistic(self):
         source = 'A hammer.\n\nSTATISTICS:\n\nDamage: 1D4\nType:  1-handed\nWeight: 6'

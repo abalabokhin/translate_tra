@@ -17,6 +17,16 @@ DEFAULT_ENGLISH = REFERENCE / 'bg1-english.tra'
 DEFAULT_RUSSIAN = REFERENCE.parents[2] / 'BG1RUS-EET' / 'bgeetextpackeetnames' / 'tra' / 'bgee.tra'
 ENGLISH_HEADING = re.compile(r'^[ \t]*STATISTICS[ \t]*:[ \t]*\r?$', re.I | re.M)
 RUSSIAN_HEADING = re.compile(r'^[ \t]*ПАРАМЕТРЫ[ \t]*:[ \t]*\r?$', re.I | re.M)
+# A field that starts the statistics of an item description without the heading.
+UNHEADED_FIELD = re.compile(
+    r'^[ \t]*(?:[–—•-][ \t]*)?(?:Target receives[ \t]+)?'
+    r'(?:(?:(?:Equipped|Combat|Charge|Special|Active|Passive)[ \t]+abilit(?:y|ies)|THAC0|Damage(?:[ \t]+type)?|'
+    r'Armor[ \t]+Class|Speed[ \t]+Factor|Proficiency[ \t]+Type|Type|Launcher|Range|Duration|Area[ \t]+of[ \t]+Effect|'
+    r'Requires|Special|Weight|Saving[ \t]+Throws?|Save[ \t]+vs\.[^:\r\n]{1,30}|(?:Maximum[ \t]+)?Hit[ \t]+Points|'
+    r'(?:[A-Z][a-z]+[ \t]+){1,2}Resistance|Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma|Luck|'
+    r'Open[ \t]+Locks|Pick[ \t]+Pockets|Find[ \t]+Traps|Set[ \t]+Traps|Move[ \t]+Silently|Hide[ \t]+In[ \t]+Shadows|'
+    r'Detect[ \t]+Illusion|(?:Not|Only)[ \t]+Usable[ \t]+By|Usable[ \t]+By)[ \t]*(?:\([^)\r\n]*\)[ \t]*)?:|'
+    r'THAC0[ \t]*[+-][ \t]*\d)', re.I | re.M)
 # Labels can contain digits (THAC0), parentheses and nested indentation.
 LABEL = re.compile(r'^[ \t]*(?:[–—•-][ \t]*)?([^\W\d_][^:\r\n]*):', re.M)
 SHORT_LABELS = {
@@ -44,12 +54,44 @@ ITEM_INSTRUCTION = (
     'translation rules; the template applies ONLY to statistics. Do not rewrite the '
     'narrative to resemble the reference. Return the complete item description.'
 )
+UNHEADED_ITEM_INSTRUCTION = (
+    'This line is an item description. Its statistics have no heading: they are everything from the line '
+    '{first_line} to the end. Use the paired English/Russian example ONLY as a template for the wording of '
+    'statistics fields and values in that part. Do NOT add a STATISTICS or ПАРАМЕТРЫ heading. Keep the '
+    'target\'s own lines, their order and every line break. Include every target property and restriction, '
+    'including fields absent from the example. Do not copy the example\'s values, abilities, requirements '
+    'or item identity. Preserve the target numbers, signs, percentages, dice expressions and engine tokens. '
+    'Requirements may reorder naturally within their line, e.g. 5 Strength becomes Сила 5. Use the glossary '
+    'as usual. Translate the narrative before the statistics faithfully under the ordinary translation '
+    'rules. Return the complete item description.'
+)
 
 
 def statistics_section(text, *, russian=False):
     """Return the heading and everything after it; never include narrative prose."""
     match = (RUSSIAN_HEADING if russian else ENGLISH_HEADING).search(text)
     return text[match.start():].strip().replace('\r\n', '\n') if match else None
+
+
+def unheaded_statistics(text):
+    """Statistics of an ITEM DESCRIPTION without the STATISTICS heading: from the first field line to the end.
+
+    Use it only for text known to be an item description; the heading, where present, has priority.
+    """
+    if ENGLISH_HEADING.search(text):
+        return None
+    match = UNHEADED_FIELD.search(text)
+    return text[match.start():].strip().replace('\r\n', '\n') if match else None
+
+
+def item_statistics(text, text_type=''):
+    """(section, has heading) of an item description, or (None, False)."""
+    section = statistics_section(text)
+    if section is not None:
+        return section, True
+    if text_type.strip().casefold() == 'item_description':
+        return unheaded_statistics(text), False
+    return None, False
 
 
 def statistics_labels(section):
@@ -171,12 +213,17 @@ class ItemTemplateIndex:
             return 'armor'
         return None
 
-    def closest(self, text):
-        section = statistics_section(text)
+    def closest(self, text, text_type=''):
+        section, headed = item_statistics(text, text_type)
         if section is None:
             return None
         # Lore and differing line endings cannot affect template selection.
-        return self._closest_statistics(section)
+        result = self._closest_statistics(section)
+        if headed:
+            return result
+        # Without a heading in the target the example must not suggest one.
+        return dict(result, english_statistics=ENGLISH_HEADING.sub('', result['english_statistics'], count=1).strip(),
+                    russian_statistics=RUSSIAN_HEADING.sub('', result['russian_statistics'], count=1).strip())
 
     @lru_cache(maxsize=2048)
     def _closest_statistics(self, section):

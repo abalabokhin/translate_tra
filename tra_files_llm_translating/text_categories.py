@@ -13,7 +13,7 @@ from pathlib import Path
 import re
 import struct
 
-from translation_common import (DIALOGUE_COLUMNS, write_csv, read_csv, parse_reference,
+from translation_common import (DIALOGUE_COLUMNS, JOURNAL_HEADING, QUEST_TITLE_FIELD, write_csv, read_csv, parse_reference,
                                 comment_context, split_comment)
 from baf_parser import baf_responses, calls, render
 from scene_context import SceneContext, script_actions
@@ -336,8 +336,9 @@ class CategorizedTextBuilder:
             if key in self.usage.journal_entries and short not in used_d:
                 contexts = self.usage.consumers.get(key, [])
                 location = '; '.join(f"{self.source_label(c['source'])}:{c['line']}" for c in contexts)
-                row = self.row(key, Actor('Player1', 'player', 'party'), 'journal', location)
-                title = re.match(r'^([^\r\n]{1,120})\r?\n\s*\r?\n', entry.variants[0].text)
+                field = {'Field': QUEST_TITLE_FIELD} if key in self.usage.journal_titles else {}
+                row = self.row(key, Actor('Player1', 'player', 'party'), 'journal', location, **field)
+                title = JOURNAL_HEADING.match(entry.variants[0].text)
                 group = 'journal__' + self.safe(key[0].stem)
                 if title:
                     group += '__' + self.safe(title[1])
