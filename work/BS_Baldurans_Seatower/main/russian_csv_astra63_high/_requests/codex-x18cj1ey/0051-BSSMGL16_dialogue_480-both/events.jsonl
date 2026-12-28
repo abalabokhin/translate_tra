@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bb50-7d83-74a2-ae3d-a08bd0a70efd"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Не хочешь к нам на службу? Платят хорошо. Ну ладно, смены могли бы быть и покороче.\",\"female\":\"Не хочешь к нам на службу? Платят хорошо. Ну ладно, смены могли бы быть и покороче.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15444,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":206,"reasoning_output_tokens":127}}

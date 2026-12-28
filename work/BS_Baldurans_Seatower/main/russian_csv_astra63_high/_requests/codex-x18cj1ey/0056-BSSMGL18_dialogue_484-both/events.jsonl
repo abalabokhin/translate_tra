@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bb52-1487-72d2-bb0d-e392f1bc428f"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"А, вот и ты. И бочка, вижу, при тебе.\",\"female\":\"А, вот и ты. И бочка, вижу, при тебе.\"},\"2\":{\"male\":\"Давай я её у тебя заберу.\",\"female\":\"Давай я её у тебя заберу.\"},\"3\":{\"male\":\"Давай я её у тебя... постой! Солдаты!\",\"female\":\"Давай я её у тебя... постой! Солдаты!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15552,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":219,"reasoning_output_tokens":99}}

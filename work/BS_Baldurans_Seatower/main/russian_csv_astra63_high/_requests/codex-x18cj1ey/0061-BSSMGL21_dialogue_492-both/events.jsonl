@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bb52-f995-7422-9ba2-78087d948768"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Проходите, друзья, только смотрите, не натворите дел.\",\"female\":\"Проходите, друзья, только смотрите, не натворите дел.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15366,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":193,"reasoning_output_tokens":138}}

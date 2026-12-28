@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bb5a-b167-7362-95da-b42d5b5afcb1"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Значит, ты узнал наш маленький секрет. Тебе это с рук не ссссойдёт!\",\"female\":\"Значит, ты узнала наш маленький секрет. Тебе это с рук не ссссойдёт!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15368,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":192,"reasoning_output_tokens":116}}

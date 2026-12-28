@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bb56-0764-7513-9087-0d0d73c69a50"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"А, <CHARNAME>. Облава прошла гладко. Нам достался превосходный корабль с большим грузом контрабанды. Всё это стало возможным только благодаря твоей помощи. Прими это в награду и в знак нашей признательности.\",\"female\":\"А, <CHARNAME>. Облава прошла гладко. Нам достался превосходный корабль с большим грузом контрабанды. Всё это стало возможным только благодаря твоей помощи. Прими это в награду и в знак нашей признательности.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15451,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":236,"reasoning_output_tokens":101}}

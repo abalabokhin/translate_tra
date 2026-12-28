@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bb56-2cee-7b81-95c9-5d6b6878ef89"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Молодец, что обнаружил туннели контрабандистов! И ведь прямо у нас под носом. Я позабочусь о том, чтобы впредь ими никто не смог воспользоваться!\",\"female\":\"Молодец, что обнаружила туннели контрабандистов! И ведь прямо у нас под носом. Я позабочусь о том, чтобы впредь ими никто не смог воспользоваться!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15485,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":188,"reasoning_output_tokens":80}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bb47-e3fd-72b1-9bdc-7f24bc7693ca"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Моё дело тут — только кулаками махать. Поговори с Хольгером.\",\"female\":\"Моё дело тут — только кулаками махать. Поговори с Хольгером.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15338,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":187,"reasoning_output_tokens":120}}

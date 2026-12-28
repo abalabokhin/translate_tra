@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bb50-2ef6-7a60-8c64-0d88ab3d20a2"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"В такой час тебе здесь не место! Немедленно уходи.\",\"female\":\"В такой час тебе здесь не место! Немедленно уходи.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15339,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":90,"reasoning_output_tokens":39}}

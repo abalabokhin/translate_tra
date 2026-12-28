@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSSMGL03,z_quest_smugglers_8ab4cc1b::BSSMGL03:smuggler_SAY_0,,I'm just here for the muscle. Talk to Holger.,@431,TRA:z_quest_smugglers.tra:@431,,,D entry conditions: True ( ),dialogue,MALE,,Моё дело тут — только кулаками махать. Поговори с Хольгером.,Моё дело тут — только кулаками махать. Поговори с Хольгером.

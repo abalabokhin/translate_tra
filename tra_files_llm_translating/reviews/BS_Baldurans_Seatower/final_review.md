@@ -7,7 +7,7 @@ Wording to make consistent by hand after the whole mod is translated. These are 
 The same places are called «ярус», «уровень» and «этаж». Choose one word («ярус» is the most frequent) and check
 the later files too. "Second floor" of the tower or the inn is correctly «этаж» and is not part of this.
 
-| Word | Strings (windows 1-3) |
+| Word | Strings (windows 1-4) |
 |---|---|
 | ярус | `z_old_temple_island.tra` @155; `z_old_temple_island_sidequests.tra` @190, @344, @347, @356, @386, @462 |
 | уровень | `z_old_temple_island_sidequests.tra` @208, @215, @218 |

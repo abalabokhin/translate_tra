@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bb4d-6c19-7222-89e4-2e7a9de150e7"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Заодно заберу обратно и документ о сотрудничестве.\",\"female\":\"Заодно заберу обратно и документ о сотрудничестве.\"},\"2\":{\"male\":\"Сам не знаю, зачем я вообще тебе его дал!\",\"female\":\"Сам не знаю, зачем я вообще тебе его дал!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15500,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":122,"reasoning_output_tokens":45}}

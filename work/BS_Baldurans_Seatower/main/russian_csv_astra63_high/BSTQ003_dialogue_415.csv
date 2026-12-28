@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSTQ003,z_quest_orphanchild_275792a6::BSTQ003:boy_SAY_0,,Hello! Mister bought me three juices already! Mister is really nice!,@10007,TRA:bst_setup.tra:@10007,,,"D entry conditions: GlobalLT ( ""bsOrphanQuest"" , ""GLOBAL"" , 4 )",dialogue,MALE,,Привет! Дядя мне уже три стакана сока купил! Дядя такой хороший!,Привет! Дядя мне уже три стакана сока купил! Дядя такой хороший!

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bb50-4ab3-7cc0-8a48-d1a51e7c755c"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Отойди, гражданин!\",\"female\":\"Отойди, гражданка!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15466,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":72,"reasoning_output_tokens":34}}

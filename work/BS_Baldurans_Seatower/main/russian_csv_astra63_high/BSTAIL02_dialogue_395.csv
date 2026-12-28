@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSTAIL02,z_quest_doppelgangers_f965f559::BSTAIL02:doppel_SAY_0,,SsssssSSSSssss!,@144,TRA:z_quest_doppelgangers.tra:@144,,,"D entry conditions: Global ( ""bsFoundExitDocks"" , ""GLOBAL"" , 1 )",dialogue,FEMALE,,СсссссССССсссс!,СсссссССССсссс!

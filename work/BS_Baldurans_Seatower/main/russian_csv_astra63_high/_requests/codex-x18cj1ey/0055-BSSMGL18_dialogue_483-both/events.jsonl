@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bb51-ef15-7f10-b84b-b4f25747ca17"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Эй, там! Где груз? Живо тащи его сюда! С таким приливом самое время отчалить.\",\"female\":\"Эй, там! Где груз? Живо тащи его сюда! С таким приливом самое время отчалить.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15343,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":274,"reasoning_output_tokens":199}}
