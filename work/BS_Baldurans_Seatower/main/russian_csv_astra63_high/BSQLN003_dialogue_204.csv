@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSQLN003,z_lost_necklace_915ff538::BSQLN003:in_barracks_01_SAY_0,,It's all right. Your mom's already here.,@26,TRA:z_lost_necklace.tra:@26,,,"D entry conditions: Global ( ""bs_toldstory"" , ""GLOBAL"" , 1 )",dialogue,MALE,,Всё в порядке. Твоя мама уже здесь.,Всё в порядке. Твоя мама уже здесь.

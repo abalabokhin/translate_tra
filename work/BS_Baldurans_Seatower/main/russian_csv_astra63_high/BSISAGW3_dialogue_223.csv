@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSISAGW3,z_old_temple_island_b4d84b36::BSISAGW3:oneliner_SAY_0,,"Talk to the priestess, not me.",@204,TRA:z_old_temple_island.tra:@204,,,D entry conditions: True ( ),dialogue,MALE,,"Говори со жрицей, а не со мной.","Говори со жрицей, а не со мной."

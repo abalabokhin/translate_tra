@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSISAGR3,z_old_temple_island_b4d84b36::BSISAGR3:oneliner_SAY_0,,"Talk to Baron Frohxlto, not me.",@207,TRA:z_old_temple_island.tra:@207,,,D entry conditions: True ( ),dialogue,MALE,,"Говори с бароном Фрокслто, а не со мной.","Говори с бароном Фрокслто, а не со мной."

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2ba28-e9f9-7850-a0e7-2bc0e3515a72"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"*вздох* Каждый раз мы просто стоим тут и смотрим на пламя. Пожалуй, я понимаю, почему ему это так нравится — я ведь и сам когда-то был молод.\",\"female\":\"*вздох* Каждый раз мы просто стоим тут и смотрим на пламя. Пожалуй, я понимаю, почему ему это так нравится — я ведь и сам когда-то был молод.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15362,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":250,"reasoning_output_tokens":143}}

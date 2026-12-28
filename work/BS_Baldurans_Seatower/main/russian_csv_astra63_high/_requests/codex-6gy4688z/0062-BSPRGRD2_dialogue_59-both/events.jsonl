@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2ba33-3ae8-7ff2-914d-5bda02805622"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Амнская шпионка пропала — ох и хитрая же лиса она была. Уже несколько раз чуть не улизнула от нас. С заключёнными держи ухо востро! Они не упустят случая воспользоваться чужой доверчивостью.\",\"female\":\"Амнская шпионка пропала — ох и хитрая же лиса она была. Уже несколько раз чуть не улизнула от нас. С заключёнными держи ухо востро! Они не упустят случая воспользоваться чужой доверчивостью.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15471,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":341,"reasoning_output_tokens":208}}

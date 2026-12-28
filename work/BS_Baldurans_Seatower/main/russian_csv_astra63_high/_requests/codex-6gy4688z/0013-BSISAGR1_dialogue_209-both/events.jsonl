@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2ba22-bcb7-7311-85e5-69130fdc62bf"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"(Существо с жаром что-то говорит на языке сахуагинов, состоящем из свиста, щелчков и рычания. Оно явно настроено враждебно.)\",\"female\":\"(Существо с жаром что-то говорит на языке сахуагинов, состоящем из свиста, щелчков и рычания. Оно явно настроено враждебно.)\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15425,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":220,"reasoning_output_tokens":110}}

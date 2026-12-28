@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSPRIS04,z_prisoners_6c32a37f::BSPRIS04:talona_pr_03_SAY_0,,Why have you forsaken me?,@112,TRA:z_prisoners.tra:@112,,,"D entry conditions: RandomNum ( 3 , 3 )",dialogue,FEMALE,,За что ты покинула меня?,За что ты покинула меня?

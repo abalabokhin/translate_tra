@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2ba3d-4698-7f00-9613-5fedda3e048c"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"*шмыгает носом*\",\"female\":\"*шмыгает носом*\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15393,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":69,"reasoning_output_tokens":29}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2ba24-5b18-7de1-91b7-52b995e5ced0"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Говори со жрицей, а не со мной.\",\"female\":\"Говори со жрицей, а не со мной.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15328,"cached_input_tokens":11904,"cache_write_input_tokens":0,"output_tokens":83,"reasoning_output_tokens":34}}

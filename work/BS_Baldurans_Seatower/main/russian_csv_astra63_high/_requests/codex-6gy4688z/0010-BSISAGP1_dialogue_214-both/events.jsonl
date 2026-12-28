@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2ba22-2896-7dc2-b0e0-0a3742300ef9"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Тебе здесь больше нечего делать. Уходи.\",\"female\":\"Тебе здесь больше нечего делать. Уходи.\"},\"2\":{\"male\":\"Может, нам всё-таки можно воспользоваться услугами храма?\",\"female\":\"Может, нам всё-таки можно воспользоваться услугами храма?\"},\"3\":{\"male\":\"Я скоро уйду.\",\"female\":\"Я скоро уйду.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15695,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":139,"reasoning_output_tokens":39}}

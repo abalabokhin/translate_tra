@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2ba3e-61ba-7522-9e74-4d41998f9bf8"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Всё в порядке. Твоя мама уже здесь.\",\"female\":\"Всё в порядке. Твоя мама уже здесь.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15323,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":45,"reasoning_output_tokens":0}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2ba42-24ab-7911-8a0a-8416275d658a"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Благодарю тебя за помощь, и да пребудет с тобой Ильматер.\",\"female\":\"Благодарю тебя за помощь, и да пребудет с тобой Ильматер.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15361,"cached_input_tokens":11904,"cache_write_input_tokens":0,"output_tokens":176,"reasoning_output_tokens":111}}

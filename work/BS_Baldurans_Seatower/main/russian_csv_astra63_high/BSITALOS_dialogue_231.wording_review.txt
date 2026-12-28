@@ -1,0 +1,4 @@
+TRA:z_old_temple_island.tra:@234
+  English: Come and find me in the Elfsong Tavern if you are willing to sell the tooth relic to me.
+  male Player1 (added quotation marks): Если надумаешь продать мне священный зуб, ищи меня в таверне «Эльфийская Песня».
+  female Player1 (added quotation marks): Если надумаешь продать мне священный зуб, ищи меня в таверне «Эльфийская Песня».

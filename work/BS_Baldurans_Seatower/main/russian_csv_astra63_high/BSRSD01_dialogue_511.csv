@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSRSD01,zz_quest_dark_power_catacombs_010c80ad::BSRSD01:gerrit_10_SAY_0,,Ilmater be with you for your help.,@23,TRA:zz_quest_dark_power_catacombs.tra:@23,,,"D entry conditions: Global ( ""bsClearedCatacombs"" , ""GLOBAL"" , 30 )",dialogue,MALE,,"Благодарю тебя за помощь, и да пребудет с тобой Ильматер.","Благодарю тебя за помощь, и да пребудет с тобой Ильматер."

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSPRIS03,z_prisoners_6c32a37f::BSPRIS03:waiting_SAY_0,,I'm counting on you.,@106,TRA:z_prisoners.tra:@106,,,"D entry conditions: Global ( ""bs_BanditHiddenGold"" , ""GLOBAL"" , 1 )",dialogue,MALE,,Я на тебя рассчитываю.,Я на тебя рассчитываю.

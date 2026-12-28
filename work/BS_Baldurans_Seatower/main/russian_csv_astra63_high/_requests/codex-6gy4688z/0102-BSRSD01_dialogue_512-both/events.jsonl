@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2ba42-458a-7521-b9f3-58388c2e715b"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Огромное тебе спасибо за то, что спас Фуллера. И... и за то, что помог нам расхлебать кашу, которую мы сами заварили...\",\"female\":\"Огромное тебе спасибо за то, что спасла Фуллера. И... и за то, что помогла нам расхлебать кашу, которую мы сами заварили...\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15405,"cached_input_tokens":11904,"cache_write_input_tokens":0,"output_tokens":232,"reasoning_output_tokens":128}}

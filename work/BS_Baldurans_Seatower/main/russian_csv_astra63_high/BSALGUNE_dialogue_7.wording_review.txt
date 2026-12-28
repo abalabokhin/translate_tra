@@ -1,0 +1,6 @@
+TRA:bst_setup.tra:@2259
+  English: 'Here', you grumpy, ill-tempered <PRO_RACE> is where I live, when the portal lets me.
+  female Player1 (dropped or replaced <PRO_RACE>): 'Здесь', ворчунья ты с дурным нравом, я и живу, когда портал мне это позволяет.
+TRA:bst_setup.tra:@2266
+  English: And I might be a grumpy, ill-tempered <PRO_RACE>, but I do have a name. It's <CHARNAME>.
+  female Player1 (dropped or replaced <PRO_RACE>): И пусть я ворчунья с дурным нравом, у меня всё-таки есть имя. Меня зовут <CHARNAME>.

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2ba37-d191-70a1-bde8-49dc383a9c2d"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Ты это сделал?\",\"female\":\"Ты это сделала?\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15314,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":57,"reasoning_output_tokens":24}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2ba1f-e35a-7ef1-8344-9d8a6aa63b44"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Стой! У тебя нет разрешения на вход. Ни шагу дальше, иначе мы остановим тебя силой.\",\"female\":\"Стой! У тебя нет разрешения на вход. Ни шагу дальше, иначе мы остановим тебя силой.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15406,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":118,"reasoning_output_tokens":47}}

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSPRIS08,z_prisoners_6c32a37f::BSPRIS08:bodyguard_01_SAY_0,,This is close enough.,@201,TRA:z_prisoners.tra:@201,,,"D entry conditions: RandomNum ( 3 , 1 )",dialogue,MALE,,Ближе не подходи.,Ближе не подходи.

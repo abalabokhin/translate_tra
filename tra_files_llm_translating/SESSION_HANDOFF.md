@@ -56,8 +56,8 @@ the matching glossary with each export.
      `main/build_glossary.py` to update the dictionary for the translation.
      [sent to CblblP](reviews/BS_Baldurans_Seatower/cblblp_against_bg1.csv). Also ask about his two spellings of
      Iakhovas (Йаховас, Иаховас) and Telmov (Тэлмо, Телмов).
-  2. In progress since 2026-12-27: two windows gave 315 of 879 CSVs (about 20% of the text) and used 31% of the
-     weekly limit (resets January 3); roughly 6 more windows. The user agrees to each window separately. Command: translate
+  2. In progress since 2026-12-27: three windows gave 423 of 879 CSVs (35% of the text). A window gives about
+     15% of the text and uses about 16% of the weekly limit; roughly 5 more windows. The user agrees to each window separately. Command: translate
      `main/extracted_csv` with `--actors main/actors.csv --dictionary main/reviewed_dictionary_final.csv
      --target main/russian_csv_astra63_high --resume`. That dictionary is `dict.csv` plus the terms, without "Er",
      "Familiar" and "Wa", which match ordinary words here.
@@ -67,6 +67,7 @@ the matching glossary with each export.
      `--cre-folder reference/bg1ee_sod_cre --game-d-folder reference/bg1ee_sod_d`,
      `--game-english-tra reference/bg1-english.tra` and `--game-russian-tra` with `bgee.tra` of `~/source/BG1RUS-EET`.
   3. Export, and write «Морская###Башня###Балдурана» into `worldmap.tra` by hand: its entry has a name, not a number.
+  4. Final review: start with the [list of wording to make consistent](reviews/BS_Baldurans_Seatower/final_review.md).
   Sources: `dict.csv` and BG1, then CblblP's hand translation (`bst_setup`, `bst_setup_ee`, `bst_highlevel`, `worldmap`
   in `reference_ru/russian`, not in git), then ours. The other archive files are machine-translated, and so is the
   2024 `russian_translation` branch of the clone: do not use their terms.

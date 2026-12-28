@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSPRIS01,z_prisoners_6c32a37f::BSPRIS01:pyromaniac_03_SAY_0,,"I miss the light, the bright flames, the heat—and the screams!",@5,TRA:z_prisoners.tra:@5,,,"D entry conditions: RandomNum ( 3 , 3 )",dialogue,MALE,,"Как же мне не хватает света, ярких языков пламени, жара — и криков!","Как же мне не хватает света, ярких языков пламени, жара — и криков!"

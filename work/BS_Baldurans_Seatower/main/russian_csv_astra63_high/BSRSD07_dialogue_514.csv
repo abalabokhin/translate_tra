@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSRSD07,zz_quest_dark_power_catacombs_010c80ad::BSRSD07:fuller_14_SAY_0,,Thank you so much for your help.,@60,TRA:zz_quest_dark_power_catacombs.tra:@60,,,"D entry conditions: AreaCheck ( ""ys0123"" )",dialogue,MALE,,Огромное тебе спасибо за помощь.,Огромное тебе спасибо за помощь.

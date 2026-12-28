@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2ba38-3bf5-7c42-b431-d9bf1570d381"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Прими меня к себе, моя богиня, Мать Всех Поветрий!\",\"female\":\"Прими меня к себе, моя богиня, Мать Всех Поветрий!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15341,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":203,"reasoning_output_tokens":141}}

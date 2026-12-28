@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+BSPRIS08,z_prisoners_6c32a37f::BSPRIS08:bodyguard_03_SAY_0,,"Talk to Her Ladyship, not me.",@203,TRA:z_prisoners.tra:@203,,,"D entry conditions: RandomNum ( 3 , 3 )",dialogue,MALE,,"Говори с её милостью, а не со мной.","Говори с её милостью, а не со мной."

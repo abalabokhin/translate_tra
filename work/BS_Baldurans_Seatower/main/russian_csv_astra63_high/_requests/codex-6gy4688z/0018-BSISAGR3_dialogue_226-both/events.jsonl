@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2ba24-2c1b-7b12-9b18-9c1fcfc8fe20"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Говори с бароном Фрокслто, а не со мной.\",\"female\":\"Говори с бароном Фрокслто, а не со мной.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15353,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":108,"reasoning_output_tokens":53}}
