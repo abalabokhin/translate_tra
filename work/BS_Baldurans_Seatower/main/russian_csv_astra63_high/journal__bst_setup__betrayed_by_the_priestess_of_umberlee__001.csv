@@ -13,9 +13,9 @@ Player1,2,,"Betrayed by the Priestess of Umberlee?
 
 I found evidence that indicates that I am not the first to be sent after the Tooth of Iakhovas. The priestess of Umberlee in the sea cave below Balduran's Seatower surely made it sound like we were.",@1010,TRA:bst_setup.tra:@1010,,,journal,player,,,,setup-bst.tp2:582; area scripts/bs0103.baf:25; area scripts/bs0200.baf:299; area scripts/gamebcs/bgt_ar0602.baf:281; dialog/bstrcmdr.d:350; dialog/z_old_temple_island.d:550,,,"Меня предала жрица Амберли?
 
-Судя по уликам, которые я нашёл, я не первый, кого отправили за Зубом Йаховаса. А ведь жрица Амберли в морской пещере под Морской Башней Балдурана говорила так, будто мы первые.","Меня предала жрица Амберли?
+Судя по уликам, которые я нашёл, я не первый, кого отправили за зубом Йаховаса. А ведь жрица Амберли в морской пещере под Морской Башней Балдурана говорила так, будто мы первые.","Меня предала жрица Амберли?
 
-Судя по уликам, которые я нашла, я не первая, кого отправили за Зубом Йаховаса. А ведь жрица Амберли в морской пещере под Морской Башней Балдурана говорила так, будто мы первые."
+Судя по уликам, которые я нашла, я не первая, кого отправили за зубом Йаховаса. А ведь жрица Амберли в морской пещере под Морской Башней Балдурана говорила так, будто мы первые."
 Player1,3,,"Betrayed by the Priestess of Umberlee?
 
 I gave the evidence of the temple's intrigue to the Seatower commander.",@100061,TRA:bst_setup.tra:@100061,,,journal,player,,,,setup-bst.tp2:582; area scripts/gamebcs/bgt_ar0602.baf:282; dialog/bstrcmdr.d:351,,,"Меня предала жрица Амберли?

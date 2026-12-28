@@ -5,12 +5,12 @@ NARRATOR,2,,"These are handwritten notes from the Old Hermit in the Old Temple l
 The riddle to open the door is simple, but a good measure against the sahuagin, who either do not speak Common or loathe magic, and even more so against less intelligent monsters.
 Still, I won't write the solution down, just in case. It's trivial enough, anyway. And a smart way of making use of all the displays of sea creatures, so to speak.""
 From the looks of it, the following remark was added later:
-""And I have to admit, I am *so glad* they no longer hang out in the library. It got a bit crowded in here.""",@660,TRA:bst_setup.tra:@660,,,item_description,unknown,,override/bsihnte4.itm,IDENTIFIED_DESC,tpa/create_items.tpa:526 SAY IDENTIFIED_DESC,,,"Это рукописные заметки Старого Отшельника из библиотеки Древнего Храма.
+""And I have to admit, I am *so glad* they no longer hang out in the library. It got a bit crowded in here.""",@660,TRA:bst_setup.tra:@660,,,item_description,unknown,,override/bsihnte4.itm,IDENTIFIED_DESC,tpa/create_items.tpa:526 SAY IDENTIFIED_DESC,,,"Это рукописные заметки Старой Отшельницы из библиотеки Древнего Храма.
 ""Сегодня мне удалось выяснить, где прячутся остальные уцелевшие после кораблекрушения. Они отгородились от всех потайными дверями. Надо отдать им должное, они весьма изобретательны.
 Загадка, которую нужно разгадать, чтобы открыть дверь, нехитрая, но от сахуагинов, которые то ли не говорят на всеобщем языке, то ли на дух не переносят магию, она защищает хорошо, а от чудовищ поглупее — и подавно.
 И всё же на всякий случай не стану записывать отгадку. Она и без того проще простого. И до чего же ловко они, так сказать, пустили в дело всех этих выставленных на обозрение морских обитателей.""
 Судя по всему, следующее замечание было добавлено позже:
-""И, признаться, я *просто в восторге* оттого, что они больше не торчат в библиотеке. А то здесь стало тесновато.""","Это рукописные заметки Старого Отшельника из библиотеки Древнего Храма.
+""И, признаться, я *просто в восторге* оттого, что они больше не торчат в библиотеке. А то здесь стало тесновато.""","Это рукописные заметки Старой Отшельницы из библиотеки Древнего Храма.
 ""Сегодня мне удалось выяснить, где прячутся остальные уцелевшие после кораблекрушения. Они отгородились от всех потайными дверями. Надо отдать им должное, они весьма изобретательны.
 Загадка, которую нужно разгадать, чтобы открыть дверь, нехитрая, но от сахуагинов, которые то ли не говорят на всеобщем языке, то ли на дух не переносят магию, она защищает хорошо, а от чудовищ поглупее — и подавно.
 И всё же на всякий случай не стану записывать отгадку. Она и без того проще простого. И до чего же ловко они, так сказать, пустили в дело всех этих выставленных на обозрение морских обитателей.""

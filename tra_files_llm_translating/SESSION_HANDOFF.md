@@ -7,7 +7,8 @@ section. The full earlier log is in git:
 
 ## Current state — 2026-12-26
 
-**Workflow.** Follow the [seven steps](README.md#complete-mod-routine-and-readiness-audit--2026-11-07).
+**Workflow.** Follow the [seven steps](README.md#complete-mod-routine-and-readiness-audit--2026-11-07), including
+[step 4b](README.md#4b-prepare-the-mods-own-dictionary-and-its-quest-names): the per-mod dictionary with the quest names.
 Translation uses Codex, `gpt-6.3-astra`, `high` effort and both protagonist variants
 in one pass. These are the defaults of `translate_dialogs.py`. The user
 chose Astra on 2026-12-26 and wants no more model tests. The drafts below were made with Sol 6.2 high.
@@ -53,7 +54,8 @@ the matching glossary with each export.
   terms. The user wants everything translated from scratch; CblblP decides what to do with the result.
   Next steps:
   1. Done: all terms are approved and committed in `dict.csv`. Correct names there. Typos of the source, "level" and
-     false matches ("Er", "Familiar", "Wa") are in `main/mod_dict.csv`. From window 6 these two files replace
+     false matches ("Er", "Familiar", "Wa") are in `main/mod_dict.csv`, with the 61 quest names since window 7
+     (README, step 4b). From window 6 these two files replace
      `reviewed_dictionary_final.csv` and `build_glossary.py`, which are no longer needed.
      Conflicts with CblblP's wording: [list sent to CblblP](reviews/BS_Baldurans_Seatower/cblblp_against_bg1.csv). Also ask about his two spellings of
      Iakhovas (Йаховас, Иаховас) and Telmov (Тэлмо, Телмов).

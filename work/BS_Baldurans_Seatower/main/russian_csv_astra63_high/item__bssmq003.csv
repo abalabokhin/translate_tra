@@ -21,8 +21,8 @@ The monks' warning will be the perfect excuse to make Margot wait outside so she
 Не терпится увидеть, какое лицо будет у Марго, когда я наконец смогу сказать ей, что у нас в доме спрятан сундук с сокровищами! Пока ничего ей не скажу, а то она слишком уж перепугается, узнав, что я собираюсь провести такой обряд.
 Монахи заверили нас, что в мавзолее безопасно, хотя нежить в катакомбах стала вести себя несколько активнее. Я в катакомбы и так не собирался, так что не вижу в этом никакой беды. К тому же у меня есть волшебное ожерелье моего деда, которое защитит меня, если какое-нибудь заклинание сработает не так, как надо.
 Зато предупреждение монахов даст мне прекрасный повод велеть Марго подождать снаружи, чтобы ей не пришлось волноваться (и, положа руку на сердце, заодно не даст ей вмешаться)."""
-NARRATOR,5,,Hermit's Notes,@630,TRA:bst_setup.tra:@630,,,item_name,unknown,,override/bssmq003.itm,NAME1; NAME2,tpa/create_items.tpa:413 SAY NAME1; tpa/create_items.tpa:414 SAY NAME2,,,Записки отшельника,Записки отшельника
-NARRATOR,6,,"This is the notebook of the hermit in the library of the Old Temple Island. It is empty, with a lot of pages already missing.",@631,TRA:bst_setup.tra:@631,,,item_description,unknown,,override/bssmq003.itm,IDENTIFIED_DESC,tpa/create_items.tpa:421 SAY IDENTIFIED_DESC,,,"Это записная книжка отшельника из библиотеки на Острове Древнего Храма. В ней нет ни одной записи, да и многих страниц уже не хватает.","Это записная книжка отшельника из библиотеки на Острове Древнего Храма. В ней нет ни одной записи, да и многих страниц уже не хватает."
+NARRATOR,5,,Hermit's Notes,@630,TRA:bst_setup.tra:@630,,,item_name,unknown,,override/bssmq003.itm,NAME1; NAME2,tpa/create_items.tpa:413 SAY NAME1; tpa/create_items.tpa:414 SAY NAME2,,,Записки Отшельницы,Записки Отшельницы
+NARRATOR,6,,"This is the notebook of the hermit in the library of the Old Temple Island. It is empty, with a lot of pages already missing.",@631,TRA:bst_setup.tra:@631,,,item_description,unknown,,override/bssmq003.itm,IDENTIFIED_DESC,tpa/create_items.tpa:421 SAY IDENTIFIED_DESC,,,"Это записная книжка отшельницы из библиотеки на Острове Древнего Храма. В ней нет ни одной записи, да и многих страниц уже не хватает.","Это записная книжка отшельницы из библиотеки на Острове Древнего Храма. В ней нет ни одной записи, да и многих страниц уже не хватает."
 NARRATOR,7,,"These are the notes you found on the body of ""Leonhard the Fierce"", the slave trader contact. It contains a schedule of a variety of innocent-sounding excursions.
 There is one entry with a date in the future called ""Special Creatures Pursuit"".
 
@@ -57,8 +57,8 @@ Weight: 0",@591,TRA:bst_setup_ee.tra:@591,,,item_description,unknown,,override/b
 Вес: 0"
 NARRATOR,9,,"This is the notebook of the hermit in the library of the Old Temple Island. It is empty, with a lot of pages already missing.
 
-Weight: 0",@631,TRA:bst_setup_ee.tra:@631,,,item_description,unknown,,override/bssmq003.itm,IDENTIFIED_DESC,tpa/create_items.tpa:421 SAY IDENTIFIED_DESC,,,"Это записная книжка отшельника из библиотеки на Острове Древнего Храма. В ней нет ни одной записи, да и многих страниц уже не хватает.
+Weight: 0",@631,TRA:bst_setup_ee.tra:@631,,,item_description,unknown,,override/bssmq003.itm,IDENTIFIED_DESC,tpa/create_items.tpa:421 SAY IDENTIFIED_DESC,,,"Это записная книжка отшельницы из библиотеки на Острове Древнего Храма. В ней нет ни одной записи, да и многих страниц уже не хватает.
 
-Вес: 0","Это записная книжка отшельника из библиотеки на Острове Древнего Храма. В ней нет ни одной записи, да и многих страниц уже не хватает.
+Вес: 0","Это записная книжка отшельницы из библиотеки на Острове Древнего Храма. В ней нет ни одной записи, да и многих страниц уже не хватает.
 
 Вес: 0"

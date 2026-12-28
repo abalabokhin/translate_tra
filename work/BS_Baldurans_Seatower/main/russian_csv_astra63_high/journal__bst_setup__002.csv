@@ -1,27 +1,27 @@
 Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
 Player1,1,,Water for the Castaways,@100013,TRA:bst_setup.tra:@100013,,,journal,player,,,,setup-bst.tp2:592,,,Вода для потерпевших кораблекрушение,Вода для потерпевших кораблекрушение
 Player1,2,,Diddy's Missing Dagger,@100018,TRA:bst_setup.tra:@100018,,,journal,player,,,,setup-bst.tp2:594,,,Пропавший кинжал Дидди,Пропавший кинжал Дидди
-Player1,3,,Dispute over Leadership between Castaways,@100023,TRA:bst_setup.tra:@100023,,,journal,player,,,,setup-bst.tp2:596,,,"Потерпевшие кораблекрушение спорят, кому командовать","Потерпевшие кораблекрушение спорят, кому командовать"
+Player1,3,,Dispute over Leadership between Castaways,@100023,TRA:bst_setup.tra:@100023,,,journal,player,,,,setup-bst.tp2:596,,,Спор о главенстве среди потерпевших кораблекрушение,Спор о главенстве среди потерпевших кораблекрушение
 Player1,4,,"Defense System of the ""Arena"" Room",@100032,TRA:bst_setup.tra:@100032,,,journal,player,,,,setup-bst.tp2:598,,,"Система защиты зала ""Арена""","Система защиты зала ""Арена"""
-Player1,5,,Candles for the Redeemed,@100034,TRA:bst_setup.tra:@100034,,,journal,player,,,,setup-bst.tp2:600,,,Свечи для искупивших свою вину,Свечи для искупивших свою вину
+Player1,5,,Candles for the Redeemed,@100034,TRA:bst_setup.tra:@100034,,,journal,player,,,,setup-bst.tp2:600,,,Свечи для избавленных от проклятия,Свечи для избавленных от проклятия
 Player1,6,,Fragmented Soul,@100037,TRA:bst_setup.tra:@100037,,,journal,player,,,,setup-bst.tp2:602,,,Расколотая душа,Расколотая душа
 Player1,7,,Hidden Mechanism in the Chapel's Altar?,@100040,TRA:bst_setup.tra:@100040,,,journal,player,,,,setup-bst.tp2:588,,,Тайный механизм в алтаре часовни?,Тайный механизм в алтаре часовни?
 Player1,8,,"Defense System of the ""Arena"" Room",@100041,TRA:bst_setup.tra:@100041,,,journal,player,,,,setup-bst.tp2:598,,,"Система защиты зала ""Арена""","Система защиты зала ""Арена"""
 Player1,9,,Warm Cloth for a Confused Mother,@100055,TRA:bst_setup.tra:@100055,,,journal,player,,,,setup-bst.tp2:604,,,Тёплая ткань для растерянной матери,Тёплая ткань для растерянной матери
-Player1,10,,What to do with Iakhovas's Tooth,@100058,TRA:bst_setup.tra:@100058,,,journal,player,,,,setup-bst.tp2:606,,,Что делать с зубом Йаховаса,Что делать с зубом Йаховаса
-Player1,11,,The Door Riddle,@100067,TRA:bst_setup.tra:@100067,,,journal,player,,,,setup-bst.tp2:608,,,Загадка на двери,Загадка на двери
+Player1,10,,What to do with Iakhovas's Tooth,@100058,TRA:bst_setup.tra:@100058,,,journal,player,,,,setup-bst.tp2:606,,,Что делать с Зубом Йаховаса,Что делать с Зубом Йаховаса
+Player1,11,,The Door Riddle,@100067,TRA:bst_setup.tra:@100067,,,journal,player,,,,setup-bst.tp2:608,,,Загадка двери,Загадка двери
 Player1,12,,"The Door Riddle
-I read in a note from the Old Hermit that there are castaways hiding somewhere behind a door with a riddle. She wrote that it is really a simple riddle and mentioned the sea creature displays, so I guess I should be able to find the solution by having a good look around and adding 2 and 2 together.",@100068,TRA:bst_setup.tra:@100068,,,journal,player,,,,setup-bst.tp2:608; area scripts/bs0101.baf:148; area scripts/bs0101.baf:278; area scripts/bs0105.baf:101; area scripts/bs0200.baf:202; area scripts/gamebcs/bgt_ar0602.baf:352,,,"Загадка на двери
-В записке Старой Отшельницы я прочитал, что где-то за дверью с загадкой прячутся потерпевшие кораблекрушение. Она написала, что загадка на самом деле совсем простая, и упомянула витрины с морскими обитателями, так что, думаю, мне удастся найти разгадку, если я как следует осмотрюсь и сложу 2 и 2.","Загадка на двери
+I read in a note from the Old Hermit that there are castaways hiding somewhere behind a door with a riddle. She wrote that it is really a simple riddle and mentioned the sea creature displays, so I guess I should be able to find the solution by having a good look around and adding 2 and 2 together.",@100068,TRA:bst_setup.tra:@100068,,,journal,player,,,,setup-bst.tp2:608; area scripts/bs0101.baf:148; area scripts/bs0101.baf:278; area scripts/bs0105.baf:101; area scripts/bs0200.baf:202; area scripts/gamebcs/bgt_ar0602.baf:352,,,"Загадка двери
+В записке Старой Отшельницы я прочитал, что где-то за дверью с загадкой прячутся потерпевшие кораблекрушение. Она написала, что загадка на самом деле совсем простая, и упомянула витрины с морскими обитателями, так что, думаю, мне удастся найти разгадку, если я как следует осмотрюсь и сложу 2 и 2.","Загадка двери
 В записке Старой Отшельницы я прочитала, что где-то за дверью с загадкой прячутся потерпевшие кораблекрушение. Она написала, что загадка на самом деле совсем простая, и упомянула витрины с морскими обитателями, так что, думаю, мне удастся найти разгадку, если я как следует осмотрюсь и сложу 2 и 2."
 Player1,13,,The Umber Hulk under the Library,@100073,TRA:bst_setup.tra:@100073,,,journal,player,,,,setup-bst.tp2:610,,,Бурый увалень под библиотекой,Бурый увалень под библиотекой
-Player1,14,,The Lost Necklace,@100077,TRA:bst_setup.tra:@100077,,,journal,player,,,,setup-bst.tp2:612,,,Потерянное ожерелье,Потерянное ожерелье
-Player1,15,,Bandit Communication,@100084,TRA:bst_setup.tra:@100084,,,journal,player,,,,setup-bst.tp2:614,,,Связь между бандитами,Связь между бандитами
-Player1,16,,The Innocent Prisoner,@100093,TRA:bst_setup.tra:@100093,,,journal,player,,,,setup-bst.tp2:616,,,Без вины за решёткой,Без вины за решёткой
-Player1,17,,Reporting Smugglers to Nashkel Guard,@100111,TRA:bst_setup.tra:@100111,,,journal,player,,,,setup-bst.tp2:618,,,Сообщить о контрабандистах страже Нашкеля,Сообщить о контрабандистах страже Нашкеля
-Player1,18,,Reporting Smugglers to the Flaming Fist,@100129,TRA:bst_setup.tra:@100129,,,journal,player,,,,setup-bst.tp2:620,,,Сообщить о контрабандистах Пламенному Кулаку,Сообщить о контрабандистах Пламенному Кулаку
-Player1,19,,Another Smuggler Errand,@100157,TRA:bst_setup.tra:@100157,,,journal,player,,,,setup-bst.tp2:622,,,Ещё одно поручение контрабандистов,Ещё одно поручение контрабандистов
-Player1,20,,Fletcher's Woodwork,@100166,TRA:bst_setup.tra:@100166,,,journal,player,,,,setup-bst.tp2:624,,,Работа стрелодела по дереву,Работа стрелодела по дереву
-Player1,21,,Staff to Spear,@100171,TRA:bst_setup.tra:@100171,,,journal,player,,,,setup-bst.tp2:626,,,Из посоха в копьё,Из посоха в копьё
+Player1,14,,The Lost Necklace,@100077,TRA:bst_setup.tra:@100077,,,journal,player,,,,setup-bst.tp2:612,,,Пропавшее ожерелье,Пропавшее ожерелье
+Player1,15,,Bandit Communication,@100084,TRA:bst_setup.tra:@100084,,,journal,player,,,,setup-bst.tp2:614,,,Разбойничья почта,Разбойничья почта
+Player1,16,,The Innocent Prisoner,@100093,TRA:bst_setup.tra:@100093,,,journal,player,,,,setup-bst.tp2:616,,,Невиновный узник,Невиновный узник
+Player1,17,,Reporting Smugglers to Nashkel Guard,@100111,TRA:bst_setup.tra:@100111,,,journal,player,,,,setup-bst.tp2:618,,,Сообщить страже Нашкеля о контрабандистах,Сообщить страже Нашкеля о контрабандистах
+Player1,18,,Reporting Smugglers to the Flaming Fist,@100129,TRA:bst_setup.tra:@100129,,,journal,player,,,,setup-bst.tp2:620,,,Сообщить Пламенному Кулаку о контрабандистах,Сообщить Пламенному Кулаку о контрабандистах
+Player1,19,,Another Smuggler Errand,@100157,TRA:bst_setup.tra:@100157,,,journal,player,,,,setup-bst.tp2:622,,,Ещё одно поручение контрабандиста,Ещё одно поручение контрабандиста
+Player1,20,,Fletcher's Woodwork,@100166,TRA:bst_setup.tra:@100166,,,journal,player,,,,setup-bst.tp2:624,,,Древесина для мастерицы,Древесина для мастерицы
+Player1,21,,Staff to Spear,@100171,TRA:bst_setup.tra:@100171,,,journal,player,,,,setup-bst.tp2:626,,,Копьё из посоха,Копьё из посоха
 Player1,22,,Umber Hulk Plate,@100175,TRA:bst_setup.tra:@100175,,,journal,player,,,,setup-bst.tp2:628,,,Доспех из бурого увальня,Доспех из бурого увальня
 Player1,23,,Umber Hulk Plate Upgrade,@100180,TRA:bst_setup.tra:@100180,,,journal,player,,,,setup-bst.tp2:630,,,Улучшение доспеха из бурого увальня,Улучшение доспеха из бурого увальня

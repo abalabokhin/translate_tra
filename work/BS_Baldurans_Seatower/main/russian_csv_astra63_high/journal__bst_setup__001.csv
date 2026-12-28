@@ -1,44 +1,44 @@
 Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
-Player1,1,,The Fletcher's Feathers,@700,TRA:bst_setup.tra:@700,,,journal,player,,,,setup-bst.tp2:512,,,Перья для мастера стрел,Перья для мастера стрел
-Player1,2,,Halfslinger's Ale,@701,TRA:bst_setup.tra:@701,,,journal,player,,,,setup-bst.tp2:514,,,Эль Полупращника,Эль Полупращника
+Player1,1,,The Fletcher's Feathers,@700,TRA:bst_setup.tra:@700,,,journal,player,,,,setup-bst.tp2:512,,,Перья для мастерицы,Перья для мастерицы
+Player1,2,,Halfslinger's Ale,@701,TRA:bst_setup.tra:@701,,,journal,player,,,,setup-bst.tp2:514,,,Эль для Полупращника,Эль для Полупращника
 Player1,3,,The Tanner's Troubles,@702,TRA:bst_setup.tra:@702,,,journal,player,,,,setup-bst.tp2:516,,,Беды кожевника,Беды кожевника
-Player1,4,,The Stolen Ilmater's Alms,@703,TRA:bst_setup.tra:@703,,,journal,player,,,,setup-bst.tp2:518,,,Похищенная милостыня Ильматера,Похищенная милостыня Ильматера
+Player1,4,,The Stolen Ilmater's Alms,@703,TRA:bst_setup.tra:@703,,,journal,player,,,,setup-bst.tp2:518,,,Похищенные пожертвования Ильматеру,Похищенные пожертвования Ильматеру
 Player1,5,,The Mysterious Scroll,@704,TRA:bst_setup.tra:@704,,,journal,player,,,,setup-bst.tp2:520,,,Таинственный свиток,Таинственный свиток
 Player1,6,,Help Shuck's Brother,@705,TRA:bst_setup.tra:@705,,,journal,player,,,,setup-bst.tp2:522,,,Помочь брату Шака,Помочь брату Шака
 Player1,7,,Dark Power in the Seatower Catacombs,@706,TRA:bst_setup.tra:@706,,,journal,player,,,,setup-bst.tp2:524,,,Тёмная сила в катакомбах Морской Башни,Тёмная сила в катакомбах Морской Башни
 Player1,8,,An Orphan in the Seatower,@707,TRA:bst_setup.tra:@707,,,journal,player,,,,setup-bst.tp2:526,,,Сирота в Морской Башне,Сирота в Морской Башне
-Player1,9,,Cage the Rabbits,@708,TRA:bst_setup.tra:@708,,,journal,player,,,,setup-bst.tp2:528,,,Загнать кроликов в клетку,Загнать кроликов в клетку
+Player1,9,,Cage the Rabbits,@708,TRA:bst_setup.tra:@708,,,journal,player,,,,setup-bst.tp2:528,,,Посадить кроликов в клетку,Посадить кроликов в клетку
 Player1,10,,Strange Happenings in Room No. 3.4,@709,TRA:bst_setup.tra:@709,,,journal,player,,,,setup-bst.tp2:530,,,Странные происшествия в комнате № 3.4,Странные происшествия в комнате № 3.4
 Player1,11,,Rats in the Seatower Inn,@710,TRA:bst_setup.tra:@710,,,journal,player,,,,setup-bst.tp2:532,,,Крысы на постоялом дворе Морской Башни,Крысы на постоялом дворе Морской Башни
-Player1,12,,Missing Monk in the Seatower,@711,TRA:bst_setup.tra:@711,,,journal,player,,,,setup-bst.tp2:534,,,Пропавший монах в Морской Башне,Пропавший монах в Морской Башне
+Player1,12,,Missing Monk in the Seatower,@711,TRA:bst_setup.tra:@711,,,journal,player,,,,setup-bst.tp2:534,,,Пропавшая монахиня из Морской Башни,Пропавшая монахиня из Морской Башни
 Player1,13,,The Prisoner in the Seatower Prison,@712,TRA:bst_setup.tra:@712,,,journal,player,,,,setup-bst.tp2:536,,,Узник тюрьмы Морской Башни,Узник тюрьмы Морской Башни
 Player1,14,,Working with the Smugglers,@713,TRA:bst_setup.tra:@713,,,journal,player,,,,setup-bst.tp2:538,,,Работа с контрабандистами,Работа с контрабандистами
 Player1,15,,Confront the Slave Traders in Baldur's Gate,@714,TRA:bst_setup.tra:@714,,,journal,player,,,,setup-bst.tp2:540,,,Выступить против работорговцев во Вратах Балдура,Выступить против работорговцев во Вратах Балдура
 Player1,16,,Myconids in the Seatower Prison,@715,TRA:bst_setup.tra:@715,,,journal,player,,,,setup-bst.tp2:542,,,Микониды в тюрьме Морской Башни,Микониды в тюрьме Морской Башни
-Player1,17,,Doppelgangers Inside the Seatower,@716,TRA:bst_setup.tra:@716,,,journal,player,,,,setup-bst.tp2:544,,,Доппельгангеры в стенах Морской Башни,Доппельгангеры в стенах Морской Башни
-Player1,18,,The Breach in the Seatower Prison,@717,TRA:bst_setup.tra:@717,,,journal,player,,,,setup-bst.tp2:546,,,Брешь в тюрьме Морской Башни,Брешь в тюрьме Морской Башни
+Player1,17,,Doppelgangers Inside the Seatower,@716,TRA:bst_setup.tra:@716,,,journal,player,,,,setup-bst.tp2:544,,,Доппельгангеры в Морской Башне,Доппельгангеры в Морской Башне
+Player1,18,,The Breach in the Seatower Prison,@717,TRA:bst_setup.tra:@717,,,journal,player,,,,setup-bst.tp2:546,,,Пролом в стене тюрьмы Морской Башни,Пролом в стене тюрьмы Морской Башни
 Player1,19,,Ingredients for the Seatower Mage,@718,TRA:bst_setup.tra:@718,,,journal,player,,,,setup-bst.tp2:548,,,Ингредиенты для мага Морской Башни,Ингредиенты для мага Морской Башни
 Player1,20,,The Dead Adjutant,@719,TRA:bst_setup.tra:@719,,,journal,player,,,,setup-bst.tp2:550,,,Мёртвый адъютант,Мёртвый адъютант
 Player1,21,,Working for the Slavers,@842,TRA:bst_setup.tra:@842,,,journal,player,,,,setup-bst.tp2:552,,,Работа на работорговцев,Работа на работорговцев
 Player1,22,,"Doppelgangers Inside the Seatower
-The Seatower could use my help to kill the doppelgangers inside the tower grounds. Captain Dungarth and Master Shizell can be found in the Seatower Barracks. If I want to help I should not wait too long, as they will not tarry to rid the tower of this threat.",@861,TRA:bst_setup.tra:@861,,,journal,player,,,,setup-bst.tp2:544; area scripts/gamebcs/bgt_ar0602.baf:139; dialog/z_quest_doppelgangers.d:191; dialog/z_quest_doppelgangers.d:417; dialog/z_quest_doppelgangers.d:506; dialog/z_quest_doppelgangers.d:515; dialog/z_quest_doppelgangers.d:523; dialog/z_quest_doppelgangers.d:531,,,"Доппельгангеры в стенах Морской Башни
-В Морской Башне не отказались бы от моей помощи в истреблении доппельгангеров, проникших за её стены. Капитан Дунгарт и мастер Шизелл бывают в казармах Морской Башни. Если я хочу помочь, мне стоит поторопиться — они постараются как можно скорее избавить башню от этой угрозы.","Доппельгангеры в стенах Морской Башни
+The Seatower could use my help to kill the doppelgangers inside the tower grounds. Captain Dungarth and Master Shizell can be found in the Seatower Barracks. If I want to help I should not wait too long, as they will not tarry to rid the tower of this threat.",@861,TRA:bst_setup.tra:@861,,,journal,player,,,,setup-bst.tp2:544; area scripts/gamebcs/bgt_ar0602.baf:139; dialog/z_quest_doppelgangers.d:191; dialog/z_quest_doppelgangers.d:417; dialog/z_quest_doppelgangers.d:506; dialog/z_quest_doppelgangers.d:515; dialog/z_quest_doppelgangers.d:523; dialog/z_quest_doppelgangers.d:531,,,"Доппельгангеры в Морской Башне
+В Морской Башне не отказались бы от моей помощи в истреблении доппельгангеров, проникших за её стены. Капитан Дунгарт и мастер Шизелл бывают в казармах Морской Башни. Если я хочу помочь, мне стоит поторопиться — они постараются как можно скорее избавить башню от этой угрозы.","Доппельгангеры в Морской Башне
 В Морской Башне не отказались бы от моей помощи в истреблении доппельгангеров, проникших за её стены. Капитан Дунгарт и мастер Шизелл бывают в казармах Морской Башни. Если я хочу помочь, мне стоит поторопиться — они постараются как можно скорее избавить башню от этой угрозы."
 Player1,23,,Liqueur for the Tanner,@875,TRA:bst_setup.tra:@875,,,journal,player,,,,setup-bst.tp2:554,,,Ликёр для кожевника,Ликёр для кожевника
 Player1,24,,Fire Elemental in the Seatower Storeroom,@900,TRA:bst_setup.tra:@900,,,journal,player,,,,setup-bst.tp2:556,,,Огненный элементаль в кладовой Морской Башни,Огненный элементаль в кладовой Морской Башни
 Player1,25,,Fireproof Barrel for the Seatower Armorer,@912,TRA:bst_setup.tra:@912,,,journal,player,,,,setup-bst.tp2:558,,,Огнеупорная бочка для оружейника Морской Башни,Огнеупорная бочка для оружейника Морской Башни
 Player1,26,,Sea Troll's Sebaceous Gland for the Seatower Winchman,@917,TRA:bst_setup.tra:@917,,,journal,player,,,,setup-bst.tp2:560,,,Сальная железа морского тролля для лебёдчика Морской Башни,Сальная железа морского тролля для лебёдчика Морской Башни
 Player1,27,,Water for the Dryad's Tree,@920,TRA:bst_setup.tra:@920,,,journal,player,,,,setup-bst.tp2:562,,,Вода для дерева дриады,Вода для дерева дриады
-Player1,28,,Lord Dlusker's Tomb Visit,@930,TRA:bst_setup.tra:@930,,,journal,player,,,,setup-bst.tp2:564,,,Визит лорда Дласкера в гробницу,Визит лорда Дласкера в гробницу
-Player1,29,,Retrieve Iakhovas's Tooth,@957,TRA:bst_setup.tra:@957,,,journal,player,,,,setup-bst.tp2:566,,,Вернуть зуб Йаховаса,Вернуть зуб Йаховаса
-Player1,30,,The Old Hermit's Notebook,@973,TRA:bst_setup.tra:@973,,,journal,player,,,,setup-bst.tp2:568,,,Записная книжка старого отшельника,Записная книжка старого отшельника
+Player1,28,,Lord Dlusker's Tomb Visit,@930,TRA:bst_setup.tra:@930,,,journal,player,,,,setup-bst.tp2:564,,,Визит лорда Дласкера в склеп,Визит лорда Дласкера в склеп
+Player1,29,,Retrieve Iakhovas's Tooth,@957,TRA:bst_setup.tra:@957,,,journal,player,,,,setup-bst.tp2:566,,,Вернуть Зуб Йаховаса,Вернуть Зуб Йаховаса
+Player1,30,,The Old Hermit's Notebook,@973,TRA:bst_setup.tra:@973,,,journal,player,,,,setup-bst.tp2:568,,,Записная книжка Старой Отшельницы,Записная книжка Старой Отшельницы
 Player1,31,,The Rat in the Library,@977,TRA:bst_setup.tra:@977,,,journal,player,,,,setup-bst.tp2:570,,,Крыса в библиотеке,Крыса в библиотеке
-Player1,32,,What is Going On in the Guarded Room?,@981,TRA:bst_setup.tra:@981,,,journal,player,,,,setup-bst.tp2:572,,,Что происходит в комнате под охраной?,Что происходит в комнате под охраной?
-Player1,33,,Destroy the Great Portal,@986,TRA:bst_setup.tra:@986,,,journal,player,,,,setup-bst.tp2:574,,,Уничтожить Великий портал,Уничтожить Великий портал
+Player1,32,,What is Going On in the Guarded Room?,@981,TRA:bst_setup.tra:@981,,,journal,player,,,,setup-bst.tp2:572,,,Что происходит в охраняемой комнате?,Что происходит в охраняемой комнате?
+Player1,33,,Destroy the Great Portal,@986,TRA:bst_setup.tra:@986,,,journal,player,,,,setup-bst.tp2:574,,,Уничтожить Великий Портал,Уничтожить Великий Портал
 Player1,34,,The Squirrel Pirate,@992,TRA:bst_setup.tra:@992,,,journal,player,,,,setup-bst.tp2:576,,,Белка-пират,Белка-пират
-Player1,35,,A Hammer for the Pirates,@999,TRA:bst_setup.tra:@999,,,journal,player,,,,setup-bst.tp2:578,,,Молот для пиратов,Молот для пиратов
+Player1,35,,A Hammer for the Pirates,@999,TRA:bst_setup.tra:@999,,,journal,player,,,,setup-bst.tp2:578,,,Молоток для пиратов,Молоток для пиратов
 Player1,36,,Umberlee's Curse,@1004,TRA:bst_setup.tra:@1004,,,journal,player,,,,setup-bst.tp2:580,,,Проклятие Амберли,Проклятие Амберли
-Player1,37,,Betrayed by the Priestess of Umberlee?,@1009,TRA:bst_setup.tra:@1009,,,journal,player,,,,setup-bst.tp2:582,,,Предательство жрицы Амберли?,Предательство жрицы Амберли?
+Player1,37,,Betrayed by the Priestess of Umberlee?,@1009,TRA:bst_setup.tra:@1009,,,journal,player,,,,setup-bst.tp2:582,,,Меня предала жрица Амберли?,Меня предала жрица Амберли?
 Player1,38,,A Girl inside the Sarcophagus,@1011,TRA:bst_setup.tra:@1011,,,journal,player,,,,setup-bst.tp2:584,,,Девочка в саркофаге,Девочка в саркофаге
-Player1,39,,Secret Passage from Chapel to Arena?,@100000,TRA:bst_setup.tra:@100000,,,journal,player,,,,setup-bst.tp2:586,,,Тайный ход из часовни на арену?,Тайный ход из часовни на арену?
+Player1,39,,Secret Passage from Chapel to Arena?,@100000,TRA:bst_setup.tra:@100000,,,journal,player,,,,setup-bst.tp2:586,,,"Тайный ход из часовни в ""Арену""?","Тайный ход из часовни в ""Арену""?"
 Player1,40,,Block the Malenti Water Hole,@100008,TRA:bst_setup.tra:@100008,,,journal,player,,,,setup-bst.tp2:590,,,Перекрыть подводный лаз маленти,Перекрыть подводный лаз маленти

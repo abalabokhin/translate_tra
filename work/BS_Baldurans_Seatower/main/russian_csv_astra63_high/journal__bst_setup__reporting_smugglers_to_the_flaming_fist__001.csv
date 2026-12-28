@@ -1,128 +1,128 @@
 Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
 Player1,1,,"Reporting Smugglers to the Flaming Fist
 
-There is a Manip Limmon inside the Flaming Fist headquarters in southwest Baldur's Gate who would be interested in information on smugglers, if I'll encounter any at some point.",@100130,TRA:bst_setup.tra:@100130,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:398; dialog/z_quest_smugglers.d:2693; dialog/z_quest_smugglers.d:2694; dialog/z_quest_smugglers.d:2744; dialog/z_quest_smugglers.d:2749; dialog/z_quest_smugglers.d:2777; dialog/z_quest_smugglers.d:2784; dialog/z_quest_smugglers.d:2794; dialog/z_quest_smugglers.d:2796,,,"Сведения о контрабандистах для Пламенного Кулака
+There is a Manip Limmon inside the Flaming Fist headquarters in southwest Baldur's Gate who would be interested in information on smugglers, if I'll encounter any at some point.",@100130,TRA:bst_setup.tra:@100130,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:398; dialog/z_quest_smugglers.d:2693; dialog/z_quest_smugglers.d:2694; dialog/z_quest_smugglers.d:2744; dialog/z_quest_smugglers.d:2749; dialog/z_quest_smugglers.d:2777; dialog/z_quest_smugglers.d:2784; dialog/z_quest_smugglers.d:2794; dialog/z_quest_smugglers.d:2796,,,"Сообщить Пламенному Кулаку о контрабандистах
 
-В штабе Пламенного Кулака на юго-западе Врат Балдура есть некая манип Лиммон, которую заинтересовали бы сведения о контрабандистах, если я когда-нибудь с ними столкнусь.","Сведения о контрабандистах для Пламенного Кулака
+В штабе Пламенного Кулака на юго-западе Врат Балдура есть некая манип Лиммон, которую заинтересовали бы сведения о контрабандистах, если я когда-нибудь с ними столкнусь.","Сообщить Пламенному Кулаку о контрабандистах
 
 В штабе Пламенного Кулака на юго-западе Врат Балдура есть некая манип Лиммон, которую заинтересовали бы сведения о контрабандистах, если я когда-нибудь с ними столкнусь."
 Player1,2,,"Reporting Smugglers to the Flaming Fist
 
-I am working with the Flaming Fist to take down the smugglers. For this, I should report to Manip Limmon anything that could be of use to catch the smugglers red-handed inside the city. She is inside the Flaming Fist headquarters in southwest Baldur's Gate.",@100133,TRA:bst_setup.tra:@100133,,,journal,player,,,,dialog/z_quest_smugglers.d:2744,,,"Сведения о контрабандистах для Пламенного Кулака
+I am working with the Flaming Fist to take down the smugglers. For this, I should report to Manip Limmon anything that could be of use to catch the smugglers red-handed inside the city. She is inside the Flaming Fist headquarters in southwest Baldur's Gate.",@100133,TRA:bst_setup.tra:@100133,,,journal,player,,,,dialog/z_quest_smugglers.d:2744,,,"Сообщить Пламенному Кулаку о контрабандистах
 
-Я сотрудничаю с Пламенным Кулаком, чтобы покончить с контрабандистами. Для этого мне следует сообщать манипу Лиммон всё, что может помочь поймать контрабандистов с поличным в черте города. Она находится в штабе Пламенного Кулака на юго-западе Врат Балдура.","Сведения о контрабандистах для Пламенного Кулака
+Я сотрудничаю с Пламенным Кулаком, чтобы покончить с контрабандистами. Для этого мне следует сообщать манипу Лиммон всё, что может помочь поймать контрабандистов с поличным в черте города. Она находится в штабе Пламенного Кулака на юго-западе Врат Балдура.","Сообщить Пламенному Кулаку о контрабандистах
 
 Я сотрудничаю с Пламенным Кулаком, чтобы покончить с контрабандистами. Для этого мне следует сообщать манипу Лиммон всё, что может помочь поймать контрабандистов с поличным в черте города. Она находится в штабе Пламенного Кулака на юго-западе Врат Балдура."
 Player1,3,,"Reporting Smugglers to the Flaming Fist
 
-I should keep the Seatower captain of the Guard informed if any smuggling activities were to take place on the tower grounds. He is usually inside the barracks. For the rest of the city, I should go to the Flaming Fist headquarters.",@100134,TRA:bst_setup.tra:@100134,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:399; dialog/bsstgc.d:315; dialog/bstrcmdr.d:316; dialog/z_quest_smugglers.d:2778; dialog/z_quest_smugglers.d:2785; dialog/z_quest_smugglers.d:2795,,,"Сведения о контрабандистах для Пламенного Кулака
+I should keep the Seatower captain of the Guard informed if any smuggling activities were to take place on the tower grounds. He is usually inside the barracks. For the rest of the city, I should go to the Flaming Fist headquarters.",@100134,TRA:bst_setup.tra:@100134,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:399; dialog/bsstgc.d:315; dialog/bstrcmdr.d:316; dialog/z_quest_smugglers.d:2778; dialog/z_quest_smugglers.d:2785; dialog/z_quest_smugglers.d:2795,,,"Сообщить Пламенному Кулаку о контрабандистах
 
-Если на территории Морской Башни будут орудовать контрабандисты, мне следует держать капитана стражи Морской Башни в курсе их дел. Обычно его можно найти в казарме. По поводу контрабанды в других частях города мне следует обращаться в штаб Пламенного Кулака.","Сведения о контрабандистах для Пламенного Кулака
+Если на территории Морской Башни будут орудовать контрабандисты, мне следует держать капитана стражи Морской Башни в курсе их дел. Обычно его можно найти в казарме. По поводу контрабанды в других частях города мне следует обращаться в штаб Пламенного Кулака.","Сообщить Пламенному Кулаку о контрабандистах
 
 Если на территории Морской Башни будут орудовать контрабандисты, мне следует держать капитана стражи Морской Башни в курсе их дел. Обычно его можно найти в казарме. По поводу контрабанды в других частях города мне следует обращаться в штаб Пламенного Кулака."
 Player1,4,,"Reporting Smugglers to the Flaming Fist
 
 I pretended to want to work with the Flaming Fist to hunt down the smugglers. An advantage to avert suspicion from me—and also to influence what information the Flaming Fist will receive.
-For actually reporting anything, I would have to talk to Manip Limmon. She is inside the Flaming Fist headquarters in southwest Baldur's Gate.",@100135,TRA:bst_setup.tra:@100135,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:400; dialog/z_quest_smugglers.d:2749; dialog/z_quest_smugglers.d:2779; dialog/z_quest_smugglers.d:2786,,,"Сведения о контрабандистах для Пламенного Кулака
+For actually reporting anything, I would have to talk to Manip Limmon. She is inside the Flaming Fist headquarters in southwest Baldur's Gate.",@100135,TRA:bst_setup.tra:@100135,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:400; dialog/z_quest_smugglers.d:2749; dialog/z_quest_smugglers.d:2779; dialog/z_quest_smugglers.d:2786,,,"Сообщить Пламенному Кулаку о контрабандистах
 
 Я сделал вид, что хочу вместе с Пламенным Кулаком выследить контрабандистов. Хороший способ отвести от себя подозрения — а заодно и повлиять на то, какие сведения получит Пламенный Кулак.
-Чтобы и впрямь что-нибудь сообщить, мне пришлось бы поговорить с манипом Лиммон. Она находится в штабе Пламенного Кулака на юго-западе Врат Балдура.","Сведения о контрабандистах для Пламенного Кулака
+Чтобы и впрямь что-нибудь сообщить, мне пришлось бы поговорить с манипом Лиммон. Она находится в штабе Пламенного Кулака на юго-западе Врат Балдура.","Сообщить Пламенному Кулаку о контрабандистах
 
 Я сделала вид, что хочу вместе с Пламенным Кулаком выследить контрабандистов. Хороший способ отвести от себя подозрения — а заодно и повлиять на то, какие сведения получит Пламенный Кулак.
 Чтобы и впрямь что-нибудь сообщить, мне пришлось бы поговорить с манипом Лиммон. Она находится в штабе Пламенного Кулака на юго-западе Врат Балдура."
 Player1,5,,"Reporting Smugglers to the Flaming Fist
 
-I let Manip Limmon know that the smugglers are gone for now.",@100136,TRA:bst_setup.tra:@100136,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:401; dialog/z_quest_smugglers.d:2779; dialog/z_quest_smugglers.d:2786; dialog/z_quest_smugglers.d:2796,,,"Сведения о контрабандистах для Пламенного Кулака
+I let Manip Limmon know that the smugglers are gone for now.",@100136,TRA:bst_setup.tra:@100136,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:401; dialog/z_quest_smugglers.d:2779; dialog/z_quest_smugglers.d:2786; dialog/z_quest_smugglers.d:2796,,,"Сообщить Пламенному Кулаку о контрабандистах
 
-Я сообщил манипу Лиммон, что контрабандисты на время исчезли.","Сведения о контрабандистах для Пламенного Кулака
+Я сообщил манипу Лиммон, что контрабандисты на время исчезли.","Сообщить Пламенному Кулаку о контрабандистах
 
 Я сообщила манипу Лиммон, что контрабандисты на время исчезли."
 Player1,6,,"Reporting Smugglers to the Flaming Fist
 
-I reported the delivery to the cook in Helm and Cloak to the Flaming Fist and they will confront the cook when I'll hand over the box.",@100137,TRA:bst_setup.tra:@100137,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:402; cre scripts/bssmgl15.baf:21; dialog/z_quest_smugglers.d:2876; dialog/z_quest_smugglers.d:2721,,,"Сведения о контрабандистах для Пламенного Кулака
+I reported the delivery to the cook in Helm and Cloak to the Flaming Fist and they will confront the cook when I'll hand over the box.",@100137,TRA:bst_setup.tra:@100137,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:402; cre scripts/bssmgl15.baf:21; dialog/z_quest_smugglers.d:2876; dialog/z_quest_smugglers.d:2721,,,"Сообщить Пламенному Кулаку о контрабандистах
 
-Я сообщил Пламенному Кулаку о предстоящей доставке груза повару в Шлеме и Плаще, и, когда я передам ящик, бойцы Кулака потребуют от повара объяснений.","Сведения о контрабандистах для Пламенного Кулака
+Я сообщил Пламенному Кулаку о предстоящей доставке груза повару в Шлеме и Плаще, и, когда я передам ящик, бойцы Кулака потребуют от повара объяснений.","Сообщить Пламенному Кулаку о контрабандистах
 
 Я сообщила Пламенному Кулаку о предстоящей доставке груза повару в Шлеме и Плаще, и, когда я передам ящик, бойцы Кулака потребуют от повара объяснений."
 Player1,7,,"Reporting Smugglers to the Flaming Fist
 
-I reported the delivery to the cook in Helm and Cloak to the Flaming Fist. They will not confront the cook when I'll hand over the box, leaving me out of this.",@100138,TRA:bst_setup.tra:@100138,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:403; dialog/z_quest_smugglers.d:2907; dialog/z_quest_smugglers.d:2722; dialog/z_quest_smugglers.d:2730,,,"Сведения о контрабандистах для Пламенного Кулака
+I reported the delivery to the cook in Helm and Cloak to the Flaming Fist. They will not confront the cook when I'll hand over the box, leaving me out of this.",@100138,TRA:bst_setup.tra:@100138,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:403; dialog/z_quest_smugglers.d:2907; dialog/z_quest_smugglers.d:2722; dialog/z_quest_smugglers.d:2730,,,"Сообщить Пламенному Кулаку о контрабандистах
 
-Я сообщил Пламенному Кулаку о предстоящей доставке груза повару в Шлеме и Плаще. Чтобы не впутывать меня в это дело, бойцы Кулака не станут требовать от повара объяснений, когда я передам ящик.","Сведения о контрабандистах для Пламенного Кулака
+Я сообщил Пламенному Кулаку о предстоящей доставке груза повару в Шлеме и Плаще. Чтобы не впутывать меня в это дело, бойцы Кулака не станут требовать от повара объяснений, когда я передам ящик.","Сообщить Пламенному Кулаку о контрабандистах
 
 Я сообщила Пламенному Кулаку о предстоящей доставке груза повару в Шлеме и Плаще. Чтобы не впутывать меня в это дело, бойцы Кулака не станут требовать от повара объяснений, когда я передам ящик."
 Player1,8,,"Reporting Smugglers to the Flaming Fist
 
 Manip Limmon confronted the cook about the smuggled figs. He didn't go to prison but had to pay a hefty penalty.
-I should return to her in the Flaming Fist headquarters and collect my reward.",@100139,TRA:bst_setup.tra:@100139,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:404; cre scripts/bssmgl15.baf:23; dialog/z_quest_smugglers.d:2723; dialog/z_quest_smugglers.d:2731,,,"Сведения о контрабандистах для Пламенного Кулака
+I should return to her in the Flaming Fist headquarters and collect my reward.",@100139,TRA:bst_setup.tra:@100139,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:404; cre scripts/bssmgl15.baf:23; dialog/z_quest_smugglers.d:2723; dialog/z_quest_smugglers.d:2731,,,"Сообщить Пламенному Кулаку о контрабандистах
 
 Манип Лиммон потребовала от повара объяснений по поводу контрабандного инжира. В тюрьму он не попал, но ему пришлось заплатить изрядный штраф.
-Мне следует вернуться к ней в штаб Пламенного Кулака и забрать свою награду.","Сведения о контрабандистах для Пламенного Кулака
+Мне следует вернуться к ней в штаб Пламенного Кулака и забрать свою награду.","Сообщить Пламенному Кулаку о контрабандистах
 
 Манип Лиммон потребовала от повара объяснений по поводу контрабандного инжира. В тюрьму он не попал, но ему пришлось заплатить изрядный штраф.
 Мне следует вернуться к ней в штаб Пламенного Кулака и забрать свою награду."
 Player1,9,,"Reporting Smugglers to the Flaming Fist
 
-I collected my reward for reporting the cook in Helm and Cloak.",@100140,TRA:bst_setup.tra:@100140,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:405; dialog/z_quest_smugglers.d:2725,,,"Сведения о контрабандистах для Пламенного Кулака
+I collected my reward for reporting the cook in Helm and Cloak.",@100140,TRA:bst_setup.tra:@100140,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:405; dialog/z_quest_smugglers.d:2725,,,"Сообщить Пламенному Кулаку о контрабандистах
 
-Я получил награду за то, что донёс на повара из Шлема и Плаща.","Сведения о контрабандистах для Пламенного Кулака
+Я получил награду за то, что донёс на повара из Шлема и Плаща.","Сообщить Пламенному Кулаку о контрабандистах
 
 Я получила награду за то, что донесла на повара из Шлема и Плаща."
 Player1,10,,"Reporting Smugglers to the Flaming Fist
 
 I found a sealed box and a note on a smuggler I killed in Nashkel. The note mentions the Helm and Cloak, an inn in Baldur's Gate, and something about three days ""the latest"".
 I wonder whether the note could be an instruction to where the box should be delivered—and how quickly.
-Maybe this could be used to convict the customer of smuggling activities, at least.",@100141,TRA:bst_setup.tra:@100141,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/ar4900.baf:338; area scripts/gamebcs/bgt_ar0602.baf:406; cre scripts/bssmgl15.baf:22; dialog/z_quest_smugglers.d:2758,,,"Сведения о контрабандистах для Пламенного Кулака
+Maybe this could be used to convict the customer of smuggling activities, at least.",@100141,TRA:bst_setup.tra:@100141,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/ar4900.baf:338; area scripts/gamebcs/bgt_ar0602.baf:406; cre scripts/bssmgl15.baf:22; dialog/z_quest_smugglers.d:2758,,,"Сообщить Пламенному Кулаку о контрабандистах
 
 У контрабандиста, которого я убил в Нашкеле, я нашёл запечатанный ящик и записку. В записке упоминается Шлем и Плащ, трактир во Вратах Балдура, и что-то сказано про три дня — ""не позже"".
 Интересно, не указано ли в записке, куда следует доставить ящик — и как скоро?
-Может быть, с помощью этой записки удастся уличить в контрабанде хотя бы заказчика.","Сведения о контрабандистах для Пламенного Кулака
+Может быть, с помощью этой записки удастся уличить в контрабанде хотя бы заказчика.","Сообщить Пламенному Кулаку о контрабандистах
 
 У контрабандиста, которого я убила в Нашкеле, я нашла запечатанный ящик и записку. В записке упоминается Шлем и Плащ, трактир во Вратах Балдура, и что-то сказано про три дня — ""не позже"".
 Интересно, не указано ли в записке, куда следует доставить ящик — и как скоро?
 Может быть, с помощью этой записки удастся уличить в контрабанде хотя бы заказчика."
 Player1,11,,"Reporting Smugglers to the Flaming Fist
 
-I collected my reward for reporting the cook in Helm and Cloak. Manip Limmon also gave me a written confirmation for my help with uncovering a smuggler operation. This should be very helpful in the further efforts and preparations to catch the actual smugglers in Nashkel!",@100148,TRA:bst_setup.tra:@100148,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:407; dialog/z_quest_smugglers.d:2733,,,"Сведения о контрабандистах для Пламенного Кулака
+I collected my reward for reporting the cook in Helm and Cloak. Manip Limmon also gave me a written confirmation for my help with uncovering a smuggler operation. This should be very helpful in the further efforts and preparations to catch the actual smugglers in Nashkel!",@100148,TRA:bst_setup.tra:@100148,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:407; dialog/z_quest_smugglers.d:2733,,,"Сообщить Пламенному Кулаку о контрабандистах
 
-Я получил награду за то, что донёс на повара из Шлема и Плаща. Манип Лиммон также выдала мне письменное подтверждение того, что я помог раскрыть одну из махинаций контрабандистов. Эта бумага должна здорово пригодиться мне в дальнейших хлопотах и приготовлениях к поимке самих контрабандистов в Нашкеле!","Сведения о контрабандистах для Пламенного Кулака
+Я получил награду за то, что донёс на повара из Шлема и Плаща. Манип Лиммон также выдала мне письменное подтверждение того, что я помог раскрыть одну из махинаций контрабандистов. Эта бумага должна здорово пригодиться мне в дальнейших хлопотах и приготовлениях к поимке самих контрабандистов в Нашкеле!","Сообщить Пламенному Кулаку о контрабандистах
 
 Я получила награду за то, что донесла на повара из Шлема и Плаща. Манип Лиммон также выдала мне письменное подтверждение того, что я помогла раскрыть одну из махинаций контрабандистов. Эта бумага должна здорово пригодиться мне в дальнейших хлопотах и приготовлениях к поимке самих контрабандистов в Нашкеле!"
 Player1,12,,"Reporting Smugglers to the Flaming Fist
 
-I reported the smuggler quest about carrying a barrel through the smuggler tunnel under the Seatower to the Seatower captain. The Seatower Guard will be there when I hand over the barrel to the smuggler contact to catch them red-handed.",@100149,TRA:bst_setup.tra:@100149,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:408; dialog/bsstgc.d:554; dialog/z_quest_smugglers.d:3257; dialog/z_quest_smugglers.d:3359,,,"Сведения о контрабандистах для Пламенного Кулака
+I reported the smuggler quest about carrying a barrel through the smuggler tunnel under the Seatower to the Seatower captain. The Seatower Guard will be there when I hand over the barrel to the smuggler contact to catch them red-handed.",@100149,TRA:bst_setup.tra:@100149,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:408; dialog/bsstgc.d:554; dialog/z_quest_smugglers.d:3257; dialog/z_quest_smugglers.d:3359,,,"Сообщить Пламенному Кулаку о контрабандистах
 
-Я сообщил капитану Морской Башни, что контрабандисты поручили мне пронести бочку по их туннелю под Морской Башней. Когда я передам бочку связному контрабандистов, стража Морской Башни будет на месте, чтобы взять их с поличным.","Сведения о контрабандистах для Пламенного Кулака
+Я сообщил капитану Морской Башни, что контрабандисты поручили мне пронести бочку по их туннелю под Морской Башней. Когда я передам бочку связному контрабандистов, стража Морской Башни будет на месте, чтобы взять их с поличным.","Сообщить Пламенному Кулаку о контрабандистах
 
 Я сообщила капитану Морской Башни, что контрабандисты поручили мне пронести бочку по их туннелю под Морской Башней. Когда я передам бочку связному контрабандистов, стража Морской Башни будет на месте, чтобы взять их с поличным."
 Player1,13,,"Reporting Smugglers to the Flaming Fist
 
-Out of the barrel came an ambassador who wanted to flee from his obligations... but he went back after he was exposed. I guess busting the smuggler contact is out of the question now.",@100151,TRA:bst_setup.tra:@100151,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:116; area scripts/gamebcs/bgt_ar0602.baf:409; dialog/z_quest_smugglers.d:3258; dialog/z_quest_smugglers.d:3330; dialog/z_quest_smugglers.d:3336,,,"Сведения о контрабандистах для Пламенного Кулака
+Out of the barrel came an ambassador who wanted to flee from his obligations... but he went back after he was exposed. I guess busting the smuggler contact is out of the question now.",@100151,TRA:bst_setup.tra:@100151,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:116; area scripts/gamebcs/bgt_ar0602.baf:409; dialog/z_quest_smugglers.d:3258; dialog/z_quest_smugglers.d:3330; dialog/z_quest_smugglers.d:3336,,,"Сообщить Пламенному Кулаку о контрабандистах
 
-Из бочки вылез посол, который хотел сбежать от своих обязанностей... но, когда его разоблачили, он вернулся обратно. Думаю, о поимке связного контрабандистов теперь и речи быть не может.","Сведения о контрабандистах для Пламенного Кулака
+Из бочки вылез посол, который хотел сбежать от своих обязанностей... но, когда его разоблачили, он вернулся обратно. Думаю, о поимке связного контрабандистов теперь и речи быть не может.","Сообщить Пламенному Кулаку о контрабандистах
 
 Из бочки вылез посол, который хотел сбежать от своих обязанностей... но, когда его разоблачили, он вернулся обратно. Думаю, о поимке связного контрабандистов теперь и речи быть не может."
 Player1,14,,"Reporting Smugglers to the Flaming Fist
 
-The Seatower sergeant gave me a scolding for the busted bust.",@100152,TRA:bst_setup.tra:@100152,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:410; dialog/z_quest_smugglers.d:3331; dialog/z_quest_smugglers.d:3337,,,"Сведения о контрабандистах для Пламенного Кулака
+The Seatower sergeant gave me a scolding for the busted bust.",@100152,TRA:bst_setup.tra:@100152,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:410; dialog/z_quest_smugglers.d:3331; dialog/z_quest_smugglers.d:3337,,,"Сообщить Пламенному Кулаку о контрабандистах
 
-Я получил нагоняй от сержанта Морской Башни за то, что вместо контрабандистов накрылась сама облава.","Сведения о контрабандистах для Пламенного Кулака
+Я получил нагоняй от сержанта Морской Башни за то, что вместо контрабандистов накрылась сама облава.","Сообщить Пламенному Кулаку о контрабандистах
 
 Я получила нагоняй от сержанта Морской Башни за то, что вместо контрабандистов накрылась сама облава."
 Player1,15,,"Reporting Smugglers to the Flaming Fist
 
 Busting the smuggler contact went smoothly.
-I should return to the Seatower captain to receive my reward.",@100153,TRA:bst_setup.tra:@100153,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:411; dialog/bsstgc.d:19; dialog/z_quest_smugglers.d:3362,,,"Сведения о контрабандистах для Пламенного Кулака
+I should return to the Seatower captain to receive my reward.",@100153,TRA:bst_setup.tra:@100153,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:411; dialog/bsstgc.d:19; dialog/z_quest_smugglers.d:3362,,,"Сообщить Пламенному Кулаку о контрабандистах
 
 Задержание связного контрабандистов прошло как по маслу.
-Мне следует вернуться к капитану Морской Башни за наградой.","Сведения о контрабандистах для Пламенного Кулака
+Мне следует вернуться к капитану Морской Башни за наградой.","Сообщить Пламенному Кулаку о контрабандистах
 
 Задержание связного контрабандистов прошло как по маслу.
 Мне следует вернуться к капитану Морской Башни за наградой."
 Player1,16,,"Reporting Smugglers to the Flaming Fist
 
-The Seatower captain gave me a nice sum of gold for helping against the smugglers in the city.",@100155,TRA:bst_setup.tra:@100155,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:412; dialog/bsstgc.d:21,,,"Сведения о контрабандистах для Пламенного Кулака
+The Seatower captain gave me a nice sum of gold for helping against the smugglers in the city.",@100155,TRA:bst_setup.tra:@100155,,,journal,player,,,,setup-bst.tp2:620; area scripts/gamebcs/bgt_ar0602.baf:412; dialog/bsstgc.d:21,,,"Сообщить Пламенному Кулаку о контрабандистах
 
-За помощь в борьбе с контрабандистами в городе капитан Морской Башни дал мне немало золота.","Сведения о контрабандистах для Пламенного Кулака
+За помощь в борьбе с контрабандистами в городе капитан Морской Башни дал мне немало золота.","Сообщить Пламенному Кулаку о контрабандистах
 
 За помощь в борьбе с контрабандистами в городе капитан Морской Башни дал мне немало золота."
