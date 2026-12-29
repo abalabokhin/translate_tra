@@ -13,9 +13,13 @@ About 4700 entries are changed since `3ae77c8`: merge strings plus lines of the 
 A second pass (2026-12-27) read the 12,294 lines of the 158 reviewed dialogs that were still unchanged and fixed only
 clear errors (wrong meaning, gender, typos, ты/вы, oaths): 1553 entries. Lines outside these dialogs were not read.
 
-**Next:** the user reads the review from **@36000** on and asks about single ids. The review up to 2026-12-27 is committed in `sod_rus`
-as `26ef9dd`; to see it: `git diff --word-diff=color -U0 3ae77c8 -- sodrus/tra/sod-russian.tra`. Later fixes are uncommitted: the user
-commits them, Claude does not. `sodrus/tra/_` in `sod_rus` is the user's own saved diff: leave it.
+**Next:** the user reads the review from **@38000** on (user, 2026-12-28) and asks about single ids. Up to @37000 it is committed in
+`sod_rus` as `56235ef`; the fixes of @37009-@37942 (99 lines) are on top of it, and the user commits them.
+To see what is left to read: `git diff --word-diff=color -U0 3ae77c8 -- sodrus/tra/sod-russian.tra`. Claude never commits in `sod_rus`.
+
+On 2026-12-28 the user objected to an edit that was only different, not better (@36325). All 4273 reworded lines after @36326 were
+read again and 787 of them were restored to the text of `3ae77c8` (ids: `reverted_2026-12-28.txt`). Do not reword these lines again
+without a real defect. About 15 real errors found on the way were fixed.
 
 How a question goes: the user names an id (sometimes only its last digits). Show the lines around it in dialog order with
 the speaker, say what the English means, then a better wording. A complaint or the user's own wording: apply it at once.
@@ -29,6 +33,10 @@ neighbours. Say so when a string is used in no dialog. Answer in the language of
   - Shield "The Suncatcher": «Ловец солнца».
   - "Sharran": «шарранин», feminine «шарранка», plural «шарране», lower case; «шарранцы» only as a contemptuous form
     (Si1ver's answer, 2026-12-28; also in dict.csv). SoD has only @47195 and @59105, both «шарранка».
+  - "Deva": «дева» (ангельская дева) in all games, not «дэв». "recruit": «завербовать», not «нанять».
+  - "I don't answer to you": «я перед тобой не отчитываюсь» / «не подчиняюсь», not «не отвечаю тебе». «Не собираюсь тебе отвечать» is fine
+    only as a reply to a question. "I am yours to command" said to a commander: «Я в вашем распоряжении» even where they are on ты (@37522).
+  - Minsc's "butt-kicking": «надирать задницы», as in BG1EE and BG2EE. Gods «существовали», not «жили»; gods «благоволят» someone.
   - Months: the BG2EE forms are the canon for all games and mods: «Чез», «Альтуриак» (user, 2026-12-28; also in dict.csv).
     SoD has no month names.
   - "Wight": «пожиратель», as in BG2EE and IWDEE (also in dict.csv); Imbued Wight «Кровавый пожиратель», Cold Wight «Холодный пожиратель».
@@ -67,6 +75,8 @@ neighbours. Say so when a string is used in no dialog. Answer in the language of
 - «Хорошо», without a needless «Ну». «обитатель», not «житель», for Coran.
 - «ты льстишь себе» is fine. «все, кого мы знаем» is not the same as «знакомые».
 - "call it a night" -> «пора закругляться», not «пора отдыхать». Corwin: «наши отношения» «деловые», not «профессиональные».
+- No bare «ещё раз - и...» («ещё раз такое повторится - и...»), no «опасновато», «людей» -> «тех, кого» / «бойцов» / «новобранцев».
+- A reply must pick up the word it answers (a joke, an echo): change the pair of lines, not one of them.
 - Shorter and livelier beats literal: «с Сафаной не соскучишься», «Интересно - не то слово».
 
 ## Tools (run with `python3`)
