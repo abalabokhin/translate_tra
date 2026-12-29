@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf04-8ba2-77b0-932b-81c8de74e485"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Смена вот-вот кончится. Скорей бы сесть да вытянуть ноги!\",\"female\":\"Смена вот-вот кончится. Скорей бы сесть да вытянуть ноги!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15353,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":118,"reasoning_output_tokens":56}}

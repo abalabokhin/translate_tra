@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+YSBRKGD2,ysbrkgd2_6647bfe2::YSBRKGD2:2_SAY_0,,End of shift for me—food and then sleep. Go and bother someone else.,@1091,TRA:bst_setup.tra:@1091,,,"D entry conditions: RandomNum ( 7 , 2 )",dialogue,MALE,,Моя смена кончилась — теперь поем и лягу спать. Иди приставай к кому-нибудь другому.,Моя смена кончилась — теперь поем и лягу спать. Иди приставай к кому-нибудь другому.

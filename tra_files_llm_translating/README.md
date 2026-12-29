@@ -1036,6 +1036,9 @@ It writes UTF-8 TRA files, preserving comments, placeholders, sound references
 and original formatting. Equal male/female text can use a single literal;
 different translations use the TRA male/female pair. It creates the output folder.
 Always supply `--output`: omitting it updates the input TRA folder in place.
+Entries with a name instead of a number (`worldmap.tra`) are written by hand.
+If the mod also supports BGT, the text must fit cp1251, comments included:
+`iconv -f utf-8 -t cp1251 FILE >/dev/null` must succeed for every Russian file.
 Untranslated entries remain English, so creating a Russian directory alone is
 not proof of complete translation. It only applies rows with TRA references;
 it does not rewrite inline D/BAF/WeiDU literals or alter the installer.

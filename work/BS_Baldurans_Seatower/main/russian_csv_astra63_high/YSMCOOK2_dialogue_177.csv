@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+YSMCOOK2,ysmcook2_377af9a2::YSMCOOK2:1_SAY_0,,Wot I said before.,@2049,TRA:bst_setup.tra:@2049,,,"D entry conditions: Global ( ""ysmcook2"" , ""LOCALS"" , 1 )",dialogue,FEMALE,,"То ж самое, что и раньше говорила.","То ж самое, что и раньше говорила."

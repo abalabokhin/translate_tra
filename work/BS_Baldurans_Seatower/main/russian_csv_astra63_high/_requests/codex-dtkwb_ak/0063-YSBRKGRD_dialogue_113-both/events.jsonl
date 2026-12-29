@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf04-3b72-7972-ab69-b13ea6906ea8"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Наконец-то смена кончилась! Пора пропустить пинту пива в Тусклом Фонаре.\",\"female\":\"Наконец-то смена кончилась! Пора пропустить пинту пива в Тусклом Фонаре.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15386,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":194,"reasoning_output_tokens":117}}

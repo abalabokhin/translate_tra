@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+YSBRKGRD,ysbrkgrd_2abd4fb0::YSBRKGRD:1_SAY_0,,"Stand away, citizen!",@1100,TRA:bst_setup.tra:@1100,,,"D entry conditions: RandomNum ( 7 , 1 )",dialogue,MALE,,"Отойди, гражданин!","Отойди, гражданка!"

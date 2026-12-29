@@ -127,9 +127,9 @@ Player1,17,,"Dark Power in the Seatower Catacombs
 
 I met the King of the Restless Dead. It appeared as a skeleton and talked to me, saying foreboding things about my ""father"". This reminds me of the dream I had in these Halls Of Future Memories.",@953,TRA:bst_setup.tra:@953,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:214; dialog/ysrsdead.d:148; dialog/ysrsdead.d:13,,,"Тёмная сила в катакомбах Морской Башни
 
-Я встретил Короля неупокоенных мертвецов. Он явился мне в облике скелета и заговорил со мной о моём ""отце"", причём слова его не сулили ничего хорошего. Это напоминает мне сон, который я видел в тех самых Чертогах будущих воспоминаний.","Тёмная сила в катакомбах Морской Башни
+Я встретил Короля неупокоенных мертвецов. Он явился мне в облике скелета и заговорил со мной о моём ""отце"", причём слова его не сулили ничего хорошего. Это напоминает мне сон, который я видел в тех самых Залах Будущих Воспоминаний.","Тёмная сила в катакомбах Морской Башни
 
-Я встретила Короля неупокоенных мертвецов. Он явился мне в облике скелета и заговорил со мной о моём ""отце"", причём слова его не сулили ничего хорошего. Это напоминает мне сон, который я видела в тех самых Чертогах будущих воспоминаний."
+Я встретила Короля неупокоенных мертвецов. Он явился мне в облике скелета и заговорил со мной о моём ""отце"", причём слова его не сулили ничего хорошего. Это напоминает мне сон, который я видела в тех самых Залах Будущих Воспоминаний."
 Player1,18,,"Dark Power in the Seatower Catacombs
 
 I met the King of the Restless Dead. It appeared as a skeleton and talked to me, saying foreboding things about my ""father"".",@954,TRA:bst_setup.tra:@954,,,journal,player,,,,setup-bst.tp2:524; area scripts/gamebcs/bgt_ar0602.baf:215; dialog/ysrsdead.d:153; dialog/ysrsdead.d:14,,,"Тёмная сила в катакомбах Морской Башни

@@ -1,0 +1,3 @@
+TRA:bst_setup.tra:@2857
+  English: Patience, patience, young <PRO_RACE>. The young have no patience today. Ah! Got it! It's written by a wizard called Almiran and says something about some temple ruins in Peldvale.
+  female Player1 (dropped or replaced <PRO_RACE>): Терпение, терпение, юная леди. Нынешней молодёжи совсем не хватает терпения. Ага! Разобрал! Свиток написал волшебник по имени Алмиран, и говорится тут что-то о развалинах какого-то храма в Пелдвейле.

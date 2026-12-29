@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf05-451a-77e3-989d-833f1f444dc3"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"И это называется башней? Я и конюшни получше видел.\",\"female\":\"И это называется башней? Я и конюшни получше видел.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15350,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":128,"reasoning_output_tokens":75}}

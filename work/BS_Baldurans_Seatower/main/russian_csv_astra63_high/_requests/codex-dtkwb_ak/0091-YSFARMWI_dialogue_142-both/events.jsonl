@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf08-1abb-79e3-9945-43130a1596e9"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Я только коров дою да кур кормлю — и мужа кормлю, конечно. Если хочешь узнать, как у нас на ферме всё устроено, тебе надо поговорить с ним.\",\"female\":\"Я только коров дою да кур кормлю — и мужа кормлю, конечно. Если хочешь узнать, как у нас на ферме всё устроено, тебе надо поговорить с ним.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15392,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":169,"reasoning_output_tokens":66}}

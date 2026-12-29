@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf03-6d33-7510-9cfe-9f178f2d7e95"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Моя смена кончилась — теперь поем и лягу спать. Иди приставай к кому-нибудь другому.\",\"female\":\"Моя смена кончилась — теперь поем и лягу спать. Иди приставай к кому-нибудь другому.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15357,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":159,"reasoning_output_tokens":78}}

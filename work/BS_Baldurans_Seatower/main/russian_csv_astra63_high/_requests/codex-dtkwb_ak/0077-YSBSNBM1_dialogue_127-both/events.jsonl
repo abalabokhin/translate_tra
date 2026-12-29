@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf05-e483-7d13-a54f-90809ccf7fab"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Поди принеси — ах! Ты ведь не из прислуги, верно? Тогда ступай прочь. У меня нет времени на таких, как ты.\",\"female\":\"Поди принеси — ах! Ты ведь не из прислуги, верно? Тогда ступай прочь. У меня нет времени на таких, как ты.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15390,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":217,"reasoning_output_tokens":126}}

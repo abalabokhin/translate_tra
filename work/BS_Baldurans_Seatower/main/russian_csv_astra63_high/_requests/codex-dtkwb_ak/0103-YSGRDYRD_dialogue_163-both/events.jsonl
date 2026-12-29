@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf0b-541b-7b32-98a6-6f4695f3768b"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Тут, внизу, лучше, чем там, на стене. У меня от высоты голова кружится.\",\"female\":\"Тут, внизу, лучше, чем там, на стене. У меня от высоты голова кружится.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15361,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":131,"reasoning_output_tokens":56}}

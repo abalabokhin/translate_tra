@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Throws Mimic Powder,@401,TRA:bst_setup.tra:@401,,,spell_name,unknown,,bst/spells/bsdoppdr.spl,NAME1; NAME2,setup-bst.tp2:697 SAY NAME1; setup-bst.tp2:698 SAY NAME2,,,Бросает порошок мимика,Бросает порошок мимика

@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+YSBSNBW1,ysbsnbw1_05ba7d9a::YSBSNBW1:4_SAY_0,,You must taste the food here. I swear that cook has the touch of the gods about her.,@2073,TRA:bst_setup.tra:@2073,,,"D entry conditions: RandomNum ( 10 , 4 )",dialogue,FEMALE,,"Обязательно попробуй здешние блюда. Клянусь, у этой кухарки дар от самих богов.","Обязательно попробуй здешние блюда. Клянусь, у этой кухарки дар от самих богов."

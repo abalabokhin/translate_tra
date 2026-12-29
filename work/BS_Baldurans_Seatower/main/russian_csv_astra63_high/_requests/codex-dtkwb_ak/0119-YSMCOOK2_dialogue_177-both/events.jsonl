@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf11-5ca1-7291-a502-4805a1b87dbe"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"То ж самое, что и раньше говорила.\",\"female\":\"То ж самое, что и раньше говорила.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15347,"cached_input_tokens":11904,"cache_write_input_tokens":0,"output_tokens":127,"reasoning_output_tokens":84}}

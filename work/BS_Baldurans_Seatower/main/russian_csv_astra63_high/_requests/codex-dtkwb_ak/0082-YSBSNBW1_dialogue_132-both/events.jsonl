@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf06-7ff7-7532-8bf3-ce98157d7f22"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Обязательно попробуй здешние блюда. Клянусь, у этой кухарки дар от самих богов.\",\"female\":\"Обязательно попробуй здешние блюда. Клянусь, у этой кухарки дар от самих богов.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15367,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":121,"reasoning_output_tokens":48}}

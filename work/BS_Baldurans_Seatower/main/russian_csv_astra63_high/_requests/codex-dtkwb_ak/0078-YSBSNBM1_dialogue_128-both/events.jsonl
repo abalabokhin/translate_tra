@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf06-0792-77a3-a84b-77267ca0a9b3"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Хорошая еда, хорошее вино — чего ещё желать! Пожалуй, побольше золота. Чем больше золота, тем лучше.\",\"female\":\"Хорошая еда, хорошее вино — чего ещё желать! Пожалуй, побольше золота. Чем больше золота, тем лучше.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15376,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":177,"reasoning_output_tokens":88}}

@@ -1,0 +1,29 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"The Prisoner in the Seatower Prison
+
+I got word that I should talk to the Seatower commander. He can be found in his office on the second floor of the main tower, above the inn.",@799,TRA:bst_setup.tra:@799,,,journal,player,,,,setup-bst.tp2:536; area scripts/gamebcs/bgt_ar0602.baf:59; dialog/bssatos.d:35; dialog/bssatos.d:36; dialog/bstrcmdr.d:624; dialog/z_quest_missingmonk.d:25,,,"Узник тюрьмы Морской Башни
+
+Я получил известие, что мне следует поговорить с комендантом Морской Башни. Его можно найти в его кабинете на втором этаже главной башни, над трактиром.","Узник тюрьмы Морской Башни
+
+Я получила известие, что мне следует поговорить с комендантом Морской Башни. Его можно найти в его кабинете на втором этаже главной башни, над трактиром."
+Player1,2,,"The Prisoner in the Seatower Prison
+
+The Seatower commander gave me a pass which grants me entrance to the Seatower's prison in the cellar of the main tower. An arrested soldier named Shuck requested to talk to me. To reach the prison, I need to take the stairs down in the main tower.",@800,TRA:bst_setup.tra:@800,,,journal,player,,,,setup-bst.tp2:536; area scripts/gamebcs/bgt_ar0602.baf:60; dialog/bstrcmdr.d:625; dialog/z_quest_smugglers.d:140; dialog/z_quest_smugglers.d:155; dialog/z_quest_smugglers.d:182,,,"Узник тюрьмы Морской Башни
+
+Комендант Морской Башни выдал мне пропуск, по которому я могу пройти в тюрьму Морской Башни, расположенную в подвале главной башни. Арестованный солдат по имени Шак попросил, чтобы я с ним поговорил. Чтобы попасть в тюрьму, мне нужно спуститься по лестнице в главной башне.","Узник тюрьмы Морской Башни
+
+Комендант Морской Башни выдал мне пропуск, по которому я могу пройти в тюрьму Морской Башни, расположенную в подвале главной башни. Арестованный солдат по имени Шак попросил, чтобы я с ним поговорила. Чтобы попасть в тюрьму, мне нужно спуститься по лестнице в главной башне."
+Player1,3,,"The Prisoner in the Seatower Prison
+
+I went to see the prisoner as told by the Seatower commander.",@801,TRA:bst_setup.tra:@801,,,journal,player,,,,setup-bst.tp2:536; area scripts/gamebcs/bgt_ar0602.baf:61; dialog/z_quest_smugglers.d:142; dialog/z_quest_smugglers.d:157; dialog/z_quest_smugglers.d:184,,,"Узник тюрьмы Морской Башни
+
+Я навестил узника, как мне и велел комендант Морской Башни.","Узник тюрьмы Морской Башни
+
+Я навестила узника, как мне и велел комендант Морской Башни."
+Player1,4,,"The Prisoner in the Seatower Prison
+
+The Seatower commander told me to go into the Seatower's prison in the cellar of the main tower. An arrested soldier named Shuck requested to talk to me.",@802,TRA:bst_setup.tra:@802,,,journal,player,,,,setup-bst.tp2:536; area scripts/gamebcs/bgt_ar0602.baf:62; dialog/bstrcmdr.d:597; dialog/z_quest_smugglers.d:141; dialog/z_quest_smugglers.d:156; dialog/z_quest_smugglers.d:183,,,"Узник тюрьмы Морской Башни
+
+Комендант Морской Башни велел мне отправиться в тюрьму Морской Башни, расположенную в подвале главной башни. Арестованный солдат по имени Шак попросил, чтобы я с ним поговорил.","Узник тюрьмы Морской Башни
+
+Комендант Морской Башни велел мне отправиться в тюрьму Морской Башни, расположенную в подвале главной башни. Арестованный солдат по имени Шак попросил, чтобы я с ним поговорила."

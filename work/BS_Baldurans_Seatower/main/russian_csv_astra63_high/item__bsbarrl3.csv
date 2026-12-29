@@ -1,10 +1,10 @@
 Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
 NARRATOR,1,,Fire Resistant Barrel,@569,TRA:bst_setup.tra:@569,,,item_name,unknown,,bst/items/bsbarrl3.itm,NAME1; NAME2,setup-bst.tp2:888 SAY NAME1; setup-bst.tp2:889 SAY NAME2,,,Огнеупорная бочка,Огнеупорная бочка
-NARRATOR,2,,This barrel was coated on the inside with a fire-resistant layer by the Seatower fletcher. It should hold a fire elemental for at least a day.,@570,TRA:bst_setup.tra:@570,,,item_description,unknown,,bst/items/bsbarrl3.itm,IDENTIFIED_DESC,setup-bst.tp2:890 SAY IDENTIFIED_DESC,,,Стрелодел из Морской Башни покрыл эту бочку изнутри слоем огнеупорного состава. Она должна удержать огненного элементаля по меньшей мере сутки.,Стрелодел из Морской Башни покрыл эту бочку изнутри слоем огнеупорного состава. Она должна удержать огненного элементаля по меньшей мере сутки.
+NARRATOR,2,,This barrel was coated on the inside with a fire-resistant layer by the Seatower fletcher. It should hold a fire elemental for at least a day.,@570,TRA:bst_setup.tra:@570,,,item_description,unknown,,bst/items/bsbarrl3.itm,IDENTIFIED_DESC,setup-bst.tp2:890 SAY IDENTIFIED_DESC,,,Мастерица по стрелам из Морской Башни покрыла эту бочку изнутри слоем огнеупорного состава. Она должна удержать огненного элементаля по меньшей мере сутки.,Мастерица по стрелам из Морской Башни покрыла эту бочку изнутри слоем огнеупорного состава. Она должна удержать огненного элементаля по меньшей мере сутки.
 NARRATOR,3,,"This barrel was coated on the inside with a fire-resistant layer by the Seatower fletcher. It should hold a fire elemental for at least a day.
 
-Weight: 20",@570,TRA:bst_setup_ee.tra:@570,,,item_description,unknown,,bst/items/bsbarrl3.itm,IDENTIFIED_DESC,setup-bst.tp2:890 SAY IDENTIFIED_DESC,,,"Стрелодел из Морской Башни покрыл эту бочку изнутри слоем огнеупорного состава. Она должна удержать огненного элементаля по меньшей мере сутки.
+Weight: 20",@570,TRA:bst_setup_ee.tra:@570,,,item_description,unknown,,bst/items/bsbarrl3.itm,IDENTIFIED_DESC,setup-bst.tp2:890 SAY IDENTIFIED_DESC,,,"Мастерица по стрелам из Морской Башни покрыла эту бочку изнутри слоем огнеупорного состава. Она должна удержать огненного элементаля по меньшей мере сутки.
 
-Вес: 20","Стрелодел из Морской Башни покрыл эту бочку изнутри слоем огнеупорного состава. Она должна удержать огненного элементаля по меньшей мере сутки.
+Вес: 20","Мастерица по стрелам из Морской Башни покрыла эту бочку изнутри слоем огнеупорного состава. Она должна удержать огненного элементаля по меньшей мере сутки.
 
 Вес: 20"

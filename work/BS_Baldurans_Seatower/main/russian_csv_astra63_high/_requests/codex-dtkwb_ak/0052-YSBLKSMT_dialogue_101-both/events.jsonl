@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf02-d736-7dd1-8b32-228c4abd9863"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Что я вижу! Отменный панцирь бурого увальня, да ещё и довольно свежий, как я погляжу. За 10 000 золотых я мог бы смастерить тебе из него добротные латы.\",\"female\":\"Что я вижу! Отменный панцирь бурого увальня, да ещё и довольно свежий, как я погляжу. За 10 000 золотых я мог бы смастерить тебе из него добротные латы.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15510,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":278,"reasoning_output_tokens":147}}

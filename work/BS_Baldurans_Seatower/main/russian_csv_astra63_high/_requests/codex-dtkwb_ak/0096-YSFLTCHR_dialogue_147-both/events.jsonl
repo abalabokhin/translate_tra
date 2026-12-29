@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf0a-6486-7c21-994c-a33620027d79"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Вот, держи. Огнеупорности должно хватить, чтобы продержать огненного элементаля взаперти не меньше суток.\",\"female\":\"Вот, держи. Огнеупорности должно хватить, чтобы продержать огненного элементаля взаперти не меньше суток.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15413,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":256,"reasoning_output_tokens":171}}

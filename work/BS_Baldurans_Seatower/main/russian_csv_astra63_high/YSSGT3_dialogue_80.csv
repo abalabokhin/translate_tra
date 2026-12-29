@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+YSSGT3,bstrcmdr_6678ddb3::YSSGT3:greeting_SAY_0,,"Good day to you, please leave the commander to his work if there is no urgent business.",@0,TRA:bstrcmdr.tra:@0,,,D entry conditions: True ( ),dialogue,MALE,,"Добрый день. Если у тебя нет срочных дел, пожалуйста, не отвлекай командира от работы.","Добрый день. Если у тебя нет срочных дел, пожалуйста, не отвлекай командира от работы."

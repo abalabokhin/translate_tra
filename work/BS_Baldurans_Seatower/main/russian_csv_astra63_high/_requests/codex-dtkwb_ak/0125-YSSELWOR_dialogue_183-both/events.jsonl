@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf14-3f3c-7802-8588-d5942314446d"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Что за странные дела творятся! Страшно мне, ох как страшно. А помолюсь Селуне — и на душе легче.\",\"female\":\"Что за странные дела творятся! Страшно мне, ох как страшно. А помолюсь Селуне — и на душе легче.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":14989,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":164,"reasoning_output_tokens":77}}

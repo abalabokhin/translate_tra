@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf15-ef75-7672-9b46-15bdc3d785be"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Хочешь поболтать — поговори с кем-нибудь другим. Я здесь слежу, чтобы ты ничего не стащил.\",\"female\":\"Хочешь поболтать — поговори с кем-нибудь другим. Я здесь слежу, чтобы ты ничего не стащила.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15363,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":208,"reasoning_output_tokens":127}}

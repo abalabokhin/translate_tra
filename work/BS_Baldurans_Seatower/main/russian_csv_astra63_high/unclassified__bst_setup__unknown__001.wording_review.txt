@@ -1,0 +1,4 @@
+TRA:bst_setup.tra:@37
+  English: Golden Dragon Ale
+  male Player1 (added quotation marks): Эль «Золотой дракон»
+  female Player1 (added quotation marks): Эль «Золотой дракон»

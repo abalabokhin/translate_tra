@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Good day to you.,@5,TRA:z_quest_slavers.tra:@5,,,unclassified,unknown,,,,,,,Доброго тебе дня.,Доброго тебе дня.

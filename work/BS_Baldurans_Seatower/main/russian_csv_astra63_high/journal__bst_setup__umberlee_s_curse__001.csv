@@ -1,0 +1,39 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Umberlee's Curse
+
+There are lacedons in the Old Temple Island's first floor. They seem to be people, cursed by Umberlee. Some of them didn't lose their minds completely, but they can't talk enough to explain what exactly happened, or how they should be freed.
+I guess, unless I want to fight all of them, I should try to find some way to remove the curse... and an inner voice tells me it won't be done by a trivial Heal or Remove Curse spell.",@1005,TRA:bst_setup.tra:@1005,,,journal,player,,,,setup-bst.tp2:580; area scripts/bs0101.baf:188; area scripts/bs0101.baf:202; area scripts/bs0200.baf:159; area scripts/gamebcs/bgt_ar0602.baf:274; dialog/z_old_temple_island_sidequests.d:1015; dialog/z_old_temple_island_sidequests.d:844; dialog/z_old_temple_island_sidequests.d:993,,,"Проклятие Амберли
+
+На Острове Древнего Храма на первом ярусе самого храма обитают лацедоны. Похоже, это те, кого прокляла Амберли. Некоторые из них не до конца утратили рассудок, но речь даётся им с таким трудом, что они не могут объяснить, что именно произошло и как их освободить.
+Думаю, если я не хочу сражаться с ними всеми, мне стоит попытаться найти способ снять проклятие... а внутренний голос подсказывает мне, что простыми заклинаниями «Исцеление» или «Снять проклятие» тут не обойтись.","Проклятие Амберли
+
+На Острове Древнего Храма на первом ярусе самого храма обитают лацедоны. Похоже, это те, кого прокляла Амберли. Некоторые из них не до конца утратили рассудок, но речь даётся им с таким трудом, что они не могут объяснить, что именно произошло и как их освободить.
+Думаю, если я не хочу сражаться с ними всеми, мне стоит попытаться найти способ снять проклятие... а внутренний голос подсказывает мне, что простыми заклинаниями «Исцеление» или «Снять проклятие» тут не обойтись."
+Player1,2,,"Umberlee's Curse
+
+The Priest of Valkur had an idea how to save the lacedons. He wants me to place a boulder on the altar in the chapel where he is waiting on the first floor of the Old Temple. He is convinced that this should be enough to symbolize the dry land—the opposite of Umberlee's realm.",@1006,TRA:bst_setup.tra:@1006,,,journal,player,,,,setup-bst.tp2:580; area scripts/bs0101.baf:189; area scripts/bs0101.baf:203; area scripts/bs0200.baf:160; area scripts/gamebcs/bgt_ar0602.baf:275; dialog/z_old_temple_island_sidequests.d:991; dialog/z_old_temple_island_sidequests.d:993; dialog/z_old_temple_island_sidequests.d:844,,,"Проклятие Амберли
+
+Жрец Валкура придумал, как спасти лацедонов. Он хочет, чтобы я положил валун на алтарь в часовне на первом ярусе Древнего Храма, где он меня ждёт. Он убеждён, что в качестве символа суши — полной противоположности владениям Амберли — вполне хватит и одного валуна.","Проклятие Амберли
+
+Жрец Валкура придумал, как спасти лацедонов. Он хочет, чтобы я положила валун на алтарь в часовне на первом ярусе Древнего Храма, где он меня ждёт. Он убеждён, что в качестве символа суши — полной противоположности владениям Амберли — вполне хватит и одного валуна."
+Player1,3,,"Umberlee's Curse
+
+The people Umberlee cursed into lacedons are free again.",@1007,TRA:bst_setup.tra:@1007,,,journal,player,,,,setup-bst.tp2:580; area scripts/gamebcs/bgt_ar0602.baf:276; dialog/z_old_temple_island_sidequests.d:844,,,"Проклятие Амберли
+
+Те, кого Амберли своим проклятием обратила в лацедонов, снова свободны.","Проклятие Амберли
+
+Те, кого Амберли своим проклятием обратила в лацедонов, снова свободны."
+Player1,4,,"Umberlee's Curse
+
+The Priest of Valkur is dead. I guess there is no way to redeem the lacedons any more.",@100043,TRA:bst_setup.tra:@100043,,,journal,player,,,,setup-bst.tp2:580; area scripts/bs0101.baf:190; area scripts/gamebcs/bgt_ar0602.baf:277,,,"Проклятие Амберли
+
+Жрец Валкура мёртв. Думаю, теперь лацедонов уже не спасти.","Проклятие Амберли
+
+Жрец Валкура мёртв. Думаю, теперь лацедонов уже не спасти."
+Player1,5,,"Umberlee's Curse
+
+I guess killing the lacedons was one way to free them from their curse.",@100044,TRA:bst_setup.tra:@100044,,,journal,player,,,,setup-bst.tp2:580; area scripts/bs0101.baf:204; area scripts/gamebcs/bgt_ar0602.baf:278,,,"Проклятие Амберли
+
+Думаю, убить лацедонов — это тоже был способ избавить их от проклятия.","Проклятие Амберли
+
+Думаю, убить лацедонов — это тоже был способ избавить их от проклятия."

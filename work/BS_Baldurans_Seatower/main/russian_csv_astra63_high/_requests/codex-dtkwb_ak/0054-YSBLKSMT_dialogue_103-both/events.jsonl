@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf03-33d2-7fd2-ad34-44acecbfb5cd"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Вот оно — копьё из посоха!\",\"female\":\"Вот оно — копьё из посоха!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15493,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":64,"reasoning_output_tokens":18}}

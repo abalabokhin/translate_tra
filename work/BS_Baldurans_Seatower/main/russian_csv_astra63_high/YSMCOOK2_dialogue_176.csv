@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+YSMCOOK2,ysmcook2_377af9a2::YSMCOOK2:0_SAY_0,,Go talk to her. I'm only the apprentice 'round here.,@2048,TRA:bst_setup.tra:@2048,,,"D entry conditions: Global ( ""ysmcook2"" , ""LOCALS"" , 0 )",dialogue,FEMALE,,Иди поговори с ней. Я тут всего лишь ученица.,Иди поговори с ней. Я тут всего лишь ученица.

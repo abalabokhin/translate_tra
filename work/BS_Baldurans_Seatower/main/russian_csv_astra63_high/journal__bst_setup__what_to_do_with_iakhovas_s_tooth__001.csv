@@ -1,0 +1,64 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"What to do with Iakhovas's Tooth
+
+I decided to let the city's authorities return the relic to the temple and gave the Tooth of Iakhovas to the Seatower commander.",@959,TRA:bst_setup.tra:@959,,,journal,player,,,,setup-bst.tp2:566; setup-bst.tp2:606; area scripts/gamebcs/bgt_ar0602.baf:221; area scripts/gamebcs/bgt_ar0602.baf:342; dialog/bstrcmdr.d:232; dialog/bstrcmdr.d:342; dialog/bstrcmdr.d:357; dialog/bstrcmdr.d:358,,,"Что делать с Зубом Йаховаса
+
+Я решил доверить городским властям возвращение реликвии в храм и передал зуб Йаховаса коменданту Морской Башни.","Что делать с Зубом Йаховаса
+
+Я решила доверить городским властям возвращение реликвии в храм и передала зуб Йаховаса коменданту Морской Башни."
+Player1,2,,"What to do with Iakhovas's Tooth
+
+I decided to give the tooth relic to a priest of Talos.",@972,TRA:bst_setup.tra:@972,,,journal,player,,,,setup-bst.tp2:606; area scripts/gamebcs/bgt_ar0602.baf:343; dialog/z_old_temple_island.d:973; dialog/z_old_temple_island.d:982,,,"Что делать с Зубом Йаховаса
+
+Я решил отдать зуб-реликвию жрецу Талоса.","Что делать с Зубом Йаховаса
+
+Я решила отдать зуб-реликвию жрецу Талоса."
+Player1,3,,"What to do with Iakhovas's Tooth
+
+I still have the relic. I'll have to think of someone else to take it, because trying to return it directly to the Temple of Umberlee would be unwise after we just had a hostile conflict with their priestesses.",@100059,TRA:bst_setup.tra:@100059,,,journal,player,,,,setup-bst.tp2:606; area scripts/bs0200.baf:275; area scripts/gamebcs/bgt_ar0602.baf:344; dialog/bstrcmdr.d:208; dialog/bstrcmdr.d:218; dialog/bstrcmdr.d:227; dialog/z_old_temple_island.d:856; dialog/z_old_temple_island.d:970; dialog/z_old_temple_island.d:979; dialog/z_old_temple_island.d:1050; dialog/z_old_temple_island.d:1131,,,"Что делать с Зубом Йаховаса
+
+Реликвия всё ещё у меня. Придётся подумать, кому ещё я могу её отдать, ведь после того, как мы только что схлестнулись со жрицами Амберли, пытаться вернуть реликвию прямиком в храм богини было бы неразумно.","Что делать с Зубом Йаховаса
+
+Реликвия всё ещё у меня. Придётся подумать, кому ещё я могу её отдать, ведь после того, как мы только что схлестнулись со жрицами Амберли, пытаться вернуть реликвию прямиком в храм богини было бы неразумно."
+Player1,4,,"What to do with Iakhovas's Tooth
+
+If my intention was for the Seatower commander to just hand the tooth relic back to the Priestesses of Umberlee, then this was not a good plan. He surely sounded like they'd take it as a leverage against the temple.",@100063,TRA:bst_setup.tra:@100063,,,journal,player,,,,setup-bst.tp2:606; area scripts/gamebcs/bgt_ar0602.baf:345; dialog/bstrcmdr.d:223; dialog/bstrcmdr.d:358,,,"Что делать с Зубом Йаховаса
+
+Если я рассчитывал, что комендант Морской Башни просто вернёт зуб-реликвию жрицам Амберли, то план у меня был никудышный. Судя по его словам, они явно собираются воспользоваться реликвией, чтобы надавить на храм.","Что делать с Зубом Йаховаса
+
+Если я рассчитывала, что комендант Морской Башни просто вернёт зуб-реликвию жрицам Амберли, то план у меня был никудышный. Судя по его словам, они явно собираются воспользоваться реликвией, чтобы надавить на храм."
+Player1,5,,"What to do with Iakhovas's Tooth
+
+I gave the tooth to the Temple of Helm so that they could return it to the Priestesses of Umberlee. I thought this was the safest way to ensure that the relic would not be used for further power struggles within the city.",@100064,TRA:bst_setup.tra:@100064,,,journal,player,,,,setup-bst.tp2:606; area scripts/gamebcs/bgt_ar0602.baf:346; dialog/z_old_temple_island.d:861,,,"Что делать с Зубом Йаховаса
+
+Я передал зуб в храм Хельма, чтобы его служители могли вернуть зуб жрицам Амберли. Я счёл, что это самый надёжный способ не дать никому и дальше использовать реликвию в борьбе за власть в городе.","Что делать с Зубом Йаховаса
+
+Я передала зуб в храм Хельма, чтобы его служители могли вернуть зуб жрицам Амберли. Я сочла, что это самый надёжный способ не дать никому и дальше использовать реликвию в борьбе за власть в городе."
+Player1,6,,"What to do with Iakhovas's Tooth
+
+I have an offer to sell the relic Iakhovas's Tooth to a priestess of Talos. I can find her in the Elfsong Tavern.",@100065,TRA:bst_setup.tra:@100065,,,journal,player,,,,setup-bst.tp2:606; area scripts/gamebcs/bgt_ar0602.baf:347; dialog/z_old_temple_island.d:942; dialog/z_old_temple_island.d:857; dialog/z_old_temple_island.d:877; dialog/z_old_temple_island.d:971; dialog/z_old_temple_island.d:980; dialog/z_old_temple_island.d:1052; dialog/z_old_temple_island.d:1133,,,"Что делать с Зубом Йаховаса
+
+Мне предлагают продать жрице Талоса реликвию — зуб Йаховаса. Я могу найти её в таверне «Эльфийская Песня».","Что делать с Зубом Йаховаса
+
+Мне предлагают продать жрице Талоса реликвию — зуб Йаховаса. Я могу найти её в таверне «Эльфийская Песня»."
+Player1,7,,"What to do with Iakhovas's Tooth
+
+When I tried to hand in the tooth relic to the temple, they didn't listen but attacked before I could tell them about the intrigue of their other High Priestess.",@100088,TRA:bst_setup.tra:@100088,,,journal,player,,,,setup-bst.tp2:606; area scripts/gamebcs/bgt_ar0602.baf:348; dialog/bstrcmdr.d:209; dialog/bstrcmdr.d:219; dialog/bstrcmdr.d:228; dialog/bstrcmdr.d:245; dialog/z_old_temple_island.d:1006,,,"Что делать с Зубом Йаховаса
+
+Когда я попытался передать зуб-реликвию храму, меня и слушать не стали — напали прежде, чем я успел рассказать им о кознях другой их верховной жрицы.","Что делать с Зубом Йаховаса
+
+Когда я попыталась передать зуб-реликвию храму, меня и слушать не стали — напали прежде, чем я успела рассказать им о кознях другой их верховной жрицы."
+Player1,8,,"What to do with Iakhovas's Tooth
+
+I was too cocky when trying to bring the tooth back to the Temple of Umberlee... Some more priestesses joined their goddes.",@100089,TRA:bst_setup.tra:@100089,,,journal,player,,,,setup-bst.tp2:606; area scripts/gamebcs/bgt_ar0602.baf:349; dialog/bstrcmdr.d:210; dialog/bstrcmdr.d:220; dialog/bstrcmdr.d:229; dialog/bstrcmdr.d:246; dialog/z_old_temple_island.d:1020; dialog/z_old_temple_island.d:1095; dialog/z_old_temple_island.d:1096; dialog/z_old_temple_island.d:1111,,,"Что делать с Зубом Йаховаса
+
+Я вёл себя слишком заносчиво, когда пытался вернуть зуб в храм Амберли... Ещё несколько жриц отправились к своей богине.","Что делать с Зубом Йаховаса
+
+Я вела себя слишком заносчиво, когда пыталась вернуть зуб в храм Амберли... Ещё несколько жриц отправились к своей богине."
+Player1,9,,"What to do with Iakhovas's Tooth
+
+I gave the tooth relic back to the temple.",@100092,TRA:bst_setup.tra:@100092,,,journal,player,,,,setup-bst.tp2:606; area scripts/gamebcs/bgt_ar0602.baf:350; dialog/z_old_temple_island.d:1053; dialog/z_old_temple_island.d:1134,,,"Что делать с Зубом Йаховаса
+
+Я вернул зуб-реликвию в храм.","Что делать с Зубом Йаховаса
+
+Я вернула зуб-реликвию в храм."

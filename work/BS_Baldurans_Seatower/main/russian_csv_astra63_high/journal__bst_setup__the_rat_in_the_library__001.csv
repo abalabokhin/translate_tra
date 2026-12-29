@@ -1,0 +1,39 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"The Rat in the Library
+
+There is a rat in the library of the Old Temple island, and it's eating the books and notes, apparently. The old hermit asked me to kill it. For that, I should find a way to make it stay in sight for longer. Maybe something tasty to eat might draw it out.
+The hermit promised her most treasured magic item if I succeed.",@978,TRA:bst_setup.tra:@978,,,journal,player,,,,setup-bst.tp2:570; area scripts/bs0105.baf:52; area scripts/bs0200.baf:143; area scripts/gamebcs/bgt_ar0602.baf:241; dialog/z_old_temple_island_sidequests.d:163; dialog/z_old_temple_island_sidequests.d:213; dialog/z_old_temple_island_sidequests.d:219,,,"Крыса в библиотеке
+
+В библиотеке на острове Древнего Храма завелась крыса и, похоже, грызёт книги и записи. Старая Отшельница попросила меня убить её. Для этого мне нужно придумать, как заставить крысу подольше оставаться на виду. Может, удастся выманить её чем-нибудь вкусным.
+Если у меня всё получится, отшельница обещала отдать мне тот волшебный предмет, которым больше всего дорожит.","Крыса в библиотеке
+
+В библиотеке на острове Древнего Храма завелась крыса и, похоже, грызёт книги и записи. Старая Отшельница попросила меня убить её. Для этого мне нужно придумать, как заставить крысу подольше оставаться на виду. Может, удастся выманить её чем-нибудь вкусным.
+Если у меня всё получится, отшельница обещала отдать мне тот волшебный предмет, которым больше всего дорожит."
+Player1,2,,"The Rat in the Library
+
+The old hermit suggested I try to bait the rat by placing the cheese by the shelves.",@979,TRA:bst_setup.tra:@979,,,journal,player,,,,setup-bst.tp2:570; area scripts/bs0105.baf:53; area scripts/bs0200.baf:144; area scripts/gamebcs/bgt_ar0602.baf:242; dialog/z_old_temple_island_sidequests.d:157; dialog/z_old_temple_island_sidequests.d:214; dialog/z_old_temple_island_sidequests.d:220,,,"Крыса в библиотеке
+
+Старая Отшельница посоветовала мне попробовать приманить крысу, положив сыр у книжных полок.","Крыса в библиотеке
+
+Старая Отшельница посоветовала мне попробовать приманить крысу, положив сыр у книжных полок."
+Player1,3,,"The Rat in the Library
+
+The rat is dead! This time, I got a reward ... sort of. I mean, the Old Hermit did not lie, the silver fork *is* a magic item, and probably her most treasured one, too. And hey—it's supposedly from Balduran, no less!",@980,TRA:bst_setup.tra:@980,,,journal,player,,,,setup-bst.tp2:570; area scripts/gamebcs/bgt_ar0602.baf:243; dialog/z_old_temple_island_sidequests.d:215; dialog/z_old_temple_island_sidequests.d:222,,,"Крыса в библиотеке
+
+Крыса мертва! На этот раз я получил награду... Вроде бы. Вообще-то Старая Отшельница не солгала — серебряная вилка *и впрямь* волшебный предмет, и, пожалуй, именно им она больше всего и дорожит. А ведь вилка, говорят, от самого Балдурана!","Крыса в библиотеке
+
+Крыса мертва! На этот раз я получила награду... Вроде бы. Вообще-то Старая Отшельница не солгала — серебряная вилка *и впрямь* волшебный предмет, и, пожалуй, именно им она больше всего и дорожит. А ведь вилка, говорят, от самого Балдурана!"
+Player1,4,,"The Rat in the Library
+
+The definition of what is most valuable on this island is a most peculiar one.",@996,TRA:bst_setup.tra:@996,,,journal,player,,,,setup-bst.tp2:570; area scripts/gamebcs/bgt_ar0602.baf:244; dialog/z_old_temple_island_sidequests.d:222,,,"Крыса в библиотеке
+
+На этом острове весьма своеобразные представления о том, что ценнее всего.","Крыса в библиотеке
+
+На этом острове весьма своеобразные представления о том, что ценнее всего."
+Player1,5,,"The Rat in the Library
+
+I killed the Old Hermit instead.",@100049,TRA:bst_setup.tra:@100049,,,journal,player,,,,area scripts/bs0105.baf:54; area scripts/gamebcs/bgt_ar0602.baf:245,,,"Крыса в библиотеке
+
+Вместо крысы я убил Старую Отшельницу.","Крыса в библиотеке
+
+Вместо крысы я убила Старую Отшельницу."

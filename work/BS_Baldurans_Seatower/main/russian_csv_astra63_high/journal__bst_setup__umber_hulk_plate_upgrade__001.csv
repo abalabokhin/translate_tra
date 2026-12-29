@@ -1,0 +1,15 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Umber Hulk Plate Upgrade
+
+The Seatower mage offered to upgrade the umber hulk plate for 6,000 gold if I bring him a diamond, a potion of Clarity and a scroll of Armor.",@100178,TRA:bst_setup.tra:@100178,,,journal,player,,,,setup-bst.tp2:630; area scripts/gamebcs/bgt_ar0602.baf:440; cre scripts/bstrmage.baf:58; dialog/bstrmage.d:108,,,"Улучшение доспеха из бурого увальня
+
+Маг Морской Башни предложил улучшить доспех из бурого увальня за 6 000 золотых, если я принесу ему алмаз, зелье ясности и свиток с заклинанием «Доспехи».","Улучшение доспеха из бурого увальня
+
+Маг Морской Башни предложил улучшить доспех из бурого увальня за 6 000 золотых, если я принесу ему алмаз, зелье ясности и свиток с заклинанием «Доспехи»."
+Player1,2,,"Umber Hulk Plate Upgrade
+
+The Seatower mage enchanted the umber hulk plate.",@100179,TRA:bst_setup.tra:@100179,,,journal,player,,,,setup-bst.tp2:630; area scripts/gamebcs/bgt_ar0602.baf:441; cre scripts/bstrmage.baf:59,,,"Улучшение доспеха из бурого увальня
+
+Маг Морской Башни наложил чары на доспех из бурого увальня.","Улучшение доспеха из бурого увальня
+
+Маг Морской Башни наложил чары на доспех из бурого увальня."

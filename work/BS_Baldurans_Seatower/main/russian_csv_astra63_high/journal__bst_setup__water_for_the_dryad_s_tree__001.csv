@@ -1,0 +1,36 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Water for the Dryad's Tree
+
+The dryad in Alguine's ""Hall of Future Memories"" asked for water for her tree. Then she'll give me what I ""need"".",@921,TRA:bst_setup.tra:@921,,,journal,player,,,,setup-bst.tp2:562; area scripts/bs0138.baf:7; area scripts/bsb133.baf:7; area scripts/bsb133.baf:17; area scripts/gamebcs/bgt_ar0602.baf:186; cre scripts/bsdryada.baf:62; dialog/bsalgune.d:802; dialog/bsalgune.d:809; dialog/bsalgune.d:954; dialog/bsalgune.d:961; dialog/bsalgune.d:1043; dialog/bsalgune.d:1050; dialog/bsdryada.d:25,,,"Вода для дерева дриады
+
+Дриада в ""Зале Будущих Воспоминаний"" Альгуина попросила у меня воды для своего дерева. Тогда она даст мне то, что мне ""нужно"".","Вода для дерева дриады
+
+Дриада в ""Зале Будущих Воспоминаний"" Альгуина попросила у меня воды для своего дерева. Тогда она даст мне то, что мне ""нужно""."
+Player1,2,,"Water for the Dryad's Tree
+
+I killed the dryad.",@922,TRA:bst_setup.tra:@922,,,journal,player,,,,setup-bst.tp2:562; area scripts/bsb133.baf:18; area scripts/gamebcs/bgt_ar0602.baf:187,,,"Вода для дерева дриады
+
+Я убил дриаду.","Вода для дерева дриады
+
+Я убила дриаду."
+Player1,3,,"Water for the Dryad's Tree
+
+I brought the dryad some water for her tree, and she gave me one of these focus lenses.",@923,TRA:bst_setup.tra:@923,,,journal,player,,,,setup-bst.tp2:562; area scripts/gamebcs/bgt_ar0602.baf:188; dialog/bsdryada.d:26,,,"Вода для дерева дриады
+
+Я принёс дриаде воды для её дерева, а она дала мне одну из этих фокусирующих линз.","Вода для дерева дриады
+
+Я принесла дриаде воды для её дерева, а она дала мне одну из этих фокусирующих линз."
+Player1,4,,"Water for the Dryad's Tree
+
+I stole the focus lens from the dryad.",@924,TRA:bst_setup.tra:@924,,,journal,player,,,,setup-bst.tp2:562; area scripts/gamebcs/bgt_ar0602.baf:189; dialog/bsdryada.d:17,,,"Вода для дерева дриады
+
+Я украл у дриады фокусирующую линзу.","Вода для дерева дриады
+
+Я украла у дриады фокусирующую линзу."
+Player1,5,,"Water for the Dryad's Tree
+
+The dryad left. I guess her tree doesn't need the water any more, and whatever she wanted to give me lost its importance.",@925,TRA:bst_setup.tra:@925,,,journal,player,,,,setup-bst.tp2:562; area scripts/bs0138.baf:8; area scripts/gamebcs/bgt_ar0602.baf:190,,,"Вода для дерева дриады
+
+Дриада ушла. Думаю, её дереву вода больше не нужна, а то, что она хотела мне дать, утратило всякое значение.","Вода для дерева дриады
+
+Дриада ушла. Думаю, её дереву вода больше не нужна, а то, что она хотела мне дать, утратило всякое значение."

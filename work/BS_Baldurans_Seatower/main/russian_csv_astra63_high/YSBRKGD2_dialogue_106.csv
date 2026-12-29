@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+YSBRKGD2,ysbrkgd2_6647bfe2::YSBRKGD2:3_SAY_0,,Time for a drink at Jopalin's Tavern. The Low Lantern is too crowded for me.,@1092,TRA:bst_setup.tra:@1092,,,"D entry conditions: RandomNum ( 7 , 3 )",dialogue,MALE,,Пора бы выпить в таверне Джопалина. В Тусклом Фонаре для меня слишком уж людно.,Пора бы выпить в таверне Джопалина. В Тусклом Фонаре для меня слишком уж людно.

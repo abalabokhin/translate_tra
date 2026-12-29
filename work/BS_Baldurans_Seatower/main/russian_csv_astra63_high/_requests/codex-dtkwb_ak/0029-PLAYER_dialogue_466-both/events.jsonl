@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2befc-a4b6-7373-8fcc-cc06015d2b75"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Мне бы хотелось сообщить о шайке контрабандистов, которая собирается здесь неподалёку.\",\"female\":\"Мне бы хотелось сообщить о шайке контрабандистов, которая собирается здесь неподалёку.\"},\"2\":{\"male\":\"Это ценные сведения. Ступай в казармы и сообщи об этом сержанту Телмову — он обсудит с тобой подробности.\",\"female\":\"Это ценные сведения. Ступай в казармы и сообщи об этом сержанту Телмову — он обсудит с тобой подробности.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16237,"cached_input_tokens":11904,"cache_write_input_tokens":0,"output_tokens":278,"reasoning_output_tokens":136}}

@@ -1,0 +1,43 @@
+TRA:bst_setup.tra:@833
+  English: Working with the Smugglers
+
+Holger gave me a second task:
+I need to deliver a sealed package to the cook of the Helm and Cloak tavern in northwest Baldur's Gate. I need to hurry as this has to be done in three days, and I am not to open the package!
+  male Player1 (added quotation marks): Работа с контрабандистами
+
+Хольгер дал мне второе задание:
+Мне нужно доставить запечатанную посылку повару таверны «Шлем и Плащ» на северо-западе Врат Балдура. Надо поторопиться, ведь у меня на это всего три дня, и вскрывать посылку мне запрещено!
+  female Player1 (added quotation marks): Работа с контрабандистами
+
+Хольгер дал мне второе задание:
+Мне нужно доставить запечатанную посылку повару таверны «Шлем и Плащ» на северо-западе Врат Балдура. Надо поторопиться, ведь у меня на это всего три дня, и вскрывать посылку мне запрещено!
+TRA:bst_setup.tra:@834
+  English: Working with the Smugglers
+
+I delivered a sealed package to the cook of the Helm and Cloak tavern in northwest Baldur's Gate. The content of the box were figs!
+  male Player1 (added quotation marks): Работа с контрабандистами
+
+Я доставил запечатанную посылку повару таверны «Шлем и Плащ» на северо-западе Врат Балдура. А в коробке оказался инжир!
+  female Player1 (added quotation marks): Работа с контрабандистами
+
+Я доставила запечатанную посылку повару таверны «Шлем и Плащ» на северо-западе Врат Балдура. А в коробке оказался инжир!
+TRA:bst_setup.tra:@835
+  English: Working with the Smugglers
+
+I delivered a package to the cook of the Helm and Cloak Tavern in northwest Baldur's Gate. The content of the box were figs! An inner voice is telling me that Holger will not be pleased by the way it went...
+  male Player1 (added quotation marks): Работа с контрабандистами
+
+Я доставил посылку повару таверны «Шлем и Плащ» на северо-западе Врат Балдура. А в коробке оказался инжир! Внутренний голос подсказывает мне, что Хольгер будет недоволен тем, как всё прошло...
+  female Player1 (added quotation marks): Работа с контрабандистами
+
+Я доставила посылку повару таверны «Шлем и Плащ» на северо-западе Врат Балдура. А в коробке оказался инжир! Внутренний голос подсказывает мне, что Хольгер будет недоволен тем, как всё прошло...
+TRA:bst_setup.tra:@100147
+  English: Working with the Smugglers
+
+I delivered a package to the cook of the Helm and Cloak Tavern in north west Baldur's Gate. The content of the box were figs! An inner voice is telling my that Holger will not be pleased the way it went. I guess going back to him will lead to a hostile encounter.
+  male Player1 (added quotation marks): Работа с контрабандистами
+
+Я доставил посылку повару таверны «Шлем и Плащ» на северо-западе Врат Балдура. А в коробке оказался инжир! Внутренний голос подсказывает мне, что Хольгер будет недоволен тем, как всё прошло. Думаю, если я к нему вернусь, без драки не обойдётся.
+  female Player1 (added quotation marks): Работа с контрабандистами
+
+Я доставила посылку повару таверны «Шлем и Плащ» на северо-западе Врат Балдура. А в коробке оказался инжир! Внутренний голос подсказывает мне, что Хольгер будет недоволен тем, как всё прошло. Думаю, если я к нему вернусь, без драки не обойдётся.

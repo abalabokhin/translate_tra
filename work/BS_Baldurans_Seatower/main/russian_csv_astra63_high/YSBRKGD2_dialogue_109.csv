@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+YSBRKGD2,ysbrkgd2_6647bfe2::YSBRKGD2:6_SAY_0,,"I need to head to the nearest potion shop, dammit. My feet hurt like crazy.",@1095,TRA:bst_setup.tra:@1095,,,"D entry conditions: RandomNum ( 7 , 6 )",dialogue,MALE,,"Надо мне заглянуть в ближайшую лавку зелий, проклятье. Ноги болят — хоть волком вой.","Надо мне заглянуть в ближайшую лавку зелий, проклятье. Ноги болят — хоть волком вой."

@@ -1,0 +1,10 @@
+TRA:bst_setup.tra:@100065
+  English: What to do with Iakhovas's Tooth
+
+I have an offer to sell the relic Iakhovas's Tooth to a priestess of Talos. I can find her in the Elfsong Tavern.
+  male Player1 (added quotation marks): Что делать с Зубом Йаховаса
+
+Мне предлагают продать жрице Талоса реликвию — зуб Йаховаса. Я могу найти её в таверне «Эльфийская Песня».
+  female Player1 (added quotation marks): Что делать с Зубом Йаховаса
+
+Мне предлагают продать жрице Талоса реликвию — зуб Йаховаса. Я могу найти её в таверне «Эльфийская Песня».

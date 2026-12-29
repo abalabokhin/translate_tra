@@ -1,0 +1,57 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"The Tanner's Troubles
+
+It seems that the tanner is being bullied by the guards just because he is a gnome. I said I'd talk to the garrison commander about it.",@740,TRA:bst_setup.tra:@740,,,journal,player,,,,setup-bst.tp2:516; area scripts/gamebcs/bgt_ar0602.baf:13; dialog/bsstgc.d:197; dialog/bsstgc.d:208; dialog/bstanner.d:213; dialog/bstanner.d:219; dialog/bstanner.d:244; dialog/bstanner.d:250,,,"Беды кожевника
+
+Похоже, стражники издеваются над кожевником только за то, что он гном. Я сказал, что поговорю об этом с командиром гарнизона.","Беды кожевника
+
+Похоже, стражники издеваются над кожевником только за то, что он гном. Я сказала, что поговорю об этом с командиром гарнизона."
+Player1,2,,"The Tanner's Troubles
+
+Captain Dungarth has promised that the tanner will not be bullied in future. I'm sure the tanner would be delighted to hear that.",@741,TRA:bst_setup.tra:@741,,,journal,player,,,,setup-bst.tp2:516; area scripts/gamebcs/bgt_ar0602.baf:14; dialog/bsstgc.d:196; dialog/bsstgc.d:207; dialog/bstanner.d:321; dialog/bstanner.d:331; dialog/bstanner.d:341,,,"Беды кожевника
+
+Капитан Дунгарт пообещал, что впредь над кожевником издеваться не будут. Я уверен, что кожевник очень обрадуется, когда об этом узнает.","Беды кожевника
+
+Капитан Дунгарт пообещал, что впредь над кожевником издеваться не будут. Я уверена, что кожевник очень обрадуется, когда об этом узнает."
+Player1,3,,"The Tanner's Troubles
+
+Captain Dungarth has said that he will talk to the garrison guard about the bullying but couldn't promise to stop it. I guess the tanner would still be happy to hear about it.",@742,TRA:bst_setup.tra:@742,,,journal,player,,,,setup-bst.tp2:516; area scripts/gamebcs/bgt_ar0602.baf:15; dialog/bsstgc.d:224; dialog/bstanner.d:322; dialog/bstanner.d:332; dialog/bstanner.d:342,,,"Беды кожевника
+
+Капитан Дунгарт сказал, что поговорит с гарнизонной стражей об издевательствах, но не смог пообещать, что положит им конец. Думаю, кожевник и этому будет рад.","Беды кожевника
+
+Капитан Дунгарт сказал, что поговорит с гарнизонной стражей об издевательствах, но не смог пообещать, что положит им конец. Думаю, кожевник и этому будет рад."
+Player1,4,,"The Tanner's Troubles
+
+Captain Dungarth won't do anything about the bullying, and I am pretty sure it's because I'm a gnome. Problems at the bottom always result from the top, hm? Well, I could tell the tanner about it, I suppose.",@743,TRA:bst_setup.tra:@743,,,journal,player,,,,setup-bst.tp2:516; area scripts/gamebcs/bgt_ar0602.baf:16; dialog/bsstgc.d:232; dialog/bsstgc.d:240; dialog/bstanner.d:323; dialog/bstanner.d:333; dialog/bstanner.d:343,,,"Беды кожевника
+
+Капитан Дунгарт и пальцем не пошевельнёт, чтобы прекратить издевательства, и я почти уверен, что всё из-за того, что я гном. Рыба всегда гниёт с головы, а? Что ж, пожалуй, я мог бы рассказать об этом кожевнику.","Беды кожевника
+
+Капитан Дунгарт и пальцем не пошевельнёт, чтобы прекратить издевательства, и я почти уверена, что всё из-за того, что я гномка. Рыба всегда гниёт с головы, а? Что ж, пожалуй, я могла бы рассказать об этом кожевнику."
+Player1,5,,"The Tanner's Troubles
+
+I told the tanner that Captain Dungarth wouldn't do anything about his problem with the garrison guards.",@744,TRA:bst_setup.tra:@744,,,journal,player,,,,setup-bst.tp2:516; area scripts/gamebcs/bgt_ar0602.baf:17; dialog/bstanner.d:325,,,"Беды кожевника
+
+Я сказал кожевнику, что капитан Дунгарт ничего не предпримет по поводу его неприятностей с гарнизонной стражей.","Беды кожевника
+
+Я сказала кожевнику, что капитан Дунгарт ничего не предпримет по поводу его неприятностей с гарнизонной стражей."
+Player1,6,,"The Tanner's Troubles
+
+I told the tanner that Captain Dungarth had promised to stop the garrison guards from bullying him.",@745,TRA:bst_setup.tra:@745,,,journal,player,,,,setup-bst.tp2:516; area scripts/gamebcs/bgt_ar0602.baf:18; dialog/bstanner.d:335,,,"Беды кожевника
+
+Я сказал кожевнику, что капитан Дунгарт пообещал больше не позволять стражникам гарнизона издеваться над ним.","Беды кожевника
+
+Я сказала кожевнику, что капитан Дунгарт пообещал больше не позволять стражникам гарнизона издеваться над ним."
+Player1,7,,"The Tanner's Troubles
+
+I told the tanner that Captain Dungarth said he'd have a word with the garrison troops but couldn't promise to stop the bullying.",@746,TRA:bst_setup.tra:@746,,,journal,player,,,,setup-bst.tp2:516; area scripts/gamebcs/bgt_ar0602.baf:19; dialog/bstanner.d:345,,,"Беды кожевника
+
+Я передал кожевнику слова капитана Дунгарта — тот поговорит с солдатами гарнизона, но пообещать, что положит конец издевательствам, не смог.","Беды кожевника
+
+Я передала кожевнику слова капитана Дунгарта — тот поговорит с солдатами гарнизона, но пообещать, что положит конец издевательствам, не смог."
+Player1,8,,"The Tanner's Troubles
+
+It seems that the tanner is being bullied by the guards just because he is a gnome.",@747,TRA:bst_setup.tra:@747,,,journal,player,,,,setup-bst.tp2:516; area scripts/gamebcs/bgt_ar0602.baf:20; dialog/bsstgc.d:198; dialog/bsstgc.d:209; dialog/bstanner.d:225; dialog/bstanner.d:231; dialog/bstanner.d:255; dialog/bstanner.d:272; dialog/bstanner.d:278; dialog/bstanner.d:283,,,"Беды кожевника
+
+Похоже, стражники издеваются над кожевником только за то, что он гном.","Беды кожевника
+
+Похоже, стражники издеваются над кожевником только за то, что он гном."

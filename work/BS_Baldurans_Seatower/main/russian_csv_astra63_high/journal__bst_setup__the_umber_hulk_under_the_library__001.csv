@@ -1,0 +1,18 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"The Umber Hulk under the Library
+
+The cave system is home to an umber hulk whose digging activities threaten the stability of the library floor.
+The Old Hermit has an interest in this umber hulk being stopped. I don't think she has anything else she can give me as a reward, but she mentioned that this umber hulk's hide might be especially suited to make a good piece of armor.",@100074,TRA:bst_setup.tra:@100074,,,journal,player,,,,setup-bst.tp2:610; area scripts/bs0103.baf:93; area scripts/bs0200.baf:206; area scripts/gamebcs/bgt_ar0602.baf:357; dialog/z_old_temple_island_sidequests.d:261,,,"Бурый увалень под библиотекой
+
+В системе пещер обитает бурый увалень, и из-за ходов, которые он роет, пол в библиотеке может провалиться.
+Старая Отшельница хочет, чтобы этого бурого увальня остановили. Не думаю, что она может дать мне в награду что-то ещё, но она упомянула, что панцирь этого бурого увальня, возможно, как нельзя лучше подходит для изготовления добротного доспеха.","Бурый увалень под библиотекой
+
+В системе пещер обитает бурый увалень, и из-за ходов, которые он роет, пол в библиотеке может провалиться.
+Старая Отшельница хочет, чтобы этого бурого увальня остановили. Не думаю, что она может дать мне в награду что-то ещё, но она упомянула, что панцирь этого бурого увальня, возможно, как нельзя лучше подходит для изготовления добротного доспеха."
+Player1,2,,"The Umber Hulk under the Library
+
+I killed the umber hulk.",@100075,TRA:bst_setup.tra:@100075,,,journal,player,,,,setup-bst.tp2:610; area scripts/bs0103.baf:94; area scripts/gamebcs/bgt_ar0602.baf:358,,,"Бурый увалень под библиотекой
+
+Я убил бурого увальня.","Бурый увалень под библиотекой
+
+Я убила бурого увальня."

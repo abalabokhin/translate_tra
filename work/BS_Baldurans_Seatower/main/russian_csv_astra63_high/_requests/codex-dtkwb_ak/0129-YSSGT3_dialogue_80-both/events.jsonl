@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf14-c3cc-7c33-a2ab-aed844c37587"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Добрый день. Если у тебя нет срочных дел, пожалуйста, не отвлекай командира от работы.\",\"female\":\"Добрый день. Если у тебя нет срочных дел, пожалуйста, не отвлекай командира от работы.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15355,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":153,"reasoning_output_tokens":82}}

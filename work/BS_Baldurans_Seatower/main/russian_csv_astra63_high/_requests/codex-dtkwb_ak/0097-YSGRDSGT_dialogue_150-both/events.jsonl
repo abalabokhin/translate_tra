@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf0a-8a4e-7082-8f25-0266b6f7b5a1"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Смотри, не беспокой моих стражников!\",\"female\":\"Смотри, не беспокой моих стражников!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15339,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":97,"reasoning_output_tokens":47}}

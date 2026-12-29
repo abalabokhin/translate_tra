@@ -1,0 +1,40 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Dream 5 – The Poisoned Man Outside,@120026,TRA:bst_setup.tra:@120026,,,unclassified,unknown,,,,,,,Сон 5 – Отравленный мужчина на улице,Сон 5 – Отравленный мужчина на улице
+NARRATOR,2,,Dream 5 – The Poisoned Man,@120027,TRA:bst_setup.tra:@120027,,,unclassified,unknown,,,,,,,Сон 5 – Отравленный мужчина,Сон 5 – Отравленный мужчина
+NARRATOR,3,,Dream 2 – The Messenger,@120028,TRA:bst_setup.tra:@120028,,,unclassified,unknown,,,,,,,Сон 2 – Вестник,Сон 2 – Вестник
+NARRATOR,4,,Dream 3 – White Knight,@120029,TRA:bst_setup.tra:@120029,,,unclassified,unknown,,,,,,,Сон 3 – Белый рыцарь,Сон 3 – Белый рыцарь
+NARRATOR,5,,Dream 1 – The Warrior,@120030,TRA:bst_setup.tra:@120030,,,unclassified,unknown,,,,,,,Сон 1 – Воин,Сон 1 – Воин
+NARRATOR,6,,Dream 4 – The Sorceror,@120031,TRA:bst_setup.tra:@120031,,,unclassified,unknown,,,,,,,Сон 4 – Чародей,Сон 4 – Чародей
+NARRATOR,7,,Dream Bedroom,@120032,TRA:bst_setup.tra:@120032,,,unclassified,unknown,,,,,,,Спальня из сна,Спальня из сна
+NARRATOR,8,,Temple Island,@120033,TRA:bst_setup.tra:@120033,,,unclassified,unknown,,,,,,,Остров Храма,Остров Храма
+NARRATOR,9,,sea cave,@120034,TRA:bst_setup.tra:@120034,,,unclassified,unknown,,,,,,,морская пещера,морская пещера
+NARRATOR,10,,Seatower Island,@120035,TRA:bst_setup.tra:@120035,,,unclassified,unknown,,,,,,,Остров Морской Башни,Остров Морской Башни
+NARRATOR,11,,Winch house,@120036,TRA:bst_setup.tra:@120036,,,unclassified,unknown,,,,,,,Дом с лебёдкой,Дом с лебёдкой
+NARRATOR,12,,Seatower first floor,@120037,TRA:bst_setup.tra:@120037,,,unclassified,unknown,,,,,,,"Морская Башня, первый этаж","Морская Башня, первый этаж"
+NARRATOR,13,,Seatower second floor,@120038,TRA:bst_setup.tra:@120038,,,unclassified,unknown,,,,,,,"Морская Башня, второй этаж","Морская Башня, второй этаж"
+NARRATOR,14,,East Tower upper floor,@120039,TRA:bst_setup.tra:@120039,,,unclassified,unknown,,,,,,,"Восточная Башня, верхний этаж","Восточная Башня, верхний этаж"
+NARRATOR,15,,East Tower lower floor,@120040,TRA:bst_setup.tra:@120040,,,unclassified,unknown,,,,,,,"Восточная Башня, нижний этаж","Восточная Башня, нижний этаж"
+NARRATOR,16,,Armorer,@120041,TRA:bst_setup.tra:@120041,,,unclassified,unknown,,,,,,,Оружейник,Оружейник
+NARRATOR,17,,Barracks ground floor,@120042,TRA:bst_setup.tra:@120042,,,unclassified,unknown,,,,,,,"Казармы, первый этаж","Казармы, первый этаж"
+NARRATOR,18,,Fletcher,@120043,TRA:bst_setup.tra:@120043,,,unclassified,unknown,,,,,,,Мастерица по стрелам,Мастерица по стрелам
+NARRATOR,19,,Temple of Selûne,@120044,TRA:bst_setup.tra:@120044,,,unclassified,unknown,,,,,,,Храм Селуны,Храм Селуны
+NARRATOR,20,,Seatower Prison,@120045,TRA:bst_setup.tra:@120045,,,unclassified,unknown,,,,,,,Тюрьма Морской Башни,Тюрьма Морской Башни
+NARRATOR,21,,Barracks second floor,@120046,TRA:bst_setup.tra:@120046,,,unclassified,unknown,,,,,,,"Казармы, второй этаж","Казармы, второй этаж"
+NARRATOR,22,,Traitor's Tower,@120047,TRA:bst_setup.tra:@120047,,,unclassified,unknown,,,,,,,Башня Предателя,Башня Предателя
+NARRATOR,23,,Cave under Traitor's Tower,@120048,TRA:bst_setup.tra:@120048,,,unclassified,unknown,,,,,,,Пещера под Башней Предателя,Пещера под Башней Предателя
+NARRATOR,24,,Seatower storerooms,@120049,TRA:bst_setup.tra:@120049,,,unclassified,unknown,,,,,,,Кладовые Морской Башни,Кладовые Морской Башни
+NARRATOR,25,,Seatower third floor,@120050,TRA:bst_setup.tra:@120050,,,unclassified,unknown,,,,,,,"Морская Башня, третий этаж","Морская Башня, третий этаж"
+NARRATOR,26,,Halfling house,@120051,TRA:bst_setup.tra:@120051,,,unclassified,unknown,,,,,,,Дом полурослика,Дом полурослика
+NARRATOR,27,,Treasury,@120052,TRA:bst_setup.tra:@120052,,,unclassified,unknown,,,,,,,Сокровищница,Сокровищница
+NARRATOR,28,,Farmhouse,@120053,TRA:bst_setup.tra:@120053,,,unclassified,unknown,,,,,,,Крестьянский дом,Крестьянский дом
+NARRATOR,29,,Mauseleum,@120054,TRA:bst_setup.tra:@120054,,,unclassified,unknown,,,,,,,Мавзолей,Мавзолей
+NARRATOR,30,,Dradeel's Tower upper floor,@120055,TRA:bst_setup.tra:@120055,,,unclassified,unknown,,,,,,,"Башня Драдила, верхний этаж","Башня Драдила, верхний этаж"
+NARRATOR,31,,Catacombs,@120056,TRA:bst_setup.tra:@120056,,,unclassified,unknown,,,,,,,Катакомбы,Катакомбы
+NARRATOR,32,,Dradeel's Tower lower floor,@120057,TRA:bst_setup.tra:@120057,,,unclassified,unknown,,,,,,,"Башня Драдила, нижний этаж","Башня Драдила, нижний этаж"
+NARRATOR,33,,Monastery of Ilmater,@120058,TRA:bst_setup.tra:@120058,,,unclassified,unknown,,,,,,,Монастырь Ильматера,Монастырь Ильматера
+NARRATOR,34,,DragonTower upper floor,@120059,TRA:bst_setup.tra:@120059,,,unclassified,unknown,,,,,,,"Башня Дракона, верхний этаж","Башня Дракона, верхний этаж"
+NARRATOR,35,,Dragon Tower lower floor,@120060,TRA:bst_setup.tra:@120060,,,unclassified,unknown,,,,,,,"Башня Дракона, нижний этаж","Башня Дракона, нижний этаж"
+NARRATOR,36,,South Harbor Tower,@120061,TRA:bst_setup.tra:@120061,,,unclassified,unknown,,,,,,,Башня Южной Гавани,Башня Южной Гавани
+NARRATOR,37,,Future Memory 2 — Mirror,@120062,TRA:bst_setup.tra:@120062,,,unclassified,unknown,,,,,,,Будущее Воспоминание 2 — Зеркало,Будущее Воспоминание 2 — Зеркало
+NARRATOR,38,,Future Memory 4 — Mirror,@120063,TRA:bst_setup.tra:@120063,,,unclassified,unknown,,,,,,,Будущее Воспоминание 4 — Зеркало,Будущее Воспоминание 4 — Зеркало
+NARRATOR,39,,Future Memory 5 H2 — Mirror,@120064,TRA:bst_setup.tra:@120064,,,unclassified,unknown,,,,,,,Будущее Воспоминание 5 H2 — Зеркало,Будущее Воспоминание 5 H2 — Зеркало

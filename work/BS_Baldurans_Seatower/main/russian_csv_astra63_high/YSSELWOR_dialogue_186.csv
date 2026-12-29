@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+YSSELWOR,ysselwor_6577f9c9::YSSELWOR:4_SAY_0,,Can't you see I'm deep in contemplation? Go away and stop disturbing me!,@1063,TRA:bst_setup.tra:@1063,,,"D entry conditions: RandomNum ( 5 , 5 )",dialogue,FEMALE,,"Разве ты не видишь, что я погружена в глубокие раздумья? Уходи и не мешай мне!","Разве ты не видишь, что я погружена в глубокие раздумья? Уходи и не мешай мне!"

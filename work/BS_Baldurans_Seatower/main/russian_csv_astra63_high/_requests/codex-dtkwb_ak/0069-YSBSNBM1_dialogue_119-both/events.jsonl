@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf04-dc88-7b72-9b11-6259e3d00cf2"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Здесь превосходно кормят — впрочем, тебе-то откуда знать? Таких, как ты, сюда на пир никогда не пригласят. Слишком уж высокое для тебя общество, а?\",\"female\":\"Здесь превосходно кормят — впрочем, тебе-то откуда знать? Таких, как ты, сюда на пир никогда не пригласят. Слишком уж высокое для тебя общество, а?\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15404,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":345,"reasoning_output_tokens":233}}

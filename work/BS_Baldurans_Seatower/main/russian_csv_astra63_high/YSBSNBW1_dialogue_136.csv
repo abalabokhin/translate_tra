@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+YSBSNBW1,ysbsnbw1_05ba7d9a::YSBSNBW1:8_SAY_0,,"What's that I smell? Peasant, is it?",@2077,TRA:bst_setup.tra:@2077,,,"D entry conditions: RandomNum ( 10 , 8 )",dialogue,FEMALE,,Чем это тут пахнет? Уж не деревенщиной ли?,Чем это тут пахнет? Уж не деревенщиной ли?

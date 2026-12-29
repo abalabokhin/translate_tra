@@ -1,0 +1,306 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Working with the Smugglers
+
+I fended off the Night Masks—only to be caught by Amnian soldiers directly after! I could bribe them off with gold.
+I should return to Holger now. He should be waiting at the usual spot southwest of the lotus tent at Nashkel Carnival.",@824,TRA:bst_setup.tra:@824,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:68; area scripts/gamebcs/bgt_ar0602.baf:83; cre scripts/bssmgl02.baf:45; dialog/z_quest_smugglers.d:2071; dialog/z_quest_smugglers.d:2073; dialog/z_quest_smugglers.d:1338; dialog/z_quest_smugglers.d:2516,,,"Работа с контрабандистами
+
+Едва я отбился от Ночных Масок, как тут же угодил в руки амнских солдат! Я сумел откупиться от них золотом.
+Теперь мне стоит вернуться к Хольгеру. Он должен ждать меня на обычном месте к юго-западу от шатра с лотосом на Нашкельском карнавале.","Работа с контрабандистами
+
+Едва я отбилась от Ночных Масок, как тут же угодила в руки амнских солдат! Я сумела откупиться от них золотом.
+Теперь мне стоит вернуться к Хольгеру. Он должен ждать меня на обычном месте к юго-западу от шатра с лотосом на Нашкельском карнавале."
+Player1,2,,"Working with the Smugglers
+
+I fended off the Night Masks—only to be caught by Amnian Soldiers directly after! I decided to attack the soldiers...
+I should return to Holger now. He should be waiting at the usual spot southwest of the lotus tent at Nashkel Carnival.",@825,TRA:bst_setup.tra:@825,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:69; area scripts/gamebcs/bgt_ar0602.baf:84; cre scripts/bssmgl02.baf:46; dialog/z_quest_smugglers.d:2131; dialog/z_quest_smugglers.d:1339; dialog/z_quest_smugglers.d:2517,,,"Работа с контрабандистами
+
+Едва я отбился от Ночных Масок, как тут же угодил в руки амнских солдат! Я решил напасть на солдат...
+Теперь мне стоит вернуться к Хольгеру. Он должен ждать меня на обычном месте к юго-западу от шатра с лотосом на Нашкельском карнавале.","Работа с контрабандистами
+
+Едва я отбилась от Ночных Масок, как тут же угодила в руки амнских солдат! Я решила напасть на солдат...
+Теперь мне стоит вернуться к Хольгеру. Он должен ждать меня на обычном месте к юго-западу от шатра с лотосом на Нашкельском карнавале."
+Player1,3,,"Working with the Smugglers
+
+Holger gave me a third task:
+He wants me to defend a shipment of black lotus against Night Masks who are targeting his smugglers. For this, I'm supposed to meet Edgar at nightfall on the north side of the black lotus tent at the Nashkel Carnival.",@826,TRA:bst_setup.tra:@826,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:70; area scripts/gamebcs/bgt_ar0602.baf:85; cre scripts/bssmgl02.baf:47; dialog/z_quest_smugglers.d:1636; dialog/z_quest_smugglers.d:1896; dialog/z_quest_smugglers.d:2518,,,"Работа с контрабандистами
+
+Хольгер дал мне третье задание:
+Он хочет, чтобы я защитил партию чёрного лотоса от Ночных Масок, которые охотятся на его контрабандистов. Для этого с наступлением темноты я должен встретиться с Эдгаром у северной стороны шатра с чёрным лотосом на Нашкельском карнавале.","Работа с контрабандистами
+
+Хольгер дал мне третье задание:
+Он хочет, чтобы я защитила партию чёрного лотоса от Ночных Масок, которые охотятся на его контрабандистов. Для этого с наступлением темноты я должна встретиться с Эдгаром у северной стороны шатра с чёрным лотосом на Нашкельском карнавале."
+Player1,4,,"Working with the Smugglers
+
+I have a good standing with the smugglers now. I should talk to Holger when I'm ready to do more tasks for him.",@827,TRA:bst_setup.tra:@827,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:71; area scripts/gamebcs/bgt_ar0602.baf:86; cre scripts/bssmgl02.baf:48; dialog/z_quest_smugglers.d:1819; dialog/z_quest_smugglers.d:2519,,,"Работа с контрабандистами
+
+Теперь я у контрабандистов на хорошем счету. Когда я буду готов взяться за новые поручения Хольгера, мне стоит поговорить с ним.","Работа с контрабандистами
+
+Теперь я у контрабандистов на хорошем счету. Когда я буду готова взяться за новые поручения Хольгера, мне стоит поговорить с ним."
+Player1,5,,"Working with the Smugglers
+
+I met with the slavers and it was just like Holger expected: they tried to send a greeting to him by enslaving me. Well, this didn't exactly work out like they expected. I should go back to Holger and bring him the news that this is dealt with.",@828,TRA:bst_setup.tra:@828,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar0900.baf:104; area scripts/gamebcs/ar4900.baf:72; area scripts/gamebcs/bgt_ar0602.baf:87; cre scripts/bssmgl02.baf:49; dialog/z_quest_smugglers.d:1031; dialog/z_quest_smugglers.d:1033; dialog/z_quest_smugglers.d:1035; dialog/z_quest_smugglers.d:2520,,,"Работа с контрабандистами
+
+Я встретился с работорговцами, и всё вышло именно так, как и ожидал Хольгер: они попытались обратить меня в рабство, чтобы передать ему привет. Что ж, вышло у них не совсем так, как они рассчитывали. Мне стоит вернуться к Хольгеру и сообщить ему, что с этим делом покончено.","Работа с контрабандистами
+
+Я встретилась с работорговцами, и всё вышло именно так, как и ожидал Хольгер: они попытались обратить меня в рабство, чтобы передать ему привет. Что ж, вышло у них не совсем так, как они рассчитывали. Мне стоит вернуться к Хольгеру и сообщить ему, что с этим делом покончено."
+Player1,6,,"Working with the Smugglers
+
+Holger expects a hostile confrontation with his slavers contacts. I agreed to take the beat for him. I am supposed to go to the western shore of the Chionthar, south of Wyrm's Crossing when night has fallen, and should not forget my weapons.",@829,TRA:bst_setup.tra:@829,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar0900.baf:103; area scripts/gamebcs/ar4900.baf:73; area scripts/gamebcs/bgt_ar0602.baf:88; cre scripts/bssmgl02.baf:50; dialog/z_quest_slavers.d:493; dialog/z_quest_smugglers.d:1134; dialog/z_quest_smugglers.d:2521,,,"Работа с контрабандистами
+
+Хольгер ожидает стычки с работорговцами, с которыми ведёт дела. Я согласился принять удар вместо него. Когда стемнеет, я должен отправиться на западный берег Чионтара, к югу от Перекрёстка Змия, и не забыть прихватить оружие.","Работа с контрабандистами
+
+Хольгер ожидает стычки с работорговцами, с которыми ведёт дела. Я согласилась принять удар вместо него. Когда стемнеет, я должна отправиться на западный берег Чионтара, к югу от Перекрёстка Змия, и не забыть прихватить оружие."
+Player1,7,,"Working with the Smugglers
+
+I am working with the Nashkel smugglers now. They can be found south of the lotus tent of the Nashkel Carnival.",@830,TRA:bst_setup.tra:@830,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:74; area scripts/gamebcs/bgt_ar0602.baf:89; cre scripts/bssmgl02.baf:51; dialog/z_quest_smugglers.d:751; dialog/z_quest_smugglers.d:762; dialog/z_quest_smugglers.d:770; dialog/z_quest_smugglers.d:2522,,,"Работа с контрабандистами
+
+Теперь я работаю с нашкельскими контрабандистами. Их можно найти к югу от шатра с лотосом на Нашкельском карнавале.","Работа с контрабандистами
+
+Теперь я работаю с нашкельскими контрабандистами. Их можно найти к югу от шатра с лотосом на Нашкельском карнавале."
+Player1,8,,"Working with the Smugglers
+
+I killed Holger, the smuggler contact.",@831,TRA:bst_setup.tra:@831,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:101; area scripts/gamebcs/bgt_ar0602.baf:90,,,"Работа с контрабандистами
+
+Я убил Хольгера, связного контрабандистов.","Работа с контрабандистами
+
+Я убила Хольгера, связного контрабандистов."
+Player1,9,,"Working with the Smugglers
+
+Holger gave me a first task:
+I need to get to know why the smugglers working inside the Seatower are no longer operating. For this, I guess I just need to keep my eyes open and search around the tower as much as I am able.",@832,TRA:bst_setup.tra:@832,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:75; area scripts/gamebcs/bgt_ar0602.baf:91; cre scripts/bssmgl02.baf:52; dialog/z_quest_doppelgangers.d:831; dialog/z_quest_doppelgangers.d:840; dialog/z_quest_smugglers.d:752; dialog/z_quest_smugglers.d:771; dialog/z_quest_smugglers.d:782; dialog/z_quest_smugglers.d:801; dialog/z_quest_smugglers.d:955; dialog/z_quest_smugglers.d:2523,,,"Работа с контрабандистами
+
+Хольгер дал мне первое задание:
+Мне нужно выяснить, почему контрабандисты, орудовавшие в Морской Башне, прекратили свою деятельность. Думаю, для этого мне достаточно будет держать ухо востро и осмотреть в башне всё, до чего смогу добраться.","Работа с контрабандистами
+
+Хольгер дал мне первое задание:
+Мне нужно выяснить, почему контрабандисты, орудовавшие в Морской Башне, прекратили свою деятельность. Думаю, для этого мне достаточно будет держать ухо востро и осмотреть в башне всё, до чего смогу добраться."
+Player1,10,,"Working with the Smugglers
+
+Holger gave me a second task:
+I need to deliver a sealed package to the cook of the Helm and Cloak tavern in northwest Baldur's Gate. I need to hurry as this has to be done in three days, and I am not to open the package!",@833,TRA:bst_setup.tra:@833,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar0116.baf:8; area scripts/gamebcs/ar4900.baf:76; area scripts/gamebcs/bgt_ar0602.baf:92; cre scripts/bssmgl02.baf:53; dialog/z_quest_smugglers.d:753; dialog/z_quest_smugglers.d:763; dialog/z_quest_smugglers.d:772; dialog/z_quest_smugglers.d:783; dialog/z_quest_smugglers.d:793; dialog/z_quest_smugglers.d:802; dialog/z_quest_smugglers.d:956; dialog/z_quest_smugglers.d:2524,,,"Работа с контрабандистами
+
+Хольгер дал мне второе задание:
+Мне нужно доставить запечатанную посылку повару таверны «Шлем и Плащ» на северо-западе Врат Балдура. Надо поторопиться, ведь у меня на это всего три дня, и вскрывать посылку мне запрещено!","Работа с контрабандистами
+
+Хольгер дал мне второе задание:
+Мне нужно доставить запечатанную посылку повару таверны «Шлем и Плащ» на северо-западе Врат Балдура. Надо поторопиться, ведь у меня на это всего три дня, и вскрывать посылку мне запрещено!"
+Player1,11,,"Working with the Smugglers
+
+I delivered a sealed package to the cook of the Helm and Cloak tavern in northwest Baldur's Gate. The content of the box were figs!",@834,TRA:bst_setup.tra:@834,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar0116.baf:42; area scripts/gamebcs/ar4900.baf:77; area scripts/gamebcs/bgt_ar0602.baf:93; cre scripts/bssmgl02.baf:54; dialog/z_quest_smugglers.d:871; dialog/z_quest_smugglers.d:2525,,,"Работа с контрабандистами
+
+Я доставил запечатанную посылку повару таверны «Шлем и Плащ» на северо-западе Врат Балдура. А в коробке оказался инжир!","Работа с контрабандистами
+
+Я доставила запечатанную посылку повару таверны «Шлем и Плащ» на северо-западе Врат Балдура. А в коробке оказался инжир!"
+Player1,12,,"Working with the Smugglers
+
+I delivered a package to the cook of the Helm and Cloak Tavern in northwest Baldur's Gate. The content of the box were figs! An inner voice is telling me that Holger will not be pleased by the way it went...",@835,TRA:bst_setup.tra:@835,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar0116.baf:57; area scripts/gamebcs/ar4900.baf:78; area scripts/gamebcs/bgt_ar0602.baf:94; cre scripts/bssmgl02.baf:55; dialog/z_quest_smugglers.d:872; dialog/z_quest_smugglers.d:2526,,,"Работа с контрабандистами
+
+Я доставил посылку повару таверны «Шлем и Плащ» на северо-западе Врат Балдура. А в коробке оказался инжир! Внутренний голос подсказывает мне, что Хольгер будет недоволен тем, как всё прошло...","Работа с контрабандистами
+
+Я доставила посылку повару таверны «Шлем и Плащ» на северо-западе Врат Балдура. А в коробке оказался инжир! Внутренний голос подсказывает мне, что Хольгер будет недоволен тем, как всё прошло..."
+Player1,13,,"Working with the Smugglers
+
+The smugglers stopped working with me.",@836,TRA:bst_setup.tra:@836,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/bgt_ar0602.baf:95; dialog/z_quest_smugglers.d:902; dialog/z_quest_smugglers.d:908; dialog/z_quest_smugglers.d:914,,,"Работа с контрабандистами
+
+Контрабандисты перестали со мной работать.","Работа с контрабандистами
+
+Контрабандисты перестали со мной работать."
+Player1,14,,"Working with the Smugglers
+
+I stopped working for the smugglers.",@837,TRA:bst_setup.tra:@837,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/bgt_ar0602.baf:96; dialog/z_quest_smugglers.d:949; dialog/z_quest_smugglers.d:957; dialog/z_quest_smugglers.d:965; dialog/z_quest_smugglers.d:976; dialog/z_quest_smugglers.d:986,,,"Работа с контрабандистами
+
+Я перестал работать на контрабандистов.","Работа с контрабандистами
+
+Я перестала работать на контрабандистов."
+Player1,15,,"Working with the Smugglers
+
+I know why the Seatower smuggler cell didn't communicate any more! They were all taken over by doppelgangers.",@838,TRA:bst_setup.tra:@838,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:79; area scripts/gamebcs/bgt_ar0602.baf:97; cre scripts/bssmgl02.baf:56; dialog/z_quest_doppelgangers.d:832; dialog/z_quest_doppelgangers.d:842; dialog/z_quest_smugglers.d:1561; dialog/z_quest_smugglers.d:2527,,,"Работа с контрабандистами
+
+Я знаю, почему контрабандисты из Морской Башни перестали выходить на связь! Их всех подменили доппельгангеры.","Работа с контрабандистами
+
+Я знаю, почему контрабандисты из Морской Башни перестали выходить на связь! Их всех подменили доппельгангеры."
+Player1,16,,"Working with the Smugglers
+
+My work with the smugglers is finished. Holger left his place near the Nashkel Carnival.",@839,TRA:bst_setup.tra:@839,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/bgt_ar0602.baf:98; dialog/z_quest_slavers.d:388; dialog/z_quest_smugglers.d:1796; dialog/z_quest_smugglers.d:1798,,,"Работа с контрабандистами
+
+Моя работа с контрабандистами окончена. Хольгер покинул своё место близ Нашкельского карнавала.","Работа с контрабандистами
+
+Моя работа с контрабандистами окончена. Хольгер покинул своё место близ Нашкельского карнавала."
+Player1,17,,"Working with the Smugglers
+
+I fended off the Night Masks—only to be caught by Amnian Soldiers directly after! They insisted that I'd open the crate, and it is empty!
+I should return to Holger now. He should be waiting at the usual spot southwest of the Lotus Tent at Nashkel Carnival.",@100102,TRA:bst_setup.tra:@100102,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:80; area scripts/gamebcs/bgt_ar0602.baf:99; cre scripts/bssmgl02.baf:57; dialog/z_quest_smugglers.d:2093; dialog/z_quest_smugglers.d:2095; dialog/z_quest_smugglers.d:2097; dialog/z_quest_smugglers.d:2099; dialog/z_quest_smugglers.d:2101; dialog/z_quest_smugglers.d:2103; dialog/z_quest_smugglers.d:1340; dialog/z_quest_smugglers.d:2528,,,"Работа с контрабандистами
+
+Едва я отбился от Ночных Масок, как тут же угодил в руки амнских солдат! Они настояли на том, чтобы я открыл ящик, а он пуст!
+Теперь мне стоит вернуться к Хольгеру. Он должен ждать меня на обычном месте к юго-западу от шатра с лотосом на Нашкельском карнавале.","Работа с контрабандистами
+
+Едва я отбилась от Ночных Масок, как тут же угодила в руки амнских солдат! Они настояли на том, чтобы я открыла ящик, а он пуст!
+Теперь мне стоит вернуться к Хольгеру. Он должен ждать меня на обычном месте к юго-западу от шатра с лотосом на Нашкельском карнавале."
+Player1,18,,"Working with the Smugglers
+
+I have the crate now. With it, I should just journey north from the Lotus tent in direction of Baldur's Gate at night. The Night Masks should seek me out.",@100103,TRA:bst_setup.tra:@100103,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:81; area scripts/gamebcs/bgt_ar0602.baf:100; cre scripts/bssmgl02.baf:58; dialog/z_quest_smugglers.d:1897; dialog/z_quest_smugglers.d:2032; dialog/z_quest_smugglers.d:2034; dialog/z_quest_smugglers.d:2036; dialog/z_quest_smugglers.d:2071; dialog/z_quest_smugglers.d:2073; dialog/z_quest_smugglers.d:2093; dialog/z_quest_smugglers.d:2095; dialog/z_quest_smugglers.d:2097; dialog/z_quest_smugglers.d:2099; dialog/z_quest_smugglers.d:2101; dialog/z_quest_smugglers.d:2103; dialog/z_quest_smugglers.d:2131; dialog/z_quest_smugglers.d:2529,,,"Работа с контрабандистами
+
+Теперь ящик у меня. Мне надо всего лишь ночью отправиться с ним от шатра с лотосом на север, в сторону Врат Балдура. Ночные Маски должны сами меня найти.","Работа с контрабандистами
+
+Теперь ящик у меня. Мне надо всего лишь ночью отправиться с ним от шатра с лотосом на север, в сторону Врат Балдура. Ночные Маски должны сами меня найти."
+Player1,19,,"Working with the Smugglers
+
+Holger expects me to procure (not to say steal ""back"") a flask of fragrance from the captain of the guard, Dungarth, of the Seatower! It was a present from his men, so we assume it's still inside the barracks.",@100104,TRA:bst_setup.tra:@100104,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:82; area scripts/gamebcs/bgt_ar0602.baf:101; area scripts/ys0107t1.baf:44; cre scripts/bssmgl02.baf:59; dialog/bsstgc.d:368; dialog/bsstgc.d:373; dialog/z_quest_smugglers.d:1704; dialog/z_quest_smugglers.d:2530; dialog/z_quest_smugglers.d:3115; dialog/z_quest_smugglers.d:3119,,,"Работа с контрабандистами
+
+Хольгер рассчитывает, что я раздобуду (чтобы не сказать — украду ""обратно"") у капитана стражи Морской Башни Дунгарта флакон духов! Это был подарок от его подчинённых, так что мы полагаем, что флакон всё ещё в казарме.","Работа с контрабандистами
+
+Хольгер рассчитывает, что я раздобуду (чтобы не сказать — украду ""обратно"") у капитана стражи Морской Башни Дунгарта флакон духов! Это был подарок от его подчинённых, так что мы полагаем, что флакон всё ещё в казарме."
+Player1,20,,"Working with the Smugglers
+
+I have the flask of fragrance. I should bring it back to Holger southwest of the Lotus tent of the Nashkel Carnival.",@100105,TRA:bst_setup.tra:@100105,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:83; area scripts/gamebcs/bgt_ar0602.baf:102; area scripts/ys0107t1.baf:46; cre scripts/bssmgl02.baf:60; dialog/bsstgc.d:375; dialog/bsstgc.d:410; dialog/bsstgc.d:415; dialog/bsstgc.d:499; dialog/bsstgc.d:503; dialog/z_quest_smugglers.d:1237; dialog/z_quest_smugglers.d:2531,,,"Работа с контрабандистами
+
+Флакон духов у меня. Мне стоит отнести его обратно Хольгеру — на Нашкельский карнавал, к юго-западу от шатра с лотосом.","Работа с контрабандистами
+
+Флакон духов у меня. Мне стоит отнести его обратно Хольгеру — на Нашкельский карнавал, к юго-западу от шатра с лотосом."
+Player1,21,,"Working with the Smugglers
+
+I tried to sweet-talk the Tower Guard into giving the flask, but I didn't succeed. With their attention drawn to the matter, I guess I failed in retrieving the vial—there is no way I'll be able to steal it now.
+I should report back to Holger southwest of the Lotus tent of the Nashkel Carnival.",@100106,TRA:bst_setup.tra:@100106,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:84; area scripts/gamebcs/bgt_ar0602.baf:103; cre scripts/bssmgl02.baf:61; dialog/bsstgc.d:413; dialog/bsstgc.d:502; dialog/z_quest_smugglers.d:3117; dialog/z_quest_smugglers.d:1209; dialog/z_quest_smugglers.d:1396; dialog/z_quest_smugglers.d:2532,,,"Работа с контрабандистами
+
+Я попытался лестью выманить у стражи башни флакон, но у меня ничего не вышло. Раз уж я привлёк к флакону внимание стражи, то, похоже, провалил задание — теперь мне его ни за что не украсть.
+Мне стоит доложить обо всём Хольгеру — он на Нашкельском карнавале, к юго-западу от шатра с лотосом.","Работа с контрабандистами
+
+Я попыталась лестью выманить у стражи башни флакон, но у меня ничего не вышло. Раз уж я привлекла к флакону внимание стражи, то, похоже, провалила задание — теперь мне его ни за что не украсть.
+Мне стоит доложить обо всём Хольгеру — он на Нашкельском карнавале, к юго-западу от шатра с лотосом."
+Player1,22,,"Working with the Smugglers
+
+I sweet-talked the captain of the Seatower Guard into handing me over the vial.
+I need to leave quickly, or my grin from one ear to the other will betray my ""absolute sincerity in this investigation of important matters of international security""!
+I should bring the vial of fragrance back to Holger southwest of the Lotus tent of the Nashkel Carnival.",@100107,TRA:bst_setup.tra:@100107,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:85; area scripts/gamebcs/bgt_ar0602.baf:104; cre scripts/bssmgl02.baf:62; dialog/bsstgc.d:371; dialog/z_quest_smugglers.d:1238; dialog/z_quest_smugglers.d:2533,,,"Работа с контрабандистами
+
+Я так ловко заговорил зубы капитану стражи Морской Башни, что он сам отдал мне флакон.
+Надо поскорее уходить, а то ухмылка до ушей выдаст мою ""абсолютную искренность в этом расследовании важных вопросов международной безопасности""!
+Мне стоит отнести флакон духов обратно Хольгеру — на Нашкельский карнавал, к юго-западу от шатра с лотосом.","Работа с контрабандистами
+
+Я так ловко заговорила зубы капитану стражи Морской Башни, что он сам отдал мне флакон.
+Надо поскорее уходить, а то ухмылка до ушей выдаст мою ""абсолютную искренность в этом расследовании важных вопросов международной безопасности""!
+Мне стоит отнести флакон духов обратно Хольгеру — на Нашкельский карнавал, к юго-западу от шатра с лотосом."
+Player1,23,,"Working with the Smugglers
+
+I was caught trying to take the bottle from the table in the barracks. At least I managed to persuade the guard to let me go. He took the vial, though. I'm not sure where it is now.
+I was told to talk to the captain of the Seatower Guard about the vial.",@100109,TRA:bst_setup.tra:@100109,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:86; area scripts/gamebcs/bgt_ar0602.baf:105; cre scripts/bssmgl02.baf:63; dialog/bsstgc.d:369; dialog/bsstgc.d:374; dialog/bsstgc.d:411; dialog/bsstgc.d:416; dialog/bsstgc.d:500; dialog/bsstgc.d:504; dialog/z_quest_smugglers.d:3146; dialog/z_quest_smugglers.d:2534; dialog/z_quest_smugglers.d:3116; dialog/z_quest_smugglers.d:3120,,,"Работа с контрабандистами
+
+Я попался, когда пытался взять бутылочку со стола в казарме. По крайней мере, мне удалось уговорить стражника отпустить меня. Правда, флакон он забрал. Не знаю точно, где он теперь.
+Мне сказали поговорить насчёт флакона с капитаном стражи Морской Башни.","Работа с контрабандистами
+
+Я попалась, когда пыталась взять бутылочку со стола в казарме. По крайней мере, мне удалось уговорить стражника отпустить меня. Правда, флакон он забрал. Не знаю точно, где он теперь.
+Мне сказали поговорить насчёт флакона с капитаном стражи Морской Башни."
+Player1,24,,"Working with the Smugglers
+
+I fended off the Night Masks—only to be caught by Amnian Soldiers directly after! Luckily, they recognized me for my collaboration with Sergeant Telmov.
+I should return to Holger now. He should be waiting at the usual spot southwest of the Lotus Tent at Nashkel Carnival.",@100110,TRA:bst_setup.tra:@100110,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:87; area scripts/gamebcs/bgt_ar0602.baf:106; cre scripts/bssmgl02.baf:64; dialog/z_quest_smugglers.d:2032; dialog/z_quest_smugglers.d:2034; dialog/z_quest_smugglers.d:2036; dialog/z_quest_smugglers.d:1341; dialog/z_quest_smugglers.d:2535,,,"Работа с контрабандистами
+
+Едва я отбился от Ночных Масок, как тут же угодил в руки амнских солдат! К счастью, они меня узнали — я ведь работал с сержантом Телмовом.
+Теперь мне стоит вернуться к Хольгеру. Он должен ждать меня на обычном месте к юго-западу от шатра с лотосом на Нашкельском карнавале.","Работа с контрабандистами
+
+Едва я отбилась от Ночных Масок, как тут же угодила в руки амнских солдат! К счастью, они меня узнали — я ведь работала с сержантом Телмовом.
+Теперь мне стоит вернуться к Хольгеру. Он должен ждать меня на обычном месте к юго-западу от шатра с лотосом на Нашкельском карнавале."
+Player1,25,,"Working with the Smugglers
+
+I sold the smugglers out to the Nashkel Guard. I guess I won't see them again.",@100120,TRA:bst_setup.tra:@100120,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/bgt_ar0602.baf:107; dialog/z_quest_smugglers.d:1401; dialog/z_quest_smugglers.d:2542,,,"Работа с контрабандистами
+
+Я сдал контрабандистов страже Нашкеля. Думаю, больше я их не увижу.","Работа с контрабандистами
+
+Я сдала контрабандистов страже Нашкеля. Думаю, больше я их не увижу."
+Player1,26,,"Working with the Smugglers
+
+I pretended wanting to work with the Nashkel smugglers. I guess this will give me best insight when to sell them out to the guards so they'll really be arrested.
+""Working"" for them means I should do what they requested—for now. The smugglers can be found south of the Lotus Tent of the Nashkel Carnival.
+It doesn't mean I can't—and I probably should—communicate with the Nashkel Guard about it, and probably with the Flaming Fist in Baldur's Gate, too.",@100128,TRA:bst_setup.tra:@100128,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:90; area scripts/gamebcs/bgt_ar0602.baf:108; cre scripts/bssmgl02.baf:67; dialog/z_quest_smugglers.d:781; dialog/z_quest_smugglers.d:792; dialog/z_quest_smugglers.d:800; dialog/z_quest_smugglers.d:2536,,,"Работа с контрабандистами
+
+Я сделал вид, что хочу работать с нашкельскими контрабандистами. Думаю, так мне будет проще всего понять, когда сдать их страже, чтобы их уж точно арестовали.
+Раз я на них ""работаю"", придётся выполнять их поручения — пока что. Контрабандистов можно найти к югу от шатра с лотосом на Нашкельском карнавале.
+Это вовсе не мешает мне обсудить дело со стражей Нашкеля — пожалуй, мне даже стоит это сделать, — а вероятно, и с Пламенным Кулаком во Вратах Балдура.","Работа с контрабандистами
+
+Я сделала вид, что хочу работать с нашкельскими контрабандистами. Думаю, так мне будет проще всего понять, когда сдать их страже, чтобы их уж точно арестовали.
+Раз я на них ""работаю"", придётся выполнять их поручения — пока что. Контрабандистов можно найти к югу от шатра с лотосом на Нашкельском карнавале.
+Это вовсе не мешает мне обсудить дело со стражей Нашкеля — пожалуй, мне даже стоит это сделать, — а вероятно, и с Пламенным Кулаком во Вратах Балдура."
+Player1,27,,"Working with the Smugglers
+
+I tried to convince the Tower Guard into giving the flask, but I didn't succeed.
+With their attention drawn to the matter, I guess I failed in retrieving the vial. There is no way I'll be able to take it now. This is a severe setback for the attempt of catching the smugglers.
+I should report back to Holger southwest of the Lotus tent of the Nashkel Carnival.",@100132,TRA:bst_setup.tra:@100132,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:92; area scripts/gamebcs/bgt_ar0602.baf:109; cre scripts/bssmgl02.baf:69; dialog/bsstgc.d:418; dialog/bsstgc.d:506; dialog/z_quest_smugglers.d:3121; dialog/z_quest_smugglers.d:1210; dialog/z_quest_smugglers.d:1239; dialog/z_quest_smugglers.d:1397; dialog/z_quest_smugglers.d:2538,,,"Работа с контрабандистами
+
+Я попытался убедить стражу башни отдать мне флакон, но у меня ничего не вышло.
+Раз уж я привлёк к флакону внимание стражи, то, похоже, провалил задание. Теперь мне его ни за что не заполучить. Поймать контрабандистов теперь будет куда труднее.
+Мне стоит доложить обо всём Хольгеру — он на Нашкельском карнавале, к юго-западу от шатра с лотосом.","Работа с контрабандистами
+
+Я попыталась убедить стражу башни отдать мне флакон, но у меня ничего не вышло.
+Раз уж я привлекла к флакону внимание стражи, то, похоже, провалила задание. Теперь мне его ни за что не заполучить. Поймать контрабандистов теперь будет куда труднее.
+Мне стоит доложить обо всём Хольгеру — он на Нашкельском карнавале, к юго-западу от шатра с лотосом."
+Player1,28,,"Working with the Smugglers
+
+Holger gave me a 5th task. I am to pick up a heavy barrel in the Docks at the tailor shop and am to carry it all the way through the smuggler tunnels to the sea shore under the Seatower. That's where the path to the tanner is also located.
+There will be someone to take the barrel from me.",@100143,TRA:bst_setup.tra:@100143,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar1200.baf:50; area scripts/gamebcs/ar4900.baf:93; area scripts/gamebcs/bgt_ar0602.baf:110; cre scripts/bssmgl02.baf:70; dialog/z_quest_smugglers.d:1727,,,"Работа с контрабандистами
+
+Хольгер дал мне 5-е задание. Я должен забрать тяжёлую бочку у лавки портного в Доках и пронести её по туннелям контрабандистов до самого морского берега под Морской Башней. Там же находится тропа, ведущая к кожевнику.
+Там меня будет ждать кто-то, чтобы забрать бочку.","Работа с контрабандистами
+
+Хольгер дал мне 5-е задание. Я должна забрать тяжёлую бочку у лавки портного в Доках и пронести её по туннелям контрабандистов до самого морского берега под Морской Башней. Там же находится тропа, ведущая к кожевнику.
+Там меня будет ждать кто-то, чтобы забрать бочку."
+Player1,29,,"Working with the Smugglers
+
+I have the barrel. Now I need to carry it through the tailor shop all the way through the smuggler tunnels to the sea shore under the Seatower. That's where the path to the tanner is also located.
+There will be someone to take the barrel from me.
+I should not dawdle, this is a time sensitive matter now.",@100144,TRA:bst_setup.tra:@100144,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar1200.baf:51; area scripts/gamebcs/ar4900.baf:94; area scripts/gamebcs/bgt_ar0602.baf:111; cre scripts/bssmgl02.baf:71; dialog/z_quest_smugglers.d:2539; dialog/z_quest_smugglers.d:3252; dialog/z_quest_smugglers.d:3255; dialog/z_quest_smugglers.d:3284; dialog/z_quest_smugglers.d:3357,,,"Работа с контрабандистами
+
+Бочка у меня. Теперь мне нужно пронести её через лавку портного и дальше по туннелям контрабандистов до самого морского берега под Морской Башней. Там же находится тропа, ведущая к кожевнику.
+Там меня будет ждать кто-то, чтобы забрать бочку.
+Мне нельзя мешкать, теперь время поджимает.","Работа с контрабандистами
+
+Бочка у меня. Теперь мне нужно пронести её через лавку портного и дальше по туннелям контрабандистов до самого морского берега под Морской Башней. Там же находится тропа, ведущая к кожевнику.
+Там меня будет ждать кто-то, чтобы забрать бочку.
+Мне нельзя мешкать, теперь время поджимает."
+Player1,30,,"Working with the Smugglers
+
+I am a hundred percent certain that there is a person inside the barrel!",@100145,TRA:bst_setup.tra:@100145,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:95; area scripts/gamebcs/bgt_ar0602.baf:112; cre scripts/bssmgl02.baf:72; dialog/bssmq008.d:64; dialog/bssmq008.d:12; dialog/z_quest_smugglers.d:2540; dialog/z_quest_smugglers.d:3253; dialog/z_quest_smugglers.d:3256; dialog/z_quest_smugglers.d:3285; dialog/z_quest_smugglers.d:3358,,,"Работа с контрабандистами
+
+Я на сто процентов уверен, что в бочке кто-то есть!","Работа с контрабандистами
+
+Я на сто процентов уверена, что в бочке кто-то есть!"
+Player1,31,,"Working with the Smugglers
+
+I blew it! Out of the barrel came some Ambassador from Whatnot and was very unhappy that he was discovered. I guess I don't have to bother about the contact any more, either.
+I need to return to Holger and confess.",@100146,TRA:bst_setup.tra:@100146,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:96; area scripts/gamebcs/bgt_ar0602.baf:113; cre scripts/bssmgl02.baf:73; dialog/z_quest_smugglers.d:3254; dialog/z_quest_smugglers.d:3261,,,"Работа с контрабандистами
+
+Я всё испортил! Из бочки вылез какой-то посол из Как-его-там, крайне недовольный тем, что его обнаружили. Похоже, о встрече со связным мне теперь тоже можно не беспокоиться.
+Надо вернуться к Хольгеру и во всём признаться.","Работа с контрабандистами
+
+Я всё испортила! Из бочки вылез какой-то посол из Как-его-там, крайне недовольный тем, что его обнаружили. Похоже, о встрече со связным мне теперь тоже можно не беспокоиться.
+Надо вернуться к Хольгеру и во всём признаться."
+Player1,32,,"Working with the Smugglers
+
+I delivered a package to the cook of the Helm and Cloak Tavern in north west Baldur's Gate. The content of the box were figs! An inner voice is telling my that Holger will not be pleased the way it went. I guess going back to him will lead to a hostile encounter.",@100147,TRA:bst_setup.tra:@100147,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar0116.baf:70; area scripts/gamebcs/ar4900.baf:97; area scripts/gamebcs/bgt_ar0602.baf:114; cre scripts/bssmgl02.baf:74; dialog/z_quest_smugglers.d:873; dialog/z_quest_smugglers.d:2541,,,"Работа с контрабандистами
+
+Я доставил посылку повару таверны «Шлем и Плащ» на северо-западе Врат Балдура. А в коробке оказался инжир! Внутренний голос подсказывает мне, что Хольгер будет недоволен тем, как всё прошло. Думаю, если я к нему вернусь, без драки не обойдётся.","Работа с контрабандистами
+
+Я доставила посылку повару таверны «Шлем и Плащ» на северо-западе Врат Балдура. А в коробке оказался инжир! Внутренний голос подсказывает мне, что Хольгер будет недоволен тем, как всё прошло. Думаю, если я к нему вернусь, без драки не обойдётся."
+Player1,33,,"Working with the Smugglers
+
+I delivered the barrel to the contact.
+I should return to Holger southwest of the Lotus Tent at Nashkel Carnival.",@100150,TRA:bst_setup.tra:@100150,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:98; area scripts/gamebcs/bgt_ar0602.baf:115; cre scripts/bssmgl02.baf:75; dialog/z_quest_smugglers.d:3287; dialog/z_quest_smugglers.d:1154,,,"Работа с контрабандистами
+
+Я передал бочку связному.
+Мне стоит вернуться к Хольгеру — на Нашкельский карнавал, к юго-западу от шатра с лотосом.","Работа с контрабандистами
+
+Я передала бочку связному.
+Мне стоит вернуться к Хольгеру — на Нашкельский карнавал, к юго-западу от шатра с лотосом."
+Player1,34,,"Working with the Smugglers
+
+The barrel delivery was raided by Seatower soldiers. I do not think returning to Holger is a smart idea. I should rather give the Nashkel Guard a hint where the smugglers are meeting, to end this once and for all.",@100154,TRA:bst_setup.tra:@100154,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:99; area scripts/gamebcs/bgt_ar0602.baf:117; cre scripts/bssmgl02.baf:76; dialog/z_quest_smugglers.d:3360,,,"Работа с контрабандистами
+
+Во время передачи бочки солдаты Морской Башни устроили облаву. Не думаю, что возвращаться к Хольгеру сейчас разумно. Лучше я намекну страже Нашкеля, где собираются контрабандисты, чтобы раз и навсегда с этим покончить.","Работа с контрабандистами
+
+Во время передачи бочки солдаты Морской Башни устроили облаву. Не думаю, что возвращаться к Хольгеру сейчас разумно. Лучше я намекну страже Нашкеля, где собираются контрабандисты, чтобы раз и навсегда с этим покончить."
+Player1,35,,"Working with the Smugglers
+
+Holger wants me to protect a meeting. He's not sure who we might have to fight, but I have to be ready to fight anyone who wants to get to them.",@100156,TRA:bst_setup.tra:@100156,,,journal,player,,,,setup-bst.tp2:538; area scripts/gamebcs/ar4900.baf:100; area scripts/gamebcs/bgt_ar0602.baf:118; cre scripts/bssmgl02.baf:77; dialog/z_quest_smugglers.d:1733; dialog/z_quest_smugglers.d:1738,,,"Работа с контрабандистами
+
+Хольгер хочет, чтобы я охранял участников встречи. Он не знает наверняка, с кем нам, возможно, придётся сражаться, но я должен быть готов дать бой любому, кто захочет до них добраться.","Работа с контрабандистами
+
+Хольгер хочет, чтобы я охраняла участников встречи. Он не знает наверняка, с кем нам, возможно, придётся сражаться, но я должна быть готова дать бой любому, кто захочет до них добраться."

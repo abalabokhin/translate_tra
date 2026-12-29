@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf14-a1ba-7b30-b9f6-450cc237f2ba"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Разве ты не видишь, что я погружена в глубокие раздумья? Уходи и не мешай мне!\",\"female\":\"Разве ты не видишь, что я погружена в глубокие раздумья? Уходи и не мешай мне!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15386,"cached_input_tokens":11904,"cache_write_input_tokens":0,"output_tokens":169,"reasoning_output_tokens":89}}

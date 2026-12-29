@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf0a-f4ad-71e0-9b99-ab475ac2af7a"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Видишь вон тот корабль? Небось какой-нибудь пират из Лускана высматривает лёгкую добычу. А вот Тусклый Фонарь — это корабль по мне!\",\"female\":\"Видишь вон тот корабль? Небось какой-нибудь пират из Лускана высматривает лёгкую добычу. А вот Тусклый Фонарь — это корабль по мне!\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15494,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":226,"reasoning_output_tokens":116}}

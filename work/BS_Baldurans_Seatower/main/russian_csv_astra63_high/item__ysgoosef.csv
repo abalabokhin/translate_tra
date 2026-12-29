@@ -1,10 +1,10 @@
 Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
 NARRATOR,1,,Goose feathers,@502,TRA:bst_setup.tra:@502,,,item_name,unknown,,override/ysgoosef.itm,NAME1; NAME2,tpa/create_items.tpa:166 SAY NAME1; tpa/create_items.tpa:167 SAY NAME2,,,Гусиные перья,Гусиные перья
-NARRATOR,2,,A bag of goose feathers given to you by the cook's apprentice and destined to be turned into arrow fletchings by the Seatower fletcher.,@503,TRA:bst_setup.tra:@503,,,item_description,unknown,,override/ysgoosef.itm,IDENTIFIED_DESC,tpa/create_items.tpa:172 SAY IDENTIFIED_DESC,,,"Мешок гусиных перьев, переданный тебе учеником повара. Мастер по изготовлению стрел из Морской Башни пустит эти перья на оперение.","Мешок гусиных перьев, переданный тебе учеником повара. Мастер по изготовлению стрел из Морской Башни пустит эти перья на оперение."
+NARRATOR,2,,A bag of goose feathers given to you by the cook's apprentice and destined to be turned into arrow fletchings by the Seatower fletcher.,@503,TRA:bst_setup.tra:@503,,,item_description,unknown,,override/ysgoosef.itm,IDENTIFIED_DESC,tpa/create_items.tpa:172 SAY IDENTIFIED_DESC,,,"Мешок гусиных перьев, переданный тебе ученицей кухарки. Мастерица по стрелам из Морской Башни пустит эти перья на оперение.","Мешок гусиных перьев, переданный тебе ученицей кухарки. Мастерица по стрелам из Морской Башни пустит эти перья на оперение."
 NARRATOR,3,,"A bag of goose feathers given to you by the cook's apprentice and destined to be turned into arrow fletchings by the seatower fletcher.
 
-Weight: 0",@503,TRA:bst_setup_ee.tra:@503,,,item_description,unknown,,override/ysgoosef.itm,IDENTIFIED_DESC,tpa/create_items.tpa:172 SAY IDENTIFIED_DESC,,,"Мешок гусиных перьев, переданный тебе учеником повара. Мастер по изготовлению стрел из Морской Башни пустит эти перья на оперение.
+Weight: 0",@503,TRA:bst_setup_ee.tra:@503,,,item_description,unknown,,override/ysgoosef.itm,IDENTIFIED_DESC,tpa/create_items.tpa:172 SAY IDENTIFIED_DESC,,,"Мешок гусиных перьев, переданный тебе ученицей кухарки. Мастерица по стрелам из Морской Башни пустит эти перья на оперение.
 
-Вес: 0","Мешок гусиных перьев, переданный тебе учеником повара. Мастер по изготовлению стрел из Морской Башни пустит эти перья на оперение.
+Вес: 0","Мешок гусиных перьев, переданный тебе ученицей кухарки. Мастерица по стрелам из Морской Башни пустит эти перья на оперение.
 
 Вес: 0"

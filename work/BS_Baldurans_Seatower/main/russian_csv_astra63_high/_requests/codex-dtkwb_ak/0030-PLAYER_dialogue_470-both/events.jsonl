@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2befc-ce98-7313-ad28-78ef34c86bbe"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Мне бы хотелось сообщить, что во Вратах Балдура действует организация контрабандистов из Амна.\",\"female\":\"Мне бы хотелось сообщить, что во Вратах Балдура действует организация контрабандистов из Амна.\"},\"2\":{\"male\":\"Ага. С такими сведениями тебе к нашему манипу — к манипу Лиммон. Она должна быть в штабе.\",\"female\":\"Ага. С такими сведениями тебе к нашему манипу — к манипу Лиммон. Она должна быть в штабе.\"},\"3\":{\"male\":\"Вон она.\",\"female\":\"Вон она.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":16280,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":344,"reasoning_output_tokens":191}}

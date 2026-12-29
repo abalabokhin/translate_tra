@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+YSGRDYRD,ysgrdyrd_d8ea2792::YSGRDYRD:3_SAY_0,,"Why don't you join us? The pay's good. All right, maybe not. You're way too skinny.",@1132,TRA:bst_setup.tra:@1132,,,"D entry conditions: RandomNum ( 6 , 3 )",dialogue,MALE,,"Может, к нам пойдёшь? Платят хорошо. Ладно, пожалуй, не стоит. Уж больно ты тощий.","Может, к нам пойдёшь? Платят хорошо. Ладно, пожалуй, не стоит. Уж больно ты тощая."

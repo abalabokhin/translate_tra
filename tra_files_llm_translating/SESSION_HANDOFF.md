@@ -47,8 +47,8 @@ the matching glossary with each export.
   1 HP per second (@43) or per round (@39).
   Japanese speech is written in Cyrillic with sh = «ш» (Йошимо, вакизаши), except
   «Ханся» and «Хансяками».
-- **Balduran's Seatower v1.0_beta260923 (BG1EE/BGT/EET), translation in progress
-  (2026-12-27).** Files are in
+- **Balduran's Seatower v1.0_beta260923 (BG1EE/BGT/EET), translated and
+  exported (2026-12-28), final review open.** Files are in
   `work/BS_Baldurans_Seatower/main`, source `origin/main` `3a230b1` of `~/source/BS_Baldurans_Seatower`.
   Done: 879 CSVs in `extracted_csv` with 5,613 entries, `actors.csv` (217 of 218 speakers), and a glossary of 185
   terms. The user wants everything translated from scratch; CblblP decides what to do with the result.
@@ -59,8 +59,8 @@ the matching glossary with each export.
      `reviewed_dictionary_final.csv` and `build_glossary.py`, which are no longer needed.
      Conflicts with CblblP's wording: [list sent to CblblP](reviews/BS_Baldurans_Seatower/cblblp_against_bg1.csv). Also ask about his two spellings of
      Iakhovas (Йаховас, Иаховас) and Telmov (Тэлмо, Телмов).
-  2. In progress since 2026-12-27: six windows gave 726 of 879 CSVs (87% of the text). The rest are 18 journal
-     files, 122 short dialogues and 13 others, and each costs a request: 1 or 2 more windows of about 16% of the weekly limit. The user agrees to each window separately. Command: translate
+  2. Done 2026-12-28: all 879 CSVs in seven windows; rows, references and empty lines are checked, and all 61 quest
+     names have one wording. Command, if a file has to be translated again (delete it from the target first): translate
      `main/extracted_csv` with `--actors main/actors.csv --mod-dictionary main/mod_dict.csv
      --target main/russian_csv_astra63_high --resume`.
      `extracted_csv` was regenerated after window 2 without the leading `[comments]` and with the reviewed genders, and
@@ -68,7 +68,12 @@ the matching glossary with each export.
      `--tp2-file main/bst/setup-bst.tp2 --source-language english --actors-file main/actors.csv`,
      `--cre-folder reference/bg1ee_sod_cre --game-d-folder reference/bg1ee_sod_d`,
      `--game-english-tra reference/bg1-english.tra` and `--game-russian-tra` with `bgee.tra` of `~/source/BG1RUS-EET`.
-  3. Export, and write «Морская###Башня###Балдурана» into `worldmap.tra` by hand: its entry has a name, not a number.
+  3. Exported 2026-12-28 to `~/source/BS_Baldurans_Seatower`, branch `russian_translation_v1.0` (from `origin/main` `3a230b1`),
+     not committed there: the user reviews it with `git diff`. 24 exported files, `worldmap.tra` written by hand, and Russian as
+     language 3 in `setup-bst.tp2`. The installer lines stay English: the tp2 loads only the English `bst_install.tra`.
+     The `//` comments with "Selûne" are changed to "Selune" there, because BGT converts the files to cp1251.
+     Component 0 installs and uninstalls on a copy of BG1EE with SoD: 5,253 new strings, all valid UTF-8.
+     Not tested: components 1-5, BGT and EET, and the texts in the game.
   4. Final review: start with the [list of wording to make consistent](reviews/BS_Baldurans_Seatower/final_review.md).
   Sources: `dict.csv` and BG1, then CblblP's hand translation (`bst_setup`, `bst_setup_ee`, `bst_highlevel`, `worldmap`
   in `reference_ru/russian`, not in git), then ours. The other archive files are machine-translated, and so is the

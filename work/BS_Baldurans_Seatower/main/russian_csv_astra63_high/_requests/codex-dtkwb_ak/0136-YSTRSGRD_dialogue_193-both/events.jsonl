@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf15-a42a-7513-b163-14524a6d03dc"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Только без резких движений.\",\"female\":\"Только без резких движений.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15339,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":64,"reasoning_output_tokens":25}}

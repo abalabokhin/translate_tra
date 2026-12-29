@@ -1,0 +1,64 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Working for the Slavers
+
+I got a message from Holger. I am supposed to talk to Leonhard 'the Fierce' on the third floor of the Seatower to get my next assignment.",@840,TRA:bst_setup.tra:@840,,,journal,player,,,,setup-bst.tp2:552; area scripts/gamebcs/bgt_ar0602.baf:120; area scripts/ys0113.baf:159; dialog/z_quest_slavers.d:389; dialog/z_quest_slavers.d:319; dialog/z_quest_slavers.d:320; dialog/z_quest_slavers.d:332; dialog/z_quest_slavers.d:335; dialog/z_quest_slavers.d:344,,,"Работа на работорговцев
+
+Я получил послание от Хольгера. Чтобы получить следующее задание, я должен поговорить с Леонхардом по прозвищу 'Свирепый' на третьем этаже Морской Башни.","Работа на работорговцев
+
+Я получила послание от Хольгера. Чтобы получить следующее задание, я должна поговорить с Леонхардом по прозвищу 'Свирепый' на третьем этаже Морской Башни."
+Player1,2,,"Working for the Slavers
+
+I refused to help the slave traders with one of their ""shipments"".",@841,TRA:bst_setup.tra:@841,,,journal,player,,,,setup-bst.tp2:552; area scripts/gamebcs/bgt_ar0602.baf:121; area scripts/ys0113.baf:160; dialog/z_quest_slavers.d:319; dialog/z_quest_slavers.d:322; dialog/z_quest_slavers.d:345,,,"Работа на работорговцев
+
+Я отказался помочь работорговцам с одним из их ""грузов"".","Работа на работорговцев
+
+Я отказалась помочь работорговцам с одним из их ""грузов""."
+Player1,3,,"Working for the Slavers
+
+I agreed to protect one of the slavers' shipments. I am supposed to go to the western shore of the Chionthar, south of Wyrm's Crossing when night has fallen. I should not forget my weapons.",@843,TRA:bst_setup.tra:@843,,,journal,player,,,,setup-bst.tp2:552; area scripts/gamebcs/bgt_ar0602.baf:122; dialog/z_quest_slavers.d:333; dialog/z_quest_slavers.d:338; dialog/z_quest_slavers.d:451; dialog/z_quest_slavers.d:453,,,"Работа на работорговцев
+
+Я согласился охранять один из грузов работорговцев. С наступлением ночи я должен отправиться на западный берег Чионтара, к югу от Перекрёстка Змия. Надо не забыть взять с собой оружие.","Работа на работорговцев
+
+Я согласилась охранять один из грузов работорговцев. С наступлением ночи я должна отправиться на западный берег Чионтара, к югу от Перекрёстка Змия. Надо не забыть взять с собой оружие."
+Player1,4,,"Working for the Slavers
+
+Betrayal! The slave traders wanted to get one over on Holger for ""losing"" the smuggler tunnels and tried to enslave me ""for the gladiator rings"". Good thing I already showed Leonhard what I think about his profession.",@844,TRA:bst_setup.tra:@844,,,journal,player,,,,setup-bst.tp2:552; area scripts/gamebcs/bgt_ar0602.baf:123; dialog/z_quest_slavers.d:454,,,"Работа на работорговцев
+
+Предательство! Работорговцы хотели насолить Хольгеру за то, что он ""потерял"" туннели контрабандистов, и попытались обратить меня в рабство ""для боёв на гладиаторских аренах"". Хорошо, что я уже показал Леонхарду, что думаю о его ремесле.","Работа на работорговцев
+
+Предательство! Работорговцы хотели насолить Хольгеру за то, что он ""потерял"" туннели контрабандистов, и попытались обратить меня в рабство ""для боёв на гладиаторских аренах"". Хорошо, что я уже показала Леонхарду, что думаю о его ремесле."
+Player1,5,,"Working for the Slavers
+
+Together with the Flaming Fist, we busted the slavers' shipment. I don't think I'll be welcome by them any longer...",@845,TRA:bst_setup.tra:@845,,,journal,player,,,,setup-bst.tp2:552; area scripts/gamebcs/bgt_ar0602.baf:124; dialog/z_quest_slavers.d:466,,,"Работа на работорговцев
+
+Вместе с Пламенным Кулаком мы перехватили груз работорговцев. Не думаю, что теперь они будут мне рады...","Работа на работорговцев
+
+Вместе с Пламенным Кулаком мы перехватили груз работорговцев. Не думаю, что теперь они будут мне рады..."
+Player1,6,,"Working for the Slavers
+
+I had a last word with Leonhard for the betrayal, but I decided to let him live.",@846,TRA:bst_setup.tra:@846,,,journal,player,,,,setup-bst.tp2:552; area scripts/gamebcs/bgt_ar0602.baf:125; dialog/z_quest_slavers.d:85; dialog/z_quest_slavers.d:89; dialog/z_quest_slavers.d:99,,,"Работа на работорговцев
+
+Я напоследок поговорил с Леонхардом о предательстве, но решил оставить его в живых.","Работа на работорговцев
+
+Я напоследок поговорила с Леонхардом о предательстве, но решила оставить его в живых."
+Player1,7,,"Working for the Slavers
+
+Betrayal! The slave traders wanted to get one over on Holger for ""losing"" the smuggler tunnels and tried to enslave me ""for the gladiator rings"". They said Leonhard had nothing to do with this, but I guess I should have a word with him nonetheless.",@847,TRA:bst_setup.tra:@847,,,journal,player,,,,setup-bst.tp2:552; area scripts/gamebcs/bgt_ar0602.baf:126; area scripts/ys0113.baf:170; dialog/z_quest_slavers.d:452; dialog/z_quest_slavers.d:85; dialog/z_quest_slavers.d:354; dialog/z_quest_slavers.d:465,,,"Работа на работорговцев
+
+Предательство! Работорговцы хотели насолить Хольгеру за то, что он ""потерял"" туннели контрабандистов, и попытались обратить меня в рабство ""для боёв на гладиаторских аренах"". Они сказали, что Леонхард тут ни при чём, но, пожалуй, мне всё же стоит с ним поговорить.","Работа на работорговцев
+
+Предательство! Работорговцы хотели насолить Хольгеру за то, что он ""потерял"" туннели контрабандистов, и попытались обратить меня в рабство ""для боёв на гладиаторских аренах"". Они сказали, что Леонхард тут ни при чём, но, пожалуй, мне всё же стоит с ним поговорить."
+Player1,8,,"Working for the Slavers
+
+I decided to kill Leonhard for the betrayal.",@848,TRA:bst_setup.tra:@848,,,journal,player,,,,setup-bst.tp2:552; area scripts/gamebcs/bgt_ar0602.baf:127; area scripts/ys0113.baf:171; area scripts/ys0113.baf:182; dialog/z_quest_slavers.d:356; dialog/z_quest_slavers.d:360; dialog/z_quest_slavers.d:370,,,"Работа на работорговцев
+
+Я решил убить Леонхарда за предательство.","Работа на работорговцев
+
+Я решила убить Леонхарда за предательство."
+Player1,9,,"Working for the Slavers
+
+The slavers mentioned a ""Leonhard the Fierce"" being their boss. I should pay him a visit the next time I'm in the Seatower.",@849,TRA:bst_setup.tra:@849,,,journal,player,,,,setup-bst.tp2:552; area scripts/gamebcs/bgt_ar0602.baf:128; area scripts/ys0113.baf:181; dialog/z_quest_slavers.d:494; dialog/z_quest_slavers.d:87; dialog/z_quest_slavers.d:92; dialog/z_quest_slavers.d:358; dialog/z_quest_slavers.d:363,,,"Работа на работорговцев
+
+Работорговцы обмолвились, что их главарь — некий ""Леонхард Свирепый"". В следующий раз, когда я буду в Морской Башне, стоит его навестить.","Работа на работорговцев
+
+Работорговцы обмолвились, что их главарь — некий ""Леонхард Свирепый"". В следующий раз, когда я буду в Морской Башне, стоит его навестить."

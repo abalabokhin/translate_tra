@@ -1,0 +1,15 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"Umber Hulk Plate
+
+The Seatower armorer is making a plate mail out of the umber hulk hide. I should come back in a few days for it.",@100176,TRA:bst_setup.tra:@100176,,,journal,player,,,,setup-bst.tp2:628; area scripts/gamebcs/bgt_ar0602.baf:437; cre scripts/ysblksmt.baf:37; dialog/ysblksmt.d:32,,,"Доспех из бурого увальня
+
+Оружейник Морской Башни делает латы из панциря бурого увальня. Мне стоит вернуться за ними через несколько дней.","Доспех из бурого увальня
+
+Оружейник Морской Башни делает латы из панциря бурого увальня. Мне стоит вернуться за ними через несколько дней."
+Player1,2,,"Umber Hulk Plate
+
+The umber hulk plate was done and I received it from the Seatower armorer.",@100177,TRA:bst_setup.tra:@100177,,,journal,player,,,,setup-bst.tp2:628; area scripts/gamebcs/bgt_ar0602.baf:438; dialog/ysblksmt.d:33,,,"Доспех из бурого увальня
+
+Доспех из бурого увальня был готов, и я получил его у оружейника Морской Башни.","Доспех из бурого увальня
+
+Доспех из бурого увальня был готов, и я получила его у оружейника Морской Башни."

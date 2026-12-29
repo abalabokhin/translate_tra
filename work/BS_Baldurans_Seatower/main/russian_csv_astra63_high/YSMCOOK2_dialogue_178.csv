@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+YSMCOOK2,ysmcook2_377af9a2::YSMCOOK2:2_SAY_0,,Some people 'ave got real cloth ears.,@2050,TRA:bst_setup.tra:@2050,,,D entry conditions: True ( ),dialogue,FEMALE,,У кой-кого уши будто ватой заткнуты.,У кой-кого уши будто ватой заткнуты.

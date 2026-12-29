@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context,Russian_Male,Russian_Female
+YSBSNBW1,ysbsnbw1_05ba7d9a::YSBSNBW1:2_SAY_0,,Just look at the colors on these walls! Isn't it wonderful?,@2071,TRA:bst_setup.tra:@2071,,,"D entry conditions: RandomNum ( 10 , 2 )",dialogue,FEMALE,,"Ты только посмотри, какие краски на этих стенах! Ну разве не прелесть?","Ты только посмотри, какие краски на этих стенах! Ну разве не прелесть?"

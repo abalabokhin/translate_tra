@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2beff-626a-7af2-9cde-3e917cb2bf36"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Гнев Могги\",\"female\":\"Гнев Могги\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15425,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":32,"reasoning_output_tokens":0}}

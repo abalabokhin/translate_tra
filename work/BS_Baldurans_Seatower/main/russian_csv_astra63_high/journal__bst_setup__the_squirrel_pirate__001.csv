@@ -1,0 +1,50 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+Player1,1,,"The Squirrel Pirate
+
+Turns out that the pirate Effy doesn't believe the old hermit's statement about how to turn back her mate. Seems like I'll need to try hitting the squirrel... All I can hope is that she didn't lie to me and this will really turn him back to human, and not all the pirates against me.",@993,TRA:bst_setup.tra:@993,,,journal,player,,,,setup-bst.tp2:576; area scripts/bs0200.baf:151; area scripts/gamebcs/bgt_ar0602.baf:261; dialog/z_old_temple_island_sidequests.d:695; dialog/z_old_temple_island_sidequests.d:701; dialog/z_old_temple_island_sidequests.d:721; dialog/z_old_temple_island_sidequests.d:727; dialog/z_old_temple_island_sidequests.d:755,,,"Белка-пират
+
+Оказывается, пиратка Эффи не верит словам Старой Отшельницы о том, как вернуть её товарищу прежний облик. Похоже, мне придётся попробовать ударить белку... Остаётся лишь надеяться, что она мне не солгала и этим ударом я и впрямь обращу его обратно в человека, а не всех пиратов против себя.","Белка-пират
+
+Оказывается, пиратка Эффи не верит словам Старой Отшельницы о том, как вернуть её товарищу прежний облик. Похоже, мне придётся попробовать ударить белку... Остаётся лишь надеяться, что она мне не солгала и этим ударом я и впрямь обращу его обратно в человека, а не всех пиратов против себя."
+Player1,2,,"The Squirrel Pirate
+
+I decided that this is no longer my problem.",@994,TRA:bst_setup.tra:@994,,,journal,player,,,,setup-bst.tp2:576; area scripts/gamebcs/bgt_ar0602.baf:262; dialog/z_old_temple_island_sidequests.d:704; dialog/z_old_temple_island_sidequests.d:722; dialog/z_old_temple_island_sidequests.d:728; dialog/z_old_temple_island_sidequests.d:756,,,"Белка-пират
+
+Я решил, что это больше не моя забота.","Белка-пират
+
+Я решила, что это больше не моя забота."
+Player1,3,,"The Squirrel Pirate
+
+I turned the squirrel back to his human form.",@995,TRA:bst_setup.tra:@995,,,journal,player,,,,setup-bst.tp2:576; area scripts/gamebcs/bgt_ar0602.baf:263; dialog/z_old_temple_island_sidequests.d:757; dialog/z_old_temple_island_sidequests.d:702; dialog/z_old_temple_island_sidequests.d:723; dialog/z_old_temple_island_sidequests.d:729,,,"Белка-пират
+
+Я вернул белке человеческий облик.","Белка-пират
+
+Я вернула белке человеческий облик."
+Player1,4,,"The Squirrel Pirate
+
+There is a squirrel on the Old Temple island, who was a pirate before being polymorphed by the old mage in the library.",@997,TRA:bst_setup.tra:@997,,,journal,player,,,,setup-bst.tp2:576; area scripts/gamebcs/bgt_ar0602.baf:264; dialog/z_old_temple_island_sidequests.d:674; dialog/z_old_temple_island_sidequests.d:703; dialog/z_old_temple_island_sidequests.d:724; dialog/z_old_temple_island_sidequests.d:730,,,"Белка-пират
+
+На острове Древнего Храма живёт белка — это пират, принявший такой облик из-за заклятия старого мага из библиотеки.","Белка-пират
+
+На острове Древнего Храма живёт белка — это пират, принявший такой облик из-за заклятия старого мага из библиотеки."
+Player1,5,,"The Squirrel Pirate
+
+According to the old hermit, the squirrel pirate can be transformed back by—hitting him.",@998,TRA:bst_setup.tra:@998,,,journal,player,,,,setup-bst.tp2:576; area scripts/gamebcs/bgt_ar0602.baf:265; dialog/z_old_temple_island_sidequests.d:141; dialog/z_old_temple_island_sidequests.d:272; dialog/z_old_temple_island_sidequests.d:704; dialog/z_old_temple_island_sidequests.d:725; dialog/z_old_temple_island_sidequests.d:731; dialog/z_old_temple_island_sidequests.d:757,,,"Белка-пират
+
+По словам Старой Отшельницы, чтобы расколдовать превращённого в белку пирата, нужно всего лишь — ударить его.","Белка-пират
+
+По словам Старой Отшельницы, чтобы расколдовать превращённого в белку пирата, нужно всего лишь — ударить его."
+Player1,6,,"The Squirrel Pirate
+
+Purug found his way back to Effy.",@100056,TRA:bst_setup.tra:@100056,,,journal,player,,,,setup-bst.tp2:576; area scripts/bs0200.baf:152; area scripts/gamebcs/bgt_ar0602.baf:266; dialog/z_old_temple_island_sidequests.d:725; dialog/z_old_temple_island_sidequests.d:731,,,"Белка-пират
+
+Пуруг нашёл дорогу обратно к Эффи.","Белка-пират
+
+Пуруг нашёл дорогу обратно к Эффи."
+Player1,7,,"The Squirrel Pirate
+
+The definition of what is most valuable on this island is a most peculiar one.",@100057,TRA:bst_setup.tra:@100057,,,journal,player,,,,setup-bst.tp2:576; area scripts/bs0200.baf:153; area scripts/gamebcs/bgt_ar0602.baf:267; dialog/z_old_temple_island_sidequests.d:710,,,"Белка-пират
+
+На этом острове весьма своеобразные представления о том, что ценнее всего.","Белка-пират
+
+На этом острове весьма своеобразные представления о том, что ценнее всего."

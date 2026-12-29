@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2bf14-7fa9-7b23-af4e-f32ef2ad7f0f"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Жрица такая мудрая и замечательная.\",\"female\":\"Жрица такая мудрая и замечательная.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":14931,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":93,"reasoning_output_tokens":48}}

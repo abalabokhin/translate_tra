@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Teleport without error,@8006,TRA:bst_highlevel.tra:@8006,,,spell_name,unknown,,bst/bst_Highlevel/spells/bs#wi994.spl,NAME1; NAME2,bst_highlevel/bst_highlevel.tpa:138 SAY NAME1; bst_highlevel/bst_highlevel.tpa:138 SAY NAME2,,,Безошибочная телепортация,Безошибочная телепортация
