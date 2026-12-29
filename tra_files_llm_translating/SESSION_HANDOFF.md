@@ -69,7 +69,7 @@ the matching glossary with each export.
      `--cre-folder reference/bg1ee_sod_cre --game-d-folder reference/bg1ee_sod_d`,
      `--game-english-tra reference/bg1-english.tra` and `--game-russian-tra` with `bgee.tra` of `~/source/BG1RUS-EET`.
   3. Exported 2026-12-28 to `~/source/BS_Baldurans_Seatower`, branch `russian_translation_v1.0` (from `origin/main` `3a230b1`),
-     not committed there: the user reviews it with `git diff`. 24 exported files, `worldmap.tra` written by hand, and Russian as
+     committed and pushed by the user as `f76e583`. 24 exported files, `worldmap.tra` written by hand, and Russian as
      language 3 in `setup-bst.tp2`. The installer lines stay English: the tp2 loads only the English `bst_install.tra`.
      The `//` comments with "Selûne" are changed to "Selune" there, because BGT converts the files to cp1251.
      Component 0 installs and uninstalls on a copy of BG1EE with SoD: 5,253 new strings, all valid UTF-8.
