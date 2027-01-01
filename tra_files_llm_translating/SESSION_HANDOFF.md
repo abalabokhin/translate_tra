@@ -75,6 +75,9 @@ the matching glossary with each export.
      Component 0 installs and uninstalls on a copy of BG1EE with SoD: 5,253 new strings, all valid UTF-8.
      Not tested: components 1-5, BGT and EET, and the texts in the game.
   4. Final review: start with the [list of wording to make consistent](reviews/BS_Baldurans_Seatower/final_review.md).
+  5. "Seatower" is «Морская Крепость» since 2027-01-01 (user's decision; changed in `dict.csv`, BG1RUS-EET and SandrahEET).
+     The mod itself and `main/mod_dict.csv` still say «Морская Башня»: the mod's translator will change the mod by hand, so do
+     not change it there. Before translating any of its files again, change the 13 quest names in `main/mod_dict.csv`.
   Sources: `dict.csv` and BG1, then CblblP's hand translation (`bst_setup`, `bst_setup_ee`, `bst_highlevel`, `worldmap`
   in `reference_ru/russian`, not in git), then ours. The other archive files are machine-translated, and so is the
   2024 `russian_translation` branch of the clone: do not use their terms.
