@@ -29,6 +29,11 @@ class DictionaryTermTests(unittest.TestCase):
     def test_longest_term_wins_and_names_are_case_sensitive(self):
         self.assertEqual(self.result('Shar-Teel, the bane of my life', 'Шар-Тил, проклятие моё'), {'Shar-Teel': 'ok'})
 
+    def test_longer_term_wins_even_if_it_starts_later(self):
+        index = TermIndex({'the Five': [('Пятёрка', '')], 'Five Flagons': [('Пять графинов', '')]})
+        self.assertEqual(index.find('Meet me at the Five Flagons.'), ['Five Flagons'])
+        self.assertEqual(index.find('The Five drank at the Five Flagons.'), ['the Five', 'Five Flagons'])
+
     def test_form_from_the_comment_is_reported_separately(self):
         self.assertEqual(self.result('Sharran!', 'Шарранка!'), {'Sharran': 'other_form'})
 

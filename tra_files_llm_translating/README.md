@@ -371,7 +371,8 @@ records the procedure.
 Translation-time case matching is conditional: it is case-sensitive only when
 every Russian translation for the key starts with an uppercase letter. Otherwise
 it is case-insensitive. For example, `Licker → Лизун` does not match lowercase
-`licker`, while `Licker → лизун` does. Empty translations are not loaded. This is
+`licker`, while `Licker → лизун` does. A leading article matches in either case:
+`the Five` also matches "The Five are dead". Empty translations are not loaded. This is
 a heuristic, not an explicit proper-name flag. It controls glossary hints supplied
 to the LLM, not a guaranteed distinction in generated translations. Dictionary
 collection's skip-existing comparison is separately case-insensitive.

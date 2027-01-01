@@ -68,7 +68,7 @@ class TermIndex:
         self.dictionary = dictionary
         self.by_word = defaultdict(list)
         for english, options in dictionary.items():
-            forms = sorted({english, *DialogTranslator._plurals(english)}, key=len, reverse=True)
+            forms = DialogTranslator._forms(english)
             # As in the translator: a capitalized Russian side marks a case-sensitive name.
             proper = all(russian[:1].isupper() for russian, _ in options)
             pattern = re.compile(r'(?<!\w)(?:' + '|'.join(map(re.escape, forms)) + r')(?!\w)',
@@ -80,17 +80,17 @@ class TermIndex:
 
     def find(self, text):
         """English terms in the text; a longer term hides the shorter ones inside it."""
-        found, end = [], 0
+        matches = []
         for word in re.finditer(r'\w+', text):
-            if word.start() < end:
-                continue
-            for _, english, pattern in self.by_word.get(word[0].lower(), ()):
+            for length, english, pattern in self.by_word.get(word[0].lower(), ()):
                 match = pattern.match(text, word.start())
                 if match:
-                    found.append(english)
-                    end = match.end()
-                    break
-        return list(dict.fromkeys(found))
+                    matches.append((-length, *match.span(), english))
+        found = []
+        for _, start, end, english in sorted(matches, key=lambda match: match[:2]):
+            if all(end <= other_start or start >= other_end for other_start, other_end, _ in found):
+                found.append((start, end, english))
+        return list(dict.fromkeys(english for _, _, english in sorted(found)))
 
 
 def check(index, english, russian):

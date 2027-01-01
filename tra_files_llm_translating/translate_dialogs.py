@@ -408,6 +408,14 @@ class DialogTranslator:
             return [word + 's', word[:-2] + 'ves']
         return [word + 's']
 
+    @classmethod
+    def _forms(cls, word: str) -> List[str]:
+        """English forms of an entry, longest first: itself, its plurals, and "the"/"The"."""
+        forms = {word, *cls._plurals(word)}
+        # The article's case depends on the sentence: "the Five" but "The Five are dead".
+        forms |= {form[0].swapcase() + form[1:] for form in forms if re.match(r'[Tt]he ', form)}
+        return sorted(forms, key=len, reverse=True)
+
     def _build_dictionary_context(self, dialog_text: str, *, dictionary=None,
                                   case_sensitive_names=True) -> str:
         """Build dictionary context for words that appear in the dialog"""
@@ -421,8 +429,7 @@ class DialogTranslator:
         for english_word, translations_list in sorted_dict_items:
             # Match whole words/phrases, including entries ending in punctuation,
             # and English plurals ("Cowled Wizards" for "Cowled Wizard").
-            forms = [english_word] + self._plurals(english_word)
-            pattern = r'(?<!\w)(?:' + '|'.join(map(re.escape, sorted(forms, key=len, reverse=True))) + r')(?!\w)'
+            pattern = r'(?<!\w)(?:' + '|'.join(map(re.escape, self._forms(english_word))) + r')(?!\w)'
             # Proper nouns (Russian side capitalised too) match case-sensitively, so
             # "Bane" (the god) does not match "the bane of my life". dict.csv
             # capitalises every English entry, so English case alone is not a signal.

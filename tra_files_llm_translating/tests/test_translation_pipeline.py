@@ -612,6 +612,16 @@ Aerie,Аэри
         self.assertIn('"Cowled Wizard"', translator._build_dictionary_context('The Cowled Wizards came.'))
         self.assertEqual(translator._build_dictionary_context('Cowled Wizardry'), '')
 
+    def test_glossary_leading_article_matches_in_either_case(self):
+        self.dictionary.write_text('the Five,Пятёрка\nFive Flagons,Пять графинов\nThe War Below,Подземная война\n',
+                                   encoding='utf-8')
+        translator = self.translator(test_mode=True)
+        for text in ('One of the Five.', 'The Five are dead.'):
+            self.assertIn('"the Five"', translator._build_dictionary_context(text))
+        self.assertIn('"The War Below"', translator._build_dictionary_context('I read the War Below.'))
+        self.assertEqual(translator._build_dictionary_context('The five of us. THE FIVE'), '')
+        self.assertNotIn('"the Five"', translator._build_dictionary_context('The Five Flagons is an inn.'))
+
     def test_mod_dictionary_replaces_and_ignores_shared_terms(self):
         self.dictionary.write_text('Er,эр,Elvish\nBane,Бейн\nRob,Роб\nRob,Робби\n', encoding='utf-8')
         mod = self.root / 'mod_dict.csv'

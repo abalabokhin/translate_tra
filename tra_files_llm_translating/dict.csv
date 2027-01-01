@@ -595,6 +595,11 @@ Bhaal's Butchery,Бойня Баала,Name of Dendjelion’s enchanted bastard 
 Bhaal's Favor,Благоволение Баала,Named equipped ability of the Symbol of Bhaal,Dendjelion
 Bhaalist,баалист,Follower of Bhaal; noun or attributive religious identity,BG2EE-russian
 Bhaalists,баалисты,,SandrahToT
+Bhaalspawn,потомок Баала,"Neutral default: facts, narration, journal, calm talk. General idea for every variant: Bhaalspawn is a descriptive word, a mortal child of the dead god of murder Bhaal (the protagonist is one), so choose by the speaker's attitude and context and vary it. Never transliterate it phonetically. English Bhaalspawn may be singular or plural (потомки Баала). About one person of known sex сын Баала or дочь Баала is also possible",BG2EE-russian
+Bhaalspawn,дитя Баала,"Neutral, sympathetic or solemn: friends, prophecies, sages, address to the protagonist. Plural дети Баала suits all of them as a group or as victims",BG2EE-russian
+Bhaalspawn,отродье Баала,"Hostile or disgusted: enemies, insults, threats, frightened people, bitter words of a Bhaalspawn about themselves. Never in friendly or loving speech",BG2EE-russian
+Bhaalspawn,порождение Баала,"Cold, wary or condemning, without open insult: priests, knights, otherworldly beings",BG2EE-russian
+Bhaalspawn,отпрыск Баала,"Detached, bookish or slightly ironic; the most frequent form in Siege of Dragonspear",sod_rus
 Bhaerynden,Баэринден,,BG2EE-russian
 Bheren,Берен,,BG1RUS-EET
 Bhetel,Бетель,,BG1NPC
@@ -658,6 +663,7 @@ Boalisk,Боалиск,,BG2EE-russian
 Boareskyr,Боарескир,,sod_rus
 Bodak,Бодак,,NWNForBG
 Boddyknock,Боддинок,,NWNForBG
+Bodhi,Бодхи,"Female vampire, sister of Irenicus; indeclinable",BG2EE-russian
 Bodi,Боди,,BG1RUS-EET
 Boldcam,Смелый Кулак,,BG2EE-russian
 Bolhur,Болхур,,BG1RUS-EET
@@ -1328,6 +1334,7 @@ Dragonclaw,Драконий Коготь,,iwd2_rus
 Dragonkin,Драконорожденный,,iwd2_rus
 Dragonmere,Драгонмир,,BG1NPC
 Dragonspear,Драконье Копьё,,sod_rus
+Dragonspear Castle,Замок Драконьего Копья,,sod_rus
 Dragonwall,Драконья Стена,Giant magical wall on the border of the Quoya Desert and Shou Lung,Orra
 Dragu,Драгу,,iwd2_rus
 Draka,Драка,,BG1NPC
@@ -1420,6 +1427,7 @@ Edgar,Эдгар,Smuggler working with Holger,BS_Baldurans_Seatower
 Edgeel,Эдгиль,,iwd2_rus
 Edificiant Library,Библиотека Назиданий,,BG1NPC
 Edion,Эдион,,iwd2_rus
+Edith,Эдит,"Female companion of Mazzy Fentan, killed by the Shade Lord; indeclinable",Artisans_MazzyRom
 Edley,Эдли,,iwd2_rus
 Edventar,Эдвентарь,,BG1RUS-EET
 Edwin,Эдвин,Male Thayan mage,BG1RUS-EET
@@ -1726,6 +1734,7 @@ Firewine,Фаервайн,,BG1RUS-EET
 Firkraag,Фиркрааг,,BG2EE-russian
 First Reader,Первый Чтец,Head of the library of Candlekeep,BG1RUS-EET
 Firtha,Фирта,,iwd2_rus
+Five Flagons,Пять графинов,"Inn with a playhouse in the Bridge District of Athkatla; in quotes «Пять графинов», declined: в «Пяти графинах»",BG2EE-russian
 Flamerule,Флеймрул,,BG1RUS-EET
 Flamewalker,Огнеходец,,iwd2_rus
 Flaming Fist,Пламенный Кулак,,BG1RUS-EET
@@ -1843,6 +1852,7 @@ Garcon,Гаркон,,SandrahEET
 Gardnerson,Гарднерсон,,sod_rus
 Gardnersonson,Гарднерсонсон,,sod_rus
 Gardush,Гардуш,,BG1RUS-EET
+Gareth Dragonsbane,Гарет Драконоубийца,Male paladin king of Damara and famous hero,NWNForBG
 Garfunkle,Гарфункель,,BG2EE-russian
 Garglish,Гарглиш,,BG1NPC
 Garh,Гарх,,BG2EE-russian
@@ -3057,6 +3067,7 @@ Lobelahn,Лобелан,,iwd2_rus
 Lodar,Лодар,,NWNForBG
 Lodefinder,Лодефиндер,,sod_rus
 Lodestar,Лодестар,,Kivan_and_Deheriana
+Logan,Логан,Male high merchant and ruler of Trademeet (Lord Logan Coprith),BG2EE-russian
 Lokar,Локар,,NWNForBG
 Lollycook,Лоликук,,BG2EE-russian
 Lolth,Лолт,,BG1RUS-EET
@@ -3116,6 +3127,7 @@ Maadrazel,Маадразель,,BG2EE-russian
 Macarthy,Макарти,,iwd2_rus
 Madadh,Мадад,,SandrahEET
 Madae,Мадея,,iwd2_rus
+Madame Nin,мадам Нин,Female head of the courtesans in the Copper Coronet; only «мадам Нин» with a small letter inside a sentence,BG2EE-russian
 Madeen,Мадин,,BG2EE-russian
 Madele,Мадли,,sod_rus
 Madrina,Мадрина,,BG1NPC
@@ -3395,6 +3407,7 @@ Morul,Морул,,BG2EE-russian
 Morvin,Морвин,,BG1RUS-EET
 Morvyn,Морвин,,iwd2_rus
 Mosela,Мозела,,sod_rus
+Most Noble Order of the Radiant Heart,Благороднейший Орден Лучезарного Сердца,Order of paladins and knights in Athkatla,BG1RUS-EET
 Mourninglord,Владыка Утрат,,BG2EE-russian
 Movanic Deva,мованическая дева,,BG2EE-russian
 Moxen,Моксен,,SandrahEET
@@ -3687,6 +3700,7 @@ Orbbz,Орббз,,BG2EE-russian
 Orcslicer,Оркорез,,BG2EE-russian
 Orcus,Оркус,,SandrahToT
 Order of the Leaping Stag,Орден Скачущего Оленя,Religious order of Lliira whose members practice dance and animal-like performance,Dendjelion
+Order of the Radiant Heart,Орден Лучезарного Сердца,Order of paladins and knights in Athkatla,BG1RUS-EET
 Ordolath,Ордолат,,SandrahEET
 Ordulin,Ордулин,,BG1RUS-EET
 Ordulinian,Ордулиниан,,BG1RUS-EET
@@ -3742,6 +3756,7 @@ Paalater,Паалатер,,BG2EE-russian
 Pai'Na,Пай'На,,BG2EE-russian
 Painbearer,Мученик,,sod_rus
 Pairi,Пайри,,iwd2_rus
+Pala,Пала,"Female halfling, sister of Mazzy Fentan and bride of Danno",BG2EE-russian
 Paladinson,Паладинсон,,BG1NPC
 Paladinstar,Паладинстар,,BG1RUS-EET
 Palern,Палерн,,BG2EE-russian
@@ -3759,6 +3774,7 @@ Partiglerios,Партиглериос,,SandrahEET
 Patoo,Пату,,BG2EE-russian
 Patrescus,Патреск,,sod_rus
 Patriar,аристократ,"Noble of Baldur's Gate, not a patriarch; Patriar family = аристократическая семья",BS_Baldurans_Seatower
+Patrick,Патрик,"Male halfling, dead companion of Mazzy Fentan who loved her; the Shade Lord made him a shadow",BG2EE-russian
 Pauden,Пауден,,BG2EE-russian
 Pazunian,пазунианский,Adjective from Pazunia; a layer of the Abyss,Vito
 Pazuzu,Пазузу,,Vito
@@ -4266,6 +4282,7 @@ Shaalee,Шаали,,SandrahRtF
 Shaar,Шаар,,BG1RUS-EET
 Shabella the Pale,Шабелла Бледная,,SandrahRtF
 Shade King,Король Теней,Nickname of King Alemander (Эйлмандер),BG1NPC
+Shade Lord,Владыка Теней,Male undead master of the shadows in the Umar Hills,BG2EE-russian
 Shadel,Шадель,,BG2EE-russian
 Shadow Thieves,Теневые Воры,Thieves’ guild of Amn,BG1RUS-EET
 Shadowclave,Теневое Посвящение,,BG1NPC
@@ -4730,7 +4747,7 @@ Telliax,Теллиакс,,BG1NPC
 Telma,Тельма,,NWNForBG
 Telman,Тельман,,BG1RUS-EET
 Telmen,Телмен,,iwd2_rus
-Telmov,Телмов,Sergeant in the guard,BS_Baldurans_Seatower
+Telmov,Тэлмо,"Male, sergeant in the guard; indeclinable (сержанту Тэлмо)",BS_Baldurans_Seatower
 Telwyn,Тельвин,,BG2EE-russian
 Temple Island,Остров Храма,Island of the ruined temple,BS_Baldurans_Seatower
 Tempos,Темпос,,iwd2_rus
@@ -4791,11 +4808,13 @@ Thayan,тэйский,,BG1RUS-EET
 Thayans,тэйцы,,sod_rus
 Thaymount,Гора Тэй,,SandrahRtF
 Thayvian,тэйский,,BG2EE-russian
+the Art,Искусство,"Forgotten Realms word for arcane magic, its study and practice, as wizards and scholars call it: познания в Искусстве, практик Искусства. Use only when the text means magic. Not for ordinary art or skill (painting, the art of war) or for titles such as The Art of Angling; translate those by meaning",BG2EE-russian
 The Birth of the Fury,Рождение ярости,Fixed book title about the origin of Celestial Fury.,InkGallery
 The Blood Pages of Bhaal,Кровавые страницы Баала,Fixed book title for Paginae Sanguinariae Bhaalensis. Same as Bloody Pages of Bhaal.,InkGallery
 The Book Of Future Memories,Книга Будущих Воспоминаний,Book title associated with the library on the island,BS_Baldurans_Seatower
 The Dance of the Swords,Танец мечей,Fixed book title.,InkGallery
 The Deathly Groans,Могильные стоны,Fixed book title.,InkGallery
+the Five,Пятёрка,"Name of the alliance of the most powerful children of Bhaal in Throne of Bhaal: Illasera, Yaga-Shura, Sendai, Abazigal and Balthazar. Singular feminine in Russian: один из Пятёрки, армии Пятёрки, Пятёрка повержена. Use only when the text means this alliance. Not for any other five people or things, or for longer names such as the Five Tomes",BG2EE-russian
 The Grasp of the Glabrezu,В когтях глабрезу,Fixed book title.,InkGallery
 The Ink Gallery,Чернильная галерея,Name of the venue. Same as Ink Gallery.,InkGallery
 The Light in the Snow,Свет в снегу,Fixed book title.,InkGallery
@@ -5406,6 +5425,7 @@ Ymori,Юмори,,sod_rus
 Yochlol,Йохлол,,BG2EE-russian
 Yokatta,Йокатта,,BG2EE-russian
 Yondalla,Йондалла,,BG1RUS-EET
+Yondallan Charm,Талисман Йондаллы,Lucky pendant of Mazzy Fentan's late father,Artisans_MazzyRom
 Yoshimo,Йошимо,,BG1RUS-EET
 Yossten,Йосстена,,sod_rus
 Yquog,Икуог,,iwd2_rus

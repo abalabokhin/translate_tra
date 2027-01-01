@@ -5,7 +5,7 @@ Current state, open items and standing decisions. Commands and details are in
 section. The full earlier log is in git:
 `git show 7786ca09:tra_files_llm_translating/SESSION_HANDOFF.md`.
 
-## Current state — 2026-12-26
+## Current state — 2027-01-01
 
 **Workflow.** Follow the [seven steps](README.md#complete-mod-routine-and-readiness-audit--2026-11-07), including
 [step 4b](README.md#4b-prepare-the-mods-own-dictionary-and-its-quest-names): the per-mod dictionary with the quest names.
@@ -31,6 +31,17 @@ the matching glossary with each export.
 - **Human review of both drafts:** meaning, omissions, gender, shared strings and
   terminology, then an in-game check with both protagonist genders. The reviewer
   adds Russian to the mod's TP2 by hand when testing.
+- **Mazzy Romance by The Artisan (BG2EE/EET), translation in progress:** files are in
+  `work/Artisans_MazzyRom` (the mod in `mod/`, English only). Steps 1-4b are done and approved by the user
+  (2027-01-01): 20 rows in `dict.csv`, 3 blanks in `mod_dict.csv`, 29 speakers in `actors.csv`, 81 CSVs with 1,007
+  entries in `english_csv`, no quest names. Target of step 5: `russian_csv_astra63_high`; continue with `--resume`.
+  The user allows each five-hour window separately. After the translation:
+  1. Replace 14 lines copied from BG2EE with the official Russian (TLK number in brackets), with the name rules of
+     `~/source/change_russian_eet_terms` applied and Mazzy kept female: `dialog.tra` @651 (56536), @703 (59167), @711 (59184), @715 (57512),
+     @716 (59383), @717 (59237), @718 (56579), @719 (56580), @760 (16440), @785 (24501), @789 (24795), @965 (65981),
+     @966 (65960), @968 (67880). Also compare @1 and @777 with 58041.
+  2. Read the lines with Bhaalspawn (@427, @829, @843, @848, @863), the Five (@855) and the Art (@601).
+  3. @777 and @778 are spoken by the final narrator through `PLAYER1`, not by the protagonist.
 - **Orra v2.7 (IWDEE), in progress:** unpacked to `work/orra`. Step 1 is done with the
   recall-first collector, which finds all 43 terms without manual additions; the user
   approved the 43 glossary rows in `dict.csv`. Decisions and evidence are in the
@@ -57,8 +68,8 @@ the matching glossary with each export.
      false matches ("Er", "Familiar", "Wa") are in `main/mod_dict.csv`, with the 61 quest names since window 7
      (README, step 4b). From window 6 these two files replace
      `reviewed_dictionary_final.csv` and `build_glossary.py`, which are no longer needed.
-     Conflicts with CblblP's wording: [list sent to CblblP](reviews/BS_Baldurans_Seatower/cblblp_against_bg1.csv). Also ask about his two spellings of
-     Iakhovas (Йаховас, Иаховас) and Telmov (Тэлмо, Телмов).
+     Conflicts with CblblP's wording: [list sent to CblblP](reviews/BS_Baldurans_Seatower/cblblp_against_bg1.csv). His final spellings (2027-01-01):
+     Iakhovas = Йаховас, Telmov = Тэлмо (indeclinable). The exported mod still has «Телмов»; he changes it himself.
   2. Done 2026-12-28: all 879 CSVs in seven windows; rows, references and empty lines are checked, and all 61 quest
      names have one wording. Command, if a file has to be translated again (delete it from the target first): translate
      `main/extracted_csv` with `--actors main/actors.csv --mod-dictionary main/mod_dict.csv
