@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+SARVOLO,dialog_3067768d::SARVOLO:C0MazzyToBVolo_INITIAL_0_SAY_973,,"And of course... no degree of love from any other could ever be as equally pure, for the romantic tales of <CHARNAME> and Mazzy, truly two of the greatest heroes e'er to set foot in the realms, shall become inspiration for future knights and lovers alike.",@949,TRA:dialog.tra:@949,,,,dialogue,MALE,

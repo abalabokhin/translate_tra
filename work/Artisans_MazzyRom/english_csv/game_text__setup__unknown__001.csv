@@ -1,0 +1,3 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+NARRATOR,1,,"Mazzy, determined and valiant...",@1,TRA:setup.tra:@1,,,game_text,unknown,,,,lib/mazzyrom.tpa:70 STRING_SET_EVALUATE ,,
+NARRATOR,2,,"So, it has come to this at last. All we have fought for will end at this single choice.",@2,TRA:setup.tra:@2,,,game_text,unknown,,,,lib/mazzyrom.tpa:72 STRING_SET_EVALUATE ,,

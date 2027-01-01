@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+C0MAZVAM,dialog_3067768d::C0MAZVAM:mazzy-vampire0_INITIAL_0_SAY_661,,"Fight... fight, <CHARNAME>... you must—you must win... you must!",@656,TRA:dialog.tra:@656,,,"D entry conditions: ! Dead ( ""c6bodhi"" )",dialogue,FEMALE,

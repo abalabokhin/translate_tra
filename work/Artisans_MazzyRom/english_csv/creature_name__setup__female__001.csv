@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference
+vampaer,1,,Mazzy,@3,TRA:setup.tra:@3,,,creature_name,FEMALE,,C0MAZVAM.CRE,NAME1; NAME2,lib/mazzyrom.tpa:95 SAY NAME1; lib/mazzyrom.tpa:96 SAY NAME2; lib/mazzyrom.tpa:117  ,,

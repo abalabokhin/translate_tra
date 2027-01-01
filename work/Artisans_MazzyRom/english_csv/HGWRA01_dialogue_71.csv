@@ -1,0 +1,3 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+HGWRA01,dialog_3067768d::HGWRA01:GORION-MAZZY_INITIAL_0_SAY_974,,"What of the inevitable pain you must give to the one you love? This aspiring knight, Mazzy, who betrayed all she once stood for, all from your influence.",@950,TRA:dialog.tra:@950,,,,dialogue,MALE,
+MAZZY25J,dialog_3067768d::HGWRA01:GORION-MAZZY_BLOCK_0_ELEMENT_0_SAY_975,dialog_3067768d::HGWRA01:GORION-MAZZY_INITIAL_0_SAY_974,"I have done no such thing. If you are truly <CHARNAME>'s father as you claim to be... for this cruelty you have subjected <PRO_HIMHER> to, you should be ashamed of yourself.",@951,TRA:dialog.tra:@951,,,,dialogue,FEMALE,

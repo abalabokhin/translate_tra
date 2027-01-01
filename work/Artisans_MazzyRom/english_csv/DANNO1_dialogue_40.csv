@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+DANNO1,dialog_3067768d::DANNO1:mazzy-vampire3.2_INITIAL_0_SAY_696,,"Please help Mazzy, just as you helped my beloved! For the sake of my new family, I know you are the only one who can do it!",@691,TRA:dialog.tra:@691,,,"D entry conditions: Global ( ""C0MazzyVampire"" , ""GLOBAL"" , 5 )",dialogue,MALE,

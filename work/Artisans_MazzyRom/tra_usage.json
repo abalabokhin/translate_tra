@@ -1,0 +1,29 @@
+{
+  "tp2": "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/Setup-Artisans_MazzyRom.tp2",
+  "language": "english",
+  "language_declarations": [
+    [
+      "English",
+      "english",
+      "%MOD_FOLDER%/tra/english/setup.tra"
+    ]
+  ],
+  "skip_reason": null,
+  "source_data_issues": [],
+  "opaque_external_hook": false,
+  "notes": [
+    "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/lib/mazzyrom.tpa: expanded file domain '%BASH_FOR_FILESPEC%' to 23 source paths",
+    "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/lib/mazzyrom.tpa:61: game resource AR6200.BCS is an opaque source with no mod TRA IDs; patch strings are scanned separately"
+  ],
+  "fallbacks": [
+    "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/tra/english/setup.tra"
+  ],
+  "weidu_files": 4,
+  "compiled_sources": 11,
+  "complete": true,
+  "warnings": [],
+  "unresolved": [],
+  "unresolved_reference_occurrences": 0,
+  "journal_entries": [],
+  "excluded": []
+}

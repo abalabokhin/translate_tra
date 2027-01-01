@@ -1,0 +1,93 @@
+{
+  "source_files": 1,
+  "states": 643,
+  "lines": 1018,
+  "groups": 75,
+  "cross_file_line_edges": 0,
+  "external_targets": [
+    {
+      "source": "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/d/dialog.d",
+      "state": "C6ELHAN2:70",
+      "target": "C6ELHAN2:76",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/d/dialog.d",
+      "state": "IMNBOOK1:0",
+      "target": "IMNBOOK1:4",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/d/dialog.d",
+      "state": "OGHMONK1:4",
+      "target": "OGHMONK1:6",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/d/dialog.d",
+      "state": "SUDEMIN:2",
+      "target": "SUDEMIN:3",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/d/dialog.d",
+      "state": "WARSAGE:0",
+      "target": "WARSAGE:6",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/d/dialog.d",
+      "state": "WARSAGE:0",
+      "target": "WARSAGE:5",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/d/dialog.d",
+      "state": "C0MAZ25W:tob-wraith1_BLOCK_10_ELEMENT_0",
+      "target": "HGWRA01:25",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/d/dialog.d",
+      "state": "PLAYER1:10",
+      "target": "PLAYER1:12",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/d/dialog.d",
+      "state": "C6BODHI:C0MazzyVampire2.3_BLOCK_0_ELEMENT_0",
+      "target": "C6BODHI:22",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/d/dialog.d",
+      "state": "MADAM:madamnin_BLOCK_0_ELEMENT_0",
+      "target": "MADAM:17",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/d/dialog.d",
+      "state": "MAZZYJ:C0MazzyToL.1_BLOCK_3_ELEMENT_0",
+      "target": "PLAYER1:53",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/d/dialog.d",
+      "state": "MAZZY25J:C0MazzyRomanceSolarOriginal_INITIAL_0",
+      "target": "MAZZY25J:1",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/d/dialog.d",
+      "state": "MAZZY25J:C0MazzyRomanceSolarPers.6_INITIAL_4",
+      "target": "FINSOL01:28",
+      "reason": "Target is not defined in the available D compilation sources"
+    },
+    {
+      "source": "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/mod/d/dialog.d",
+      "state": "MAZZY25J:C0MazzySolarLeave2.1_INITIAL_1",
+      "target": "FINSOL01:33",
+      "reason": "Target is not defined in the available D compilation sources"
+    }
+  ]
+}

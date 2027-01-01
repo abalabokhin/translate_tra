@@ -1,0 +1,144 @@
+COPY ~%MOD_FOLDER%/BMP~ ~OVERRIDE~
+COPY ~%MOD_FOLDER%/BAM~ ~OVERRIDE~
+COPY ~%MOD_FOLDER%/CRE~ ~OVERRIDE~
+COPY ~%MOD_FOLDER%/ITM~ ~OVERRIDE~
+
+ACTION_DEFINE_ASSOCIATIVE_ARRAY mazzy_4xxx BEGIN
+    ~SLEEPING_WOMAN_HALFLING~ => ~SLEEPING_WOMAN_HALFLING~
+  END
+  ACTION_PHP_EACH mazzy_4xxx AS folder => symbol BEGIN
+    ACTION_BASH_FOR ~%MOD_FOLDER%/animations/%folder%~ ~.+\.bam~ ~%MOD_FOLDER%/animations/%folder%~ ~.+\.bmp~ BEGIN
+      COPY ~%BASH_FOR_FILESPEC%~ ~override~
+    END
+    LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0x4000 RET slot END
+    LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+    COPY ~%MOD_FOLDER%/animations/%folder%/4xxx.ini~ ~override/%hexNumber%.ini~
+    OUTER_SET EVAL ~slot_%folder%~ = slot   // save animation slot number for later
+    APPEND ~ANIMATE.IDS~ ~0x%hexNumber% %symbol%~
+END
+
+////////////////////////////////////////
+/////////AUDIO//////////////////////////
+////////////////////////////////////////
+
+DEFINE_PATCH_FUNCTION ~GET_2DA_ROW~
+	INT_VAR
+		starting_row=0
+		numcolumns=0
+		match_column=0
+		found_it=0
+	STR_VAR
+		match=~DEFA~
+	RET
+		numcols
+		matched
+BEGIN
+		COUNT_2DA_ROWS numcolumns numrows
+		FOR (i = starting_row; i < numrows; ++i) BEGIN
+			READ_2DA_ENTRY i match_column numcolumns string_to_match
+			PATCH_IF (~%string_to_match%~ STRING_EQUAL_CASE ~%match%~) BEGIN
+				matched = i
+				found_it = 1
+				i = numrows
+
+			END
+		END
+		numcols = numcolumns
+		PATCH_IF (found_it = 0) BEGIN
+			PATCH_FAIL ~GET_2DA_ROW: Could not find a row that contains %match% in column %match_column%.~
+		END
+END
+	
+ADD_MUSIC ~C0MAZRM~ ~%MOD_FOLDER%/music/C0MAZRM.mus~
+COPY ~%MOD_FOLDER%/music/C0MAZRMa.acm~ ~MUSIC/C0MAZRM/C0MAZRMa.acm~
+
+COPY_EXISTING ~SONGLIST.2da~ ~override~
+	LPF GET_2DA_ROW INT_VAR numcolumns=3 match_column=2 STR_VAR match=~C0MAZRM.mus~ RET therow=matched END
+	READ_2DA_ENTRY therow 0 3 ~C0Mazzy_romance_song~
+
+	OUTER_SET C0MAZRM = C0Mazzy_romance_song
+
+COPY_EXISTING ~AR6200.BCS~ ~OVERRIDE~
+ DECOMPILE_BCS_TO_BAF  
+  REPLACE_TEXTUALLY ~Global("MazzyBio","GLOBAL",0)~ ~Global("MazzyBio","GLOBAL",0)
+  													 OR(2)
+													 !Global("C0MazzyRomanceActive","GLOBAL",2)
+													 Global("PlayerChoseEssence","GLOBAL",1)~
+ COMPILE_BAF_TO_BCS
+BUT_ONLY_IF_IT_CHANGES
+
+STRING_SET_EVALUATE 58041 @1
+
+STRING_SET_EVALUATE 67880 @2
+
+LAF HANDLE_AUDIO END
+
+COMPILE EVALUATE_BUFFER ~%MOD_FOLDER%/d/dialog.d~ 
+
+COMPILE EVALUATE_BUFFER ~%MOD_FOLDER%/baf/C0MAZ25W.baf~ 
+COMPILE EVALUATE_BUFFER ~%MOD_FOLDER%/baf/C0MAZVM1.baf~ 
+
+EXTEND_TOP ~cleanse.bcs~ ~%MOD_FOLDER%/baf/cleanse.baf~ EVALUATE_BUFFER
+EXTEND_TOP ~baldur.bcs~ ~%MOD_FOLDER%/baf/baldur.baf~ EVALUATE_BUFFER
+EXTEND_TOP ~mazzy.bcs~ ~%MOD_FOLDER%/baf/mazzy.baf~ EVALUATE_BUFFER
+EXTEND_TOP ~mazz25.bcs~ ~%MOD_FOLDER%/baf/mazz25.baf~ EVALUATE_BUFFER
+EXTEND_TOP ~ar0809.bcs~ ~%MOD_FOLDER%/baf/ar0809.baf~ EVALUATE_BUFFER
+EXTEND_TOP ~ar6200.bcs~ ~%MOD_FOLDER%/baf/ar6200.baf~ EVALUATE_BUFFER
+EXTEND_TOP ~cut218g.bcs~ ~%MOD_FOLDER%/baf/cut218g.baf~ EVALUATE_BUFFER
+EXTEND_TOP ~player1d.bcs~ ~%MOD_FOLDER%/baf/player1d.baf~ EVALUATE_BUFFER
+
+COPY_EXISTING ~C0MAZVAM.CRE~ ~OVERRIDE~
+WRITE_ASCII 0x248 ~C0MAZVAM~  #8  // override
+WRITE_ASCII 0x2cc ~C0MAZVAM~  #8  // dialogue
+WRITE_ASCII 0x280 ~C0MAZVAM~ #32 // death variable
+WRITE_ASCII 0X34 ~C0MAZVAM~ #8   //small portrait
+SAY NAME1 @3
+SAY NAME2 @3
+    WRITE_LONG 0x28 (IDS_OF_SYMBOL (~animate~ ~SLEEPING_WOMAN_HALFLING~))
+
+COPY_EXISTING ~C0MAZBOD.ITM~ ~OVERRIDE~
+SAY NAME1 @4
+SAY NAME2 @4
+SAY DESC @5
+
+COPY_EXISTING ~C0MAZBOD.ITM~ ~OVERRIDE/C0MAZBO2.ITM~
+SAY NAME1 @4
+SAY NAME2 @4
+SAY DESC @6
+
+COPY_EXISTING ~C0MAZAMU.ITM~ ~OVERRIDE~
+  LPF ADD_ITEM_EQEFFECT
+    INT_VAR
+      opcode = 319
+	  target = 1
+	  timing = 2
+	  parameter2 = 11
+	  power = 1
+	  special = RESOLVE_STR_REF (@3)
+	STR_VAR
+	  resource = MAZZY
+END
+SAY NAME1 @7
+SAY NAME2 @8
+SAY DESC @9
+
+COPY_EXISTING ~C0MAZAMU.ITM~ ~OVERRIDE/C0MAZAM2.ITM~
+SAY NAME1 @7
+SAY NAME2 @8
+SAY DESC @10
+
+COPY_EXISTING ~C0MAZ25W.CRE~ ~OVERRIDE~
+WRITE_ASCII 0x248 ~C0MAZ25W~  #8  // override
+WRITE_ASCII 0x2cc ~C0MAZ25W~  #8  // dialogue
+WRITE_ASCII 0x280 ~C0MAZ25W~ #32 // death variable
+SAY NAME1 @11
+SAY NAME2 @11
+
+COPY ~%MOD_FOLDER%/Epilogue/C0MazREp.2da~ ~override/C0MazRE1.2da~
+REPLACE ~99999~ @12
+
+COPY ~%MOD_FOLDER%/Epilogue/C0MazREp.2da~ ~override/C0MazRE2.2da~
+REPLACE ~99999~ @13
+
+COPY ~%MOD_FOLDER%/Epilogue/C0MazREp.2da~ ~override/C0MazRE3.2da~
+REPLACE ~99999~ @14

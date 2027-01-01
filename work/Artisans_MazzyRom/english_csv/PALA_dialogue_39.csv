@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+PALA,dialog_3067768d::PALA:mazzy-vampire3.1_INITIAL_0_SAY_695,,"Mother told me what happened to my sister... please bring her back, <CHARNAME>. I want to hear about everything the two of you have accomplished together from her own words.",@690,TRA:dialog.tra:@690,,,"D entry conditions: Global ( ""C0MazzyVampire"" , ""GLOBAL"" , 5 )",dialogue,FEMALE,

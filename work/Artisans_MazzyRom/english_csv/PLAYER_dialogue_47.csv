@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+PLAYER,dialog_3067768d::SUDEMIN:2_REPLY_727,,"I lost a loved one in a battle with his sister, Bodhi. I seek a means of curing her.",@717,TRA:dialog.tra:@717,,,"D line conditions: OR ( 2 ) PartyHasItem ( ""C0MAZBO2"" ) PartyHasItem ( ""C0MAZBOD"" )",dialogue,player,

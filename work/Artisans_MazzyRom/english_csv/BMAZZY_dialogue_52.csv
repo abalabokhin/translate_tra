@@ -1,0 +1,2 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Source_Context,Text_Type,Speaker_Gender,Usage_Context
+BMAZZY,dialog_3067768d::TRCUT07:C0MazzyTrademeetStatue1_BLOCK_0_ELEMENT_0_SAY_739,,"Though I must try to remain humble in all situations, to be honored in my very hometown... this occasion means more to me than any other of its like.",@728,TRA:dialog.tra:@728,,,"D line conditions: IsValidForPartyDialog ( ""Mazzy"" )",dialogue,FEMALE,
