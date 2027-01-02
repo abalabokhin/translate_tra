@@ -41,8 +41,10 @@ the matching glossary with each export.
     see the [comparison](experiments/translate_verify/20270101-mazzy-official-lines/README.md). The user approved
     seven new lines, now in the CSVs and the export: @704-@707, @777, @964, @972. @714 and @715 stay as they were.
   - `list_unusual_words.py` lists 4 words, all correct Russian.
-  - Next: human review; then step 7: add Russian to `Setup-Artisans_MazzyRom.tp2` (only English now), install and check in
-    the game with both protagonist genders.
+  - Russian is in `Setup-Artisans_MazzyRom.tp2`. Installed and uninstalled on a copy of the clean BG2EE (WeiDU 249, 2027-01-01):
+    all 1,007 strings are in both Russian TLKs, correct UTF-8; the uninstall restores every game file and string.
+    The line "ERROR: cannot convert therow" comes from the mod itself (also in English) and is harmless: the music is song 107, as it should be.
+  - Next: human review and a check in the running game with both protagonist genders. EET was not tested.
 - **Orra v2.7 (IWDEE), in progress:** unpacked to `work/orra`. Step 1 is done with the
   recall-first collector, which finds all 43 terms without manual additions; the user
   approved the 43 glossary rows in `dict.csv`. Decisions and evidence are in the

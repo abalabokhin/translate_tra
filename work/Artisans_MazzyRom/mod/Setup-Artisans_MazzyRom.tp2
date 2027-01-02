@@ -13,6 +13,11 @@ LANGUAGE ~English~
          ~english~
          ~%MOD_FOLDER%/tra/english/setup.tra~
 
+LANGUAGE ~Russian~
+         ~russian~
+         ~%MOD_FOLDER%/tra/english/setup.tra~
+         ~%MOD_FOLDER%/tra/russian/setup.tra~
+
 BEGIN ~Mazzy Romance for Baldur's Gate II by The Artisan~
 REQUIRE_PREDICATE GAME_IS ~BG2EE EET~ ~This mod must be installed on Baldur's Gate II: Enhanced Edition!~
 
