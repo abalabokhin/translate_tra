@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2d31a-478c-7762-ae1b-c81eb2928d92"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Маззи, решительная и доблестная...\",\"female\":\"Маззи, решительная и доблестная...\"},\"2\":{\"male\":\"И вот наконец настал этот миг. Судьбу всего, за что мы сражались, решит один-единственный выбор.\",\"female\":\"И вот наконец настал этот миг. Судьбу всего, за что мы сражались, решит один-единственный выбор.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15590,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":250,"reasoning_output_tokens":138}}

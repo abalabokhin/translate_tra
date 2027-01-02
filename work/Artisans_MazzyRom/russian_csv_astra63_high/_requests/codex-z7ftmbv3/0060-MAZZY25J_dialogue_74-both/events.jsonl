@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2d31d-01d0-78b0-ba73-c30b13753a7c"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Да будет так... Прощай же, любовь моя. Тебя ждёт мир богов, и даже если ты останешься там навеки... я надеюсь, ты не забудешь меня, как и я никогда не забуду тебя.\",\"female\":\"Да будет так... Прощай же, любовь моя. Тебя ждёт мир богов, и даже если ты останешься там навеки... я надеюсь, ты не забудешь меня, как и я никогда не забуду тебя.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15509,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":277,"reasoning_output_tokens":152}}

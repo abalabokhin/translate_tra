@@ -1,0 +1,28 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Mazzy's Body,@4,TRA:setup.tra:@4,,,item_name,unknown,,C0MAZBOD.ITM,NAME1; NAME2,lib/mazzyrom.tpa:100 SAY NAME1; lib/mazzyrom.tpa:101 SAY NAME2; lib/mazzyrom.tpa:105 SAY NAME1; lib/mazzyrom.tpa:106 SAY NAME2,,,Тело Маззи,Тело Маззи
+NARRATOR,2,,"Mazzy was captured by Bodhi and infected with vampirism, forcing her to end her life. Her limbs have been intentionally broken with her own vampiric strength to prevent herself from doing any harm to you. There may be some way to revive her, though you don't know what it would be.
+
+STATISTICS:
+
+Weight: 110",@5,TRA:setup.tra:@5,,,item_description,unknown,,C0MAZBOD.ITM,DESC,lib/mazzyrom.tpa:102 SAY DESC,,,"Бодхи взяла Маззи в плен и заразила её вампиризмом, из-за чего Маззи пришлось покончить с собой. Чтобы не причинить тебе никакого вреда, Маззи намеренно сломала себе руки и ноги, воспользовавшись своей вампирской силой. Быть может, есть способ вернуть её к жизни, но ты не знаешь какой.
+
+ПАРАМЕТРЫ:
+
+Вес: 110","Бодхи взяла Маззи в плен и заразила её вампиризмом, из-за чего Маззи пришлось покончить с собой. Чтобы не причинить тебе никакого вреда, Маззи намеренно сломала себе руки и ноги, воспользовавшись своей вампирской силой. Быть может, есть способ вернуть её к жизни, но ты не знаешь какой.
+
+ПАРАМЕТРЫ:
+
+Вес: 110"
+NARRATOR,3,,"Mazzy was captured by Bodhi and infected with vampirism, forcing her to end her life. Her body has been restored by her mother, yet there are still no signs of life within her. There may be some way to revive her, though you don't know what it would be.
+
+STATISTICS:
+
+Weight: 110",@6,TRA:setup.tra:@6,,,item_description,unknown,,C0MAZBOD.ITM,DESC,lib/mazzyrom.tpa:107 SAY DESC,,,"Бодхи взяла Маззи в плен и заразила её вампиризмом, из-за чего Маззи пришлось покончить с собой. Мать Маззи восстановила тело дочери, но в нём по-прежнему нет ни признака жизни. Быть может, есть способ вернуть её к жизни, но ты не знаешь какой.
+
+ПАРАМЕТРЫ:
+
+Вес: 110","Бодхи взяла Маззи в плен и заразила её вампиризмом, из-за чего Маззи пришлось покончить с собой. Мать Маззи восстановила тело дочери, но в нём по-прежнему нет ни признака жизни. Быть может, есть способ вернуть её к жизни, но ты не знаешь какой.
+
+ПАРАМЕТРЫ:
+
+Вес: 110"

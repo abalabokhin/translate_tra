@@ -1,0 +1,9 @@
+{
+  "started_utc": "2027-01-01T20:27:30.468609+00:00",
+  "backend": "codex",
+  "model": "gpt-6.3-astra",
+  "method": "both",
+  "reasoning_effort": "high",
+  "source_folder": "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/english_csv",
+  "target_folder": "/home/paladin/source/translate_tra/work/Artisans_MazzyRom/russian_csv_astra63_high"
+}

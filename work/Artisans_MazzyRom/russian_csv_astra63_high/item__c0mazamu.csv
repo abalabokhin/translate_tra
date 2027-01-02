@@ -1,0 +1,35 @@
+Actor,Line_ID,Predecessors,Dialogue_Text,TRA_Reference,Additional_Info,Source_Female_Text,Source_Has_Female,Text_Type,Speaker_Gender,Display_Target,Resource,Field,Source_Context,Usage_Context,Translation_Reference,Russian_Male,Russian_Female
+NARRATOR,1,,Amulet,@7,TRA:setup.tra:@7,,,item_name,unknown,,C0MAZAMU.ITM,NAME1,lib/mazzyrom.tpa:121 SAY NAME1; lib/mazzyrom.tpa:126 SAY NAME1,,,Амулет,Амулет
+NARRATOR,2,,Yondallan Charm,@8,TRA:setup.tra:@8,,,item_name,unknown,,C0MAZAMU.ITM,NAME2,lib/mazzyrom.tpa:122 SAY NAME2; lib/mazzyrom.tpa:127 SAY NAME2,,,Талисман Йондаллы,Талисман Йондаллы
+NARRATOR,3,,"This pendant, carrying the symbol of Yondalla, once belonged to Mazzy's late father. Despite its simplicity, he carried it with him for good luck until his passing.
+
+Weight: 1",@9,TRA:setup.tra:@9,,,item_description,unknown,,C0MAZAMU.ITM,DESC,lib/mazzyrom.tpa:123 SAY DESC,,,"Этот кулон с символом Йондаллы когда-то принадлежал покойному отцу Маззи. Несмотря на всю простоту кулона, он до конца своих дней носил его с собой на удачу.
+
+Вес: 1","Этот кулон с символом Йондаллы когда-то принадлежал покойному отцу Маззи. Несмотря на всю простоту кулона, он до конца своих дней носил его с собой на удачу.
+
+Вес: 1"
+NARRATOR,4,,"This pendant, carrying the symbol of Yondalla, once belonged to Mazzy's late father. Despite its simplicity, he carried it with him for good luck until his passing. According to Mazzy, she has remembered him wearing it for as long as he lived.
+
+STATISTICS:
+
+Equipped abilities:
+– Charisma: +3
+– Save vs. Death: +3
+
+Weight: 1",@10,TRA:setup.tra:@10,,,item_description,unknown,,C0MAZAMU.ITM,DESC,lib/mazzyrom.tpa:128 SAY DESC,,,"Этот кулон с символом Йондаллы когда-то принадлежал покойному отцу Маззи. Несмотря на всю простоту кулона, он до конца своих дней носил его с собой на удачу. По словам Маззи, сколько она помнит отца, он всегда носил этот кулон.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- харизма: +3;
+- спасбросок против смерти: +3.
+
+Вес: 1","Этот кулон с символом Йондаллы когда-то принадлежал покойному отцу Маззи. Несмотря на всю простоту кулона, он до конца своих дней носил его с собой на удачу. По словам Маззи, сколько она помнит отца, он всегда носил этот кулон.
+
+ПАРАМЕТРЫ:
+
+Свойства экипировки:
+- харизма: +3;
+- спасбросок против смерти: +3.
+
+Вес: 1"

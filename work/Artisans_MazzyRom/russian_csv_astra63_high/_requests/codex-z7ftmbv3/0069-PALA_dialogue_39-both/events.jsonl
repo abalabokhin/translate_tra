@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a2d320-33d1-7700-9729-4fccf6d0af10"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"translations\":{\"1\":{\"male\":\"Мама рассказала мне, что случилось с моей сестрой... пожалуйста, верни её, <CHARNAME>. Я хочу, чтобы она сама рассказала мне обо всём, чего вы с ней добились вместе.\",\"female\":\"Мама рассказала мне, что случилось с моей сестрой... пожалуйста, верни её, <CHARNAME>. Я хочу, чтобы она сама рассказала мне обо всём, чего вы с ней добились вместе.\"}}}","phase":"final_answer"}}
+{"type":"turn.completed","usage":{"input_tokens":15472,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":203,"reasoning_output_tokens":88}}
