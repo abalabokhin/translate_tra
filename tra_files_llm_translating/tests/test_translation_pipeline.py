@@ -469,24 +469,30 @@ Aerie,Аэри
                 with self.assertRaises(ValueError):
                     validate_text('Value: ' + token, 'Значение')
 
-    def test_added_guillemet_pairs_are_accepted_but_lost_or_unpaired_quotes_are_rejected(self):
+    def test_quotes_must_be_paired_but_their_number_may_differ(self):
         for source, translated in (
                 ('The Ink Gallery', '«Чернильная галерея»'),
                 ('"The loudest of huzzahs!"', '"Громче всего звучали крики «ура»!"'),
                 ('"The loudest of huzzahs!"', '«Громче всего звучали крики «ура»!»'),
-                ('HANSHA: Works like Hansha.', '«Ханся»: действует как «Ханся».')):
+                ('HANSHA: Works like Hansha.', '«Ханся»: действует как «Ханся».'),
+                ('"Go," he said, "now."', '"Иди, — сказал он, — сейчас же".'),
+                ('"Stop!" he said.', 'Он велел остановиться.'),
+                ('Stop!', '"Стой!"'),
+                ('A 5" blade', 'Клинок 5"'),
+                ('A 5" blade', 'Клинок в 5 дюймов')):
             with self.subTest(translated=translated):
                 validate_text(source, translated)
         for source, translated in (
-                ('"Stop!" he said.', 'Он велел остановиться.'),
+                ('"Stop!" he said.', '"Стой! — сказал он.'),
                 ('"Stop!" he said.', '«Стой! — сказал он.'),
                 ('Stop!', '«Стой!'),
                 ('Stop!', '»Стой!«'),
-                ('Stop!', '"Стой!"'),
                 ('"Stop!" he said.', '«Стой!» — «сказал он.')):
             with self.subTest(translated=translated):
                 with self.assertRaisesRegex(ValueError, 'quotation marks'):
                     validate_text(source, translated)
+
+        self.assertEqual(review_reasons('"Stop!" he said.', 'Он велел остановиться.'), ['fewer quotation marks'])
 
     def test_engine_tags_may_be_dropped_or_replaced_only_as_the_tag_list_allows(self):
         for source, translated, reasons in (

@@ -146,6 +146,8 @@ def review_reasons(source, translated, *, female=False, mechanics_dict_file=DEFA
     extra = _extra_quotes(source, translated)
     if extra > 0 and extra // 2 > _added_spell_title_quotes(source, translated, mechanics_dict_file):
         reasons.append('added quotation marks')
+    elif extra < 0:
+        reasons.append('fewer quotation marks')
     return reasons
 
 
@@ -191,6 +193,19 @@ def fix_mixed_alphabet(text, label='translation'):
     return ''.join(part if i % 2 else MIXED_WORD.sub(fix, part) for i, part in enumerate(parts))
 
 
+def _unpaired_quotes(text):
+    """Kinds of quotation marks that do not form pairs."""
+    bad = {'"'} if text.count('"') % 2 else set()
+    if sum(text.count(c) for c in '“”„') % 2:
+        bad.add('“')
+    depth = 0
+    for mark in re.findall('[«»]', text):
+        depth += 1 if mark == '«' else -1
+        if depth < 0:
+            break
+    return bad | {'«'} if depth else bad
+
+
 def validate_text(source, translated, label='translation'):
     if not isinstance(translated, str):
         raise ValueError(f'{label}: expected a string')
@@ -213,16 +228,10 @@ def validate_text(source, translated, label='translation'):
         a, b = (source_layout, translated_layout) if marker == '\n' else (source, translated)
         if a.count(marker) != b.count(marker):
             raise ValueError(f'{label}: changed number of {marker!r} markers')
-    extra = _extra_quotes(source_layout, translated_layout)
-    if not extra:
-        return
-    # Russian puts names and words in «guillemets» where English has no quotes.
-    # Accept added complete pairs; lost or unpaired quotation marks are errors.
-    if extra > 0 and extra % 2 == 0:
-        added = len(RUSSIAN_TITLE_QUOTES.findall(translated_layout)) - len(RUSSIAN_TITLE_QUOTES.findall(source_layout))
-        if extra // 2 <= added:
-            return
-    raise ValueError(f'{label}: changed number of quotation marks')
+    # Each language has its own rules for quotation marks, so only pairs are checked, not their
+    # number; review_reasons lists a changed number. A source with unpaired marks proves nothing.
+    if _unpaired_quotes(translated_layout) and not _unpaired_quotes(source_layout):
+        raise ValueError(f'{label}: unpaired quotation marks')
 
 
 def parse_reference(value):

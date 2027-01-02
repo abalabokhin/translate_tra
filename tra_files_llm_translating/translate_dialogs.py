@@ -22,6 +22,7 @@ from find_closest_item import (DEFAULT_ENGLISH, DEFAULT_RUSSIAN, ITEM_INSTRUCTIO
                                ItemTemplateIndex, UNHEADED_ITEM_INSTRUCTION, item_statistics)
 from find_closest_spell import SPELL_INSTRUCTION, SpellTemplateIndex, spell_header
 
+from official_lines import official_lines
 from translation_common import (DEFAULT_MECHANICS_DICTIONARY, DIALOGUE_COLUMNS, SPELL_NAME_SCOPE,
                                 TRANSLATION_COLUMNS, describe_engine_tags, expand_player1_tokens, female_source,
                                 existing_russian, fix_mixed_alphabet, is_read_only, match_spell_names, merge_dialogue_rows, parse_reference, read_csv, review_reasons,
@@ -113,7 +114,7 @@ Infer who each line addresses from the speakers and predecessor links; if it is 
 prefer wording that does not mark the addressee's gender.
 Preserve every formatting code, literal escape, %variable% and engine tag exactly, including case
 and occurrence count, except as the engine tag rules below allow. Keep line breaks,
-quotation marks, asterisks and brackets; translate the words inside stage directions.
+asterisks and brackets; translate the words inside stage directions.
 The English input already expands known Player1 gender tokens for each variant. Translate
 their meaning as part of the sentence, using the Russian case and agreement that fit.
 When man/woman or he/she only marks gender, express it through existing Russian agreement
@@ -132,13 +133,14 @@ Keep names such as <CHARNAME>, <GABBER> and <PLAYER1> whenever the nominative or
 rephrase first, and drop a name only as a last resort. Never replace a tag with one of its possible
 values and never add a tag, except the replacement that a tag's explanation names. Tags that may not be dropped, and tags without an explanation, stay
 exactly as written; build the sentence so that the nominative fits.
-Outside item STATISTICS sections, preserve the source's quotation marks except for spell titles
-listed in spell_names for english, or spell_names_female when english_female differs. When a
-matched term names the spell, use its listed Russian title in «guillemets», even if the English
+Outside item STATISTICS sections, keep quoted passages quoted, including narration's outer
+quotes, but punctuate them by the Russian rules and always close each pair. When narration
+interrupts a quotation, one pair encloses it all: '"Go," he said, "now."' → '"Иди, — сказал он, —
+сейчас же".' Spell titles have their own rule. They are listed in spell_names for english, or
+spell_names_female when english_female differs. When a matched term names the spell, use its listed Russian title in «guillemets», even if the English
 title was unquoted. Use this title across games. These titles take precedence only for spell
 names. Translate ordinary uses and status effects by context.
-Preserve existing quoted passages, including narration's
-outer quotes. JSON string delimiters and escaping are transport syntax, not text quotation marks.
+JSON string delimiters and escaping are transport syntax, not text quotation marks.
 For item descriptions containing a STATISTICS heading, apply the supplied item statistics
 instructions and paired example ONLY to that section. Statistics may adopt the reference's
 spacing, section order and quotation style; narrative formatting follows the ordinary rules.
@@ -156,6 +158,15 @@ UNSPECIFIED_GENDER_NOTE = ('Speaker gender is unspecified: use natural wording t
                            'self-reference; do not infer gender from a party slot or Player1 version.')
 JOURNAL_NOTE = ('Journal entry: Player1 is the first-person narrator. Apply the same gender agreement '
                 'rules as a Player1 dialogue REPLY, preserving first-person voice, tense and plural we.')
+OFFICIAL_INSTRUCTION = (
+    'official_translation on a line is the published Russian translation from an official game. Players know these '
+    'lines, so use it as the basis of your translation. match "same": the mod copied the English line; keep the '
+    'official Russian wording. match "similar": the mod changed the line in english or took a part of it; keep the '
+    'official wording of the shared part and translate the rest. Several entries are alternatives; choose the one '
+    'that fits the scene. The official scene may have other speakers, addressees and people: always correct gender, '
+    'number, names and ты/вы for THIS scene. The rules on engine tags, line breaks and names, and the glossary, take '
+    'precedence. Depart from the official wording where it is wrong or does not fit this scene.'
+)
 READ_ONLY_INSTRUCTION = (
     'Lines marked read_only are existing dialogue provided as context. Preserve their Russian text verbatim. '
     'Translate only the editable lines whose IDs appear in output. When a new line echoes an existing line, '
@@ -176,7 +187,8 @@ class DialogTranslator:
                  item_templates: bool = True, item_reference_english=None,
                  item_reference_russian=None, resume: bool = False, *,
                  spell_templates: bool = True, spell_reference_english=None,
-                 spell_reference_russian=None, mechanics_dict_file=None, mod_dict_file=None):
+                 spell_reference_russian=None, mechanics_dict_file=None, mod_dict_file=None,
+                 official_translations: bool = False):
         if backend not in ('ollama', 'codex'):
             raise ValueError('Backend must be ollama or codex')
         self.backend = backend
@@ -227,6 +239,7 @@ class DialogTranslator:
         self.spell_reference_english = spell_reference_english or DEFAULT_ENGLISH
         self.spell_reference_russian = spell_reference_russian or DEFAULT_RUSSIAN
         self._spell_index = None
+        self.official_translations = official_translations
         self.target_folder.mkdir(parents=True, exist_ok=True)
 
     def _item_template(self, text, text_type=''):
@@ -253,6 +266,19 @@ class DialogTranslator:
                 ITEM_INSTRUCTION if headed else
                 UNHEADED_ITEM_INSTRUCTION.format(first_line=json.dumps(section.split('\n')[0].strip(), ensure_ascii=False)))
             line['item_statistics_template' + suffix] = template
+
+    def _add_official_translation(self, line, source_text):
+        """Give the model the official Russian of a line copied from an Infinity Engine game."""
+        if not self.official_translations:
+            return
+        found = []
+        for match in official_lines().find(source_text):
+            entry = {key: match[key] for key in ('game', 'match', 'english', 'russian', 'russian_female') if key in match}
+            if match['match'] == 'same':
+                del entry['english']
+            found.append(entry)
+        if found:
+            line['official_translation'] = found
 
     def _add_mechanics_glossary(self, line, suffix=''):
         source_key = 'english' + suffix
@@ -615,6 +641,7 @@ class DialogTranslator:
                 line['engine_tags'] = tags
             self._add_reference_template(line)
             self._add_mechanics_glossary(line)
+            self._add_official_translation(line, row[3])
             if journal:
                 line['text_type'] = 'journal'
                 line['note'] = JOURNAL_NOTE
@@ -635,6 +662,8 @@ class DialogTranslator:
                            'Rephrase the affected clause as needed for natural Russian.')
         if any(line.get('read_only') for line in dialogue):
             instruction += ' ' + READ_ONLY_INSTRUCTION
+        if any(line.get('official_translation') for line in dialogue):
+            instruction += ' ' + OFFICIAL_INSTRUCTION
         graph_notes = 'Predecessors are alternative immediately preceding lines, not consecutive speech.'
         if shared:
             graph_notes += (' A line with several speakers is one game string spoken by each of them; '
@@ -707,7 +736,7 @@ class DialogTranslator:
         return self.target_folder / f"{csv_file.stem}.wording_review.txt"
 
     def _write_wording_review(self, csv_file: Path, rows, male, female):
-        """List accepted translations that add quotation marks or drop an engine tag."""
+        """List accepted translations that add or lose quotation marks or drop an engine tag."""
         entries = []
         for i, row in enumerate(rows[1:], 1):
             source = dict(zip(rows[0], row))
@@ -725,7 +754,7 @@ class DialogTranslator:
                 entries += [f"  {gender} Player1 ({reasons}): {text}" for gender, reasons, text in flagged]
         if entries:
             self._wording_review_path(csv_file).write_text('\n'.join(entries) + '\n', encoding='utf-8')
-            print(f"  WARNING: translation adds quotation marks or drops a tag; check "
+            print(f"  WARNING: translation changes quotation marks or drops a tag; check "
                   f"{self._wording_review_path(csv_file)}", flush=True)
 
     @staticmethod
@@ -790,6 +819,8 @@ class DialogTranslator:
         )
         if any(line.get('read_only') for line in data['dialogue']):
             data['instruction'] += ' ' + READ_ONLY_INSTRUCTION
+        if any(line.get('official_translation') for line in data['dialogue']):
+            data['instruction'] += ' ' + OFFICIAL_INSTRUCTION
         properties = {}
         for line, row in zip(data['dialogue'], rows[1:]):
             source = dict(zip(rows[0], row))
@@ -1136,6 +1167,8 @@ def main(argv=None):
                         help='Use paired BG1EE spell header examples (default: enabled)')
     parser.add_argument('--spell-reference-english', type=Path, default=DEFAULT_ENGLISH)
     parser.add_argument('--spell-reference-russian', type=Path, default=DEFAULT_RUSSIAN)
+    parser.add_argument('--official-translations', action=argparse.BooleanOptionalAction, default=True,
+                        help='Send the official Russian of lines copied from a game (default: enabled)')
     parser.add_argument('--num-ctx', type=int, help='Explicit context override; default: model-native context')
     parser.add_argument('--think', action=argparse.BooleanOptionalAction, default=None,
                         help='Explicit thinking override; default: use the model setting')
@@ -1150,7 +1183,9 @@ def main(argv=None):
             item_reference_russian=args.item_reference_russian, resume=args.resume,
             spell_templates=args.spell_templates, spell_reference_english=args.spell_reference_english,
             spell_reference_russian=args.spell_reference_russian, mechanics_dict_file=args.mechanics_dictionary,
-            mod_dict_file=args.mod_dictionary)
+            mod_dict_file=args.mod_dictionary, official_translations=args.official_translations)
+        if args.official_translations and official_lines().missing:
+            print('WARNING: no official translations for: ' + ', '.join(official_lines().missing), flush=True)
         return 0 if translator.translate_all_dialogs() else 1
     except KeyboardInterrupt:
         print('Interrupted; no automatic retry.', file=sys.stderr)

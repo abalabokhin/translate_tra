@@ -81,7 +81,7 @@ class TranslateVerifyTests(unittest.TestCase):
         issues = [dict(issue, id='1', column='female', problem='Incorrect agreement',
                        replacement='Я была её ученицей.'),
                   dict(issue, id='4', column='female', problem='Missing text', replacement='Дверь открыта.'),
-                  dict(issue, id='4', column='male', problem='Quotes', replacement='Дверь "открыта".'),
+                  dict(issue, id='4', column='male', problem='Quotes', replacement='Дверь "открыта.'),
                   dict(issue, id='5', column='male', problem='Wording', replacement='Я подожду тут.'),
                   dict(issue, id='99', column='male', problem='Unknown', replacement='Текст.')]
         female['1'] = 'Я был её учеником.'

@@ -828,6 +828,25 @@ The [glossary decisions](reference/mechanics_glossary_decisions.csv) record the
 review of all 268 generated candidates and the context for approved forms.
 Check base-game terminology when SoD wording differs or changes the mechanics.
 
+#### Official translations of copied lines
+
+Mods copy lines from the games, often with another name in them, or cut a speech into parts.
+`official_lines.py` finds them without a model in the English texts of BG2EE, SoD, BG1EE, IWDEE, IWD2
+and PSTEE, and the translator sends the official Russian on that line as `official_translation`:
+
+- `same`: the same words, at least 4 of them; punctuation and capitals do not matter. Up to three
+  different official translations are sent as alternatives.
+- `similar`: at least 8 words and 70% of the mod's line are in the official line in the same order,
+  counting only runs of 3 or more words. The official English is sent too, so that the model sees the difference.
+
+The model uses the text as a basis and corrects gender, names and ты/вы for the scene, so it is not
+pasted in automatically. The Russian texts come from the sibling checkouts; a missing one is reported and skipped.
+Turn it off with `--no-official-translations`. To list the matches of a mod:
+
+```bash
+python3 tra_files_llm_translating/official_lines.py "$mod_dir/languages/english" --output "$work_dir/official_lines.csv"
+```
+
 #### Localized spell names
 
 Rows with `spell_name` in column four of `mechanics_dict.csv` are
@@ -1043,6 +1062,18 @@ If the mod also supports BGT, the text must fit cp1251, comments included:
 Untranslated entries remain English, so creating a Russian directory alone is
 not proof of complete translation. It only applies rows with TRA references;
 it does not rewrite inline D/BAF/WeiDU literals or alter the installer.
+
+#### List the unusual words
+
+```bash
+python3 tra_files_llm_translating/list_unusual_words.py "$mod_dir/languages/russian" \
+  --mod-dictionary "$work_dir/mod_dict.csv" --output "$work_dir/unusual_words.csv"
+```
+
+The list holds words that are not ordinary (unknown to `wordfreq`, to the Russian texts of the games and to
+the sibling checkout `russian-words`) and are not in `dict.csv`, `mechanics_dict.csv` or the mod's dictionary,
+plus every word with a stress mark. Read it by hand: typos stand there next to correct rare words and
+missed names. No model is used and nothing is changed. It is short: 4 words for Mazzy, 20 for InkGallery.
 
 ### 7. Profit: install, check coverage and review in game
 
@@ -1330,10 +1361,10 @@ common wording, but not at the expense of meaning or character voice. This is an
 instruction to the model, not an automatic guarantee.
 
 Python requires exact ID coverage, string values, no duplicate JSON keys, preserved
-placeholders/counts, line breaks, asterisks and brackets. Lost or unpaired quotation
-marks are rejected, but added complete «…» pairs are accepted, because Russian often
-quotes names that English does not. Engine tags marked droppable in `engine_tags.csv` may
-be missing. Lines with dropped or replaced tags or added quotes, except glossary spell
+placeholders/counts, line breaks, asterisks and brackets. Quotation marks must form pairs,
+but their number may differ from the English: each language has its own rules, e.g. one pair
+in Russian around a quotation interrupted by "he said" (user decision, 2027-01-01). Engine tags marked droppable in `engine_tags.csv` may
+be missing. Lines with dropped or replaced tags or more or fewer quotes, except glossary spell
 titles, are listed in `<name>.wording_review.txt` in the target folder for a person to check.
 It then
 writes one CSV per original file, retaining English/metadata and appending

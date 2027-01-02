@@ -302,7 +302,7 @@ THAC0: +1
         source = 'Story <CHARNAME>.\n\nSTATISTICS:\nWeight: 4'
         for target in ['Story <PLAYER1>.\n\nПАРАМЕТРЫ:\nВес: 4',
                        'Story <CHARNAME>.\nПАРАМЕТРЫ:\nВес: 4',
-                       '"Story" <CHARNAME>.\n\nПАРАМЕТРЫ:\nВес: 4']:
+                       '"Story <CHARNAME>.\n\nПАРАМЕТРЫ:\nВес: 4']:
             with self.subTest(target=target), self.assertRaises(ValueError):
                 validate_text(source, target)
         with self.assertRaises(ValueError):
